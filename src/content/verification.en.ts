@@ -93,4 +93,5 @@ export const VERIFICATION_EN: Record<string, { versions: string[]; evolving: str
   's-cadre-juridique-numerique': { versions: ["EUR-Lex (cited regulations and directives)","CNIL (GDPR)","Légifrance"], evolving: ["Application timelines (AI Act, CRA, NIS2)","Transposition of NIS2 into French law"] },
   's-rgpd-pratique': { versions: ["Regulation (EU) 2016/679 (EUR-Lex)","CNIL (GDPR)","EDPB guidelines"], evolving: ["EU–US transfer framework (decision of 10 July 2023 and challenges)","Authorities’ DPIA processing lists","Court of Justice case law"] },
   's-normes-management': { versions: ["ISO/IEC 27001:2022 and 2024 amendment","ISO/IEC 27002:2022","ISO 22301:2019 and 2024 amendment","EBIOS Risk Manager (ANSSI)"], evolving: ["Standard editions (not verified with ISO, official pages inaccessible)","Certificate migration timelines"] },
+  's-nis2-france': { versions: ["Directive (EU) 2022/2555 (EUR-Lex)","ANSSI","ENISA"], evolving: ["French transposition law (status unconfirmed, to check on Légifrance)","National thresholds and lists","Commission implementing acts"] },
 };

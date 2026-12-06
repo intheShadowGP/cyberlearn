@@ -109,7 +109,7 @@ export const body: CourseBody = {
             "t": "callout",
             "kind": "info",
             "title": "Version à retenir",
-            "text": "La version de référence est l’ISO/IEC 27001:2022, publiée en octobre 2022, avec un amendement de 2024 sur la prise en compte du changement climatique. Les certificats délivrés selon l’édition 2013 devaient avoir migré vers l’édition 2022 avant le 31 octobre 2025. Vérifiez toujours l’édition en vigueur auprès de l’organisme de normalisation."
+            "text": "La version de référence est l’ISO/IEC 27001:2022, publiée en octobre 2022, avec un amendement de 2024 sur la prise en compte du changement climatique. Les certificats délivrés selon l’édition 2013 devaient avoir migré vers l’édition 2022 avant le 31 octobre 2025. Ces éléments n’ont pas pu être relus sur le site officiel de l’ISO lors de la dernière vérification du cours : reconfirmez l’édition en vigueur auprès de l’organisme de normalisation."
           }
         ]
       },

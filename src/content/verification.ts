@@ -109,6 +109,7 @@ export const VERIFICATION: Record<string, VerificationSheet> = {
   's-cadre-juridique-numerique': { revisedOn: '2026-12-06', linksCheckedOn: '2026-12-06', versions: ["EUR-Lex (règlements et directives cités)","CNIL (RGPD)","Légifrance"], evolving: ["Calendriers d’application (AI Act, CRA, NIS2)","Transposition de NIS2 en droit français"] },
   's-rgpd-pratique': { revisedOn: '2026-12-06', linksCheckedOn: '2026-12-06', versions: ["Règlement (UE) 2016/679 (EUR-Lex)","CNIL (RGPD)","Lignes directrices du CEPD"], evolving: ["Cadre de transfert UE–États-Unis (décision du 10 juillet 2023 et recours)","Listes de traitements AIPD des autorités","Jurisprudence de la Cour de justice"] },
   's-normes-management': { revisedOn: '2026-12-06', linksCheckedOn: '2026-12-06', versions: ["ISO/IEC 27001:2022 et amendement de 2024","ISO/IEC 27002:2022","ISO 22301:2019 et amendement de 2024","EBIOS Risk Manager (ANSSI)"], evolving: ["Éditions des normes (non vérifiées auprès de l’ISO, accès refusé aux pages officielles)","Calendriers de migration des certificats"] },
+  's-nis2-france': { revisedOn: '2026-12-06', linksCheckedOn: '2026-12-06', versions: ["Directive (UE) 2022/2555 (EUR-Lex)","ANSSI","ENISA"], evolving: ["Loi française de transposition (statut non confirmé, à vérifier sur Légifrance)","Seuils et listes nationales","Actes d’exécution de la Commission"] },
 };
 
 /** Fiche dans la langue demandée : les textes anglais remplacent les français quand ils existent. */
