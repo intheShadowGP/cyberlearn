@@ -128,9 +128,9 @@ test('profil, XP issue d’activités réelles, parcours suivis (plusieurs), com
   await axe(page, 'competences');
 });
 
-test('parcours : 11 parcours, présentation, progression, examen final, bilan', async ({ page }) => {
+test('parcours : 13 parcours, présentation, progression, examen final, bilan', async ({ page }) => {
   await page.goto('./#/parcours');
-  await expect(page.locator('.card')).toHaveCount(11);
+  await expect(page.locator('.card')).toHaveCount(13);
   await page.goto('./#/parcours/devsecops');
   for (const h of ['Objectifs pédagogiques', 'Prérequis', 'Compétences à acquérir', 'Progression structurée', 'Grille d’évaluation', 'Bilan des compétences']) {
     await expect(page.getByRole('heading', { name: h })).toBeVisible();
