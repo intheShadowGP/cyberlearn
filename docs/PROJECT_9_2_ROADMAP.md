@@ -113,6 +113,22 @@ Points d’amélioration retenus à l’audit, par ordre : (1) compléter les «
 
 Constats retenus pour la suite : (1) remplacer les explications génériques par des explications propres à chaque distracteur, en commençant par les cours les plus touchés ; (2) remplacer ou différencier les 4 vrais doublons ; (3) publier sur `main` les travaux de la branche (bundle allégé, glossaire paginé), sur demande du propriétaire ; (4) relecture tierce et faits à la source, que cette session ne peut pas produire ; (5) 18 cours de plus à porter à 1 800 mots ou plus (51 sur 85 exigés, 33 atteints) pour franchir l’ancrage « ≥ 8 » de la qualité des cours.
 
+## 3 quater. Troisième audit du 2026-12-06 (site publié en V1.6.3)
+
+| Contrôle | Résultat |
+| --- | --- |
+| Typage, lint, 285 tests unitaires, build | verts (V) |
+| `npm audit` | **2 avis apparus depuis le dernier audit, en développement seulement** : `cross-spawn` (critique, 7.0.0 à 7.1.0) et `minimatch` (faible, 11.0.6 à 11.0.9) ; `npm audit --omit=dev` : 0 vulnérabilité ; correctif disponible par `npm audit fix` (V) |
+| Site publié (domaine personnalisé) | V1.6.3 affichée, service worker actif, CSP en balise meta, aucune erreur de console ; premier affichage ≈ 1,1 s, 198 Ko de JavaScript transférés (contre 243 Ko avant l’allègement) (V) |
+| 85 cours et 39 laboratoires chargés sur le site publié | tous chargés, 0 erreur, temps moyen 105 ms, maximum 406 ms (V) |
+| Mobile 375 px (10 routes) | aucun débordement horizontal ; texte « eyebrow » à 11,8 px ; saut de niveau de titre H1 → H3 dans le catalogue (V) |
+| Liens des ressources | 258 vérifiés, **1 lien mort** (`profibus.com/technology/profinet`, 404, cours `n-automobile-profinet`), 5 réponses 403 dues à une protection anti-robot (V) |
+| Hors ligne | 767 fichiers, 10 Mo mis en cache à la première visite (V) |
+| Référencement | pas de balises Open Graph, pas de `robots.txt`, pas de plan de site ; routage à fragment (`#/`) : une page de cours ne peut pas être indexée individuellement (V) |
+| Documentation | `TRANSFER.md` et `PROJECT_AUDIT.md` décrivent encore la phase 5 (49 cours, 18 laboratoires, « prochain cours à faire ») et sont périmés (V) |
+| Contenu | 85 cours, 33 à 1 800 mots ou plus (39 %), 36 avec un exercice relié à un laboratoire, 3 508 questions, 39 laboratoires, 11 parcours, 35 évaluations, **3 épreuves de démarche seulement** (V) |
+| Non mesuré | Lighthouse, parcours utilisateur chronométré, WebKit et Firefox en local (N) |
+
 ## 4. Constats de l’audit initial (priorisés)
 
 ### Pédagogie (priorité 1)
