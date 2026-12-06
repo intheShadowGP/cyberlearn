@@ -147,6 +147,8 @@ Corrigé le jour même (V1.6.3, sans changement de version) : `npm audit fix` (0
 | Contenu | médiane 1 747 mots ; 33 cours sur 85 à 1 800 mots ou plus ; EN / FR entre 0,84 et 0,94 ; 36 cours reliés à un laboratoire par un exercice ; 8 épreuves de démarche ; 3 508 questions (V) |
 | Non mesuré | Lighthouse, parcours utilisateur chronométré, relecture par un praticien (N) |
 
+Corrigé le jour même (V1.6.4, sans changement de version) : `--warn` du thème clair assombri (#9a6200 → #8a5600), fond clair du terminal supprimé (`.terminal-line`), `opacity` retirée de `.badge-muted` (un troisième défaut de contraste, masqué par le premier dans le rapport) ; un test e2e vérifie désormais les 39 laboratoires en thème clair (0 violation). Tests e2e durcis : attente de la fin du chargement asynchrone des épreuves et de la leçon, erreurs relevées avant `reload()` ; la cause de l’instabilité en suite complète reste non confirmée (le test instable change d’une exécution à l’autre, tous passent isolément et la suite complète passe 53 sur 53 après durcissement). Reste ouvert : référencement, téléchargement hors ligne optionnel, leçons à 1 800 mots, faits à la source, relecture tierce.
+
 ## 4. Constats de l’audit initial (priorisés)
 
 ### Pédagogie (priorité 1)

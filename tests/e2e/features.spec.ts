@@ -1,6 +1,6 @@
 import { chromium, expect, test, type Page } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
-import { mkdtempSync } from 'node:fs';
+import { mkdtempSync, readdirSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
@@ -143,6 +143,18 @@ test('parcours : 11 parcours, présentation, progression, examen final, bilan', 
   await axe(page, 'examen final');
 });
 
+test('laboratoires : tous les laboratoires respectent le contraste AA en thème clair', async ({ page }) => {
+  test.setTimeout(180_000);
+  await page.addInitScript(() => {
+    try { localStorage.setItem('cyberacademie.prefs.v1', JSON.stringify({ lang: 'fr', theme: 'light' })); } catch { /* ignoré */ }
+  });
+  for (const id of readdirSync('src/labs').filter((d) => !d.includes('.'))) {
+    await page.goto(`./#/laboratoires/${id}`);
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+    await axe(page, `laboratoire ${id} (thème clair)`);
+  }
+});
+
 test('épreuves de démarche : les huit dossiers se chargent, sont accessibles et listés', async ({ page }) => {
   test.setTimeout(120_000); // huit balayages axe
   const errors = watchErrors(page);
@@ -150,7 +162,7 @@ test('épreuves de démarche : les huit dossiers se chargent, sont accessibles e
   for (const id of ids) {
     await page.goto(`./#/epreuve/${id}`);
     await expect(page.getByRole('heading', { name: 'Dossier d’incident' })).toBeVisible();
-    expect(await page.locator('.question').count(), id).toBeGreaterThanOrEqual(5);
+    await expect.poll(() => page.locator('.question').count(), { message: id }).toBeGreaterThanOrEqual(5);
     await axe(page, `épreuve ${id}`);
   }
   await page.goto('./#/evaluations');

@@ -159,10 +159,11 @@ test('cours : leçon avant questions, réponses absentes avant validation, progr
   if (await save.isVisible().catch(() => false)) await save.click();
   await expect(page.getByRole('heading', { name: 'Évaluation', exact: true })).toBeVisible();
 
+  // Les erreurs sont relevées avant le rechargement : l'abandon de requêtes en vol pendant reload() n'est pas une erreur de l'application.
+  expect(errors).toEqual([]);
   await page.reload();
   await page.goto('./#/tableau-de-bord');
   await expect(page.locator('.score-list li')).toHaveCount(1);
-  expect(errors).toEqual([]);
 });
 
 test('prérequis : évaluation verrouillée puis déverrouillée par la réussite du positionnement', async ({ page }) => {
@@ -366,7 +367,9 @@ test('accessibilité : questionnaire corrigé et tous les laboratoires', async (
 test('utilisation au clavier seul d’un questionnaire', async ({ page }) => {
   await page.goto('./#/cours/a-systemes-fondamentaux');
   const start = page.getByRole('button', { name: 'Commencer l’évaluation' });
+  await expect(start).toBeVisible(); // leçon chargée (chunk asynchrone) avant de donner le focus
   await start.focus();
+  await expect(start).toBeFocused();
   await page.keyboard.press('Enter');
   await expect(page.locator('.question')).toHaveCount(10);
   for (const q of await page.locator('.question').all()) {

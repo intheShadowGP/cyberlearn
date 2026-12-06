@@ -48,7 +48,7 @@
   --accent-ink: #ffffff;
   --alt: #2f5bd3;
   --alt-soft: rgba(47, 91, 211, 0.1);
-  --warn: #9a6200;
+  --warn: #8a5600;
   --warn-soft: rgba(197, 128, 0, 0.12);
   --danger: #c42b2b;
   --danger-soft: rgba(196, 43, 43, 0.08);
@@ -75,7 +75,7 @@
     --accent-ink: #ffffff;
     --alt: #2f5bd3;
     --alt-soft: rgba(47, 91, 211, 0.1);
-    --warn: #9a6200;
+    --warn: #8a5600;
     --warn-soft: rgba(197, 128, 0, 0.12);
     --danger: #c42b2b;
     --danger-soft: rgba(196, 43, 43, 0.08);
@@ -368,7 +368,7 @@ label { cursor: pointer; }
 }
 .badge-ok { color: var(--ok); border-color: color-mix(in srgb, var(--ok) 50%, transparent); background: var(--accent-soft); }
 .badge-warn { color: var(--warn); border-color: color-mix(in srgb, var(--warn) 50%, transparent); background: var(--warn-soft); }
-.badge-muted { opacity: 0.8; }
+.badge-muted { color: var(--text-muted); } /* pas d’opacité : elle réduirait le contraste sous le seuil AA */
 .level-1 { color: var(--accent); }
 .level-2 { color: var(--alt); }
 .level-3 { color: var(--warn); }
@@ -625,7 +625,8 @@ td .progress-bar { max-width: 140px; }
 .bin { font-size: 0.8rem; }
 .terminal { background: #05080c; color: #cfe8d8; border-radius: var(--radius-sm); border: 1px solid var(--border); font-family: var(--font-mono); font-size: 0.86rem; padding: 0.8rem 1rem; min-height: 14rem; max-height: 26rem; overflow-y: auto; }
 :root[data-theme='light'] .terminal { background: #0d1117; }
-.terminal-line { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; }
+/* La règle globale `pre` donne un fond clair en thème clair : le terminal garde son fond sombre. */
+.terminal-line { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; background: none; border: 0; padding: 0; color: inherit; }
 .terminal-prompt { color: #3ddc97; }
 .terminal-input { display: flex; gap: 0.5rem; align-items: center; margin-top: 0.4rem; }
 .terminal-input input { flex: 1; background: transparent; border: 0; color: inherit; font: inherit; }
