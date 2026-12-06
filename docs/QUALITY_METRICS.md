@@ -7,16 +7,16 @@
 
 | Mesure | Valeur |
 | --- | --- |
-| Cours | 85 |
-| Mots de leçon, médiane (FR) | 1747 |
+| Cours | 93 |
+| Mots de leçon, médiane (FR) | 1756 |
 | Mots de leçon, minimum / maximum (FR) | 1517 / 2613 |
 | Cours de moins de 1 500 mots (FR) | 0 |
-| Rapport mots EN / FR, minimum – maximum | 0.84 – 0.94 |
+| Rapport mots EN / FR, minimum – maximum | 0.83 – 0.94 |
 | Cours avec au moins un exercice lié à un laboratoire | 36 |
 | Cours sans aucune ressource externe HTTPS | 0 |
 | Questions à choix avec « pourquoi c’est faux » (moyenne des cours) | 100 % |
-| Explications de mauvaises réponses creuses (« Sans rapport. », « Ce n’est pas son rôle. »), sur le total (FR) | 0 sur 5808 |
-| Paires de questions quasi identiques entre cours (similarité ≥ 0,5) | 23 |
+| Explications de mauvaises réponses creuses (« Sans rapport. », « Ce n’est pas son rôle. »), sur le total (FR) | 0 sur 6381 |
+| Paires de questions quasi identiques entre cours (similarité ≥ 0,5) | 26 |
 
 ## Par cours
 
@@ -107,6 +107,14 @@
 | `r-preparation-fondamentaux` | R | 2 | 8 | 1643 | 1490 | 3 | 1 | 3 | 3 | 40 | U20 VF7 C5 M6 O2 | 100 % | 5 |
 | `r-preparation-pratique` | R | 3 | 8 | 1758 | 1545 | 3 | 0 | 3 | 3 | 40 | U21 VF7 C5 M5 O2 | 100 % | 5 |
 | `r-certifications-expertes` | R | 4 | 8 | 1832 | 1609 | 3 | 0 | 3 | 3 | 40 | U21 VF7 M6 C4 O2 | 100 % | 5 |
+| `s-cadre-juridique-numerique` | S | 1 | 10 | 2482 | 2163 | 3 | 0 | 5 | 5 | 40 | U21 M6 VF7 C4 O2 | 100 % | 5 |
+| `s-rgpd-pratique` | S | 2 | 9 | 2583 | 2184 | 3 | 0 | 3 | 3 | 40 | U22 M5 VF7 C4 O2 | 100 % | 6 |
+| `s-normes-management` | S | 2 | 7 | 1672 | 1396 | 3 | 0 | 3 | 3 | 40 | U21 M5 VF8 C4 O2 | 100 % | 7 |
+| `s-ai-act-conformite` | S | 3 | 8 | 2107 | 1773 | 3 | 0 | 3 | 3 | 40 | U22 M5 VF7 C4 O2 | 100 % | 7 |
+| `s-dora-resilience` | S | 3 | 7 | 1576 | 1301 | 3 | 0 | 3 | 3 | 40 | U22 M5 VF7 C4 O2 | 100 % | 6 |
+| `s-nis2-france` | S | 3 | 9 | 2247 | 1865 | 3 | 0 | 3 | 3 | 40 | U22 M5 VF7 C4 O2 | 100 % | 7 |
+| `s-conformite-multi-referentiels` | S | 4 | 8 | 1935 | 1634 | 3 | 0 | 4 | 4 | 40 | U22 M5 VF7 C4 O2 | 100 % | 6 |
+| `s-cra-produits-numeriques` | S | 4 | 8 | 1985 | 1674 | 3 | 0 | 3 | 3 | 40 | U22 M5 VF7 C4 O2 | 100 % | 7 |
 
 ## Questions quasi identiques entre cours (similarité ≥ 0,5)
 
@@ -116,6 +124,8 @@
 | 0.80 | `b-ipv4-subnetting/ipv4-q3` | `b-ipv4-subnetting/ipv4-q19` |
 | 0.67 | `h-pentest-initiation/pti-q25` | `h-pentest-methodologie/pt-q6` |
 | 0.67 | `l-devsecops-pipeline/dso-q43` | `n-ot-securite-avancee/noa-q33` |
+| 0.67 | `s-ai-act-conformite/aia-q23` | `s-cra-produits-numeriques/cra-q24` |
+| 0.63 | `s-dora-resilience/dor-q32` | `s-nis2-france/nis-q32` |
 | 0.60 | `i-soc-detection/soc-q31` | `i-soc-initiation/isi-q7` |
 | 0.60 | `l-conteneurs-kubernetes/k8s-q40` | `n-iot-firmware/iot-q11` |
 | 0.57 | `k-malware-avance/kma-q18` | `k-retro-ingenierie-defensive/rid-q14` |
@@ -129,6 +139,7 @@
 | 0.50 | `f-xxe-rfi-clickjacking-race/xrc-q25` | `h-pentest-initiation/pti-q15` |
 | 0.50 | `h-execution-outils-equipes/heo-q25` | `n-automobile-profinet/apf-q34` |
 | 0.50 | `h-execution-outils-equipes/heo-q25` | `n-ot-iot-initiation/noi-q20` |
+| 0.50 | `i-soc-initiation/isi-q1` | `s-cadre-juridique-numerique/cjn-q4` |
 | 0.50 | `i-soc-initiation/isi-q33` | `k-malware-initiation/kmi-q25` |
 | 0.50 | `k-malware-analyse/mw-q11` | `k-malware-initiation/kmi-q37` |
 | 0.50 | `k-malware-avance/kma-q18` | `n-ot-iot-initiation/noi-q33` |
