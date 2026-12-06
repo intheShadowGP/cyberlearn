@@ -15,7 +15,7 @@ Plateforme d’apprentissage de la cybersécurité, du niveau débutant au nivea
 | Questions de cours (avec correction et explication) | 3508, soit une banque de 40 à 60 questions par cours, dans les deux langues |
 | Laboratoires interactifs | 39, couvrant les catégories de la section 6 (réseau, Linux, Windows, Active Directory, web, cryptographie, programmation, forensique, analyse de malware, IA, systèmes et données, SOC, OSINT, cloud, industriel), du niveau 1 (initiation) au niveau 4 (expert) |
 | Parcours métiers (avec examen final) | 11 |
-| Épreuves de démarche (dossier d’incident multi-sources, questions ordonnées) | 3 |
+| Épreuves de démarche (dossier d’incident multi-sources, questions ordonnées) | 8 |
 
 Inventaire détaillé et généré : [docs/CURRICULUM.md](docs/CURRICULUM.md). Site publié : https://intheshadowgp.github.io/cyberlearn/
 
@@ -30,7 +30,7 @@ Les sujets non couverts apparaissent dans la cartographie comme « à venir », 
 - **Cours** : présentation, leçon (définitions, schémas, exemples, cas d’usage, erreurs fréquentes, bonnes pratiques, points clés), mise en pratique avec corrigés, questions tirées au hasard (5 types), correction détaillée, évaluation par compétence, validation et déblocage.
 - **Laboratoires** : terminal simulé, analyse de journaux, moteur SQL simulé, calculs Web Crypto réels, décodeur Modbus, évaluateur IAM, revue de code, OSINT, chronologie forensique.
 - **Évaluations** : évaluations transversales (4), examens blancs à temps limité facultatif (2), examens finaux des 11 parcours, tests par discipline (les 18 disciplines comptent désormais au moins un cours publié ; chaque test tire dans tous les cours de la discipline).
-- **Épreuves de démarche** : 3 études d’incident multi-sources (intrusion Active Directory, compromission d’application web, reconstruction d’une chronologie forensique) avec un dossier à lire et des questions ordonnées qui évaluent le raisonnement, pas la reconnaissance d’une définition.
+- **Épreuves de démarche** : 8 études d’incident multi-sources (intrusion Active Directory, compromission d’application web, reconstruction d’une chronologie forensique, clé d’accès cloud publiée par erreur, prise de contrôle d’une messagerie, rançongiciel sur un partage, écritures Modbus inattendues en OT, assistant d’IA détourné par un ticket) avec un dossier à lire et des questions ordonnées qui évaluent le raisonnement, pas la reconnaissance d’une définition.
 - **Parcours** : objectifs, prérequis, compétences visées, progression ordonnée, laboratoires, examen final, bilan des compétences ; suivi de plusieurs parcours à la fois.
 - **Profil local** : pseudonyme facultatif, XP et rang (sans effet sur le déverrouillage), niveaux, quatre états par cours (consulté, leçon terminée, évaluation réussie, maîtrisé), badges, séries, défis hebdomadaires, historique, résultats.
 - **Révisions** : questions ratées (révisables immédiatement), répétition espacée de Leitner, révision par discipline, flashcards du glossaire, recommandations selon les difficultés.

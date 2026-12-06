@@ -16,7 +16,7 @@
 | Laboratoires | 39 |
 | Parcours | 11 |
 | Évaluations transversales, examens blancs et finaux | 35 |
-| Épreuves de démarche (scénarios) | 3 |
+| Épreuves de démarche (scénarios) | 8 |
 
 ## Par discipline
 
@@ -195,9 +195,14 @@
 
 | Épreuve | Niveau | Questions | Cours liés |
 | --- | --- | --- | --- |
+| Épreuve de démarche — Prise de contrôle d’une messagerie (`mailbox-takeover`) | 2 | 7 | o-identite-mfa-oauth, o-acces-pratique |
+| Épreuve de démarche — Rançongiciel sur un partage de fichiers (`ransomware-triage`) | 2 | 7 | k-malware-initiation, k-malware-analyse |
+| Épreuve de démarche — Clé d’accès cloud publiée par erreur (`cloud-key-leak`) | 3 | 7 | l-cloud-iam, l-cloud-avance |
 | Épreuve de démarche — Compromission d’une application web (`web-appsec-intrusion`) | 3 | 7 | f-injections-xss, f-acces-sessions-ssrf, i-soc-detection |
+| Épreuve de démarche — Écritures Modbus inattendues sur une station de pompage (`ot-modbus-alert`) | 3 | 7 | n-ics-modbus, n-ot-iot-initiation |
 | Épreuve de démarche — Intrusion sur un domaine Active Directory (`soc-intrusion-ad`) | 3 | 7 | i-soc-detection, d-ad-authentification |
 | Épreuve de démarche — Reconstruction d’une chronologie (`forensic-timeline`) | 3 | 7 | j-forensique-principes, i-soc-detection |
+| Épreuve de démarche — Un assistant de support détourné par un ticket (`llm-agent-injection`) | 3 | 7 | q-securite-llm, q-securite-ia-avancee |
 
 ## Sujets non couverts (« à venir »)
 

@@ -166,7 +166,7 @@ test.describe('anglais : aucun texte français sur aucune page', () => {
   test.skip(!PHASE5_COMPLETE, 'Activé à la fin de la Phase 5 (couverture complète des traductions).');
   test('toutes les routes', async ({ page }) => {
     await setLang(page, 'en');
-    const routes = ['./', './#/catalogue', './#/tableau-de-bord', './#/laboratoires', './#/evaluations', './#/parcours', './#/revisions', './#/glossaire', './#/competences', './#/profil', './#/recherche?q=network', './#/parametres', './#/a-propos', './#/confidentialite', './#/documentation'];
+    const routes = ['./', './#/catalogue', './#/tableau-de-bord', './#/laboratoires', './#/evaluations', './#/parcours', './#/revisions', './#/glossaire', './#/competences', './#/profil', './#/recherche?q=network', './#/parametres', './#/a-propos', './#/confidentialite', './#/documentation', './#/epreuve/cloud-key-leak', './#/epreuve/mailbox-takeover', './#/epreuve/ransomware-triage', './#/epreuve/ot-modbus-alert', './#/epreuve/llm-agent-injection'];
     for (const route of routes) {
       await page.goto(route);
       await expect(page.locator('main')).toBeVisible();

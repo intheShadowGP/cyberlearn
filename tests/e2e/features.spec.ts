@@ -143,6 +143,48 @@ test('parcours : 11 parcours, présentation, progression, examen final, bilan', 
   await axe(page, 'examen final');
 });
 
+test('épreuves de démarche : les huit dossiers se chargent, sont accessibles et listés', async ({ page }) => {
+  test.setTimeout(120_000); // huit balayages axe
+  const errors = watchErrors(page);
+  const ids = ['soc-intrusion-ad', 'web-appsec-intrusion', 'forensic-timeline', 'cloud-key-leak', 'mailbox-takeover', 'ransomware-triage', 'ot-modbus-alert', 'llm-agent-injection'];
+  for (const id of ids) {
+    await page.goto(`./#/epreuve/${id}`);
+    await expect(page.getByRole('heading', { name: 'Dossier d’incident' })).toBeVisible();
+    expect(await page.locator('.question').count(), id).toBeGreaterThanOrEqual(5);
+    await axe(page, `épreuve ${id}`);
+  }
+  await page.goto('./#/evaluations');
+  await expect(page.getByRole('heading', { name: 'Épreuves de démarche' })).toBeVisible();
+  for (const id of ids) await expect(page.locator(`a[href$="/epreuve/${id}"]`)).toHaveCount(1);
+  expect(errors).toEqual([]);
+});
+
+test('épreuves de démarche : les bonnes réponses du corrigé donnent 100 % (nouvelles épreuves)', async ({ page }) => {
+  test.setTimeout(120_000);
+  const ids = ['cloud-key-leak', 'mailbox-takeover', 'ransomware-triage', 'ot-modbus-alert', 'llm-agent-injection'];
+  for (const id of ids) {
+    const { body } = await import(`../../src/content/scenarios/${id}/body`);
+    const { corrections } = await import(`../../src/content/scenarios/${id}/corrections`);
+    await page.goto(`./#/epreuve/${id}`);
+    await expect(page.locator('.question')).toHaveCount(body.questions.length);
+    for (const [i, q] of body.questions.entries()) {
+      const c = corrections.questions[q.id];
+      if (q.type === 'short') await page.getByLabel(`Réponse à la question ${i + 1}`).fill(c.accepted[0]);
+      else if (q.type === 'truefalse') await page.locator('.question').nth(i).getByRole('radio', { name: c.correct ? 'Vrai' : 'Faux' }).check();
+      else {
+        const ids2: string[] = q.type === 'single' ? [c.correct] : c.correct;
+        for (const oid of ids2) {
+          const text = (q.options.find((o: { id: string }) => o.id === oid).text as string).replace(/`/g, "").slice(0, 40);
+          await page.locator('.question').nth(i).locator('label', { hasText: text }).first().click();
+        }
+      }
+    }
+    await page.getByRole('button', { name: 'Valider mes réponses' }).click();
+    await expect(page.getByRole('heading', { name: /Débriefing/ })).toBeVisible();
+    await expect(page.getByText(/100\s*%/).first(), id).toBeVisible();
+  }
+});
+
 test('épreuve de démarche : dossier multi-sources, parcours complet, débriefing, meilleur score', async ({ page }) => {
   const errors = watchErrors(page);
   await page.goto('./#/epreuve/soc-intrusion-ad');

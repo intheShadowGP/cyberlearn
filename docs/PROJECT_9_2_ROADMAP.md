@@ -131,6 +131,8 @@ Constats retenus pour la suite : (1) remplacer les explications génériques par
 
 Corrigé le jour même (V1.6.3, sans changement de version) : `npm audit fix` (0 vulnérabilité, développement compris), lien PROFINET remplacé par `https://profibus.com/profinet-technology` (200) avec un titre adapté, niveau de titre du catalogue ramené à H2 (plus de saut H1 → H3), texte « eyebrow » porté à 12,8 px, bannière « document historique » ajoutée à `TRANSFER.md` et `PROJECT_AUDIT.md`. Reste ouvert : référencement (Open Graph, `robots.txt`, plan de site), téléchargement hors ligne optionnel, épreuves pratiques, leçons à 1 800 mots, faits à la source et relecture tierce.
 
+Épreuves pratiques (2026-12-06) : les épreuves de démarche passent de 3 à **8** (`cloud-key-leak` L3, `mailbox-takeover` O2, `ransomware-triage` K2, `ot-modbus-alert` N3, `llm-agent-injection` Q3), soit 7 disciplines sur 18 couvertes (I, J, F auparavant ; L, O, K, N, Q ajoutées). Chaque épreuve compte un dossier de trois sources, sept questions ordonnées, un corrigé avec « pourquoi c’est faux » et un débriefing, en français et en anglais. Trois tests les protègent : validation du contenu (≥ 2 sources, 5 questions ou plus, compétences des cours liés), parité FR/EN, et un test de bout en bout qui répond avec les bonnes réponses du corrigé et exige 100 % (il a révélé que les options sont mélangées à l’affichage, donc que la sélection se fait par le texte). Les données sont fictives ; les références ATT&CK sont à confirmer à la source primaire (voir `docs/FACT-CHECK.md`). Limites : les épreuves restent des questionnaires sur un dossier (pas de manipulation d’un environnement), et aucun praticien ne les a relues.
+
 ## 4. Constats de l’audit initial (priorisés)
 
 ### Pédagogie (priorité 1)
