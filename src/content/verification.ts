@@ -108,6 +108,7 @@ export const VERIFICATION: Record<string, VerificationSheet> = {
   'r-certifications-preparation': sheet(['Sites officiels ISC2 (exigence CISSP de 5 ans vérifiée le ' + D + '), CompTIA, OffSec'], ['Contenu et modalités des examens de certification']),
   's-cadre-juridique-numerique': { revisedOn: '2026-12-06', linksCheckedOn: '2026-12-06', versions: ["EUR-Lex (règlements et directives cités)","CNIL (RGPD)","Légifrance"], evolving: ["Calendriers d’application (AI Act, CRA, NIS2)","Transposition de NIS2 en droit français"] },
   's-rgpd-pratique': { revisedOn: '2026-12-06', linksCheckedOn: '2026-12-06', versions: ["Règlement (UE) 2016/679 (EUR-Lex)","CNIL (RGPD)","Lignes directrices du CEPD"], evolving: ["Cadre de transfert UE–États-Unis (décision du 10 juillet 2023 et recours)","Listes de traitements AIPD des autorités","Jurisprudence de la Cour de justice"] },
+  's-normes-management': { revisedOn: '2026-12-06', linksCheckedOn: '2026-12-06', versions: ["ISO/IEC 27001:2022 et amendement de 2024","ISO/IEC 27002:2022","ISO 22301:2019 et amendement de 2024","EBIOS Risk Manager (ANSSI)"], evolving: ["Éditions des normes (non vérifiées auprès de l’ISO, accès refusé aux pages officielles)","Calendriers de migration des certificats"] },
 };
 
 /** Fiche dans la langue demandée : les textes anglais remplacent les français quand ils existent. */
