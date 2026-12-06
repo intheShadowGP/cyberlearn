@@ -106,6 +106,7 @@ export const VERIFICATION: Record<string, VerificationSheet> = {
   'r-preparation-pratique': sheet(['OWASP Web Security Testing Guide', 'FIRST CVSS', 'Règles des organismes de certification'], ['Règles et durées des épreuves pratiques des organismes', 'Version de CVSS en vigueur']),
   'r-preparation-fondamentaux': sheet(['ISC2 (plans d’examen)', 'CompTIA (objectifs d’examen)', 'Cisco (parcours de certification)'], ['Versions des plans d’examen et calendriers de renouvellement', 'Formats d’épreuves (tâches pratiques simulées)']),
   'r-certifications-preparation': sheet(['Sites officiels ISC2 (exigence CISSP de 5 ans vérifiée le ' + D + '), CompTIA, OffSec'], ['Contenu et modalités des examens de certification']),
+  's-cadre-juridique-numerique': { revisedOn: '2026-12-06', linksCheckedOn: '2026-12-06', versions: ["EUR-Lex (règlements et directives cités)","CNIL (RGPD)","Légifrance"], evolving: ["Calendriers d’application (AI Act, CRA, NIS2)","Transposition de NIS2 en droit français"] },
 };
 
 /** Fiche dans la langue demandée : les textes anglais remplacent les français quand ils existent. */

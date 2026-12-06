@@ -90,4 +90,5 @@ export const VERIFICATION_EN: Record<string, { versions: string[]; evolving: str
   'r-preparation-pratique': { versions: ['OWASP Web Security Testing Guide', 'FIRST CVSS', 'Certification bodies’ rules'], evolving: ['Bodies’ rules and durations for hands-on exams', 'CVSS version in force'] },
   'r-preparation-fondamentaux': { versions: ['ISC2 (exam outlines)', 'CompTIA (exam objectives)', 'Cisco (certification paths)'], evolving: ['Exam outline versions and renewal calendars', 'Test formats (simulated hands-on tasks)'] },
   'r-certifications-preparation': { versions: [`Official ISC2 (5-year CISSP requirement checked on ${D}), CompTIA, OffSec sites`], evolving: ['Content and rules of the certification exams'] },
+  's-cadre-juridique-numerique': { versions: ["EUR-Lex (cited regulations and directives)","CNIL (GDPR)","Légifrance"], evolving: ["Application timelines (AI Act, CRA, NIS2)","Transposition of NIS2 into French law"] },
 };

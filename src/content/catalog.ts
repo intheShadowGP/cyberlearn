@@ -132,6 +132,9 @@ export const MODULES: ModuleDef[] = [
     ['CompTIA Security+', 'CompTIA Network+', 'CompTIA CySA+', 'CompTIA PenTest+', 'Cisco CCNA', 'Cisco CyberOps',
       'ISC2 CC', 'CISSP', 'CEH', 'OSCP', 'eJPT', 'PNPT', 'GIAC', 'ISO 27001 Lead Implementer',
       'ISO 27001 Lead Auditor']),
+  mod('S', 'Droit, réglementation et conformité numérique', 'Réglementation',
+    'RGPD, NIS2, DORA, AI Act, Cyber Resilience Act, normes ISO et référentiels français : lire un texte, en déduire des obligations et des preuves, bâtir un plan de conformité.',
+    ["Hiérarchie des textes juridiques", "Règlement, directive, norme et recommandation", "Acteurs et autorités de contrôle", "RGPD", "Bases légales du traitement", "Droits des personnes", "Registre des traitements", "Analyse d’impact (AIPD)", "Sous-traitance et responsabilités", "Transferts de données hors Union", "Violation de données personnelles", "NIS2", "Entités essentielles et importantes", "Mesures de gestion des risques NIS2", "Notification d’incident NIS2", "DORA", "Registre des prestataires TIC", "Tests de résilience opérationnelle", "AI Act", "Classification des systèmes d’IA", "Obligations des fournisseurs et déployeurs", "Cyber Resilience Act", "Sécurité générale des produits", "Responsabilité du fait des produits défectueux", "eIDAS 2.0", "Portefeuille européen d’identité numérique", "Data Act", "ISO/IEC 27001", "ISO/IEC 27002", "ISO/IEC 27005", "ISO 22301", "HDS", "SecNumCloud", "Certification et audit de conformité", "Plan de conformité"]),
 ];
 
 export const MODULE_BY_ID: Record<ModuleId, ModuleDef> = Object.fromEntries(

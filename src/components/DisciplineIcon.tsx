@@ -43,6 +43,8 @@ const PATHS: Record<ModuleId, ReactElement> = {
   Q: <g><circle cx="5" cy="7" r="1.6" /><circle cx="5" cy="17" r="1.6" /><circle cx="12" cy="12" r="1.6" /><circle cx="19" cy="7" r="1.6" /><circle cx="19" cy="17" r="1.6" /><path d="M6.5 7.5 10.5 11M6.5 16.5 10.5 13M13.5 11 17.5 7.5M13.5 13 17.5 16.5" /></g>,
   // R — Certifications : médaille
   R: <g><circle cx="12" cy="9" r="6" /><path d="M9 14l-2 7 5-3 5 3-2-7" /></g>,
+  // S — Droit et conformité : balance
+  S: <g><path d="M12 3v17M7 20h10M5 7h14" /><path d="M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z" /></g>,
 };
 
 export function DisciplineIcon({ module, className }: { module: ModuleId; className?: string }) {

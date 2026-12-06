@@ -18,7 +18,7 @@ export const LEVEL_LABELS: Record<Level, string> = {
 
 export type ModuleId =
   | 'A' | 'B' | 'C' | 'D' | 'E' | 'F' | 'G' | 'H' | 'I'
-  | 'J' | 'K' | 'L' | 'M' | 'N' | 'O' | 'P' | 'Q' | 'R';
+  | 'J' | 'K' | 'L' | 'M' | 'N' | 'O' | 'P' | 'Q' | 'R' | 'S';
 
 /* ---------- Blocs de contenu structurés (aucun HTML brut) ---------- */
 
