@@ -107,6 +107,7 @@ export const VERIFICATION: Record<string, VerificationSheet> = {
   'r-preparation-fondamentaux': sheet(['ISC2 (plans d’examen)', 'CompTIA (objectifs d’examen)', 'Cisco (parcours de certification)'], ['Versions des plans d’examen et calendriers de renouvellement', 'Formats d’épreuves (tâches pratiques simulées)']),
   'r-certifications-preparation': sheet(['Sites officiels ISC2 (exigence CISSP de 5 ans vérifiée le ' + D + '), CompTIA, OffSec'], ['Contenu et modalités des examens de certification']),
   's-cadre-juridique-numerique': { revisedOn: '2026-12-06', linksCheckedOn: '2026-12-06', versions: ["EUR-Lex (règlements et directives cités)","CNIL (RGPD)","Légifrance"], evolving: ["Calendriers d’application (AI Act, CRA, NIS2)","Transposition de NIS2 en droit français"] },
+  's-rgpd-pratique': { revisedOn: '2026-12-06', linksCheckedOn: '2026-12-06', versions: ["Règlement (UE) 2016/679 (EUR-Lex)","CNIL (RGPD)","Lignes directrices du CEPD"], evolving: ["Cadre de transfert UE–États-Unis (décision du 10 juillet 2023 et recours)","Listes de traitements AIPD des autorités","Jurisprudence de la Cour de justice"] },
 };
 
 /** Fiche dans la langue demandée : les textes anglais remplacent les français quand ils existent. */
