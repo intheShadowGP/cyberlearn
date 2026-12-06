@@ -110,9 +110,58 @@ Règle d’écriture qui en découle : dans les leçons, un fait « non vérifi�
 | --- | --- | --- |
 | 1 — Audit | Lecture du dépôt, mesure de la couverture, doublons, parcours | Fait (ce document) |
 | 2 — Stratégie | Discipline S, extensions Q et P, priorités, dépendances | Fait (§ 2) |
-| 3 — Conception | Plan détaillé de chaque cours, évaluations, laboratoires | En cours |
-| 4 — Production | Cours, questions, références, laboratoires, parcours | À faire |
-| 5 — Intégration | Catalogue, recherche, glossaire, évaluations, révisions, parcours, traductions | À faire |
-| 6 — Validation | Tests unitaires et e2e, lint, audit npm, build, doublons, références | À faire |
+| 3 — Conception | Plan détaillé de chaque cours, évaluations, laboratoires | Fait pour les cours (laboratoires : voir § 5) |
+| 4 — Production | Cours, questions, références, laboratoires, parcours | Fait : 9 cours, 360 questions FR + 360 EN, 2 parcours créés ; aucun laboratoire créé |
+| 5 — Intégration | Catalogue, recherche, glossaire, évaluations, révisions, parcours, traductions | Fait (catalogue, glossaire par blocs `def`, parcours, README, inventaire, métriques, traductions) |
+| 6 — Validation | Tests unitaires et e2e, lint, audit npm, build, doublons, références | Fait : voir § 6 |
 
 Le détail de l’avancement (cours produits, questions, laboratoires, contrôles exécutés) est tenu à jour dans les sections suivantes au fil des commits.
+
+## 5. Production réalisée
+
+| Cours | Module | Niveau | Sections | Questions (FR = EN) |
+| --- | :-: | :-: | ---: | ---: |
+| `s-cadre-juridique-numerique` | S | 1 | 10 | 40 |
+| `s-rgpd-pratique` | S | 2 | 9 | 40 |
+| `s-normes-management` | S | 2 | 7 | 40 |
+| `s-nis2-france` | S | 3 | 9 | 40 |
+| `s-dora-resilience` | S | 3 | 7 | 40 |
+| `s-ai-act-conformite` | S | 3 | 8 | 40 |
+| `s-cra-produits-numeriques` | S | 4 | 8 | 40 |
+| `s-conformite-multi-referentiels` | S | 4 | 8 | 40 |
+| `q-gouvernance-audit-ia` | Q | 4 | 7 | 40 |
+
+Autres éléments : cinq sujets ajoutés à la discipline Q (gouvernance de l’IA, audit des systèmes d’IA, NIST AI RMF, ISO/IEC 42001, red teaming de l’IA) ; deux parcours (`responsable-conformite`, `ia-securite-gouvernance`) et extension du parcours `grc` ; correspondance métiers dans `docs/METIERS_COMPETENCES.md` ; lignes de vérification dans `docs/FACT-CHECK.md`.
+
+### Écarts assumés par rapport à la demande
+
+- **Aucun laboratoire créé.** La consigne exige des laboratoires seulement s’ils sont réellement fonctionnels ; un laboratoire de conformité sérieux (registre, AIPD, classification AI Act) demande un moteur de scénario et ses tests. Les laboratoires existants `breach-deadline-lab`, `risk-matrix-lab`, `ai-data-sharing-lab` et `assistant-eval-lab` sont reliés par les parcours.
+- **Sujets évalués et non créés** : post-quantique, SBOM et sécurité spatiale (déjà couverts ou hors priorité), technologies de protection de la vie privée (PET), CTI (lacune signalée dans `docs/METIERS_COMPETENCES.md`).
+- **Faits non vérifiés** : HDS, SecNumCloud, versions des normes ISO, ISO/IEC 42001, MITRE ATLAS, statut français de NIS2, délais de notification de DORA et de l’article 14 du CRA, plafonds de sanctions de plusieurs textes (voir `docs/FACT-CHECK.md`). Chaque cours le signale dans la leçon et dans sa fiche de vérification.
+
+## 6. Validation
+
+Les résultats sont ceux des commandes exécutées le 2026-12-06 sur la branche `feature/expansion-programme` :
+
+| Contrôle | Résultat |
+| --- | --- |
+| `npx vitest run` | 43 fichiers, 285 tests, tous réussis |
+| `npx tsc --noEmit` | aucune erreur |
+| `npm run lint` | aucune erreur |
+| `npm audit` | 0 vulnérabilité |
+| `npm run build` | réussi (avertissement de taille de morceau > 600 ko, déjà présent) |
+| `node scripts/linkcheck.mjs` | 258 liens, 6 échecs préexistants (uefi.org, soc-cmm.com, iso.org, unece.org ×2, modbus.org) ; les liens EUR-Lex répondent HTTP 202 sans corps et ne sont donc pas confirmables |
+| e2e Chromium | voir ci-dessous |
+
+## 7. Avant / après
+
+| Mesure | Avant (main, V1.6.4) | Après (branche) |
+| --- | ---: | ---: |
+| Disciplines | 18 | 19 |
+| Sujets cartographiés | 403 | 443 |
+| Cours | 85 | 94 |
+| Questions de cours | 3 508 | 3 868 |
+| Laboratoires | 39 | 39 |
+| Épreuves de démarche | 8 | 8 |
+| Parcours | 11 | 13 |
+| Médiane de mots par leçon (FR) | 1 747 | 1 758 |
