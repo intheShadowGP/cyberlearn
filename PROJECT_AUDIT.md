@@ -1,5 +1,7 @@
 # PROJECT_AUDIT.md — Audit de CyberAcadémie
 
+> **Document historique (2026-12-06).** Ce fichier est l’audit écrit avant la phase 5. Il décrit l’état du projet à une date passée (phase 5, 49 cours, 18 laboratoires) et n’est plus à jour. L’état actuel (85 cours, 39 laboratoires, version courante) se trouve dans `README.md`, `PROJECT_STATUS.md`, `docs/CURRICULUM.md` et `docs/PROJECT_9_2_ROADMAP.md`.
+
 Audit réalisé avant toute modification, conformément au cahier des charges (section 3). Chiffres vérifiés directement dans le dépôt au commit `23fac0e`, pas repris de mémoire. Dépôt : `intheShadowGP/cyberlearn` ; site : https://intheshadowgp.github.io/cyberlearn/.
 
 > Portée : audit du dépôt et de son contenu réel (exécution des tests, lecture des cours, inventaire généré). Il n’inclut pas de relecture pédagogique par un expert tiers, ni la vérification de chaque fait de chaque cours à sa source primaire (voir docs/FACT-CHECK.md pour l’état de cette vérification).

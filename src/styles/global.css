@@ -302,7 +302,7 @@ main {
 .eyebrow {
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  font-size: 0.74rem;
+  font-size: 0.8rem;
   font-weight: 600;
   color: var(--accent);
   margin: 0 0 0.3rem;

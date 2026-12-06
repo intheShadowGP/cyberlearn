@@ -6,17 +6,17 @@ import { getCourse } from '../content/registry';
 import { useI18n } from '../i18n';
 
 /** `course` doit déjà être localisé (getCourses(lang)) : le composant localise seulement les prérequis. */
-export function CourseCard({ course, progress, locked }: { course: CourseMeta; progress?: CourseProgress | undefined; locked: boolean }) {
+export function CourseCard({ course, progress, locked, headingLevel: Heading = 'h3' }: { course: CourseMeta; progress?: CourseProgress | undefined; locked: boolean; headingLevel?: 'h2' | 'h3' }) {
   const { t, lang } = useI18n();
   const status = progress?.status === 'validated' ? 'validated' : locked ? 'locked' : progress ? 'started' : 'none';
   return (
     <article className="card course-card">
       <p className="eyebrow">{t('course.module', { id: course.module })}</p>
-      <h3>
+      <Heading>
         <Link to={`/cours/${course.id}`} className="card-link">
           {course.title}
         </Link>
-      </h3>
+      </Heading>
       <p className="muted">{course.summary}</p>
       {course.prerequisites.length > 0 && (
         <p className="card-prereq">

@@ -129,6 +129,8 @@ Constats retenus pour la suite : (1) remplacer les explications génériques par
 | Contenu | 85 cours, 33 à 1 800 mots ou plus (39 %), 36 avec un exercice relié à un laboratoire, 3 508 questions, 39 laboratoires, 11 parcours, 35 évaluations, **3 épreuves de démarche seulement** (V) |
 | Non mesuré | Lighthouse, parcours utilisateur chronométré, WebKit et Firefox en local (N) |
 
+Corrigé le jour même (V1.6.3, sans changement de version) : `npm audit fix` (0 vulnérabilité, développement compris), lien PROFINET remplacé par `https://profibus.com/profinet-technology` (200) avec un titre adapté, niveau de titre du catalogue ramené à H2 (plus de saut H1 → H3), texte « eyebrow » porté à 12,8 px, bannière « document historique » ajoutée à `TRANSFER.md` et `PROJECT_AUDIT.md`. Reste ouvert : référencement (Open Graph, `robots.txt`, plan de site), téléchargement hors ligne optionnel, épreuves pratiques, leçons à 1 800 mots, faits à la source et relecture tierce.
+
 ## 4. Constats de l’audit initial (priorisés)
 
 ### Pédagogie (priorité 1)

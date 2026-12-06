@@ -201,7 +201,7 @@ export const body: CourseBody = {
     { title: 'ISO/SAE 21434:2021 — Road vehicles — Cybersecurity engineering', source: 'ISO', url: 'https://www.iso.org/standard/70918.html' },
     { title: 'UN Regulation No. 155 (cybersecurity and CSMS)', source: 'UNECE', url: 'https://unece.org/transport/documents/2021/03/standards/un-regulation-no-155-cyber-security-and-cyber-security' },
     { title: 'UN Regulation No. 156 (software update and SUMS)', source: 'UNECE', url: 'https://unece.org/transport/documents/2021/03/standards/un-regulation-no-156-software-update-and-software-update' },
-    { title: 'Profinet Security Guideline', source: 'PROFIBUS & PROFINET International', url: 'https://www.profibus.com/technology/profinet' },
+    { title: 'PROFINET : présentation de la technologie', source: 'PROFIBUS & PROFINET International', url: 'https://profibus.com/profinet-technology' },
     { title: 'NIST SP 800-82 — Guide to Operational Technology (OT) Security', source: 'NIST', url: 'https://csrc.nist.gov/pubs/sp/800/82/r3/final' },
   ],
 };

@@ -105,7 +105,7 @@ export default function CatalogPage() {
       <ul className="card-grid">
         {filtered.map((c) => (
           <li key={c.id}>
-            <CourseCard course={c} progress={progress.get(c.id)} locked={!isUnlocked(c, progress, freeMode)} />
+            <CourseCard course={c} progress={progress.get(c.id)} locked={!isUnlocked(c, progress, freeMode)} headingLevel="h2" />
           </li>
         ))}
       </ul>

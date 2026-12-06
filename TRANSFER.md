@@ -1,5 +1,7 @@
 # TRANSFER.md — Document de reprise technique (CyberAcadémie, Phase 5)
 
+> **Document historique (2026-12-06).** Ce fichier est le document de reprise écrit pendant la phase 5. Il décrit l’état du projet à une date passée (phase 5, 49 cours, 18 laboratoires) et n’est plus à jour. L’état actuel (85 cours, 39 laboratoires, version courante) se trouve dans `README.md`, `PROJECT_STATUS.md`, `docs/CURRICULUM.md` et `docs/PROJECT_9_2_ROADMAP.md`.
+
 > Destiné à servir de **contexte initial** à Claude Code (terminal) pour reprendre le travail exactement là où il s'est arrêté.
 > Rédigé le 2026-11-25 à partir de l'état réel du dépôt et de la configuration locale (commandes exécutées pendant la rédaction), pas de mémoire.
 >
