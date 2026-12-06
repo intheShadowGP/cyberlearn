@@ -11,7 +11,7 @@ L’arborescence proposée (section 13) est indicative. Le dépôt sépare de la
 | `curriculum/`, `modules/` | `src/content/catalog.ts` | Cartographie des 19 disciplines et 438 sujets |
 | `courses/`, `quizzes/` | `src/content/courses/<id>/` | Un dossier par cours : `meta.ts` (catalogue), `body.ts` (leçon, pratique, questions **sans réponses**), `corrections.ts` (chargé à la validation), `solutions.ts` (corrigés d’exercices), `bank.ts` (banque de 40 à 60 questions, source d’écriture) et les fichiers anglais `*.en.ts`. `questions[.en].ts` et `corrections[.en].ts` sont générés par `npm run banks` |
 | `labs/` | `src/labs/<id>/` | `meta.ts`, `body.ts`, `corrections.ts`, `Lab.tsx` (interface) + logique pure testée (`engine.ts`, `evaluator.ts`…) |
-| `learning-paths/` | `src/content/paths.ts`, `src/content/exams.ts` | 11 parcours, examens finaux, évaluations transversales et examens blancs |
+| `learning-paths/` | `src/content/paths.ts`, `src/content/exams.ts` | 13 parcours, examens finaux, évaluations transversales et examens blancs |
 | `storage/` | `src/lib/db.ts`, `src/lib/progress.ts`, `src/lib/backup.ts` | IndexedDB (schéma versionné v2, migrations), transactions métier, export/import |
 | `services/`, `utils/` | `src/lib/` | Notation (`quiz.ts`), compétences (`levels.ts`), déverrouillage (`unlock.ts`), progression et gamification (`gamification.ts`), index du glossaire et de la recherche (`contentIndex.ts`), préférences (`prefs.ts`) |
 | `security/` | `src/content/validate.ts`, `eslint.config.js`, `vite.config.ts` (CSP), `src/components/Inline.tsx` | Validateur de contenu bloquant le build, règles ESLint interdisant les puits d’injection, CSP, rendu sans HTML brut |

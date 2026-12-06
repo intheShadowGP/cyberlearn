@@ -107,7 +107,7 @@ export const PATH_TEXT_EN: Record<string, PathText> = {
     title: 'Governance, risk and compliance (GRC)',
     audience: 'CISOs, GRC consultants, auditors, security project managers',
     description: 'Steer security through risk and understand the major technical issues in order to make trade-offs.',
-    objectives: ['Conduct a risk analysis (EBIOS RM)', 'Run an ISO 27001 ISMS', 'Place GDPR, NIS2, DORA and the CRA', 'Understand the technical issues in order to arbitrate', 'Build a skills development plan'],
+    objectives: ['Conduct a risk analysis (EBIOS RM)', 'Run an ISO 27001 ISMS', 'Apply the GDPR, NIS2, DORA, the AI Act and the CRA and prove compliance', 'Understand the technical issues in order to arbitrate', 'Build a skills development plan'],
     prerequisites: ['General business knowledge'],
     finalProject: {
       title: 'Risk assessment and treatment plan',
@@ -140,6 +140,32 @@ export const PATH_TEXT_EN: Record<string, PathText> = {
       mission: 'For a fictional industrial site, propose an architecture and security measures suited to OT constraints (availability, real time, safety).',
       deliverables: ['An IT/OT segmentation diagram (zones and conduits, Purdue model)', 'An analysis of the protocols in use (Modbus, etc.) and passive monitoring measures', 'A plan that takes functional safety and independent safety systems into account'],
       criteria: ['IT/OT segmentation and application-level filtering are consistent', 'OT constraints (availability, real time) are respected', 'Security measures do not compromise physical safety'],
+    },
+  },
+  'responsable-conformite': {
+    title: 'Compliance officer and digital DPO',
+    audience: 'Data protection officers, compliance officers, digital lawyers, consultants and auditors',
+    description: 'Read the texts (GDPR, NIS2, DORA, AI Act, Cyber Resilience Act, Data Act), tell legal obligation, standard and recommendation apart, and build a compliance plan based on dated evidence.',
+    objectives: ['Distinguish regulation, directive, standard, certification, qualification and framework', 'Apply the GDPR: legal bases, rights, record, DPIA, breaches', 'Qualify an organization against NIS2, DORA, the AI Act and the Cyber Resilience Act', 'Run an ISO/IEC 27001 management system and link standards to legal texts', 'Build a compliance matrix and a dated deadline timeline'],
+    prerequisites: ['General business culture', 'No prior legal knowledge'],
+    finalProject: {
+      title: 'Multi-text compliance plan for a health software vendor',
+      mission: 'For a fictional patient-record vendor hosted in the cloud, map the applicable texts, measure the gap and produce a dated, prioritized compliance plan.',
+      deliverables: ['A qualification note: roles, sector, size, applicable texts and their status at a given date', 'A requirement–measure–evidence matrix covering at least the GDPR, health data hosting, NIS2 and the Cyber Resilience Act', 'A deadline timeline and a prioritized action plan with owners'],
+      criteria: ['Each text is classified by nature (regulation, directive, standard, certification, qualification)', 'Statements on deadlines are dated and unverified points are flagged', 'Actions handle first what already applies and are linked to evidence'],
+    },
+  },
+  'ia-securite-gouvernance': {
+    title: 'AI security and governance',
+    audience: 'AI security engineers, auditors and AI governance leads',
+    description: 'Understand AI systems and their attacks (prompt injection, poisoning, extraction), evaluate an assistant, and apply the AI Act, the GDPR and the Cyber Resilience Act to an AI system.',
+    objectives: ['Explain the main risks of language models and agents', 'Evaluate an AI assistant with a test set', 'Classify an AI system under the AI Act and qualify the organization’s role', 'Link robustness and cybersecurity requirements to real tests', 'Build a compliance file for an AI system'],
+    prerequisites: ['Notions of web security (injections)', 'General culture about AI'],
+    finalProject: {
+      title: 'Compliance and security file for an AI system',
+      mission: 'For a fictional candidate-screening system based on a language model, qualify its risk level, roles and requirements, and plan the security tests.',
+      deliverables: ['The system’s qualification (classification, provider and deployer roles, dated deadlines)', 'A plan of AI-specific security tests (poisoning, adversarial examples, extraction) with the expected evidence', 'The associated GDPR measures (legal basis, impact assessment, informing candidates)'],
+      criteria: ['Classification rests on intended use and cites the annex or article concerned', 'Each threat is linked to a test and to retained evidence', 'Deadlines are dated and penalty ceilings are not presented as automatic fines'],
     },
   },
   expert: {

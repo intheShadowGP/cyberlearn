@@ -14,8 +14,8 @@
 | Cours complets | 93 |
 | Questions de cours (avec correction) | 3828 |
 | Laboratoires | 39 |
-| Parcours | 11 |
-| Évaluations transversales, examens blancs et finaux | 36 |
+| Parcours | 13 |
+| Évaluations transversales, examens blancs et finaux | 38 |
 | Épreuves de démarche (scénarios) | 8 |
 
 ## Par discipline
@@ -195,9 +195,11 @@
 | Ingénieur cybersécurité | 16 | 3 |
 | Investigation numérique (forensic) | 14 | 4 |
 | Sécurité cloud | 16 | 1 |
-| Gouvernance, risques et conformité (GRC) | 20 | 1 |
+| Gouvernance, risques et conformité (GRC) | 28 | 2 |
 | DevSecOps | 26 | 3 |
 | Sécurité industrielle et IoT | 10 | 3 |
+| Responsable conformité et DPO numérique | 11 | 2 |
+| Sécurité et gouvernance de l’IA | 13 | 2 |
 | Expert en sécurité | 31 | 3 |
 
 ## Épreuves de démarche
