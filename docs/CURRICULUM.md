@@ -9,10 +9,10 @@
 | --- | --- |
 | Disciplines cartographiées | 19 |
 | Disciplines avec au moins un cours | 19 |
-| Sujets cartographiés | 438 |
-| Sujets abordés dans au moins un cours (déclaratif) | 438 |
-| Cours complets | 93 |
-| Questions de cours (avec correction) | 3828 |
+| Sujets cartographiés | 443 |
+| Sujets abordés dans au moins un cours (déclaratif) | 443 |
+| Cours complets | 94 |
+| Questions de cours (avec correction) | 3868 |
 | Laboratoires | 39 |
 | Parcours | 13 |
 | Évaluations transversales, examens blancs et finaux | 38 |
@@ -38,7 +38,7 @@
 | N. Sécurité industrielle et IoT | 5 | 1, 2, 3, 4 | 21 / 21 |
 | O. Identité et contrôle d’accès | 5 | 1, 2, 3, 4 | 16 / 16 |
 | P. Sécurité avancée et recherche | 5 | 1, 2, 3, 4 | 18 / 18 |
-| Q. Intelligence artificielle et cybersécurité | 5 | 1, 2, 3, 4 | 16 / 16 |
+| Q. Intelligence artificielle et cybersécurité | 6 | 1, 2, 3, 4 | 21 / 21 |
 | R. Méthodologies et certifications | 4 | 1, 2, 3, 4 | 15 / 15 |
 | S. Droit, réglementation et conformité numérique | 8 | 1, 2, 3, 4 | 35 / 35 |
 
@@ -126,6 +126,7 @@
 | Utiliser l’IA en sécurité de façon sûre : demandes, assistants, évaluation et politique d’usage (`q-ia-pratique`) | Q | 2 · Intermédiaire | 120 min | 7 | 43 | 3 | 3 |
 | Apprentissage automatique pour la défense : détection, évaluation et robustesse des modèles (`q-ia-defense-ml`) | Q | 3 · Avancé | 135 min | 7 | 40 | 3 | 4 |
 | Sécurité des applications d’IA : injection de prompt, agents et données (`q-securite-llm`) | Q | 3 · Avancé | 125 min | 8 | 43 | 3 | 4 |
+| Gouvernance et audit des systèmes d’IA : NIST AI RMF, ISO/IEC 42001, red teaming et incidents (`q-gouvernance-audit-ia`) | Q | 4 · Expert | 130 min | 7 | 40 | 3 | 3 |
 | Sécurité avancée des systèmes d’IA : chaîne d’approvisionnement, agents, robustesse et risque (`q-securite-ia-avancee`) | Q | 4 · Expert | 150 min | 7 | 40 | 3 | 4 |
 | Certifications en cybersécurité : choisir et se préparer efficacement (`r-certifications-preparation`) | R | 1 · Débutant | 60 min | 7 | 46 | 2 | 4 |
 | Préparer les certifications fondamentales et défensives : plan d’examen, méthode et intégrité (`r-preparation-fondamentaux`) | R | 2 · Intermédiaire | 100 min | 8 | 40 | 3 | 3 |
@@ -199,7 +200,7 @@
 | DevSecOps | 26 | 3 |
 | Sécurité industrielle et IoT | 10 | 3 |
 | Responsable conformité et DPO numérique | 11 | 2 |
-| Sécurité et gouvernance de l’IA | 13 | 2 |
+| Sécurité et gouvernance de l’IA | 14 | 2 |
 | Expert en sécurité | 31 | 3 |
 
 ## Épreuves de démarche

@@ -132,7 +132,7 @@ export const PATHS: PathDef[] = [
     objectives: ['Expliquer les principaux risques des modèles de langage et des agents', 'Évaluer un assistant d’IA avec un jeu de tests', 'Classer un système d’IA selon l’AI Act et qualifier le rôle de l’organisation', 'Relier les exigences de robustesse et de cybersécurité à des tests réels', 'Constituer un dossier de conformité pour un système d’IA'],
     prerequisites: ['Notions de sécurité web (injections)', 'Culture générale sur l’IA'],
     coreModules: ['Q', 'S'],
-    steps: [c('q-ia-initiation'), c('q-ia-pratique'), l('ai-data-sharing-lab'), c('f-web-fondamentaux'), c('f-injections-xss'), c('q-securite-llm'), c('s-cadre-juridique-numerique'), c('s-rgpd-pratique'), c('s-ai-act-conformite'), c('q-ia-defense-ml'), l('assistant-eval-lab'), c('q-securite-ia-avancee'), c('s-normes-management'), c('s-nis2-france'), c('s-cra-produits-numeriques')],
+    steps: [c('q-ia-initiation'), c('q-ia-pratique'), l('ai-data-sharing-lab'), c('f-web-fondamentaux'), c('f-injections-xss'), c('q-securite-llm'), c('s-cadre-juridique-numerique'), c('s-rgpd-pratique'), c('s-ai-act-conformite'), c('q-ia-defense-ml'), l('assistant-eval-lab'), c('q-securite-ia-avancee'), c('s-normes-management'), c('s-nis2-france'), c('s-cra-produits-numeriques'), c('q-gouvernance-audit-ia')],
   },
   {
     id: 'expert',
