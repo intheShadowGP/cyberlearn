@@ -133,6 +133,20 @@ Corrigé le jour même (V1.6.3, sans changement de version) : `npm audit fix` (0
 
 Épreuves pratiques (2026-12-06) : les épreuves de démarche passent de 3 à **8** (`cloud-key-leak` L3, `mailbox-takeover` O2, `ransomware-triage` K2, `ot-modbus-alert` N3, `llm-agent-injection` Q3), soit 7 disciplines sur 18 couvertes (I, J, F auparavant ; L, O, K, N, Q ajoutées). Chaque épreuve compte un dossier de trois sources, sept questions ordonnées, un corrigé avec « pourquoi c’est faux » et un débriefing, en français et en anglais. Trois tests les protègent : validation du contenu (≥ 2 sources, 5 questions ou plus, compétences des cours liés), parité FR/EN, et un test de bout en bout qui répond avec les bonnes réponses du corrigé et exige 100 % (il a révélé que les options sont mélangées à l’affichage, donc que la sélection se fait par le texte). Les données sont fictives ; les références ATT&CK sont à confirmer à la source primaire (voir `docs/FACT-CHECK.md`). Limites : les épreuves restent des questionnaires sur un dossier (pas de manipulation d’un environnement), et aucun praticien ne les a relues.
 
+## 3 quinquies. Quatrième audit du 2026-12-06 (site publié en V1.6.4)
+
+| Contrôle | Résultat |
+| --- | --- |
+| Typage, lint, 285 tests unitaires, build, `npm audit` | verts, 0 vulnérabilité (V) ; mises à jour mineures disponibles (V) |
+| Intégration continue du commit `77c3ac6` | succès, y compris les tests e2e Firefox et WebKit exécutés en CI (V, API publique GitHub) |
+| Site publié | V1.6.4 servie après expiration du cache du CDN (10 minutes) ; une mise à jour est proposée aux visiteurs déjà installés ; 0 cookie, 0 requête vers une autre origine, 0 erreur de console (V) |
+| 85 cours, 39 laboratoires, 8 épreuves sur le site publié | tous chargés, 0 erreur (V) |
+| Accessibilité axe WCAG 2.2 AA, 143 pages (85 cours, 39 laboratoires, 8 épreuves, 11 autres) | **thème sombre : 0 violation ; thème clair : 6 violations de contraste sur 6 laboratoires** (V) |
+| Détail des violations (thème clair) | (1) `.badge-warn` : 4,49 : 1 au lieu de 4,5 : 1 (`--warn` = #9a6200 sur #f8f0e0), dans 5 laboratoires ; (2) `linux-audit-lab` : la première ligne du terminal est en texte clair (#cfe8d8) sur le fond clair de la règle globale `pre`, soit 1,15 : 1, quasi illisible (V, capture d’écran) |
+| Test e2e instable | `cours : leçon avant questions…` échoue parfois en suite complète et passe seul : la séquence `page.reload()` puis `page.goto('./#/…')` crée une course ; cause non confirmée (V) |
+| Contenu | médiane 1 747 mots ; 33 cours sur 85 à 1 800 mots ou plus ; EN / FR entre 0,84 et 0,94 ; 36 cours reliés à un laboratoire par un exercice ; 8 épreuves de démarche ; 3 508 questions (V) |
+| Non mesuré | Lighthouse, parcours utilisateur chronométré, relecture par un praticien (N) |
+
 ## 4. Constats de l’audit initial (priorisés)
 
 ### Pédagogie (priorité 1)
