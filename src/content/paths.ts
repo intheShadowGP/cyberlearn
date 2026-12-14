@@ -22,7 +22,7 @@ export const PATHS: PathDef[] = [
     objectives: ['Comprendre le fonctionnement d’un ordinateur et d’un réseau', 'Calculer un plan d’adressage simple', 'Distinguer hachage, chiffrement et encodage', 'Reconnaître une injection et sa correction', 'Choisir une orientation professionnelle'],
     prerequisites: ['Aucun'],
     coreModules: ['A', 'B'],
-    steps: [c('a-systemes-fondamentaux'), c('a-fichiers-programmes-ligne-commande'), c('d-windows-fondamentaux'), c('b-osi-tcpip'), c('b-ipv4-subnetting'), l('subnet-lab'), c('e-crypto-fondamentaux'), c('e-hachage-mots-de-passe'), l('hash-lab'), c('o-identite-initiation'), c('f-web-fondamentaux'), c('f-injections-xss'), l('sqli-lab'), c('q-ia-initiation'), c('r-certifications-preparation')],
+    steps: [c('a-systemes-fondamentaux'), c('a-fichiers-programmes-ligne-commande'), c('a-virtualisation-conteneurs'), c('d-windows-fondamentaux'), c('b-osi-tcpip'), c('b-ipv4-subnetting'), c('b-commutation-vlan-ipv6'), c('b-routage-dns-dhcp-nat'), l('subnet-lab'), c('e-crypto-fondamentaux'), c('e-hachage-mots-de-passe'), l('hash-lab'), c('o-identite-initiation'), c('f-web-fondamentaux'), c('f-injections-xss'), l('sqli-lab'), c('q-ia-initiation'), c('r-certifications-preparation')],
   },
   {
     id: 'admin-systemes-reseaux',
@@ -42,7 +42,7 @@ export const PATHS: PathDef[] = [
     objectives: ['Qualifier une alerte et la documenter', 'Détecter pulvérisation, force brute et Kerberoasting dans les journaux', 'Reconstituer une chronologie fiable', 'Identifier persistance et commande-et-contrôle', 'Conduire les premières étapes de la réponse à incident'],
     prerequisites: ['Notions de réseau et de systèmes (le parcours débutant suffit)'],
     coreModules: ['I', 'J', 'K'],
-    steps: [c('a-systemes-fondamentaux'), c('b-osi-tcpip'), c('i-soc-initiation'), c('i-soc-detection'), l('log-hunt-lab'), c('i-threat-hunting'), c('i-detection-avancee'), c('d-windows-poste-durcissement'), c('d-ad-authentification'), l('ad-events-lab'), l('windows-persistence-lab'), c('j-forensique-initiation'), c('j-forensique-principes'), l('timeline-lab'), c('j-memoire-artefacts-linux'), c('k-malware-initiation'), c('k-malware-analyse')],
+    steps: [c('a-systemes-fondamentaux'), c('b-osi-tcpip'), c('i-soc-initiation'), c('i-soc-detection'), l('log-hunt-lab'), c('i-threat-hunting'), c('i-detection-avancee'), c('d-windows-poste-durcissement'), c('d-ad-authentification'), l('ad-events-lab'), l('windows-persistence-lab'), c('j-forensique-initiation'), c('j-forensique-principes'), l('timeline-lab'), c('j-memoire-artefacts-linux'), c('j-analyse-maliciels-investigation'), c('j-forensique-avancee'), c('k-malware-initiation'), c('k-malware-analyse'), c('k-retro-ingenierie-defensive'), c('k-malware-avance')],
   },
   {
     id: 'pentesteur',
@@ -52,7 +52,7 @@ export const PATHS: PathDef[] = [
     objectives: ['Cadrer un test (convention, règles d’engagement)', 'Mener une reconnaissance OSINT et une énumération', 'Exploiter et corriger des injections en laboratoire', 'Repérer les chemins d’élévation Linux et AD', 'Rédiger un rapport exploitable'],
     prerequisites: ['Réseaux, Linux et Windows de base'],
     coreModules: ['H', 'F', 'G'],
-    steps: [c('a-systemes-fondamentaux'), c('b-osi-tcpip'), c('h-pentest-initiation'), c('h-pentest-methodologie'), c('h-execution-outils-equipes'), c('h-pentest-avance'), l('osint-lab'), c('f-web-fondamentaux'), c('f-injections-xss'), l('sqli-lab'), c('f-acces-sessions-ssrf'), c('f-xxe-rfi-clickjacking-race'), c('f-web-defense-avancee'), c('c-linux-permissions'), l('linux-audit-lab'), c('d-ad-authentification'), l('ad-events-lab'), c('g-code-securise-bases'), c('g-vulnerabilites-memoire'), l('code-review-lab'), c('r-certifications-preparation'), c('r-preparation-fondamentaux'), c('r-preparation-pratique')],
+    steps: [c('a-systemes-fondamentaux'), c('b-osi-tcpip'), c('h-pentest-initiation'), c('h-pentest-methodologie'), c('h-execution-outils-equipes'), c('h-pentest-avance'), l('osint-lab'), c('f-web-fondamentaux'), c('f-injections-xss'), l('sqli-lab'), c('f-acces-sessions-ssrf'), c('f-xxe-rfi-clickjacking-race'), c('f-web-defense-avancee'), c('c-linux-permissions'), l('linux-audit-lab'), c('d-ad-authentification'), l('ad-events-lab'), c('g-code-securise-bases'), c('g-vulnerabilites-memoire'), c('g-code-sur-langages'), c('g-code-securise-avance'), l('code-review-lab'), c('r-certifications-preparation'), c('r-preparation-fondamentaux'), c('r-preparation-pratique')],
   },
   {
     id: 'ingenieur-cybersecurite',
@@ -62,7 +62,7 @@ export const PATHS: PathDef[] = [
     objectives: ['Concevoir une architecture segmentée et filtrée', 'Choisir les bons mécanismes cryptographiques et d’authentification', 'Sécuriser cloud et conteneurs', 'Concevoir la détection', 'Justifier ses choix par l’analyse de risques'],
     prerequisites: ['Expérience technique en systèmes, réseaux ou développement'],
     coreModules: ['B', 'E', 'O', 'L'],
-    steps: [c('a-systemes-fondamentaux'), c('b-osi-tcpip'), c('b-ipv4-subnetting'), l('subnet-lab'), c('e-hachage-mots-de-passe'), l('hash-lab'), c('e-chiffrement-tls-pki'), c('e-crypto-appliquee-avancee'), c('e-post-quantique-migration'), c('o-identite-mfa-oauth'), c('o-comptes-privileges-pam'), c('o-identite-avancee'), c('c-linux-permissions'), c('l-cloud-initiation'), c('l-cloud-iam'), l('iam-policy-lab'), c('l-conteneurs-kubernetes'), c('l-kubernetes-cluster-avance'), c('i-soc-detection'), c('m-gouvernance-initiation'), c('m-risques-conformite')],
+    steps: [c('a-systemes-fondamentaux'), c('b-osi-tcpip'), c('b-ipv4-subnetting'), c('b-commutation-vlan-ipv6'), c('b-routage-dns-dhcp-nat'), c('b-perimetre-vpn-wifi'), c('b-defense-reseau-avancee'), c('e-crypto-fondamentaux'), l('subnet-lab'), c('e-hachage-mots-de-passe'), l('hash-lab'), c('e-chiffrement-tls-pki'), c('e-crypto-appliquee-avancee'), c('o-identite-initiation'), c('o-acces-pratique'), c('e-post-quantique-migration'), c('o-identite-mfa-oauth'), c('o-comptes-privileges-pam'), c('o-identite-avancee'), c('c-linux-permissions'), c('l-cloud-initiation'), c('l-cloud-iam'), c('g-code-securise-bases'), c('l-secure-sdlc-menaces'), l('iam-policy-lab'), c('l-conteneurs-kubernetes'), c('l-multicloud-serverless-hybride'), c('l-devsecops-pipeline'), c('l-supply-chain-provenance'), c('l-cloud-avance'), c('l-kubernetes-cluster-avance'), c('i-soc-detection'), c('m-gouvernance-initiation'), c('m-risques-conformite')],
   },
   {
     id: 'forensic',
@@ -72,7 +72,7 @@ export const PATHS: PathDef[] = [
     objectives: ['Collecter selon l’ordre de volatilité et préserver la chaîne de conservation', 'Exploiter les artefacts Windows et les journaux', 'Normaliser et croiser les horodatages', 'Analyser un malware en environnement isolé', 'Produire une chronologie défendable'],
     prerequisites: ['Systèmes Windows et Linux', 'Notion de hachage'],
     coreModules: ['J', 'K', 'I'],
-    steps: [c('a-systemes-fondamentaux'), c('b-osi-tcpip'), c('j-forensique-initiation'), c('j-forensique-principes'), l('timeline-lab'), c('j-memoire-artefacts-linux'), c('j-analyse-maliciels-investigation'), c('j-forensique-avancee'), c('k-malware-initiation'), c('k-malware-analyse'), c('k-retro-ingenierie-defensive'), c('k-malware-avance'), l('windows-persistence-lab'), c('i-soc-detection'), l('log-hunt-lab'), c('i-threat-hunting'), c('d-ad-authentification'), l('ad-events-lab')],
+    steps: [c('a-systemes-fondamentaux'), c('b-osi-tcpip'), c('i-soc-initiation'), c('j-forensique-initiation'), c('j-forensique-principes'), l('timeline-lab'), c('j-memoire-artefacts-linux'), c('j-analyse-maliciels-investigation'), c('j-forensique-avancee'), c('k-malware-initiation'), c('k-malware-analyse'), c('k-retro-ingenierie-defensive'), c('k-malware-avance'), l('windows-persistence-lab'), c('i-soc-detection'), l('log-hunt-lab'), c('i-threat-hunting'), c('i-detection-avancee'), c('d-ad-authentification'), l('ad-events-lab')],
   },
   {
     id: 'cloud-security',
@@ -82,7 +82,7 @@ export const PATHS: PathDef[] = [
     objectives: ['Appliquer le modèle de responsabilité partagée', 'Évaluer et réduire des politiques IAM', 'Durcir conteneurs et clusters Kubernetes', 'Sécuriser le pipeline de déploiement', 'Mettre en place l’authentification forte et la fédération'],
     prerequisites: ['Linux de base', 'Notions de réseau'],
     coreModules: ['L', 'O'],
-    steps: [c('a-systemes-fondamentaux'), c('a-fichiers-programmes-ligne-commande'), c('a-virtualisation-conteneurs'), c('c-linux-permissions'), c('l-cloud-initiation'), c('l-cloud-iam'), l('iam-policy-lab'), c('l-conteneurs-kubernetes'), c('l-kubernetes-cluster-avance'), c('l-multicloud-serverless-hybride'), c('l-devsecops-pipeline'), c('l-supply-chain-provenance'), c('l-cloud-avance'), c('e-hachage-mots-de-passe'), c('o-identite-initiation'), c('o-acces-pratique'), c('o-identite-mfa-oauth'), c('o-comptes-privileges-pam'), c('o-identite-avancee')],
+    steps: [c('a-systemes-fondamentaux'), c('a-fichiers-programmes-ligne-commande'), c('a-virtualisation-conteneurs'), c('c-linux-permissions'), c('l-cloud-initiation'), c('l-cloud-iam'), l('iam-policy-lab'), c('l-conteneurs-kubernetes'), c('l-kubernetes-cluster-avance'), c('l-multicloud-serverless-hybride'), c('l-devsecops-pipeline'), c('g-code-securise-bases'), c('l-secure-sdlc-menaces'), c('l-supply-chain-provenance'), c('l-cloud-avance'), c('e-hachage-mots-de-passe'), c('o-identite-initiation'), c('o-acces-pratique'), c('o-identite-mfa-oauth'), c('o-comptes-privileges-pam'), c('o-identite-avancee')],
   },
   {
     id: 'grc',
@@ -92,7 +92,7 @@ export const PATHS: PathDef[] = [
     objectives: ['Conduire une analyse de risques (EBIOS RM)', 'Piloter un SMSI ISO 27001', 'Appliquer RGPD, NIS2, DORA, AI Act et CRA et prouver sa conformité', 'Comprendre les enjeux techniques pour arbitrer', 'Construire un plan de montée en compétences'],
     prerequisites: ['Culture générale de l’entreprise'],
     coreModules: ['M', 'O', 'S'],
-    steps: [c('a-systemes-fondamentaux'), c('b-osi-tcpip'), c('m-gouvernance-initiation'), c('m-risques-conformite'), c('m-ebios-pratique'), c('m-gouvernance-operationnelle'), c('m-gouvernance-avancee'), c('m-risque-tiers-tprm'), c('m-crise-cyber-resilience'), c('s-cadre-juridique-numerique'), c('s-rgpd-pratique'), c('s-rgpd-ia-donnees'), l('breach-deadline-lab'), c('s-normes-management'), c('m-audit-interne-iso27001'), c('s-nis2-france'), c('s-dora-resilience'), c('s-ai-act-conformite'), c('s-ai-act-haut-risque-dossier'), c('s-cra-produits-numeriques'), c('s-conformite-multi-referentiels'), c('e-hachage-mots-de-passe'), c('o-identite-initiation'), c('o-identite-mfa-oauth'), c('l-cloud-iam'), c('i-soc-detection'), c('n-ics-modbus'), l('modbus-lab'), c('f-injections-xss'), c('q-ia-initiation'), c('q-ia-pratique'), c('q-securite-llm'), c('r-certifications-preparation'), c('r-preparation-fondamentaux'), c('r-certifications-expertes')],
+    steps: [c('a-systemes-fondamentaux'), c('b-osi-tcpip'), c('m-gouvernance-initiation'), c('m-risques-conformite'), c('m-ebios-pratique'), c('m-gouvernance-operationnelle'), c('m-gouvernance-avancee'), c('m-risque-tiers-tprm'), c('m-crise-cyber-resilience'), c('s-cadre-juridique-numerique'), c('s-rgpd-pratique'), c('s-rgpd-ia-donnees'), l('breach-deadline-lab'), c('s-normes-management'), c('m-audit-interne-iso27001'), c('s-nis2-france'), c('s-dora-resilience'), c('s-ai-act-conformite'), c('s-ai-act-haut-risque-dossier'), c('s-cra-produits-numeriques'), c('s-conformite-multi-referentiels'), c('e-hachage-mots-de-passe'), c('o-identite-initiation'), c('o-identite-mfa-oauth'), c('o-acces-pratique'), c('o-comptes-privileges-pam'), c('l-cloud-iam'), c('i-soc-detection'), c('n-ics-modbus'), l('modbus-lab'), c('f-injections-xss'), c('q-ia-initiation'), c('q-ia-pratique'), c('q-securite-llm'), c('r-certifications-preparation'), c('r-preparation-fondamentaux'), c('r-certifications-expertes')],
   },
   {
     id: 'devsecops',
@@ -112,7 +112,7 @@ export const PATHS: PathDef[] = [
     objectives: ['Décrire une architecture OT (modèle de Purdue)', 'Analyser des trames Modbus', 'Concevoir une segmentation en zones et conduits', 'Évaluer la sécurité d’un objet connecté et de son firmware', 'Situer IEC 62443 et le Cyber Resilience Act'],
     prerequisites: ['Notions de réseau', 'Connaissance d’un environnement industriel (souhaitable)'],
     coreModules: ['N', 'B'],
-    steps: [c('a-systemes-fondamentaux'), c('b-osi-tcpip'), c('b-ipv4-subnetting'), l('subnet-lab'), c('n-ot-iot-initiation'), c('n-ics-modbus'), c('n-ot-securite-avancee'), l('modbus-lab'), c('n-iot-firmware'), c('n-automobile-profinet'), c('c-linux-permissions'), l('linux-audit-lab'), c('m-risques-conformite')],
+    steps: [c('a-systemes-fondamentaux'), c('b-osi-tcpip'), c('b-ipv4-subnetting'), c('b-commutation-vlan-ipv6'), c('b-routage-dns-dhcp-nat'), c('b-perimetre-vpn-wifi'), c('b-defense-reseau-avancee'), l('subnet-lab'), c('n-ot-iot-initiation'), c('n-ics-modbus'), c('n-ot-securite-avancee'), l('modbus-lab'), c('n-iot-firmware'), c('n-automobile-profinet'), c('c-linux-permissions'), l('linux-audit-lab'), c('m-risques-conformite')],
   },
   {
     id: 'responsable-conformite',
@@ -122,7 +122,7 @@ export const PATHS: PathDef[] = [
     objectives: ['Distinguer règlement, directive, norme, certification, qualification et référentiel', 'Appliquer le RGPD : bases légales, droits, registre, AIPD, violations', 'Qualifier une organisation face à NIS2, DORA, l’AI Act et le Cyber Resilience Act', 'Piloter un système de management ISO/IEC 27001 et relier normes et textes légaux', 'Construire une matrice de conformité et une frise des échéances datées'],
     prerequisites: ['Culture générale de l’entreprise', 'Aucune connaissance juridique préalable'],
     coreModules: ['S', 'M'],
-    steps: [c('m-gouvernance-initiation'), c('m-risques-conformite'), l('risk-matrix-lab'), c('s-cadre-juridique-numerique'), c('s-rgpd-pratique'), c('s-rgpd-ia-donnees'), l('breach-deadline-lab'), c('s-normes-management'), c('m-audit-interne-iso27001'), c('s-nis2-france'), c('s-dora-resilience'), c('s-ai-act-conformite'), c('s-ai-act-haut-risque-dossier'), c('s-cra-produits-numeriques'), c('s-conformite-multi-referentiels'), c('q-ia-initiation')],
+    steps: [c('m-gouvernance-initiation'), c('m-risques-conformite'), c('m-gouvernance-operationnelle'), c('m-ebios-pratique'), l('risk-matrix-lab'), c('s-cadre-juridique-numerique'), c('s-rgpd-pratique'), c('s-rgpd-ia-donnees'), l('breach-deadline-lab'), c('s-normes-management'), c('m-gouvernance-avancee'), c('m-audit-interne-iso27001'), c('m-risque-tiers-tprm'), c('m-crise-cyber-resilience'), c('s-nis2-france'), c('s-dora-resilience'), c('s-ai-act-conformite'), c('s-ai-act-haut-risque-dossier'), c('s-cra-produits-numeriques'), c('s-conformite-multi-referentiels'), c('q-ia-initiation')],
   },
   {
     id: 'ia-securite-gouvernance',
@@ -132,7 +132,7 @@ export const PATHS: PathDef[] = [
     objectives: ['Expliquer les principaux risques des modèles de langage et des agents', 'Évaluer un assistant d’IA avec un jeu de tests', 'Classer un système d’IA selon l’AI Act et qualifier le rôle de l’organisation', 'Relier les exigences de robustesse et de cybersécurité à des tests réels', 'Constituer un dossier de conformité pour un système d’IA'],
     prerequisites: ['Notions de sécurité web (injections)', 'Culture générale sur l’IA'],
     coreModules: ['Q', 'S'],
-    steps: [c('q-ia-initiation'), c('q-ia-pratique'), c('q-llm-rag-architecture'), l('ai-data-sharing-lab'), c('f-web-fondamentaux'), c('f-injections-xss'), c('q-securite-llm'), c('q-agents-mcp-securite'), c('s-cadre-juridique-numerique'), c('s-rgpd-pratique'), c('s-rgpd-ia-donnees'), c('s-ai-act-conformite'), c('s-ai-act-haut-risque-dossier'), c('q-ia-defense-ml'), l('assistant-eval-lab'), c('q-securite-ia-avancee'), c('q-red-teaming-methodologie'), c('s-normes-management'), c('s-nis2-france'), c('s-cra-produits-numeriques'), c('q-gouvernance-audit-ia')],
+    steps: [c('q-ia-initiation'), c('q-ia-pratique'), c('q-llm-rag-architecture'), l('ai-data-sharing-lab'), c('f-web-fondamentaux'), c('f-injections-xss'), c('q-securite-llm'), c('q-agents-mcp-securite'), c('s-cadre-juridique-numerique'), c('s-rgpd-pratique'), c('s-rgpd-ia-donnees'), c('s-ai-act-conformite'), c('s-ai-act-haut-risque-dossier'), c('q-ia-defense-ml'), l('assistant-eval-lab'), c('q-securite-ia-avancee'), c('q-red-teaming-methodologie'), c('s-normes-management'), c('s-nis2-france'), c('s-cra-produits-numeriques'), c('s-conformite-multi-referentiels'), c('q-gouvernance-audit-ia')],
   },
   {
     id: 'expert',
@@ -142,7 +142,7 @@ export const PATHS: PathDef[] = [
     objectives: ['Analyser des chaînes d’attaque Active Directory', 'Comprendre et prévenir les vulnérabilités mémoire', 'Rechercher des vulnérabilités par fuzzing et en conduire la divulgation', 'Auditer une intégration OAuth/OIDC', 'Évaluer la sécurité d’agents IA'],
     prerequisites: ['Avoir validé un parcours intermédiaire (administrateur, SOC, pentesteur ou DevSecOps)'],
     coreModules: ['D', 'G', 'P', 'Q'],
-    steps: [c('a-systemes-fondamentaux'), c('a-fichiers-programmes-ligne-commande'), c('a-virtualisation-conteneurs'), c('a-compilation-memoire-execution'), c('a-isolation-confiance-plateforme'), c('b-osi-tcpip'), c('i-soc-detection'), c('i-threat-hunting'), c('i-detection-avancee'), c('d-ad-authentification'), l('ad-events-lab'), c('g-vulnerabilites-memoire'), c('g-code-sur-langages'), c('g-code-securise-avance'), l('code-review-lab'), c('e-hachage-mots-de-passe'), c('e-chiffrement-tls-pki'), c('e-crypto-appliquee-avancee'), c('e-post-quantique-migration'), c('p-recherche-initiation'), c('p-analyse-pratique'), c('p-verification-avancee'), c('p-fuzzing-recherche'), c('p-materiel-zero-trust-confidentiel'), c('o-identite-mfa-oauth'), c('o-comptes-privileges-pam'), c('o-identite-avancee'), c('f-injections-xss'), c('q-securite-llm'), c('q-agents-mcp-securite'), c('q-ia-defense-ml'), c('q-securite-ia-avancee'), c('q-red-teaming-methodologie'), c('h-pentest-methodologie'), c('h-execution-outils-equipes'), c('h-pentest-avance'), l('osint-lab')],
+    steps: [c('a-systemes-fondamentaux'), c('a-fichiers-programmes-ligne-commande'), c('a-virtualisation-conteneurs'), c('a-compilation-memoire-execution'), c('a-isolation-confiance-plateforme'), c('q-ia-initiation'), c('q-ia-pratique'), c('d-windows-fondamentaux'), c('d-windows-poste-durcissement'), c('d-windows-server-pki-durcissement'), c('b-osi-tcpip'), c('i-soc-detection'), c('i-threat-hunting'), c('i-detection-avancee'), c('d-ad-authentification'), c('d-windows-defense-avancee'), l('ad-events-lab'), c('g-vulnerabilites-memoire'), c('g-code-securise-bases'), c('g-code-sur-langages'), c('g-code-securise-avance'), l('code-review-lab'), c('e-hachage-mots-de-passe'), c('e-chiffrement-tls-pki'), c('e-crypto-appliquee-avancee'), c('e-post-quantique-migration'), c('p-recherche-initiation'), c('p-analyse-pratique'), c('p-verification-avancee'), c('p-fuzzing-recherche'), c('p-materiel-zero-trust-confidentiel'), c('o-identite-mfa-oauth'), c('o-comptes-privileges-pam'), c('o-identite-avancee'), c('f-injections-xss'), c('q-securite-llm'), c('q-llm-rag-architecture'), c('q-agents-mcp-securite'), c('q-ia-defense-ml'), c('q-securite-ia-avancee'), c('q-red-teaming-methodologie'), c('h-pentest-methodologie'), c('h-execution-outils-equipes'), c('h-pentest-avance'), l('osint-lab')],
   },
 ];
 

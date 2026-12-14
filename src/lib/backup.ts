@@ -200,6 +200,8 @@ function vPositioning(v: unknown): PositioningResult {
     percent: num(v.percent, 'percent', ...PCT),
     validated: bool(v.validated, 'validated'),
     questionIds: arr(v.questionIds, 'questionIds', 100).map((x) => id(x, 'questionIds')),
+    ...(v.levels === undefined ? {} : { levels: arr(v.levels, 'levels', 4).map((x) => num(x, 'levels', 0, 100)) }),
+    ...(v.placedLevel === undefined ? {} : { placedLevel: num(v.placedLevel, 'placedLevel', 1, 4) as 1 | 2 | 3 | 4 }),
   };
 }
 

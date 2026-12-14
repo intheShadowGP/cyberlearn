@@ -485,6 +485,10 @@ test('positionnement réussi : validation, mode libre, statut dans Compétences'
 test('positionnement échoué : non validé, pas de mode libre', async ({ page }) => {
   await runPositioning(page, 10);
   await expect(page.getByRole('heading', { name: 'Positionnement non validé' })).toBeVisible();
+  // 10 bonnes réponses d'affilée : débutant et intermédiaire maîtrisés, avancé et expert à consolider.
+  await expect(page.getByRole('heading', { name: 'Niveau conseillé : Intermédiaire' })).toBeVisible();
+  await expect(page.getByText('Débutant : 5/5')).toBeVisible();
+  await expect(page.getByText('Expert : 0/5')).toBeVisible();
   await page.goto('./#/profil');
   const pos = page.getByRole('region', { name: 'Positionnement' });
   await expect(pos).toContainText('Non validé par le test');

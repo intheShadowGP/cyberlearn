@@ -201,19 +201,19 @@
 
 | Parcours | Cours | Laboratoires |
 | --- | --- | --- |
-| Parcours débutant | 12 | 3 |
+| Parcours débutant | 15 | 3 |
 | Administrateur systèmes et réseaux sécurité | 21 | 5 |
-| Analyste SOC | 13 | 4 |
-| Pentesteur | 18 | 5 |
-| Ingénieur cybersécurité | 18 | 3 |
-| Investigation numérique (forensic) | 14 | 4 |
-| Sécurité cloud | 18 | 1 |
-| Gouvernance, risques et conformité (GRC) | 33 | 2 |
+| Analyste SOC | 17 | 4 |
+| Pentesteur | 20 | 5 |
+| Ingénieur cybersécurité | 31 | 3 |
+| Investigation numérique (forensic) | 16 | 4 |
+| Sécurité cloud | 20 | 1 |
+| Gouvernance, risques et conformité (GRC) | 35 | 2 |
 | DevSecOps | 30 | 3 |
-| Sécurité industrielle et IoT | 10 | 3 |
-| Responsable conformité et DPO numérique | 14 | 2 |
-| Sécurité et gouvernance de l’IA | 19 | 2 |
-| Expert en sécurité | 34 | 3 |
+| Sécurité industrielle et IoT | 14 | 3 |
+| Responsable conformité et DPO numérique | 19 | 2 |
+| Sécurité et gouvernance de l’IA | 20 | 2 |
+| Expert en sécurité | 42 | 3 |
 
 ## Épreuves de démarche
 

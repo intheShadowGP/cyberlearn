@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { ProgressBar } from '../components/Badges';
-import { buildPositioningTest, scorePositioning, type PositioningQuestion } from '../lib/positioning';
+import { buildPositioningTest, scorePositioning, LEVELS, LEVEL_PASS, type PositioningQuestion } from '../lib/positioning';
 import { recordPositioning, type PositioningResult } from '../lib/progress';
 import { useSnapshot } from '../lib/useSnapshot';
 import { usePageTitle } from '../lib/usePageTitle';
@@ -42,9 +42,28 @@ export default function PositioningTestPage() {
           ) : (
             <p>{t('posTest.failedText')}</p>
           )}
+          {result.levels && result.placedLevel && (
+            <>
+              <h3>{t('posTest.placedHeading', { name: t(`level.${result.placedLevel}` as MsgKey) })}</h3>
+              <p>{t(`posTest.placed.${result.placedLevel}` as MsgKey)}</p>
+              <h3>{t('posTest.levelsHeading')}</h3>
+              <ul className="facts">
+                {LEVELS.map((lv, i) => {
+                  const n = result.levels?.[i] ?? 0;
+                  return (
+                    <li key={lv}>
+                      {t('posTest.levelRow', { name: t(`level.${lv}` as MsgKey), n })} —{' '}
+                      <strong className={n >= LEVEL_PASS ? 'ok' : undefined}>{n >= LEVEL_PASS ? t('posTest.levelMastered') : t('posTest.levelToWork')}</strong>
+                    </li>
+                  );
+                })}
+              </ul>
+            </>
+          )}
           <p className="muted">{t('posTest.noAnswers')}</p>
           <div className="button-row">
             <Link className="btn btn-primary" to="/competences">{t('posTest.seeSkills')}</Link>
+            <Link className="btn" to="/parcours">{t('posTest.seePaths')}</Link>
             <Link className="btn" to="/catalogue">{t('posTest.explore')}</Link>
             <Link className="btn" to="/profil">{t('posTest.myProfile')}</Link>
           </div>

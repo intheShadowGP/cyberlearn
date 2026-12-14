@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { setDeclaredLevel, type DeclaredLevel, type Onboarding } from '../lib/progress';
 import { useSnapshot } from '../lib/useSnapshot';
-import { useI18n } from '../i18n';
+import { useI18n, type MsgKey } from '../i18n';
 import { Inline } from './Inline';
 
 /**
@@ -91,6 +91,9 @@ export function OnboardingStatus({ onboarding }: { onboarding: Onboarding | unde
           )}
         </li>
         <li>{t('pos.free')} <strong>{onboarding.freeMode ? t('pos.free.on') : t('pos.free.off')}</strong> {onboarding.freeMode ? t('pos.free.onNote') : t('pos.free.offNote')}</li>
+        {r?.placedLevel && (
+          <li>{t('pos.placed')} <strong>{t(`level.${r.placedLevel}` as MsgKey)}</strong></li>
+        )}
         {r && (
           <li>
             {t('pos.last', { score: `${r.correct}/${r.total}`, pct: r.percent, date: date(r.date) })} · {tp('pos.attempts', onboarding.attempts)}

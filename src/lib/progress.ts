@@ -91,6 +91,10 @@ export interface PositioningResult {
   validated: boolean;
   /** Questions tirées, pour déprioriser leur réapparition à la tentative suivante. */
   questionIds: string[];
+  /** Bonnes réponses par niveau (débutant, intermédiaire, avancé, expert), sur 5 chacun. Absent des anciens résultats. */
+  levels?: number[];
+  /** Niveau conseillé (1 à 4) déduit des résultats par niveau. Absent des anciens résultats. */
+  placedLevel?: 1 | 2 | 3 | 4;
 }
 
 /** État pédagogique initial : niveau déclaré vs positionnement validé. Stocké dans le store `profile`. */
