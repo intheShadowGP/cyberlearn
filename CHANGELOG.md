@@ -2,7 +2,14 @@
 
 Historique synthétique des versions et des évolutions importantes. Le détail se lit dans l’historique Git de `main` ; l’état actuel est dans [PROJECT_STATUS.md](PROJECT_STATUS.md). Les dates sont celles des commits ; les numéros de version sont ceux de `package.json` (V1.0.0, V1.4.3, V1.6.2, V1.6.3, V1.6.4 : aucun autre numéro n’a été publié).
 
-## Après V1.6.4 (sur `main` et déployé, version affichée inchangée : V1.6.4)
+## V1.6.5 — consolidation pédagogique et qualité
+
+- Quatre laboratoires évaluables : `k8s-cluster-policy-lab` (RBAC, NetworkPolicy, Pod Security), `supply-chain-provenance-lab` (signature, provenance, SBOM, VEX), `iso-audit-lab` (constat d’audit rédigé par l’apprenant, barème de 35 points), `crisis-simulation-lab` (injects, jauges, message de crise, RETEX) : 43 laboratoires.
+- 31 paires de questions quasi identiques examinées : 7 doublons réels remplacés (`k8a-q26`, `noa-q33`, `mzt-q28`, `noi-q38`, `mw-q11`, `ia-q32`, `rtm-q3`), 22 paires justifiées ; un test refuse toute nouvelle paire non examinée.
+- Références des laboratoires confrontées aux sources (voir [docs/FACT-CHECK.md](docs/FACT-CHECK.md)) ; EUR-Lex, iso.org et le PDF CISA sur VEX restent non vérifiés.
+- Nettoyage de la documentation (CHANGELOG, PROJECT_RULES) et des branches.
+
+## Entre V1.6.4 et V1.6.5 (sur `main` et déployé, version affichée alors inchangée)
 
 - **2026-12-14 — Parcours et positionnement par paliers.** Les cours appropriés sont ajoutés à chaque parcours (ordre des prérequis vérifié par un test). Test de positionnement refondu : 20 questions (5 débutant, 5 intermédiaire, 5 avancé, 5 expert) tirées dans une banque de 52, niveau conseillé par niveau. Accès : moins de 5/20 prérequis partout ; de 5 à 15 niveaux 1 et 2 libres, niveaux 3 et 4 sous prérequis ; 16 ou plus tout le site.
 - **2026-12-14 — Extension pédagogique : 12 cours spécialisés.** 94 → 106 cours, 443 → 466 sujets, 3 868 → 4 351 questions. Cours créés : `q-llm-rag-architecture`, `q-agents-mcp-securite`, `q-red-teaming-methodologie`, `s-rgpd-ia-donnees`, `s-ai-act-haut-risque-dossier`, `l-secure-sdlc-menaces`, `l-kubernetes-cluster-avance`, `l-supply-chain-provenance`, `m-audit-interne-iso27001`, `m-risque-tiers-tprm`, `m-crise-cyber-resilience`, `e-post-quantique-migration`. Huit autres sujets de la liste de départ n’ont pas donné de cours distinct, pour ne créer aucun doublon : sept étaient déjà couverts (gouvernance et risques des systèmes d’IA, AI Act « comprendre », NIS2, DORA, Cyber Resilience Act, architecture multi-cloud, EBIOS Risk Manager) et les attaques contre les applications d’IA ont été absorbées par le cours de red teaming. Les 12 cours n’ont pas de laboratoire interactif propre (exercices de mise en situation avec corrigés). Limites : textes ISO non relus (site inaccessible), EUR-Lex non lu pour NIS2, DORA et RGPD sur ces cours, FIPS 206 et NIST IR 8547 (version finale) non confirmés ; voir [docs/FACT-CHECK.md](docs/FACT-CHECK.md).

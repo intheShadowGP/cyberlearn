@@ -2,7 +2,7 @@
 
 État réel et actuel, vérifiable dans le dépôt. Historique : [CHANGELOG.md](CHANGELOG.md). Règles et décisions de conception : [PROJECT_RULES.md](PROJECT_RULES.md). Chiffres détaillés et générés : [docs/CURRICULUM.md](docs/CURRICULUM.md) et [docs/QUALITY_METRICS.md](docs/QUALITY_METRICS.md).
 
-**Version affichée : V1.6.4** (site : https://intheshadowgp.github.io/cyberlearn/). Le site publié correspond à `main` : le dernier déploiement GitHub Actions réussi date du 2026-12-14 (commit `9a5065e`) et inclut, sans changement du numéro de version, l’extension de 12 cours et les parcours/positionnement par paliers (voir [CHANGELOG.md](CHANGELOG.md)).
+**Version affichée : V1.6.5** (site : https://intheshadowgp.github.io/cyberlearn/, publié depuis `main` par GitHub Actions). Contenu et évolutions : [CHANGELOG.md](CHANGELOG.md).
 
 ## Contenu (au dernier inventaire généré)
 
@@ -12,7 +12,7 @@
 | Sujets cartographiés / abordés (déclaratif) | 466 / 466 |
 | Cours complets | 106 |
 | Questions de cours (banque de 40 à 60 par cours, FR et EN) | 4 351 |
-| Laboratoires interactifs | 39 |
+| Laboratoires interactifs | 43 |
 | Parcours métiers (avec examen final) | 13 |
 | Épreuves de démarche | 8 |
 
@@ -26,7 +26,7 @@ Cours, évaluations et examens, parcours, progression persistante (IndexedDB), c
 
 - **Aucune relecture du contenu par un expert tiers.** Les fiches de vérification ne revendiquent qu’une confrontation du rédacteur à des sources.
 - **Faits non vérifiés à la source primaire** : ISO/IEC 27001 annexe A et versions des normes ISO (sites inaccessibles), événement Windows 7045 (partiel), plugins Volatility et commandes The Sleuth Kit (en partie), HDS, SecNumCloud, MITRE ATLAS, et les points listés pour les 12 cours d’extension (FIPS 206, NIST IR 8547 finale, textes EUR-Lex de NIS2, DORA et RGPD non relus ce jour-là). Détail et dates : [docs/FACT-CHECK.md](docs/FACT-CHECK.md).
-- **Laboratoires** : simulations et analyses de données préenregistrées, pas d’exécution d’outils réels. Les 12 cours d’extension n’ont pas de laboratoire propre (exercices de mise en situation avec corrigés).
+- **Laboratoires** : simulations et analyses de données préenregistrées, pas d’exécution d’outils réels. Quatre laboratoires évaluables (Kubernetes, chaîne d’approvisionnement, audit ISO 27001, crise cyber) couvrent quatre des 12 cours d’extension ; les barèmes d’audit et de crise n’ont pas été relus par un praticien.
 - **Firefox** non exécutable sur le poste de développement (erreur Windows de configuration côte-à-côte) : exécuté en CI.
 - **Liens externes** : `scripts/linkcheck.mjs` laisse environ 7 à 9 liens non confirmés (protections anti-robot 403 ou 525 sur iso.org, unece.org, uefi.org, modbus.org, etsi.org ; EUR-Lex renvoie HTTP 202 sans corps). Ce ne sont pas des liens prouvés morts.
 - **Test e2e** « cours : leçon avant questions » : instable lors d’un audit (échec en suite complète, succès seul ; séquence `page.reload()` puis `page.goto`), durci depuis, cause non confirmée.
@@ -67,6 +67,6 @@ Dernières mesures consignées (2026-11-27 et 2026-12-06, sur 85 cours, donc ant
 
 1. Faire relire les cours par des praticiens et consigner la relecture dans les fiches de vérification.
 2. Confronter à leur source primaire les faits « non vérifiés » de [docs/FACT-CHECK.md](docs/FACT-CHECK.md).
-3. Ajouter des laboratoires interactifs pour les cours d’extension et approfondir les sujets seulement effleurés.
-4. Examiner les paires de questions quasi identiques signalées par [docs/QUALITY_METRICS.md](docs/QUALITY_METRICS.md) (seuil de similarité 0,5) sans supprimer sur le seul score.
+3. Ajouter des laboratoires pour les autres cours d’extension et approfondir les sujets seulement effleurés.
+4. Les 31 paires de questions quasi identiques ont été examinées en V1.6.5 (7 doublons réels remplacés, 22 paires classées dans [docs/QUALITY_METRICS.md](docs/QUALITY_METRICS.md)) ; un test refuse toute nouvelle paire non examinée.
 5. Mesurer Lighthouse (mobile et ordinateur) sur le site déployé.

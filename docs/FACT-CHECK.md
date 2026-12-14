@@ -76,3 +76,19 @@ Section 11 : les informations évolutives sont listées ici avec leur statut. «
 | ISO 19011, ISO/IEC 27001 (audit interne, certification) ; guides de gestion de crise de l’ANSSI ; NIST SP 800-61 (révision) | iso.org, cyber.gouv.fr, csrc.nist.gov | Non vérifié : sites inaccessibles ou pages d’accueil seulement référencées (N) |
 
 Toute contribution qui vérifie une ligne « non vérifié » doit indiquer la source consultée et la date.
+
+## Revue V1.6.5 (2026-12-14) : références des laboratoires et du cours de crise
+
+Nature de chaque fait : **obligation légale** (RGPD, NIS2), **documentation officielle d’un projet** (Kubernetes, SLSA), **norme** (ISO), **bonne pratique** (VEX, RETEX).
+
+| Fait (labo ou cours) | Source consultée | Statut |
+| --- | --- | --- |
+| Secrets Kubernetes stockés non chiffrés par défaut dans etcd ; chiffrement au repos et RBAC restreint recommandés (`k8s-cluster-policy-lab`) | kubernetes.io, page « Secrets » | Vérifié le 2026-12-14 (lecture partielle : début de page lu, suite résumée par l’outil) |
+| Pod Security Standards : profils Privileged, Baseline, Restricted ; Restricted exige `runAsNonRoot` | kubernetes.io, page « Pod Security Standards » | Vérifié le 2026-12-14 (même réserve) |
+| Sans NetworkPolicy, tout le trafic est autorisé ; modèle « default deny » | kubernetes.io, page « Network Policies » | Vérifié le 2026-12-14 (même réserve) |
+| SLSA : Build L1 provenance, L2 plateforme hébergée et provenance signée, L3 plateforme durcie (`supply-chain-provenance-lab`) | slsa.dev/spec/v1.0/levels | Vérifié le 2026-12-14. La v1.0 est marquée « Retired », la v1.2 est courante (non lue) : à revoir |
+| Statuts VEX (not affected, affected, fixed, under investigation) | CISA, exigences minimales VEX (PDF) | **Non vérifié** : PDF récupéré mais illisible par l’outil. Statuts cités d’après la pratique |
+| RGPD art. 33 : notification à l’autorité sous 72 h après la prise de connaissance (`crisis-simulation-lab`, question `ia-q32`) | EUR-Lex | **Non vérifié** : la page renvoie un corps vide aux clients automatisés (HTTP 202) |
+| NIS2 art. 23 : alerte précoce 24 h, notification 72 h, rapport final un mois | EUR-Lex | **Non vérifié** dans cette revue (même cause). L’alerte sous 24 h avait été vérifiée le 2026-11-15 |
+| ISO/IEC 27001 et ISO 19011 : édition en vigueur | iso.org | **Non vérifié** : HTTP 403 aux clients automatisés |
+| Constat d’audit, classement majeure/mineure, barème du labo d’audit, jauges du labo de crise | Aucune source normative : conception pédagogique du projet | Barème fictif, à faire relire par un auditeur ; les critères de classement dépendent du programme d’audit |
