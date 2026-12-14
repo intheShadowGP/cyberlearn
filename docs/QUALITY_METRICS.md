@@ -7,16 +7,16 @@
 
 | Mesure | Valeur |
 | --- | --- |
-| Cours | 94 |
-| Mots de leçon, médiane (FR) | 1758 |
+| Cours | 106 |
+| Mots de leçon, médiane (FR) | 1769 |
 | Mots de leçon, minimum / maximum (FR) | 1517 / 2613 |
 | Cours de moins de 1 500 mots (FR) | 0 |
-| Rapport mots EN / FR, minimum – maximum | 0.82 – 0.94 |
+| Rapport mots EN / FR, minimum – maximum | 0.79 – 0.94 |
 | Cours avec au moins un exercice lié à un laboratoire | 36 |
 | Cours sans aucune ressource externe HTTPS | 0 |
 | Questions à choix avec « pourquoi c’est faux » (moyenne des cours) | 100 % |
-| Explications de mauvaises réponses creuses (« Sans rapport. », « Ce n’est pas son rôle. »), sur le total (FR) | 0 sur 6453 |
-| Paires de questions quasi identiques entre cours (similarité ≥ 0,5) | 26 |
+| Explications de mauvaises réponses creuses (« Sans rapport. », « Ce n’est pas son rôle. »), sur le total (FR) | 0 sur 7323 |
+| Paires de questions quasi identiques entre cours (similarité ≥ 0,5) | 31 |
 
 ## Par cours
 
@@ -46,6 +46,7 @@
 | `e-hachage-mots-de-passe` | E | 2 | 6 | 1985 | 1725 | 3 | 1 | 7 | 7 | 40 | U17 VF8 M6 C6 O3 | 100 % | 6 |
 | `e-chiffrement-tls-pki` | E | 3 | 6 | 2375 | 2138 | 3 | 1 | 7 | 7 | 40 | U16 VF8 M6 C7 O3 | 100 % | 6 |
 | `e-crypto-appliquee-avancee` | E | 4 | 6 | 2613 | 2344 | 3 | 0 | 6 | 6 | 40 | U19 VF7 M5 C6 O3 | 100 % | 6 |
+| `e-post-quantique-migration` | E | 4 | 6 | 1723 | 1457 | 3 | 0 | 3 | 3 | 40 | U22 M5 VF7 C4 O2 | 100 % | 6 |
 | `f-web-fondamentaux` | F | 1 | 6 | 1636 | 1470 | 3 | 1 | 5 | 5 | 40 | U20 C5 VF7 M6 O2 | 100 % | 6 |
 | `f-injections-xss` | F | 2 | 8 | 1601 | 1444 | 3 | 1 | 4 | 4 | 44 | U22 VF7 M6 C6 O3 | 100 % | 6 |
 | `f-acces-sessions-ssrf` | F | 3 | 7 | 1903 | 1656 | 3 | 0 | 6 | 6 | 40 | U16 VF8 M8 O3 C5 | 100 % | 7 |
@@ -76,12 +77,18 @@
 | `l-cloud-iam` | L | 2 | 8 | 1721 | 1447 | 3 | 1 | 4 | 4 | 44 | U23 VF7 C6 O2 M6 | 100 % | 6 |
 | `l-conteneurs-kubernetes` | L | 3 | 7 | 1604 | 1417 | 3 | 1 | 4 | 4 | 43 | U22 M6 VF7 C6 O2 | 100 % | 5 |
 | `l-devsecops-pipeline` | L | 3 | 8 | 1731 | 1548 | 3 | 0 | 4 | 4 | 43 | U22 VF7 M6 O2 C6 | 100 % | 5 |
+| `l-secure-sdlc-menaces` | L | 3 | 8 | 1824 | 1561 | 3 | 0 | 3 | 3 | 40 | U22 M5 VF7 C4 O2 | 100 % | 7 |
 | `l-multicloud-serverless-hybride` | L | 3 | 7 | 1959 | 1700 | 3 | 0 | 5 | 5 | 40 | U20 C5 O2 VF7 M6 | 100 % | 6 |
 | `l-cloud-avance` | L | 4 | 6 | 1645 | 1417 | 3 | 0 | 5 | 5 | 40 | U20 VF7 M6 C5 O2 | 100 % | 6 |
+| `l-supply-chain-provenance` | L | 4 | 7 | 1794 | 1558 | 3 | 0 | 3 | 3 | 41 | U23 M5 VF7 C4 O2 | 100 % | 7 |
+| `l-kubernetes-cluster-avance` | L | 4 | 7 | 1840 | 1451 | 3 | 0 | 3 | 3 | 40 | U22 M5 VF7 C4 O2 | 100 % | 7 |
 | `m-gouvernance-initiation` | M | 1 | 8 | 1729 | 1527 | 3 | 1 | 3 | 3 | 43 | U22 VF7 C6 M6 O2 | 100 % | 6 |
 | `m-risques-conformite` | M | 2 | 8 | 1749 | 1543 | 3 | 2 | 4 | 4 | 43 | U23 M6 VF7 C5 O2 | 100 % | 6 |
 | `m-gouvernance-operationnelle` | M | 2 | 7 | 1675 | 1444 | 3 | 1 | 5 | 5 | 40 | U20 M6 VF7 C5 O2 | 100 % | 6 |
+| `m-audit-interne-iso27001` | M | 3 | 7 | 1787 | 1551 | 3 | 0 | 3 | 3 | 41 | U23 M5 VF7 C4 O2 | 100 % | 7 |
 | `m-ebios-pratique` | M | 3 | 8 | 1876 | 1674 | 3 | 0 | 4 | 4 | 43 | U23 VF7 C5 M6 O2 | 100 % | 6 |
+| `m-risque-tiers-tprm` | M | 3 | 7 | 1659 | 1468 | 3 | 0 | 3 | 3 | 41 | U23 M5 VF7 C4 O2 | 100 % | 7 |
+| `m-crise-cyber-resilience` | M | 4 | 7 | 1655 | 1429 | 3 | 0 | 3 | 3 | 40 | U22 M5 VF7 C4 O2 | 100 % | 6 |
 | `m-gouvernance-avancee` | M | 4 | 6 | 1607 | 1413 | 3 | 0 | 5 | 5 | 40 | U20 VF7 M6 C5 O2 | 100 % | 6 |
 | `n-ot-iot-initiation` | N | 1 | 8 | 1605 | 1379 | 3 | 0 | 3 | 3 | 44 | U23 VF7 C6 M6 O2 | 100 % | 6 |
 | `n-ics-modbus` | N | 2 | 7 | 1875 | 1666 | 3 | 2 | 4 | 4 | 44 | U23 VF7 M6 C6 O2 | 100 % | 5 |
@@ -101,9 +108,12 @@
 | `q-ia-initiation` | Q | 1 | 7 | 1570 | 1378 | 3 | 1 | 3 | 3 | 44 | U23 VF7 C6 M6 O2 | 100 % | 5 |
 | `q-ia-pratique` | Q | 2 | 7 | 1626 | 1453 | 3 | 1 | 3 | 3 | 43 | U22 VF7 C6 M6 O2 | 100 % | 5 |
 | `q-ia-defense-ml` | Q | 3 | 7 | 1669 | 1432 | 3 | 0 | 4 | 4 | 40 | U20 VF7 C5 M6 O2 | 100 % | 6 |
+| `q-llm-rag-architecture` | Q | 3 | 8 | 2231 | 1895 | 3 | 0 | 3 | 3 | 40 | U22 M5 VF7 C4 O2 | 100 % | 7 |
 | `q-securite-llm` | Q | 3 | 8 | 1785 | 1535 | 3 | 0 | 4 | 4 | 43 | U23 VF7 C5 M6 O2 | 100 % | 5 |
 | `q-gouvernance-audit-ia` | Q | 4 | 7 | 1870 | 1541 | 3 | 0 | 3 | 3 | 40 | U22 M5 VF7 C4 O2 | 100 % | 7 |
+| `q-red-teaming-methodologie` | Q | 4 | 7 | 1810 | 1572 | 3 | 0 | 3 | 3 | 40 | U22 M5 VF7 C4 O2 | 100 % | 7 |
 | `q-securite-ia-avancee` | Q | 4 | 7 | 1743 | 1519 | 3 | 0 | 4 | 4 | 40 | U21 VF7 C4 M6 O2 | 100 % | 5 |
+| `q-agents-mcp-securite` | Q | 4 | 8 | 2096 | 1774 | 3 | 0 | 3 | 3 | 40 | U22 M5 VF7 C4 O2 | 100 % | 7 |
 | `r-certifications-preparation` | R | 1 | 7 | 1686 | 1512 | 2 | 0 | 4 | 4 | 46 | U21 VF10 M7 C5 O3 | 100 % | 4 |
 | `r-preparation-fondamentaux` | R | 2 | 8 | 1643 | 1490 | 3 | 1 | 3 | 3 | 40 | U20 VF7 C5 M6 O2 | 100 % | 5 |
 | `r-preparation-pratique` | R | 3 | 8 | 1758 | 1545 | 3 | 0 | 3 | 3 | 40 | U21 VF7 C5 M5 O2 | 100 % | 5 |
@@ -114,6 +124,8 @@
 | `s-ai-act-conformite` | S | 3 | 8 | 2107 | 1773 | 3 | 0 | 3 | 3 | 40 | U22 M5 VF7 C4 O2 | 100 % | 7 |
 | `s-dora-resilience` | S | 3 | 7 | 1576 | 1301 | 3 | 0 | 3 | 3 | 40 | U22 M5 VF7 C4 O2 | 100 % | 6 |
 | `s-nis2-france` | S | 3 | 9 | 2247 | 1865 | 3 | 0 | 3 | 3 | 40 | U22 M5 VF7 C4 O2 | 100 % | 7 |
+| `s-rgpd-ia-donnees` | S | 3 | 7 | 1952 | 1675 | 3 | 0 | 3 | 3 | 40 | U22 M5 VF7 C4 O2 | 100 % | 7 |
+| `s-ai-act-haut-risque-dossier` | S | 4 | 8 | 2010 | 1716 | 3 | 0 | 3 | 3 | 40 | U22 M5 VF7 C4 O2 | 100 % | 7 |
 | `s-conformite-multi-referentiels` | S | 4 | 8 | 1935 | 1634 | 3 | 0 | 4 | 4 | 40 | U22 M5 VF7 C4 O2 | 100 % | 6 |
 | `s-cra-produits-numeriques` | S | 4 | 8 | 1985 | 1674 | 3 | 0 | 3 | 3 | 40 | U22 M5 VF7 C4 O2 | 100 % | 7 |
 
@@ -123,9 +135,12 @@
 | --- | --- | --- |
 | 1.00 | `b-ipv4-subnetting/ipv4-q2` | `b-ipv4-subnetting/ipv4-q18` |
 | 0.80 | `b-ipv4-subnetting/ipv4-q3` | `b-ipv4-subnetting/ipv4-q19` |
+| 0.75 | `l-conteneurs-kubernetes/k8s-q40` | `l-kubernetes-cluster-avance/k8a-q26` |
+| 0.75 | `l-kubernetes-cluster-avance/k8a-q26` | `n-iot-firmware/iot-q11` |
 | 0.67 | `h-pentest-initiation/pti-q25` | `h-pentest-methodologie/pt-q6` |
 | 0.67 | `l-devsecops-pipeline/dso-q43` | `n-ot-securite-avancee/noa-q33` |
 | 0.67 | `s-ai-act-conformite/aia-q23` | `s-cra-produits-numeriques/cra-q24` |
+| 0.63 | `e-post-quantique-migration/pqm-q32` | `p-materiel-zero-trust-confidentiel/mzt-q28` |
 | 0.63 | `s-dora-resilience/dor-q32` | `s-nis2-france/nis-q32` |
 | 0.60 | `i-soc-detection/soc-q31` | `i-soc-initiation/isi-q7` |
 | 0.60 | `l-conteneurs-kubernetes/k8s-q40` | `n-iot-firmware/iot-q11` |
@@ -144,7 +159,9 @@
 | 0.50 | `i-soc-initiation/isi-q33` | `k-malware-initiation/kmi-q25` |
 | 0.50 | `k-malware-analyse/mw-q11` | `k-malware-initiation/kmi-q37` |
 | 0.50 | `k-malware-avance/kma-q18` | `n-ot-iot-initiation/noi-q33` |
+| 0.50 | `l-kubernetes-cluster-avance/k8a-q26` | `o-acces-pratique/opr-q33` |
 | 0.50 | `n-automobile-profinet/apf-q34` | `n-ot-iot-initiation/noi-q20` |
 | 0.50 | `q-ia-pratique/qip-q34` | `q-securite-llm/ia-q32` |
+| 0.50 | `q-llm-rag-architecture/rag-q13` | `q-red-teaming-methodologie/rtm-q3` |
 | 0.50 | `r-certifications-preparation/cert-q17` | `r-certifications-preparation/cert-q18` |
 

@@ -44,7 +44,7 @@ Bilan : **12 cours nouveaux ou réorientés** sur 20 ; **8 sujets déjà couvert
 | `q-red-teaming-methodologie` (04 + 02) | Q | 4 | `q-securite-llm` |
 | `s-rgpd-ia-donnees` (11) | S | 3 | `s-rgpd-pratique` |
 | `s-ai-act-haut-risque-dossier` (07) | S | 4 | `s-ai-act-conformite` |
-| `l-secure-sdlc-menaces` (14) | L | 3 | `l-cloud-initiation` |
+| `l-secure-sdlc-menaces` (14) | L | 3 | `g-code-securise-bases` |
 | `l-kubernetes-cluster-avance` (13) | L | 4 | `l-conteneurs-kubernetes` |
 | `l-supply-chain-provenance` (15) | L | 4 | `l-devsecops-pipeline` |
 | `m-audit-interne-iso27001` (17) | M | 3 | `s-normes-management` |
@@ -75,10 +75,48 @@ Les faits non vérifiés (textes ISO, ISO 19011, HDS, SecNumCloud, détails d’
 
 | Phase | État |
 | --- | --- |
-| 1 — Audit et matrice | Fait (ce document) |
+| 1 — Audit et matrice | Fait (§ 1 et 2) |
 | 2 — Répartition | Fait (§ 3) |
-| 3 à 4 — Production (contenus, questions, exercices) | En cours — voir ci-dessous |
-| 5 — Intégration | À faire |
-| 6 — Validation | À faire |
+| 3 à 4 — Production (contenus, questions, exercices) | Fait : 12 cours créés, FR et EN, avec banques de 40 ou 41 questions |
+| 5 — Intégration | Fait : parcours, cartographie, fiches de vérification, documents et compteurs |
+| 6 — Validation | Voir § 7 (résultats des contrôles réellement exécutés) |
 
-Cours terminés : *(mis à jour au fil des commits)*.
+## 6. Cours créés, intégrés, validés, publiés
+
+Les quatre états sont distincts.
+
+| Cours | Créé | Intégré (parcours) | Validé (tests unitaires) | Publié |
+| --- | :-: | --- | :-: | :-: |
+| `q-llm-rag-architecture` | oui | `ia-securite-gouvernance` | oui | non |
+| `q-agents-mcp-securite` | oui | `ia-securite-gouvernance`, `devsecops`, `expert` | oui | non |
+| `q-red-teaming-methodologie` | oui | `ia-securite-gouvernance`, `expert` | oui | non |
+| `s-rgpd-ia-donnees` | oui | `ia-securite-gouvernance`, `grc`, `responsable-conformite` | oui | non |
+| `s-ai-act-haut-risque-dossier` | oui | `ia-securite-gouvernance`, `grc`, `responsable-conformite` | oui | non |
+| `l-secure-sdlc-menaces` | oui | `devsecops` | oui | non |
+| `l-kubernetes-cluster-avance` | oui | `cloud-security`, `devsecops`, `ingenieur-cybersecurite` | oui | non |
+| `l-supply-chain-provenance` | oui | `cloud-security`, `devsecops` | oui | non |
+| `m-audit-interne-iso27001` | oui | `grc`, `responsable-conformite` | oui | non |
+| `m-risque-tiers-tprm` | oui | `grc` | oui | non |
+| `m-crise-cyber-resilience` | oui | `grc` | oui | non |
+| `e-post-quantique-migration` | oui | `ingenieur-cybersecurite`, `expert` | oui | non |
+
+« Publié » signifie fusionné sur `main` et déployé : rien n’est publié. Le travail est sur la branche `feature/extension-20-cours`, sans fusion ni push.
+
+## 7. Avant / après (chiffres du dépôt)
+
+| Indicateur | Avant | Après |
+| --- | :-: | :-: |
+| Cours complets | 94 | 106 |
+| Sujets cartographiés | 443 | 466 |
+| Sujets abordés dans au moins un cours | 443 | 466 |
+| Questions de cours (FR + EN, banque) | 3868 | 4351 |
+| Disciplines | 19 | 19 |
+| Parcours | 13 | 13 |
+
+## 8. Limites et points à relire
+
+- Les textes ISO ne sont pas reproduits et n’ont pas été relus (site inaccessible) : les cours M (audit interne) et la fiche de vérification le signalent.
+- EUR-Lex n’a pas pu être lu : NIS2, DORA, RGPD sont cités par référence, non confirmés par une relecture du texte ce jour.
+- FIPS 206 (FN-DSA), NIST IR 8547 (version finale), recommandations de l’ANSSI sur le post-quantique : non confirmés.
+- Aucun laboratoire interactif nouveau n’a été créé ; les exercices sont des mises en situation fictives avec corrigés.
+- Huit sujets de la liste initiale étaient déjà couverts et n’ont pas été dupliqués (§ 2).
