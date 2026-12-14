@@ -36,7 +36,7 @@
 | 19 | Laboratoires interactifs | e2e `tous les laboratoires`, interactions SQLi, terminal ; `labs.test.ts` |
 | 20 | Évaluations cohérentes | e2e examen transversal (20 questions, 20 corrections), examen final de parcours ; `quiz.test.ts` ; test du tirage |
 
-## Phase 5 : traduction et banques de questions
+## Traduction et banques de questions
 
 | Contrôle | Test(s) |
 | --- | --- |

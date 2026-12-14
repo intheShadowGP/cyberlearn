@@ -1,43 +1,72 @@
 # État du projet CyberAcadémie
 
-Document de reprise (section 18 du cahier des charges).
+État réel et actuel, vérifiable dans le dépôt. Historique : [CHANGELOG.md](CHANGELOG.md). Règles et décisions de conception : [PROJECT_RULES.md](PROJECT_RULES.md). Chiffres détaillés et générés : [docs/CURRICULUM.md](docs/CURRICULUM.md) et [docs/QUALITY_METRICS.md](docs/QUALITY_METRICS.md).
 
-## Phases
+**Version affichée : V1.6.4** (site : https://intheshadowgp.github.io/cyberlearn/). Le site publié correspond à `main` : le dernier déploiement GitHub Actions réussi date du 2026-12-14 (commit `9a5065e`) et inclut, sans changement du numéro de version, l’extension de 12 cours et les parcours/positionnement par paliers (voir [CHANGELOG.md](CHANGELOG.md)).
 
-| Phase | État |
+## Contenu (au dernier inventaire généré)
+
+| Élément | Quantité |
 | --- | --- |
-| 1 — Conception (architecture, modèle de menace, organisation pédagogique) | Terminée |
-| 2 — Socle technique (routing, stockage, PWA, tests) | Terminée |
-| 3 — Plateforme pédagogique (85 cours depuis la phase 5 d’évolution, évaluations, progression) | Terminée |
-| 4 — Fonctionnalités avancées (39 labos, 11 parcours, glossaire, recherche, révisions, examens, statistiques, gamification, profil) | Terminée |
-| 5 — Sécurisation (lint de sécurité, dépendances, CSP, imports, flux de données, actions épinglées) | Terminée |
-| 6 — Audit Fable 5.2 (5 axes) | Audit réalisé, constats corrigés ; voir docs/AUDIT.md (audit 5) |
-| 7 — Finalisation (documentation, build, tests finaux, déploiement) | Terminée ; site publié |
-| 8 — Programme d’amélioration 9,2 (V1.6.4) | Cours approfondis, banques enrichies (3 508 questions), 39 laboratoires, 8 épreuves de démarche, faits vérifiés en partie ; note interne 7,92/10 ; voir docs/PROJECT_9_2_ROADMAP.md |
+| Disciplines (A à S) | 19, toutes avec au moins un cours et quatre niveaux |
+| Sujets cartographiés / abordés (déclaratif) | 466 / 466 |
+| Cours complets | 106 |
+| Questions de cours (banque de 40 à 60 par cours, FR et EN) | 4 351 |
+| Laboratoires interactifs | 39 |
+| Parcours métiers (avec examen final) | 13 |
+| Épreuves de démarche | 8 |
+
+« Abordé » est déclaratif : un cours peut n’aborder un sujet qu’en une section, la profondeur reste donc inégale.
 
 ## Fonctionnalités terminées et testées
 
-Voir docs/TESTING.md (traçabilité des 20 contrôles fonctionnels) et docs/CURRICULUM.md (inventaire généré).
+Cours, évaluations et examens, parcours, progression persistante (IndexedDB), compétences, révisions de Leitner, glossaire et recherche, onboarding avec test de positionnement par paliers, profil local, export/import, interface et contenus en français et en anglais, PWA hors ligne. La traçabilité des contrôles fonctionnels est dans [docs/TESTING.md](docs/TESTING.md).
 
-## Anomalies connues et risques résiduels
+## Limites connues et risques résiduels
 
-- Contenu : les 403 sujets cartographiés sont désormais abordés dans au moins un cours (couverture déclarative 403/403) ; un sujet « abordé » peut ne l’être qu’en une section, la profondeur reste donc inégale. Chaque discipline compte désormais quatre niveaux (85 cours au total, voir docs/CURRICULUM.md) ; la profondeur des leçons reste inégale (voir docs/QUALITY_METRICS.md).
-- Faits non vérifiés à la source primaire : ISO 27001 annexe A (sources secondaires seulement), événement 7045, plugins Volatility et commandes The Sleuth Kit (voir docs/FACT-CHECK.md).
-- Aucune relecture du contenu par un expert tiers.
-- Firefox non exécutable sur le poste de développement (exécuté en CI).
+- **Aucune relecture du contenu par un expert tiers.** Les fiches de vérification ne revendiquent qu’une confrontation du rédacteur à des sources.
+- **Faits non vérifiés à la source primaire** : ISO/IEC 27001 annexe A et versions des normes ISO (sites inaccessibles), événement Windows 7045 (partiel), plugins Volatility et commandes The Sleuth Kit (en partie), HDS, SecNumCloud, MITRE ATLAS, et les points listés pour les 12 cours d’extension (FIPS 206, NIST IR 8547 finale, textes EUR-Lex de NIS2, DORA et RGPD non relus ce jour-là). Détail et dates : [docs/FACT-CHECK.md](docs/FACT-CHECK.md).
+- **Laboratoires** : simulations et analyses de données préenregistrées, pas d’exécution d’outils réels. Les 12 cours d’extension n’ont pas de laboratoire propre (exercices de mise en situation avec corrigés).
+- **Firefox** non exécutable sur le poste de développement (erreur Windows de configuration côte-à-côte) : exécuté en CI.
+- **Liens externes** : `scripts/linkcheck.mjs` laisse environ 7 à 9 liens non confirmés (protections anti-robot 403 ou 525 sur iso.org, unece.org, uefi.org, modbus.org, etsi.org ; EUR-Lex renvoie HTTP 202 sans corps). Ce ne sont pas des liens prouvés morts.
+- **Test e2e** « cours : leçon avant questions » : instable lors d’un audit (échec en suite complète, succès seul ; séquence `page.reload()` puis `page.goto`), durci depuis, cause non confirmée.
 - Fichiers de corrections téléchargeables (séparation pédagogique, pas un secret) ; CSP en balise meta (limites de GitHub Pages).
+- Non mesuré : Lighthouse, parcours utilisateur chronométré.
 
-## Décisions techniques
+## Notation interne (grille figée)
 
-- Hébergement GitHub Pages (`intheShadowGP/cyberlearn`), déploiement par GitHub Actions avec actions épinglées par SHA ; commits au nom du propriétaire uniquement.
-- Licence : MIT (code), CC BY-SA 4.0 (contenus).
-- TypeScript 5.9 (compatibilité typescript-eslint).
-- XP, rangs, badges, séries et défis **dérivés** des enregistrements ; filtrage des identifiants inconnus ; l’XP ne débloque rien.
-- Stockage IndexedDB v2 (9 magasins), migrations testées ; export format 2 avec empreinte SHA-256 (détection d’altération accidentelle).
-- Questions de laboratoire exclues des révisions isolées (elles dépendent des données du labo).
+Chaque domaine est noté de 0 à 10 ; la note globale est la moyenne pondérée. La grille ne se modifie pas pour atteindre un objectif ; une note ne monte que sur preuve nouvelle consignée. Dernière réévaluation : **2026-11-27** (avant l’extension à 106 cours et les parcours du 2026-12-14, non réévaluée depuis).
 
-## Prochaines étapes suggérées
+| Domaine | Poids | Note initiale | Note 2026-11-27 | Objectif |
+| --- | ---: | ---: | ---: | ---: |
+| Vision et ambition | 5 | 8,5 | 8,5 | 9,5 |
+| Architecture technique | 10 | 8,5 | 8,5 | 9,5 |
+| Fonctionnalités | 10 | 8,0 | 8,0 | 9,2 |
+| Organisation pédagogique | 12 | 8,0 | 8,0 | 9,3 |
+| Accessibilité fonctionnelle | 8 | 8,0 | 8,0 | 9,0 |
+| Prise en main et onboarding | 7 | 7,5 | 7,5 | 9,0 |
+| Qualité des cours | 16 | 7,0 | 7,0 | 9,2 |
+| Profondeur des programmes | 12 | 7,0 | 7,5 | 9,0 |
+| Laboratoires pratiques | 12 | 6,0 | 6,0 | 9,0 |
+| Fiabilité pédagogique | 8 | 6,5 | 7,5 | 9,0 |
 
-1. Approfondir les sujets seulement effleurés et ajouter des laboratoires pour les nouveaux cours (la couverture est atteinte en largeur ; reste à renforcer la profondeur).
-2. Confronter à leur documentation les faits restants de docs/FACT-CHECK.md (Volatility, The Sleuth Kit, événement 7045).
-3. Faire relire les cours par des praticiens et consigner la relecture dans les fiches de vérification.
+Note initiale : **7,40 / 10**. Avec le tableau ci-dessus, la note du 2026-11-27 se calcule à **7,54 / 10**. L’ancienne feuille de route annonçait **7,92 / 10** en ajoutant des relèvements (qualité des cours +0,5, laboratoires +2,5) jamais reportés dans son propre tableau : cet écart n’a pas été tranché, le chiffre de 7,92 n’est donc pas confirmé. Dans tous les cas, l’objectif de 9,2 n’est pas atteint : il manque la profondeur des leçons, la fiabilité (faits à la source primaire, relecture tierce) et une organisation pédagogique mesurée.
+
+Ancrages mesurables (mêmes seuils pour toute nouvelle notation) :
+
+| Domaine | Note ≥ 8 si | Note ≥ 9 si |
+| --- | --- | --- |
+| Qualité des cours | au moins 60 % des cours à 1 800 mots de leçon ou plus et 80 % à 1 500 mots ou plus | 90 % des cours à 1 800 mots ou plus, relecture tierce consignée pour au moins la moitié des cours |
+| Profondeur des programmes | médiane des leçons ≥ 1 800 mots et aucun cours sous 1 300 mots | médiane ≥ 2 200 mots et chaque cours avec au moins 3 exercices dont un cas complet |
+| Laboratoires pratiques | au moins un laboratoire par discipline et au moins 2 par niveau | au moins 36 laboratoires, au moins 60 % des cours reliés à un laboratoire |
+| Fiabilité pédagogique | 0 paire de doublons avérés et 100 % des questions à choix avec « pourquoi c’est faux » | tous les faits de FACT-CHECK vérifiés à la source primaire et relecture tierce consignée |
+
+Dernières mesures consignées (2026-11-27 et 2026-12-06, sur 85 cours, donc antérieures à l’extension) : médiane des leçons 1 747 mots, 33 cours sur 85 à 1 800 mots ou plus, 36 cours sur 85 avec un exercice lié à un laboratoire, 68 sur 85 reliés par la liste des cours liés. Les valeurs actuelles sont dans [docs/QUALITY_METRICS.md](docs/QUALITY_METRICS.md).
+
+## Prochaines étapes
+
+1. Faire relire les cours par des praticiens et consigner la relecture dans les fiches de vérification.
+2. Confronter à leur source primaire les faits « non vérifiés » de [docs/FACT-CHECK.md](docs/FACT-CHECK.md).
+3. Ajouter des laboratoires interactifs pour les cours d’extension et approfondir les sujets seulement effleurés.
+4. Examiner les paires de questions quasi identiques signalées par [docs/QUALITY_METRICS.md](docs/QUALITY_METRICS.md) (seuil de similarité 0,5) sans supprimer sur le seul score.
+5. Mesurer Lighthouse (mobile et ordinateur) sur le site déployé.

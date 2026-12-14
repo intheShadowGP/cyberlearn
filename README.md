@@ -114,7 +114,23 @@ Le cahier des charges reçu était **tronqué** au milieu de la section 7 (« Pa
 
 ## Documentation du dépôt
 
-[ARCHITECTURE](docs/ARCHITECTURE.md) · [I18N (traduction et banques de questions)](docs/I18N.md) · [SECURITY (modèle de menace)](docs/SECURITY.md) · [PRIVACY](docs/PRIVACY.md) · [CURRICULUM (inventaire)](docs/CURRICULUM.md) · [FACT-CHECK](docs/FACT-CHECK.md) · [TESTING](docs/TESTING.md) · [DEPLOYMENT](docs/DEPLOYMENT.md) · [AUDIT](docs/AUDIT.md) · [PHASE5_PROGRESS](docs/PHASE5_PROGRESS.md) · [PROJECT_STATUS](PROJECT_STATUS.md)
+Ce README est le point d’entrée. Chaque sujet a un seul document de référence.
+
+| Document | Contenu |
+| --- | --- |
+| [PROJECT_STATUS.md](PROJECT_STATUS.md) | État réel et actuel, limites connues, notation interne, prochaines étapes |
+| [PROJECT_RULES.md](PROJECT_RULES.md) | Règles de travail, décisions de conception, conventions, pièges d’outillage |
+| [CHANGELOG.md](CHANGELOG.md) | Historique synthétique des versions et évolutions |
+| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Arborescence, flux de données, règles de conception |
+| [docs/CURRICULUM.md](docs/CURRICULUM.md) | Inventaire généré : disciplines, cours, laboratoires, parcours, épreuves |
+| [docs/QUALITY_METRICS.md](docs/QUALITY_METRICS.md) | Métriques de qualité générées (longueur des leçons, banques, doublons potentiels) |
+| [docs/FACT-CHECK.md](docs/FACT-CHECK.md) | Faits sensibles aux versions : source, date, statut vérifié ou non |
+| [docs/METIERS_COMPETENCES.md](docs/METIERS_COMPETENCES.md) | Correspondance parcours, métiers et compétences |
+| [docs/I18N.md](docs/I18N.md) | Traduire un contenu et écrire une banque de questions |
+| [docs/SECURITY.md](docs/SECURITY.md) · [docs/PRIVACY.md](docs/PRIVACY.md) | Modèle de menace et confidentialité |
+| [docs/TESTING.md](docs/TESTING.md) | Tests, traçabilité des contrôles, navigateurs, performances |
+| [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) | Déploiement sur GitHub Pages |
+| [docs/AUDIT.md](docs/AUDIT.md) | Journal des audits indépendants, constats et corrections |
 
 ## Licence
 

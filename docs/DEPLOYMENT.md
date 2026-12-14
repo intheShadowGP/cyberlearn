@@ -5,7 +5,8 @@
 1. Dépôt GitHub public (Pages gratuit) contenant ce code sur la branche `main`.
 2. *Settings → Pages → Build and deployment → Source* : **GitHub Actions**.
 3. *Settings → Pages* : activer **Enforce HTTPS**.
-4. Optionnel : protéger la branche `main` (revue obligatoire, contrôles requis).
+4. Optionnel : protéger la branche `main` (revue obligatoire, contrôles requis). Constat du 2026-12-14 (API publique de GitHub) : `main` n’est pas protégée, aucune pull request, aucune release et aucun tag.
+5. Domaine : l’adresse `https://intheshadowgp.github.io/cyberlearn/` redirige (HTTP 301, constaté le 2026-12-14) vers le domaine personnalisé `cyber-académie.fr` (`xn--cyber-acadmie-khb.fr`), configuré dans les paramètres Pages et non dans le dépôt (aucun fichier `CNAME` versionné). Le site fonctionne dans les deux cas grâce au chemin de base relatif.
 
 ## Pipeline (`.github/workflows/deploy.yml`)
 

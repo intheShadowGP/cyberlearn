@@ -1,0 +1,39 @@
+# Journal des évolutions
+
+Historique synthétique des versions et des évolutions importantes. Le détail se lit dans l’historique Git de `main` ; l’état actuel est dans [PROJECT_STATUS.md](PROJECT_STATUS.md). Les dates sont celles des commits ; les numéros de version sont ceux de `package.json` (V1.0.0, V1.4.3, V1.6.2, V1.6.3, V1.6.4 : aucun autre numéro n’a été publié).
+
+## Après V1.6.4 (sur `main` et déployé, version affichée inchangée : V1.6.4)
+
+- **2026-12-14 — Parcours et positionnement par paliers.** Les cours appropriés sont ajoutés à chaque parcours (ordre des prérequis vérifié par un test). Test de positionnement refondu : 20 questions (5 débutant, 5 intermédiaire, 5 avancé, 5 expert) tirées dans une banque de 52, niveau conseillé par niveau. Accès : moins de 5/20 prérequis partout ; de 5 à 15 niveaux 1 et 2 libres, niveaux 3 et 4 sous prérequis ; 16 ou plus tout le site.
+- **2026-12-14 — Extension pédagogique : 12 cours spécialisés.** 94 → 106 cours, 443 → 466 sujets, 3 868 → 4 351 questions. Cours créés : `q-llm-rag-architecture`, `q-agents-mcp-securite`, `q-red-teaming-methodologie`, `s-rgpd-ia-donnees`, `s-ai-act-haut-risque-dossier`, `l-secure-sdlc-menaces`, `l-kubernetes-cluster-avance`, `l-supply-chain-provenance`, `m-audit-interne-iso27001`, `m-risque-tiers-tprm`, `m-crise-cyber-resilience`, `e-post-quantique-migration`. Huit autres sujets de la liste de départ n’ont pas donné de cours distinct, pour ne créer aucun doublon : sept étaient déjà couverts (gouvernance et risques des systèmes d’IA, AI Act « comprendre », NIS2, DORA, Cyber Resilience Act, architecture multi-cloud, EBIOS Risk Manager) et les attaques contre les applications d’IA ont été absorbées par le cours de red teaming. Les 12 cours n’ont pas de laboratoire interactif propre (exercices de mise en situation avec corrigés). Limites : textes ISO non relus (site inaccessible), EUR-Lex non lu pour NIS2, DORA et RGPD sur ces cours, FIPS 206 et NIST IR 8547 (version finale) non confirmés ; voir [docs/FACT-CHECK.md](docs/FACT-CHECK.md).
+- **2026-12-06 — Expansion du programme : discipline S « Droit et conformité du numérique ».** Neuf cours (cadre juridique, RGPD, normes de management, NIS2, DORA, AI Act, Cyber Resilience Act, conformité multi-référentiels) et un cours de gouvernance de l’IA (discipline Q). 18 → 19 disciplines ; parcours GRC étendu ; deux nouveaux parcours (Responsable conformité, Sécurité et gouvernance de l’IA) ; 11 → 13 parcours. Faits réglementaires datés et statués dans [docs/FACT-CHECK.md](docs/FACT-CHECK.md) ; correspondance parcours et compétences dans [docs/METIERS_COMPETENCES.md](docs/METIERS_COMPETENCES.md).
+
+## V1.6.4 — 2026-12-06
+
+- Cinq nouvelles épreuves de démarche (clé d’accès cloud publiée, prise de contrôle de messagerie, rançongiciel sur un partage, écritures Modbus inattendues en OT, assistant d’IA détourné) : 8 épreuves au total.
+- Quatrième audit : contrastes du thème clair corrigés (badges, terminal des laboratoires), test e2e axe sur les 39 laboratoires, tests e2e stabilisés ; `npm audit fix`.
+
+## V1.6.3 — 2026-11-27
+
+- Banques : plus aucune explication creuse (FR et EN, garde-fou de test), six vrais doublons de questions remplacés, « pourquoi c’est faux » expliqué pour toutes les mauvaises réponses des questions à réponse unique.
+- Huit derniers cours sous 1 500 mots approfondis ; performances (textes anglais chargés à la demande, glossaire progressif).
+
+## V1.6.2 — 2026-11-26
+
+- Programme d’amélioration « 9,2 » : cours approfondis (deux sections ajoutées dans une trentaine de cours), 102 questions d’analyse ajoutées, laboratoires portés à 39 (mesure du 2026-11-27 : au moins un par discipline), 21 exercices reliés à un laboratoire, faits vérifiés (Volatility, Modbus, événement 7045, ANSSI RSA, ATT&CK ICS).
+
+## Phase 5 — 2026-11-24 à 2026-11-26 (intégrée dans `main` avant V1.6.2)
+
+- Traduction française et anglaise de toute la plateforme (mêmes identifiants dans les deux langues) ; banque de 40 à 60 questions par cours ; quatre niveaux par discipline ; 85 cours ; banque de positionnement équilibrée.
+- Les cours migrés ont de nouvelles sections et exercices : un utilisateur qui les avait terminés les voit de nouveau « en cours » ; les parcours comptent plus d’étapes (le pourcentage d’avancement peut baisser).
+
+## V1.4.3 — 2026-11-19 (phase 4)
+
+- Icônes de disciplines, menus de navigation accessibles, onboarding et test de positionnement (mode libre déduit du test, non d’une préférence), glossaire, recherche, révisions de Leitner, examens, statistiques, gamification dérivée, profil local, export/import de format 2 avec empreinte SHA-256, indices progressifs dans les laboratoires d’investigation.
+
+## V1.0.0 — 2026-11-15 (phases 1 à 3, 2026-11-15 à 2026-11-17)
+
+- Phase 1 : architecture (application statique, HashRouter, PWA hors ligne, IndexedDB, CSP), modèle de menace, validateur de contenu bloquant le build, premier cours et laboratoires.
+- Phase 2 : socle technique, qualité des cours et laboratoires, premières épreuves de démarche (dossier d’incident multi-sources).
+- Phase 3 : plateforme pédagogique (cours, évaluations, parcours, compétences), audit de l’exactitude technique des cours à plus fort risque, grille d’évaluation commune des projets de parcours.
+- Six audits indépendants consignés dans [docs/AUDIT.md](docs/AUDIT.md).

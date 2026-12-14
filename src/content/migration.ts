@@ -5,7 +5,7 @@
  * globale (tous les cours migrés, toutes les traductions présentes, quatre niveaux par module)
  * sont désactivés, mais les tests de qualité s'appliquent déjà à chaque cours migré.
  * Le passage à `true` rend la couverture obligatoire : il n'est fait qu'une fois tout le contenu livré.
- * L'état d'avancement est suivi dans docs/PHASE5_PROGRESS.md.
+ * Conventions de traduction et de banques : docs/I18N.md.
  */
 export const PHASE5_COMPLETE = true;
 
