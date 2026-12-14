@@ -105,7 +105,7 @@ test('anglais : bienvenue, test de positionnement et pages d’information sans 
     }
     await page.getByRole('button', { name: i < 19 ? 'Next' : 'Finish the test' }).click();
   }
-  await expect(page.getByRole('heading', { name: 'Initiate level validated' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Full access unlocked' })).toBeVisible();
   for (const route of ['#/a-propos', '#/confidentialite', '#/documentation', '#/parametres']) {
     await page.goto(`./${route}`);
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible();

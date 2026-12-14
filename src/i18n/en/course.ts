@@ -31,7 +31,7 @@ export const course: Record<keyof typeof frCourse, string> = {
   'course.practice': 'Hands-on practice',
   'course.eval.title': 'Comprehension questions and assessment',
   'course.locked': '**Assessment locked.** Pass first:',
-  'course.locked.after': 'The lesson and the exercises remain available. Free mode is obtained by passing the',
+  'course.locked.after': 'The lesson and exercises remain available. Free access is obtained by passing the',
   'course.locked.link': 'placement test',
   'course.eval.intro': '{size} questions are drawn at random from {count}. Corrections are only loaded when you submit your answers. Pass mark: {threshold}%.',
   'course.eval.tip_one': 'Tip: you have marked {n} section out of {total} as read.',

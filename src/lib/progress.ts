@@ -1,3 +1,4 @@
+import { accessLevelFor } from './access';
 import { get, getAll, req, withTx, type StoreName } from './db';
 import { PASS_THRESHOLD, type QuizScore } from './quiz';
 
@@ -91,6 +92,12 @@ export interface PositioningResult {
   validated: boolean;
   /** Questions tirées, pour déprioriser leur réapparition à la tentative suivante. */
   questionIds: string[];
+  /** Bonnes réponses par niveau (débutant, intermédiaire, avancé, expert), sur 5 chacun. Absent des anciens résultats. */
+  levels?: number[];
+  /** Accès libre obtenu par ce passage : 0, 2 ou 4. Absent des anciens résultats. */
+  accessLevel?: 0 | 2 | 4;
+  /** Niveau conseillé (1 à 4) déduit des résultats par niveau. Absent des anciens résultats. */
+  placedLevel?: 1 | 2 | 3 | 4;
 }
 
 /** État pédagogique initial : niveau déclaré vs positionnement validé. Stocké dans le store `profile`. */
@@ -101,8 +108,10 @@ export interface Onboarding {
   attempts: number;
   /** Positionnement validé (test réussi). Distinct du niveau déclaré. */
   validated: boolean;
-  /** Mode libre effectif : activé uniquement par la réussite du test. */
+  /** Accès complet (tout le site, 16/20 ou plus) : activé uniquement par la réussite du test. */
   freeMode: boolean;
+  /** Niveau de cours maximal accessible sans prérequis : 0 (aucun), 2 (débutant et intermédiaire, 5 à 15/20) ou 4 (tout). Absent des anciens profils : déduit de freeMode. */
+  freeLevel?: 0 | 2 | 4;
   lastResult?: PositioningResult;
   history: PositioningResult[];
 }
@@ -469,14 +478,17 @@ export async function recordPositioning(result: PositioningResult): Promise<Onbo
     const prev: Onboarding = cur.onboarding ?? {
       declaredLevel: 'initie', onboardedAt: Date.now(), attempts: 0, validated: false, freeMode: false, history: [],
     };
-    // La validation est recalculée ici (règle métier : 14/20 sur 20 questions),
-    // jamais prise sur parole de l'appelant. Elle n'est jamais révoquée par un passage ultérieur.
-    const passed = result.total === 20 && result.correct >= 14;
+    // L'accès est recalculé ici (règle métier : 5 à 15/20 = niveaux 1 et 2, 16/20 et plus = tout le site),
+    // jamais pris sur parole de l'appelant. Il n'est jamais révoqué par un passage ultérieur moins bon.
+    const prevLevel = prev.freeLevel ?? (prev.freeMode ? 4 : 0);
+    const level = Math.max(prevLevel, accessLevelFor(result.correct, result.total)) as 0 | 2 | 4;
+    const passed = level === 4;
     out = {
       ...prev,
       attempts: prev.attempts + 1,
       validated: prev.validated || passed,
       freeMode: prev.freeMode || passed,
+      freeLevel: level,
       lastResult: result,
       history: [...prev.history, result].slice(-ONBOARDING_HISTORY_CAP),
     };

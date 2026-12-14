@@ -1,12 +1,14 @@
 import { describe, expect, it } from 'vitest';
 import {
   POSITIONING_BANK,
-  DOMAIN_DRAW,
+  LEVEL_DRAW,
+  LEVELS,
+  placedLevel,
   TEST_SIZE,
   POSITIONING_PASS,
   buildPositioningTest,
   scorePositioning,
-  type PositioningDomain,
+  type PositioningLevel,
   type PositioningQuestion,
 } from './positioning';
 import { POSITIONING_EN } from './positioning.en';
@@ -21,17 +23,18 @@ function seeded(seed: number): () => number {
 }
 
 describe('banque de positionnement', () => {
-  it('le total de la répartition vaut exactement 20, seuil 14', () => {
-    const total = Object.values(DOMAIN_DRAW).reduce((a, b) => a + b, 0);
+  it('le total de la répartition vaut exactement 20 : 5 par niveau, validation complète à 16', () => {
+    const total = Object.values(LEVEL_DRAW).reduce((a, b) => a + b, 0);
     expect(total).toBe(TEST_SIZE);
     expect(TEST_SIZE).toBe(20);
-    expect(POSITIONING_PASS).toBe(14);
+    expect(POSITIONING_PASS).toBe(16);
+    for (const level of LEVELS) expect(LEVEL_DRAW[level], 'niveau ' + level).toBe(5);
   });
 
-  it('chaque domaine contient au moins le double du tirage (tentatives disjointes possibles)', () => {
-    for (const domain of Object.keys(DOMAIN_DRAW) as PositioningDomain[]) {
-      const count = POSITIONING_BANK.filter((q) => q.domain === domain).length;
-      expect(count, domain).toBeGreaterThanOrEqual(DOMAIN_DRAW[domain] * 2);
+  it('chaque niveau contient au moins le double du tirage (tentatives disjointes possibles)', () => {
+    for (const level of LEVELS) {
+      const count = POSITIONING_BANK.filter((q) => q.level === level).length;
+      expect(count, 'niveau ' + level).toBeGreaterThanOrEqual(LEVEL_DRAW[level] * 2);
     }
   });
 
@@ -73,12 +76,12 @@ describe('banque de positionnement', () => {
 });
 
 describe('buildPositioningTest', () => {
-  it('tire exactement 20 questions avec la bonne répartition par domaine', () => {
+  it('tire exactement 20 questions : 5 débutant, 5 intermédiaire, 5 avancé, 5 expert', () => {
     const test = buildPositioningTest(seeded(42));
     expect(test).toHaveLength(TEST_SIZE);
-    for (const domain of Object.keys(DOMAIN_DRAW) as PositioningDomain[]) {
-      const n = test.filter((q) => q.domain === domain).length;
-      expect(n, domain).toBe(DOMAIN_DRAW[domain]);
+    for (const level of LEVELS) {
+      const n = test.filter((q) => q.level === level).length;
+      expect(n, 'niveau ' + level).toBe(5);
     }
   });
 
@@ -109,24 +112,26 @@ describe('scorePositioning', () => {
   const allCorrect = (qs: PositioningQuestion[]): Record<string, string> =>
     Object.fromEntries(qs.map((q) => [q.id, q.correct]));
 
-  it('14 bonnes réponses valident (seuil 70 %)', () => {
+  it('16 bonnes réponses valident l’accès complet', () => {
     const qs = buildPositioningTest(seeded(3));
     const answers = allCorrect(qs);
-    for (const q of qs.slice(0, 6)) answers[q.id] = 'z'; // 6 fausses → 14/20
+    for (const q of qs.slice(0, 4)) answers[q.id] = 'z'; // 4 fausses → 16/20
     const r = scorePositioning(qs, answers);
-    expect(r.correct).toBe(14);
-    expect(r.percent).toBe(70);
+    expect(r.correct).toBe(16);
+    expect(r.percent).toBe(80);
     expect(r.validated).toBe(true);
+    expect(r.accessLevel).toBe(4);
     expect(r.questionIds).toHaveLength(20);
   });
 
-  it('13 bonnes réponses ne valident pas', () => {
+  it('15 bonnes réponses ne valident pas l’accès complet mais ouvrent les niveaux 1 et 2', () => {
     const qs = buildPositioningTest(seeded(4));
     const answers = allCorrect(qs);
-    for (const q of qs.slice(0, 7)) answers[q.id] = 'z';
+    for (const q of qs.slice(0, 5)) answers[q.id] = 'z';
     const r = scorePositioning(qs, answers);
-    expect(r.correct).toBe(13);
+    expect(r.correct).toBe(15);
     expect(r.validated).toBe(false);
+    expect(r.accessLevel).toBe(2);
   });
 
   it('un sans-faute vaut 20/20 et valide', () => {
@@ -142,5 +147,52 @@ describe('scorePositioning', () => {
     const r = scorePositioning(qs, allCorrect(qs));
     expect(r.correct).toBe(14);
     expect(r.validated).toBe(false);
+    expect(r.accessLevel).toBe(0);
+  });
+});
+
+describe('niveau conseillé', () => {
+  const answersFor = (qs: PositioningQuestion[], right: Record<PositioningLevel, number>): Record<string, string> => {
+    const seen: Record<number, number> = { 1: 0, 2: 0, 3: 0, 4: 0 };
+    return Object.fromEntries(qs.map((q) => {
+      seen[q.level] = (seen[q.level] ?? 0) + 1;
+      return [q.id, (seen[q.level] ?? 0) <= right[q.level] ? q.correct : 'z'];
+    }));
+  };
+
+  it('placedLevel compte les niveaux consécutifs maîtrisés (3 sur 5), minimum 1', () => {
+    expect(placedLevel([5, 5, 5, 5])).toBe(4);
+    expect(placedLevel([5, 4, 3, 2])).toBe(3);
+    expect(placedLevel([5, 2, 5, 5])).toBe(1);
+    expect(placedLevel([2, 5, 5, 5])).toBe(1);
+    expect(placedLevel([0, 0, 0, 0])).toBe(1);
+  });
+
+  it('scorePositioning renvoie les bonnes réponses par niveau et le niveau conseillé', () => {
+    const qs = buildPositioningTest(seeded(11));
+    const r = scorePositioning(qs, answersFor(qs, { 1: 5, 2: 4, 3: 3, 4: 1 }));
+    expect(r.levels).toEqual([5, 4, 3, 1]);
+    expect(r.placedLevel).toBe(3);
+    expect(r.correct).toBe(13);
+  });
+
+  it('un sans-faute place au niveau expert', () => {
+    const qs = buildPositioningTest(seeded(12));
+    const r = scorePositioning(qs, Object.fromEntries(qs.map((q) => [q.id, q.correct])));
+    expect(r.placedLevel).toBe(4);
+    expect(r.levels).toEqual([5, 5, 5, 5]);
+  });
+});
+
+describe('accès libre selon le score', () => {
+  it('moins de 5 : aucun ; 5 à 15 : niveaux 1 et 2 ; 16 et plus : tout', async () => {
+    const { accessLevelFor } = await import('./access');
+    expect(accessLevelFor(0, 20)).toBe(0);
+    expect(accessLevelFor(4, 20)).toBe(0);
+    expect(accessLevelFor(5, 20)).toBe(2);
+    expect(accessLevelFor(15, 20)).toBe(2);
+    expect(accessLevelFor(16, 20)).toBe(4);
+    expect(accessLevelFor(20, 20)).toBe(4);
+    expect(accessLevelFor(20, 14)).toBe(0);
   });
 });
