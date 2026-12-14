@@ -1,6 +1,7 @@
 import type { PositioningResult } from './progress';
 import type { Lang } from './prefs';
 import { POSITIONING_EN } from './positioning.en';
+import { ACCESS_FULL_MIN, accessLevelFor } from './access';
 
 /**
  * Test de positionnement : 20 questions, 5 par niveau (débutant, intermédiaire, avancé, expert),
@@ -29,8 +30,8 @@ export interface PositioningQuestion {
 }
 
 export const TEST_SIZE = 20;
-/** Seuil de réussite, en nombre de bonnes réponses (70 % de 20). */
-export const POSITIONING_PASS = 14;
+/** Seuil de validation complète (accès à tout le site), en bonnes réponses : 16 ou plus sur 20. Voir `access.ts`. */
+export const POSITIONING_PASS = ACCESS_FULL_MIN;
 
 /** Répartition par niveau (total = 20) : 5 débutant, 5 intermédiaire, 5 avancé, 5 expert. */
 export const LEVEL_DRAW: Record<PositioningLevel, number> = { 1: 5, 2: 5, 3: 5, 4: 5 };
@@ -186,6 +187,7 @@ export function scorePositioning(questions: PositioningQuestion[], answers: Reco
     total,
     percent,
     validated: total === TEST_SIZE && correct >= POSITIONING_PASS,
+    accessLevel: accessLevelFor(correct, total),
     questionIds: questions.map((q) => q.id),
     levels,
     placedLevel: placedLevel(levels),

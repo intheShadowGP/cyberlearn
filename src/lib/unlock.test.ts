@@ -29,5 +29,10 @@ describe('déverrouillage', () => {
     expect(isUnlocked(fuzz, progressMap([p('a-systemes-fondamentaux', 'validated')]), false)).toBe(false);
     expect(isUnlocked(fuzz, progressMap([p('g-vulnerabilites-memoire', 'validated')]), false)).toBe(true);
     expect(isUnlocked(fuzz, new Map(), true)).toBe(true);
+    // Accès partiel (5 à 15/20) : niveaux 1 et 2 libres, niveaux 3 et 4 sous prérequis.
+    expect(isUnlocked(ipv4, new Map(), 2)).toBe(true);
+    expect(isUnlocked(fuzz, new Map(), 2)).toBe(false);
+    expect(isUnlocked(fuzz, new Map(), 4)).toBe(true);
+    expect(isUnlocked(ipv4, new Map(), 0)).toBe(false);
   });
 });

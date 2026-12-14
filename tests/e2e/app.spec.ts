@@ -172,7 +172,7 @@ test('prérequis : évaluation verrouillée puis déverrouillée par la réussit
   await expect(page.locator('#lecon')).toBeVisible(); // la leçon reste consultable
   // Le mode libre n'a pas de bascule : il s'obtient en réussissant le test de positionnement.
   await runPositioning(page, 20);
-  await expect(page.getByRole('heading', { name: 'Niveau initié validé' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Accès complet débloqué' })).toBeVisible();
   await page.goto('./#/cours/b-ipv4-subnetting');
   await expect(page.locator('#evaluation').getByRole('button', { name: 'Commencer l’évaluation' })).toBeVisible();
 });
@@ -466,7 +466,7 @@ test('onboarding débutant : niveau déclaré, non validé, mode libre désactiv
   const pos = page.getByRole('region', { name: 'Positionnement' });
   await expect(pos).toContainText('Niveau déclaré : Débutant');
   await expect(pos).toContainText('Non validé par le test');
-  await expect(pos).toContainText('Mode libre : désactivé');
+  await expect(pos).toContainText('Accès libre : aucun');
   // Un cours à prérequis reste verrouillé (mode libre inactif).
   await page.goto('./#/cours/b-ipv4-subnetting');
   await expect(page.locator('#evaluation')).toContainText('Évaluation verrouillée');
@@ -474,25 +474,37 @@ test('onboarding débutant : niveau déclaré, non validé, mode libre désactiv
 
 test('positionnement réussi : validation, mode libre, statut dans Compétences', async ({ page }) => {
   await runPositioning(page, 20);
-  await expect(page.getByRole('heading', { name: 'Niveau initié validé' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Accès complet débloqué' })).toBeVisible();
   await expect(page.getByText(/20\/20/)).toBeVisible();
   await page.goto('./#/competences');
   const pos = page.getByRole('region', { name: 'Positionnement' });
-  await expect(pos).toContainText('Initié — test réussi');
-  await expect(pos).toContainText('Mode libre : activé');
+  await expect(pos).toContainText('Accès complet — test réussi');
+  await expect(pos).toContainText('Accès libre : tout le site');
 });
 
-test('positionnement échoué : non validé, pas de mode libre', async ({ page }) => {
+test('positionnement partiel (5 à 15/20) : niveaux 1 et 2 libres, niveaux 3 et 4 sous prérequis', async ({ page }) => {
   await runPositioning(page, 10);
-  await expect(page.getByRole('heading', { name: 'Positionnement non validé' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Accès aux niveaux débutant et intermédiaire' })).toBeVisible();
   // 10 bonnes réponses d'affilée : débutant et intermédiaire maîtrisés, avancé et expert à consolider.
   await expect(page.getByRole('heading', { name: 'Niveau conseillé : Intermédiaire' })).toBeVisible();
   await expect(page.getByText('Débutant : 5/5')).toBeVisible();
   await expect(page.getByText('Expert : 0/5')).toBeVisible();
   await page.goto('./#/profil');
+  await expect(page.getByRole('region', { name: 'Positionnement' })).toContainText('Accès libre : niveaux débutant et intermédiaire');
+  // Un cours de niveau 2 à prérequis est ouvert ; un cours expert à prérequis reste verrouillé.
+  await page.goto('./#/cours/b-ipv4-subnetting');
+  await expect(page.locator('#evaluation').getByRole('button', { name: 'Commencer l’évaluation' })).toBeVisible();
+  await page.goto('./#/cours/p-fuzzing-recherche');
+  await expect(page.locator('#evaluation')).toContainText('Évaluation verrouillée');
+});
+
+test('positionnement échoué (moins de 5/20) : non validé, aucun accès libre', async ({ page }) => {
+  await runPositioning(page, 3);
+  await expect(page.getByRole('heading', { name: 'Positionnement non validé' })).toBeVisible();
+  await page.goto('./#/profil');
   const pos = page.getByRole('region', { name: 'Positionnement' });
   await expect(pos).toContainText('Non validé par le test');
-  await expect(pos).toContainText('Mode libre : désactivé');
+  await expect(pos).toContainText('Accès libre : aucun');
 });
 
 test('version de publication V1.6.4 affichée (pied de page et À propos)', async ({ page }) => {

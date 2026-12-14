@@ -201,6 +201,7 @@ function vPositioning(v: unknown): PositioningResult {
     validated: bool(v.validated, 'validated'),
     questionIds: arr(v.questionIds, 'questionIds', 100).map((x) => id(x, 'questionIds')),
     ...(v.levels === undefined ? {} : { levels: arr(v.levels, 'levels', 4).map((x) => num(x, 'levels', 0, 100)) }),
+    ...(v.accessLevel === undefined ? {} : { accessLevel: oneOf(String(v.accessLevel), 'accessLevel', ['0', '2', '4'] as const) === '4' ? 4 : String(v.accessLevel) === '2' ? 2 : 0 }),
     ...(v.placedLevel === undefined ? {} : { placedLevel: num(v.placedLevel, 'placedLevel', 1, 4) as 1 | 2 | 3 | 4 }),
   };
 }
@@ -218,6 +219,11 @@ function vOnboarding(v: unknown): Onboarding {
     history: arr(v.history, 'history', 100).map(vPositioning),
   };
   if (v.lastResult !== undefined) ob.lastResult = vPositioning(v.lastResult);
+  // Accès libre : le niveau 4 n'existe qu'avec une validation ; le niveau 2 suppose au moins un passage du test.
+  if (v.freeLevel !== undefined) {
+    const lvl = oneOf(String(v.freeLevel), 'freeLevel', ['0', '2', '4'] as const);
+    ob.freeLevel = ob.freeMode ? 4 : lvl === '2' && ob.attempts >= 1 ? 2 : 0;
+  }
   return ob;
 }
 

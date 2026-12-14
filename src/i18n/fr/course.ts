@@ -29,7 +29,7 @@ export const course = {
   'course.practice': 'Mise en pratique',
   'course.eval.title': 'Questions de compréhension et évaluation',
   'course.locked': '**Évaluation verrouillée.** Validez d’abord :',
-  'course.locked.after': 'La leçon et les exercices restent consultables. Le mode libre s’obtient en réussissant le',
+  'course.locked.after': 'La leçon et les exercices restent consultables. L’accès libre s’obtient en réussissant le',
   'course.locked.link': 'test de positionnement',
   'course.eval.intro': '{size} questions sont tirées au hasard parmi {count}. Les corrections ne sont chargées qu’au moment où vous validez vos réponses. Seuil de validation : {threshold} %.',
   'course.eval.tip_one': 'Conseil : vous avez marqué {n} section sur {total} comme lue.',

@@ -77,6 +77,7 @@ export function OnboardingStatus({ onboarding }: { onboarding: Onboarding | unde
     );
   }
   const r = onboarding.lastResult;
+  const level = onboarding.freeLevel ?? (onboarding.freeMode ? 4 : 0);
   return (
     <section className="panel" aria-labelledby="pos-h">
       <h2 id="pos-h">{t('pos.title')}</h2>
@@ -90,7 +91,7 @@ export function OnboardingStatus({ onboarding }: { onboarding: Onboarding | unde
             <strong>{t('pos.validated.no')}</strong>
           )}
         </li>
-        <li>{t('pos.free')} <strong>{onboarding.freeMode ? t('pos.free.on') : t('pos.free.off')}</strong> {onboarding.freeMode ? t('pos.free.onNote') : t('pos.free.offNote')}</li>
+        <li>{t('pos.free')} <strong>{level === 4 ? t('pos.free.on') : level === 2 ? t('pos.free.basic') : t('pos.free.off')}</strong> {level === 4 ? t('pos.free.onNote') : level === 2 ? t('pos.free.basicNote') : t('pos.free.offNote')}</li>
         {r?.placedLevel && (
           <li>{t('pos.placed')} <strong>{t(`level.${r.placedLevel}` as MsgKey)}</strong></li>
         )}

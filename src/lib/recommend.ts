@@ -3,7 +3,7 @@ import { getLang, t } from '../i18n';
 import type { CourseMeta } from '../content/types';
 import { skillStatuses, weakSkills } from './levels';
 import type { Snapshot } from './progress';
-import { isUnlocked, progressMap } from './unlock';
+import { isUnlocked, progressMap, type FreeAccess } from './unlock';
 
 export interface Recommendation {
   course: CourseMeta;
@@ -11,7 +11,7 @@ export interface Recommendation {
 }
 
 /** Recommandations pédagogiques déterministes, calculées localement. */
-export function recommendations(snap: Snapshot, freeMode: boolean, limit = 3): Recommendation[] {
+export function recommendations(snap: Snapshot, freeMode: FreeAccess, limit = 3): Recommendation[] {
   const lang = getLang();
   const courses = getCourses(lang);
   const progress = progressMap(snap.progress);

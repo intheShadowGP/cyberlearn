@@ -31,17 +31,14 @@ export default function PositioningTestPage() {
   if (!questions) return <p role="status">{t('posTest.preparing')}</p>;
 
   if (result) {
+    const access = result.accessLevel ?? (result.validated ? 4 : 0);
     return (
       <div className="positioning">
         <h1>{t('posTest.resultTitle')}</h1>
-        <section className={`panel ${result.validated ? 'callout-ok' : 'callout-warn'}`} aria-labelledby="pr-h">
-          <h2 id="pr-h">{result.validated ? t('posTest.validated') : t('posTest.notValidated')}</h2>
+        <section className={`panel ${access > 0 ? 'callout-ok' : 'callout-warn'}`} aria-labelledby="pr-h">
+          <h2 id="pr-h">{access === 4 ? t('posTest.validated') : access === 2 ? t('posTest.basic') : t('posTest.notValidated')}</h2>
           <p className="score-big"><strong>{result.correct}/{result.total}</strong> ({result.percent} %)</p>
-          {result.validated ? (
-            <p><Inline text={t('posTest.passedText')} /></p>
-          ) : (
-            <p>{t('posTest.failedText')}</p>
-          )}
+          <p><Inline text={t(access === 4 ? 'posTest.passedText' : access === 2 ? 'posTest.basicText' : 'posTest.failedText')} /></p>
           {result.levels && result.placedLevel && (
             <>
               <h3>{t('posTest.placedHeading', { name: t(`level.${result.placedLevel}` as MsgKey) })}</h3>
