@@ -13,7 +13,7 @@
 | Sujets abordés dans au moins un cours (déclaratif) | 466 |
 | Cours complets | 106 |
 | Questions de cours (avec correction) | 4351 |
-| Laboratoires | 39 |
+| Laboratoires | 43 |
 | Parcours | 13 |
 | Évaluations transversales, examens blancs et finaux | 38 |
 | Épreuves de démarche (scénarios) | 8 |
@@ -187,13 +187,17 @@
 | Triage statique d’un échantillon suspect (`static-triage-lab`) | malware | 2 | k-malware-analyse, k-malware-initiation, k-malware-avance, j-analyse-maliciels-investigation, k-retro-ingenierie-defensive |
 | Analyse d’une configuration TLS et d’une chaîne de certificats (`tls-inspection-lab`) | crypto | 3 | e-chiffrement-tls-pki |
 | Enquête sur les journaux d’un contrôleur de domaine (`ad-events-lab`) | ad | 3 | d-ad-authentification |
+| Mener un audit interne ISO 27001 : preuves, écarts et constats (`iso-audit-lab`) | grc | 3 | m-audit-interne-iso27001 |
+| Piloter une crise cyber : décisions, communication et RETEX (`crisis-simulation-lab`) | grc | 3 | m-crise-cyber-resilience |
 | Prioriser les constats d’un test d’intrusion (`findings-prioritization-lab`) | web | 3 | h-pentest-methodologie, h-pentest-initiation, h-pentest-avance, h-execution-outils-equipes |
 | Revoir un manifeste Kubernetes avant déploiement (`k8s-manifest-lab`) | cloud | 3 | l-conteneurs-kubernetes, l-devsecops-pipeline, l-cloud-avance, a-virtualisation-conteneurs |
 | Revue de code C : analyseur de paquets (`code-review-lab`) | prog | 3 | g-vulnerabilites-memoire |
 | Sécurité d’un flux OAuth 2.0 : configuration d’un client (`oauth-flow-lab`) | web | 3 | o-identite-mfa-oauth |
 | Trier les plantages d’une campagne de fuzzing (`crash-triage-lab`) | prog | 3 | p-fuzzing-recherche, g-vulnerabilites-memoire, p-analyse-pratique |
+| Admettre ou refuser un artefact : signature, provenance, SBOM et VEX (`supply-chain-provenance-lab`) | cloud | 4 | l-supply-chain-provenance, l-devsecops-pipeline |
 | Auditer les conduits d’un site industriel (`ics-conduit-lab`) | ics | 4 | n-ot-securite-avancee, n-ics-modbus, n-ot-iot-initiation |
 | Auditer une politique d’accès Zero Trust (`zero-trust-policy-lab`) | cloud | 4 | o-identite-avancee, o-identite-mfa-oauth, p-materiel-zero-trust-confidentiel |
+| Durcir un cluster Kubernetes : RBAC, réseau et Pod Security (`k8s-cluster-policy-lab`) | cloud | 4 | l-kubernetes-cluster-avance, l-conteneurs-kubernetes, l-devsecops-pipeline |
 | Ingénierie de détection : composer une règle sans faux positifs (expert) (`detection-engineering-lab`) | soc | 4 | i-threat-hunting, i-soc-detection |
 | Trier les vulnérabilités d’un inventaire de composants (SBOM) (`sbom-triage-lab`) | prog | 4 | l-devsecops-pipeline |
 
