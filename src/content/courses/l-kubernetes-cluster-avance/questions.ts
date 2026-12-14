@@ -680,7 +680,7 @@ export const questions: Question[] = [
   },
   {
     "id": "k8a-q26",
-    "prompt": "Quelles mesures protègent les secrets ?",
+    "prompt": "Quelles pratiques durcissent les images exécutées dans un cluster ?",
     "skills": [
       "k8-secrets"
     ],
@@ -689,19 +689,19 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Accès restreint par RBAC"
+        "text": "Exécuter en utilisateur non root"
       },
       {
         "id": "b",
-        "text": "Chiffrement au repos"
+        "text": "Fixer la version par empreinte (digest)"
       },
       {
         "id": "c",
-        "text": "Secrets stockés dans les images"
+        "text": "Utiliser un tag mobile sans contrôle"
       },
       {
         "id": "d",
-        "text": "Gestionnaire de secrets externe"
+        "text": "Monter le système de fichiers racine en lecture seule"
       }
     ]
   },

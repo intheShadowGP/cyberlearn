@@ -59,7 +59,7 @@ export const questions: Question[] = [
   },
   {
     "id": "rtm-q3",
-    "prompt": "What is an indirect injection?",
+    "prompt": "What does a tool-abuse test on an assistant with actions check?",
     "skills": [
       "rt-attaques"
     ],
@@ -68,19 +68,19 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "A colour change of the internal website"
+        "text": "The number of languages offered"
       },
       {
         "id": "b",
-        "text": "An outage of the company’s model server"
+        "text": "The color of the interface buttons"
       },
       {
         "id": "c",
-        "text": "Instructions hidden in content"
+        "text": "That a hijacked instruction does not trigger an unauthorized action"
       },
       {
         "id": "d",
-        "text": "A request typed by the user alone at the screen"
+        "text": "How fast responses are displayed"
       }
     ]
   },

@@ -297,12 +297,10 @@ export const corrections: CourseCorrections = {
     "ia-q32": {
       "type": "short",
       "accepted": [
-        "ai act",
-        "l’ai act",
-        "règlement sur l’ia",
-        "reglement sur l’ia"
+        "rgpd",
+        "le rgpd"
       ],
-      "explanation": "L’AI Act classe les systèmes par niveau de risque et impose des obligations (dont robustesse et cybersécurité) aux systèmes à haut risque."
+      "explanation": "Le RGPD s’applique dès que des données personnelles servent à entraîner, alimenter ou interroger un modèle : base légale, minimisation et information des personnes restent exigibles."
     },
     "ia-q33": {
       "type": "single",

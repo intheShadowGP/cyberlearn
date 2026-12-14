@@ -352,8 +352,8 @@ export const corrections: CourseCorrections = {
     },
     "noi-q38": {
       "type": "truefalse",
-      "correct": true,
-      "explanation": "Un exercice sur table révèle les contacts manquants, les décisions floues et les délais irréalistes sans risque pour la production."
+      "correct": false,
+      "explanation": "Un redémarrage peut effacer des traces, interrompre le procédé et aggraver la situation. On prévient d’abord les bons interlocuteurs, on consigne ce qui est observé et on agit selon la procédure prévue."
     },
     "noi-q39": {
       "type": "multi",

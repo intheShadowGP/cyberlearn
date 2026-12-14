@@ -351,8 +351,8 @@ export const corrections: CourseCorrections = {
     },
     "noi-q38": {
       "type": "truefalse",
-      "correct": true,
-      "explanation": "A tabletop exercise reveals missing contacts, unclear decisions and unrealistic deadlines with no risk to production."
+      "correct": false,
+      "explanation": "A restart can erase traces, interrupt the process and worsen the situation. First alert the right contacts, record what is observed and act according to the planned procedure."
     },
     "noi-q39": {
       "type": "multi",

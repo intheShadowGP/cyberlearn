@@ -296,11 +296,10 @@ export const corrections: CourseCorrections = {
     "ia-q32": {
       "type": "short",
       "accepted": [
-        "ai act",
-        "the ai act",
-        "eu ai act"
+        "gdpr",
+        "the gdpr"
       ],
-      "explanation": "The AI Act classifies systems by level of risk and imposes obligations (including robustness and cybersecurity) on high-risk systems."
+      "explanation": "The GDPR applies as soon as personal data is used to train, feed or query a model: legal basis, minimisation and information of individuals remain required."
     },
     "ia-q33": {
       "type": "single",

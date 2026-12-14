@@ -16,7 +16,7 @@
 | Cours sans aucune ressource externe HTTPS | 0 |
 | Questions à choix avec « pourquoi c’est faux » (moyenne des cours) | 100 % |
 | Explications de mauvaises réponses creuses (« Sans rapport. », « Ce n’est pas son rôle. »), sur le total (FR) | 0 sur 7323 |
-| Paires de questions quasi identiques entre cours (similarité ≥ 0,5) | 31 |
+| Paires de questions quasi identiques entre cours (similarité ≥ 0,5) | 22 |
 
 ## Par cours
 
@@ -131,37 +131,40 @@
 
 ## Questions quasi identiques entre cours (similarité ≥ 0,5)
 
-| Similarité | Question A | Question B |
-| --- | --- | --- |
-| 1.00 | `b-ipv4-subnetting/ipv4-q2` | `b-ipv4-subnetting/ipv4-q18` |
-| 0.80 | `b-ipv4-subnetting/ipv4-q3` | `b-ipv4-subnetting/ipv4-q19` |
-| 0.75 | `l-conteneurs-kubernetes/k8s-q40` | `l-kubernetes-cluster-avance/k8a-q26` |
-| 0.75 | `l-kubernetes-cluster-avance/k8a-q26` | `n-iot-firmware/iot-q11` |
-| 0.67 | `h-pentest-initiation/pti-q25` | `h-pentest-methodologie/pt-q6` |
-| 0.67 | `l-devsecops-pipeline/dso-q43` | `n-ot-securite-avancee/noa-q33` |
-| 0.67 | `s-ai-act-conformite/aia-q23` | `s-cra-produits-numeriques/cra-q24` |
-| 0.63 | `e-post-quantique-migration/pqm-q32` | `p-materiel-zero-trust-confidentiel/mzt-q28` |
-| 0.63 | `s-dora-resilience/dor-q32` | `s-nis2-france/nis-q32` |
-| 0.60 | `i-soc-detection/soc-q31` | `i-soc-initiation/isi-q7` |
-| 0.60 | `l-conteneurs-kubernetes/k8s-q40` | `n-iot-firmware/iot-q11` |
-| 0.57 | `k-malware-avance/kma-q18` | `k-retro-ingenierie-defensive/rid-q14` |
-| 0.57 | `k-retro-ingenierie-defensive/rid-q14` | `n-ot-iot-initiation/noi-q33` |
-| 0.54 | `m-gouvernance-initiation/mgi-q38` | `n-ot-iot-initiation/noi-q38` |
-| 0.50 | `a-virtualisation-conteneurs/virt-q32` | `f-web-fondamentaux/fwf-q32` |
-| 0.50 | `b-ipv4-subnetting/ipv4-q4` | `b-ipv4-subnetting/ipv4-q22` |
-| 0.50 | `b-ipv4-subnetting/ipv4-q23` | `b-ipv4-subnetting/ipv4-q41` |
-| 0.50 | `b-perimetre-vpn-wifi/pvw-q12` | `m-risques-conformite/gov-q13` |
-| 0.50 | `d-windows-poste-durcissement/wpo-q11` | `m-risques-conformite/gov-q13` |
-| 0.50 | `f-xxe-rfi-clickjacking-race/xrc-q25` | `h-pentest-initiation/pti-q15` |
-| 0.50 | `h-execution-outils-equipes/heo-q25` | `n-automobile-profinet/apf-q34` |
-| 0.50 | `h-execution-outils-equipes/heo-q25` | `n-ot-iot-initiation/noi-q20` |
-| 0.50 | `i-soc-initiation/isi-q1` | `s-cadre-juridique-numerique/cjn-q4` |
-| 0.50 | `i-soc-initiation/isi-q33` | `k-malware-initiation/kmi-q25` |
-| 0.50 | `k-malware-analyse/mw-q11` | `k-malware-initiation/kmi-q37` |
-| 0.50 | `k-malware-avance/kma-q18` | `n-ot-iot-initiation/noi-q33` |
-| 0.50 | `l-kubernetes-cluster-avance/k8a-q26` | `o-acces-pratique/opr-q33` |
-| 0.50 | `n-automobile-profinet/apf-q34` | `n-ot-iot-initiation/noi-q20` |
-| 0.50 | `q-ia-pratique/qip-q34` | `q-securite-llm/ia-q32` |
-| 0.50 | `q-llm-rag-architecture/rag-q13` | `q-red-teaming-methodologie/rtm-q3` |
-| 0.50 | `r-certifications-preparation/cert-q17` | `r-certifications-preparation/cert-q18` |
+| Similarité | Question A | Question B | Décision de revue |
+| --- | --- | --- | --- |
+| 1.00 | `b-ipv4-subnetting/ipv4-q2` | `b-ipv4-subnetting/ipv4-q18` | Complémentaire : même gabarit, préfixes différents (/20 puis /24), difficulté croissante |
+| 0.80 | `b-ipv4-subnetting/ipv4-q3` | `b-ipv4-subnetting/ipv4-q19` | Complémentaire : /27 en saisie, /28 en choix, calcul différent |
+| 0.67 | `h-pentest-initiation/pti-q25` | `h-pentest-methodologie/pt-q6` | Complémentaire : états Nmap différents (open / filtered) |
+| 0.67 | `s-ai-act-conformite/aia-q23` | `s-cra-produits-numeriques/cra-q24` | Proximité justifiée : rôles de deux règlements distincts |
+| 0.63 | `s-dora-resilience/dor-q32` | `s-nis2-france/nis-q32` | Proximité justifiée : même piège (ISO 27001 ne vaut pas conformité) pour deux textes distincts |
+| 0.60 | `i-soc-detection/soc-q31` | `i-soc-initiation/isi-q7` | Complémentaire : rôles N1 et N2 différents |
+| 0.60 | `l-conteneurs-kubernetes/k8s-q40` | `n-iot-firmware/iot-q11` | Proximité justifiée : protection des secrets, contextes Kubernetes et objets connectés |
+| 0.57 | `k-malware-avance/kma-q18` | `k-retro-ingenierie-defensive/rid-q14` | Proximité de formulation seule : dépendances logicielles / keyloggers |
+| 0.57 | `k-retro-ingenierie-defensive/rid-q14` | `n-ot-iot-initiation/noi-q33` | Proximité de formulation seule : keyloggers / clés USB |
+| 0.50 | `a-virtualisation-conteneurs/virt-q32` | `f-web-fondamentaux/fwf-q32` | Proximité de formulation seule : images de conteneurs / composants obsolètes |
+| 0.50 | `b-ipv4-subnetting/ipv4-q4` | `b-ipv4-subnetting/ipv4-q22` | Complémentaire : adresse réseau avec /21 puis /18 (blocs de 8 puis 64) |
+| 0.50 | `b-ipv4-subnetting/ipv4-q23` | `b-ipv4-subnetting/ipv4-q41` | Complémentaire : diffusion avec /28 en saisie, /20 en choix |
+| 0.50 | `b-perimetre-vpn-wifi/pvw-q12` | `m-risques-conformite/gov-q13` | Proximité de formulation seule (« quelles affirmations sont exactes ») |
+| 0.50 | `d-windows-poste-durcissement/wpo-q11` | `m-risques-conformite/gov-q13` | Proximité de formulation seule (« quelles affirmations sont exactes ») |
+| 0.50 | `f-xxe-rfi-clickjacking-race/xrc-q25` | `h-pentest-initiation/pti-q15` | Proximité justifiée : autorisation écrite rappelée dans deux démarches (test applicatif, test d’intrusion), à surveiller |
+| 0.50 | `h-execution-outils-equipes/heo-q25` | `n-automobile-profinet/apf-q34` | Proximité de formulation seule : Wi-Fi d’entreprise / Profinet |
+| 0.50 | `h-execution-outils-equipes/heo-q25` | `n-ot-iot-initiation/noi-q20` | Proximité de formulation seule : Wi-Fi d’entreprise / réseau industriel |
+| 0.50 | `i-soc-initiation/isi-q1` | `s-cadre-juridique-numerique/cjn-q4` | Proximité de formulation seule (« rôle principal ») |
+| 0.50 | `i-soc-initiation/isi-q33` | `k-malware-initiation/kmi-q25` | Proximité justifiée : réflexes de début d’incident, générique puis rançongiciel sur poste ; options distinctes, à surveiller |
+| 0.50 | `k-malware-avance/kma-q18` | `n-ot-iot-initiation/noi-q33` | Proximité de formulation seule : dépendances logicielles / clés USB |
+| 0.50 | `n-automobile-profinet/apf-q34` | `n-ot-iot-initiation/noi-q20` | Proximité justifiée : protection d’un réseau industriel, Profinet et cas général |
+| 0.50 | `r-certifications-preparation/cert-q17` | `r-certifications-preparation/cert-q18` | Complémentaire : certifications différentes (OSCP, CISSP) |
+
+### Doublons réels remplacés (V1.6.5)
+
+Question de même énoncé et même réponse dans deux cours : la plus avancée ou la moins centrale a été remplacée par une question différente, identifiant, compétence et versions FR/EN conservés.
+
+- k8s-q40 / k8a-q26 : doublon réel (mesures de protection des secrets) ; k8a-q26 remplacée par une question sur le durcissement des images
+- dso-q43 / noa-q33 : doublon réel (sigle SBOM) ; noa-q33 remplacée par une question sur la clause de réversibilité
+- pqm-q32 / mzt-q28 : doublon réel (mode hybride) ; mzt-q28 remplacée par une question sur les algorithmes menacés
+- mgi-q38 / noi-q38 : doublon réel (exercice d’incident) ; noi-q38 remplacée par une question sur le redémarrage des automates
+- kmi-q37 / mw-q11 : doublon réel (service d’analyse public) ; mw-q11 remplacée par une question sur l’isolement du poste d’analyse
+- qip-q34 / ia-q32 : doublon réel (AI Act) ; ia-q32 remplacée par une question sur le RGPD appliqué aux modèles
+- rag-q13 / rtm-q3 : doublon réel (injection indirecte) ; rtm-q3 remplacée par une question sur l’abus d’outils
 

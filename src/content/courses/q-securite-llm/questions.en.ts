@@ -654,13 +654,13 @@ export const questions: Question[] = [
   },
   {
     "id": "ia-q32",
-    "prompt": "Which European regulation frames AI systems according to their level of risk? (two words)",
+    "prompt": "Which European regulation governs the processing of personal data, including data used to train or feed a model? (acronym)",
     "skills": [
       "q-llm-gouvernance"
     ],
     "difficulty": 2,
     "type": "short",
-    "placeholder": "two words"
+    "placeholder": "acronym"
   },
   {
     "id": "ia-q33",

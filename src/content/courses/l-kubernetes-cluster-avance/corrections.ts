@@ -267,9 +267,9 @@ export const corrections: CourseCorrections = {
         "b",
         "d"
       ],
-      "explanation": "Chiffrement, RBAC et gestionnaire externe protègent les secrets. Les mettre dans les images les expose.",
+      "explanation": "L’empreinte fixe le contenu exact ; un utilisateur non root et un système de fichiers en lecture seule limitent ce que peut faire un conteneur compromis. Un tag mobile peut changer de contenu à votre insu.",
       "whyWrong": {
-        "c": "Un secret dans une image est copié partout où l’image est distribuée."
+        "c": "Un tag mobile peut pointer vers un contenu différent à chaque téléchargement : on ne sait plus ce qui s’exécute."
       }
     },
     "k8a-q27": {

@@ -126,6 +126,42 @@ function nearDuplicates(threshold: number): { a: string; b: string; sim: number 
 const pct = (x: number) => `${Math.round(x * 100)} %`;
 const median = (xs: number[]) => [...xs].sort((a, b) => a - b)[Math.floor(xs.length / 2)] ?? 0;
 
+
+/** Décisions de revue des paires quasi identiques (V1.6.5). Clé : « A | B ». Toute nouvelle paire doit y être ajoutée après examen. */
+const REVIEWED: Record<string, string> = {
+  'b-ipv4-subnetting/ipv4-q2 | b-ipv4-subnetting/ipv4-q18': 'Complémentaire : même gabarit, préfixes différents (/20 puis /24), difficulté croissante',
+  'b-ipv4-subnetting/ipv4-q3 | b-ipv4-subnetting/ipv4-q19': 'Complémentaire : /27 en saisie, /28 en choix, calcul différent',
+  'h-pentest-initiation/pti-q25 | h-pentest-methodologie/pt-q6': 'Complémentaire : états Nmap différents (open / filtered)',
+  's-ai-act-conformite/aia-q23 | s-cra-produits-numeriques/cra-q24': 'Proximité justifiée : rôles de deux règlements distincts',
+  's-dora-resilience/dor-q32 | s-nis2-france/nis-q32': 'Proximité justifiée : même piège (ISO 27001 ne vaut pas conformité) pour deux textes distincts',
+  'i-soc-detection/soc-q31 | i-soc-initiation/isi-q7': 'Complémentaire : rôles N1 et N2 différents',
+  'l-conteneurs-kubernetes/k8s-q40 | n-iot-firmware/iot-q11': 'Proximité justifiée : protection des secrets, contextes Kubernetes et objets connectés',
+  'k-malware-avance/kma-q18 | k-retro-ingenierie-defensive/rid-q14': 'Proximité de formulation seule : dépendances logicielles / keyloggers',
+  'k-retro-ingenierie-defensive/rid-q14 | n-ot-iot-initiation/noi-q33': 'Proximité de formulation seule : keyloggers / clés USB',
+  'a-virtualisation-conteneurs/virt-q32 | f-web-fondamentaux/fwf-q32': 'Proximité de formulation seule : images de conteneurs / composants obsolètes',
+  'b-ipv4-subnetting/ipv4-q4 | b-ipv4-subnetting/ipv4-q22': 'Complémentaire : adresse réseau avec /21 puis /18 (blocs de 8 puis 64)',
+  'b-ipv4-subnetting/ipv4-q23 | b-ipv4-subnetting/ipv4-q41': 'Complémentaire : diffusion avec /28 en saisie, /20 en choix',
+  'b-perimetre-vpn-wifi/pvw-q12 | m-risques-conformite/gov-q13': 'Proximité de formulation seule (« quelles affirmations sont exactes »)',
+  'd-windows-poste-durcissement/wpo-q11 | m-risques-conformite/gov-q13': 'Proximité de formulation seule (« quelles affirmations sont exactes »)',
+  'f-xxe-rfi-clickjacking-race/xrc-q25 | h-pentest-initiation/pti-q15': 'Proximité justifiée : autorisation écrite rappelée dans deux démarches (test applicatif, test d’intrusion), à surveiller',
+  'h-execution-outils-equipes/heo-q25 | n-automobile-profinet/apf-q34': 'Proximité de formulation seule : Wi-Fi d’entreprise / Profinet',
+  'h-execution-outils-equipes/heo-q25 | n-ot-iot-initiation/noi-q20': 'Proximité de formulation seule : Wi-Fi d’entreprise / réseau industriel',
+  'i-soc-initiation/isi-q1 | s-cadre-juridique-numerique/cjn-q4': 'Proximité de formulation seule (« rôle principal »)',
+  'i-soc-initiation/isi-q33 | k-malware-initiation/kmi-q25': 'Proximité justifiée : réflexes de début d’incident, générique puis rançongiciel sur poste ; options distinctes, à surveiller',
+  'k-malware-avance/kma-q18 | n-ot-iot-initiation/noi-q33': 'Proximité de formulation seule : dépendances logicielles / clés USB',
+  'n-automobile-profinet/apf-q34 | n-ot-iot-initiation/noi-q20': 'Proximité justifiée : protection d’un réseau industriel, Profinet et cas général',
+  'r-certifications-preparation/cert-q17 | r-certifications-preparation/cert-q18': 'Complémentaire : certifications différentes (OSCP, CISSP)',
+};
+const REPLACED = [
+  'k8s-q40 / k8a-q26 : doublon réel (mesures de protection des secrets) ; k8a-q26 remplacée par une question sur le durcissement des images',
+  'dso-q43 / noa-q33 : doublon réel (sigle SBOM) ; noa-q33 remplacée par une question sur la clause de réversibilité',
+  'pqm-q32 / mzt-q28 : doublon réel (mode hybride) ; mzt-q28 remplacée par une question sur les algorithmes menacés',
+  'mgi-q38 / noi-q38 : doublon réel (exercice d’incident) ; noi-q38 remplacée par une question sur le redémarrage des automates',
+  'kmi-q37 / mw-q11 : doublon réel (service d’analyse public) ; mw-q11 remplacée par une question sur l’isolement du poste d’analyse',
+  'qip-q34 / ia-q32 : doublon réel (AI Act) ; ia-q32 remplacée par une question sur le RGPD appliqué aux modèles',
+  'rag-q13 / rtm-q3 : doublon réel (injection indirecte) ; rtm-q3 remplacée par une question sur l’abus d’outils',
+];
+
 function render(): string {
   const rs = rows();
   const dups = nearDuplicates(0.5);
@@ -158,8 +194,14 @@ function render(): string {
     '',
     '## Questions quasi identiques entre cours (similarité ≥ 0,5)',
     '',
-    dups.length ? '| Similarité | Question A | Question B |\n| --- | --- | --- |' : 'Aucune.',
-    ...dups.slice(0, 60).map((d) => `| ${d.sim.toFixed(2)} | \`${d.a}\` | \`${d.b}\` |`),
+    dups.length ? '| Similarité | Question A | Question B | Décision de revue |\n| --- | --- | --- | --- |' : 'Aucune.',
+    ...dups.slice(0, 60).map((d) => `| ${d.sim.toFixed(2)} | \`${d.a}\` | \`${d.b}\` | ${REVIEWED[`${d.a} | ${d.b}`] ?? 'À examiner'} |`),
+    '',
+    '### Doublons réels remplacés (V1.6.5)',
+    '',
+    'Question de même énoncé et même réponse dans deux cours : la plus avancée ou la moins centrale a été remplacée par une question différente, identifiant, compétence et versions FR/EN conservés.',
+    '',
+    ...REPLACED.map((r) => `- ${r}`),
     dups.length > 60 ? `\n… ${dups.length - 60} autres paires.` : '',
     '',
   ];
@@ -167,6 +209,11 @@ function render(): string {
 }
 
 describe('métriques de contenu', () => {
+  it('chaque paire quasi identique a été examinée', () => {
+    const pending = nearDuplicates(0.5).filter((d) => !REVIEWED[`${d.a} | ${d.b}`]).map((d) => `${d.a} | ${d.b}`);
+    expect(pending, pending.join('\n')).toEqual([]);
+  });
+
   it('docs/QUALITY_METRICS.md est à jour', () => {
     const expected = render();
     if (process.env.UPDATE_METRICS === '1') writeFileSync('docs/QUALITY_METRICS.md', expected);

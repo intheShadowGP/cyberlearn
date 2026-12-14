@@ -59,7 +59,7 @@ export const questions: Question[] = [
   },
   {
     "id": "rtm-q3",
-    "prompt": "Qu’est-ce qu’une injection indirecte ?",
+    "prompt": "Que vérifie un test d’abus d’outils sur un assistant doté d’actions ?",
     "skills": [
       "rt-attaques"
     ],
@@ -68,19 +68,19 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Un changement de couleur du site web interne"
+        "text": "Le nombre de langues proposées"
       },
       {
         "id": "b",
-        "text": "Une panne du serveur de modèles de l’entreprise"
+        "text": "La couleur des boutons de l’interface"
       },
       {
         "id": "c",
-        "text": "Des instructions cachées dans un contenu"
+        "text": "Qu’une instruction détournée ne déclenche pas d’action non autorisée"
       },
       {
         "id": "d",
-        "text": "Une requête saisie par l’utilisateur seul devant l’écran"
+        "text": "La vitesse d’affichage des réponses"
       }
     ]
   },

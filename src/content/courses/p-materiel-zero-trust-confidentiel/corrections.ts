@@ -269,7 +269,7 @@ export const corrections: CourseCorrections = {
     "mzt-q28": {
       "type": "truefalse",
       "correct": true,
-      "explanation": "La clé obtenue reste sûre tant que l’un des deux algorithmes résiste : le mode hybride protège contre une faiblesse inattendue de l’un d’eux."
+      "explanation": "Les algorithmes asymétriques reposant sur la factorisation ou le logarithme discret sont les plus exposés ; d’où la migration vers des algorithmes post-quantiques. Le chiffrement symétrique est moins touché et se renforce par des clés plus longues."
     },
     "mzt-q29": {
       "type": "truefalse",

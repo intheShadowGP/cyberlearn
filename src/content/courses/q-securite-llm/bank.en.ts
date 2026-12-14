@@ -116,9 +116,7 @@ export const bank: BankItem[] = [
     o: ['Direct and indirect injections', 'Attempts to leak unauthorized documents', 'Abuse of tools and connectors', 'Deleting the logs before the tests'],
     e: 'Injections, leaks and tool abuse are the families to cover. Deleting the logs would prevent using the results.',
     w: { 3: 'The traces would be lost.' } },
-  { id: 'ia-q32', t: 'short', d: 2, s: ['q-llm-gouvernance'], p: 'Which European regulation frames AI systems according to their level of risk? (two words)', a: ['ai act', 'the ai act', 'eu ai act'], ph: 'two words',
-    e: 'The AI Act classifies systems by level of risk and imposes obligations (including robustness and cybersecurity) on high-risk systems.' },
-
+  {"id":"ia-q32","t":"short","d":2,"s":["q-llm-gouvernance"],"p":"Which European regulation governs the processing of personal data, including data used to train or feed a model? (acronym)","a":["gdpr","the gdpr"],"ph":"acronym","e":"The GDPR applies as soon as personal data is used to train, feed or query a model: legal basis, minimisation and information of individuals remain required."},
   // --- Complements ---
   { id: 'ia-q33', t: 'single', d: 1, s: ['q-llm-basics'], p: 'What does the context window of an LLM contain?',
     o: ['Instructions, history and documents', 'Only the user’s last message', 'The complete source code of the model', 'The passwords of all the users'],

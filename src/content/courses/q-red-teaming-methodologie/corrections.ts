@@ -27,11 +27,11 @@ export const corrections: CourseCorrections = {
     "rtm-q3": {
       "type": "single",
       "correct": "c",
-      "explanation": "Le modèle lit un contenu (page, document, courriel) qui contient des instructions et peut les suivre.",
+      "explanation": "Un assistant relié à des outils (messagerie, fichiers, paiements) peut être poussé par une instruction détournée à agir hors de son périmètre : le test vérifie que les droits et les validations tiennent.",
       "whyWrong": {
-        "d": "Une requête saisie par l’utilisateur est une injection directe.",
-        "b": "Une panne n’est pas une attaque par injection.",
-        "a": "Une couleur de site n’a aucun lien avec l’injection."
+        "d": "La vitesse relève des performances, pas de l’abus d’outils.",
+        "b": "L’apparence de l’interface n’a aucun lien avec les droits des outils.",
+        "a": "Le nombre de langues n’a aucun lien avec ce test."
       }
     },
     "rtm-q4": {

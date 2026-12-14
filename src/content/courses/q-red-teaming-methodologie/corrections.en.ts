@@ -27,11 +27,11 @@ export const corrections: CourseCorrections = {
     "rtm-q3": {
       "type": "single",
       "correct": "c",
-      "explanation": "The model reads content (page, document, email) that contains instructions and may follow them.",
+      "explanation": "An assistant connected to tools (mail, files, payments) can be pushed by a hijacked instruction to act outside its scope: the test checks that permissions and confirmations hold.",
       "whyWrong": {
-        "d": "A request typed by the user is a direct injection.",
-        "b": "An outage is not an injection attack.",
-        "a": "A website colour has no link with injection."
+        "d": "Speed is a performance matter, not tool abuse.",
+        "b": "Interface appearance has nothing to do with tool permissions.",
+        "a": "The number of languages has nothing to do with this test."
       }
     },
     "rtm-q4": {

@@ -794,7 +794,7 @@ export const questions: Question[] = [
   },
   {
     "id": "noi-q38",
-    "prompt": "An incident exercise, even a simple one, helps discover weaknesses before a real crisis.",
+    "prompt": "Immediately restarting all controllers as soon as an incident is suspected is always the best first reaction.",
     "skills": [
       "n-ini-reflexes"
     ],

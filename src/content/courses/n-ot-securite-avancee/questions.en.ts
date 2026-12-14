@@ -693,13 +693,13 @@ export const questions: Question[] = [
   },
   {
     "id": "noa-q33",
-    "prompt": "Which acronym designates the inventory of a product’s software components? (acronym)",
+    "prompt": "What is the clause called that lets the asset owner recover backups and administration access at the end of a contract with an integrator? (one word)",
     "skills": [
       "n-adv-supply"
     ],
     "difficulty": 3,
     "type": "short",
-    "placeholder": "acronym"
+    "placeholder": "one word"
   },
   {
     "id": "noa-q34",

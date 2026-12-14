@@ -306,10 +306,12 @@ export const corrections: CourseCorrections = {
     "noa-q33": {
       "type": "short",
       "accepted": [
-        "sbom",
-        "le sbom"
+        "réversibilité",
+        "reversibilite",
+        "la réversibilité",
+        "la reversibilite"
       ],
-      "explanation": "Le SBOM (Software Bill of Materials) liste les composants d’un produit. Il permet d’identifier rapidement les équipements concernés quand une vulnérabilité est publiée."
+      "explanation": "La réversibilité prévoit la restitution des sauvegardes, des configurations et des accès d’administration en fin de contrat. Sans elle, l’exploitant reste dépendant de son ancien prestataire."
     },
     "noa-q34": {
       "type": "open",

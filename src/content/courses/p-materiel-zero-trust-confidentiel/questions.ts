@@ -594,7 +594,7 @@ export const questions: Question[] = [
   },
   {
     "id": "mzt-q28",
-    "prompt": "Un échange de clés hybride combine un algorithme classique et un algorithme post-quantique.",
+    "prompt": "Ce sont surtout les algorithmes asymétriques actuels, comme RSA et les courbes elliptiques, que menacerait un ordinateur quantique suffisamment puissant.",
     "skills": [
       "p-pqc"
     ],

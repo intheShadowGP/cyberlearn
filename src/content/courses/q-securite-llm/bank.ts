@@ -117,9 +117,7 @@ export const bank: BankItem[] = [
     o: ['Des injections directes et indirectes', 'Des tentatives de fuite de documents non autorisés', 'Des abus des outils et des connecteurs', 'La suppression des journaux avant les tests'],
     e: 'Injections, fuites et abus d’outils sont les familles à couvrir. Supprimer les journaux empêcherait d’exploiter les résultats.',
     w: { 3: 'On perdrait les traces.' } },
-  { id: 'ia-q32', t: 'short', d: 2, s: ['q-llm-gouvernance'], p: 'Quel règlement européen encadre les systèmes d’IA selon leur niveau de risque ? (deux mots)', a: ['ai act', 'l’ai act', 'règlement sur l’ia', 'reglement sur l’ia'], ph: 'deux mots',
-    e: 'L’AI Act classe les systèmes par niveau de risque et impose des obligations (dont robustesse et cybersécurité) aux systèmes à haut risque.' },
-
+  {"id":"ia-q32","t":"short","d":2,"s":["q-llm-gouvernance"],"p":"Quel règlement européen encadre le traitement des données personnelles, y compris celles qui servent à entraîner ou alimenter un modèle ? (sigle)","a":["rgpd","le rgpd"],"ph":"sigle","e":"Le RGPD s’applique dès que des données personnelles servent à entraîner, alimenter ou interroger un modèle : base légale, minimisation et information des personnes restent exigibles."},
   // --- Compléments ---
   { id: 'ia-q33', t: 'single', d: 1, s: ['q-llm-basics'], p: 'Que contient la fenêtre de contexte d’un LLM ?',
     o: ['Consignes, historique, documents, outils', 'Uniquement le dernier message de l’utilisateur', 'Le code source complet du modèle', 'Les mots de passe de tous les utilisateurs'],

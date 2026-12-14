@@ -269,7 +269,7 @@ export const corrections: CourseCorrections = {
     "mzt-q28": {
       "type": "truefalse",
       "correct": true,
-      "explanation": "The resulting key remains safe as long as one of the two algorithms holds: hybrid mode protects against an unexpected weakness in either."
+      "explanation": "Asymmetric algorithms based on factoring or the discrete logarithm are the most exposed, hence the migration to post-quantum algorithms. Symmetric encryption is less affected and is reinforced with longer keys."
     },
     "mzt-q29": {
       "type": "truefalse",

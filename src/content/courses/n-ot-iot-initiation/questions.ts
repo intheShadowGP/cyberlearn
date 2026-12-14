@@ -794,7 +794,7 @@ export const questions: Question[] = [
   },
   {
     "id": "noi-q38",
-    "prompt": "Un exercice d’incident, même simple, aide à découvrir des faiblesses avant une vraie crise.",
+    "prompt": "Redémarrer immédiatement tous les automates dès qu’un incident est suspecté est toujours la meilleure première réaction.",
     "skills": [
       "n-ini-reflexes"
     ],

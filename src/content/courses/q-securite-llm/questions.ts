@@ -654,13 +654,13 @@ export const questions: Question[] = [
   },
   {
     "id": "ia-q32",
-    "prompt": "Quel règlement européen encadre les systèmes d’IA selon leur niveau de risque ? (deux mots)",
+    "prompt": "Quel règlement européen encadre le traitement des données personnelles, y compris celles qui servent à entraîner ou alimenter un modèle ? (sigle)",
     "skills": [
       "q-llm-gouvernance"
     ],
     "difficulty": 2,
     "type": "short",
-    "placeholder": "deux mots"
+    "placeholder": "sigle"
   },
   {
     "id": "ia-q33",

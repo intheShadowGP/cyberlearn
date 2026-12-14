@@ -680,7 +680,7 @@ export const questions: Question[] = [
   },
   {
     "id": "k8a-q26",
-    "prompt": "Which measures protect secrets?",
+    "prompt": "Which practices harden the images run in a cluster?",
     "skills": [
       "k8-secrets"
     ],
@@ -689,19 +689,19 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Access restricted by RBAC"
+        "text": "Run as a non-root user"
       },
       {
         "id": "b",
-        "text": "Encryption at rest"
+        "text": "Pin the version by digest"
       },
       {
         "id": "c",
-        "text": "Secrets stored in images"
+        "text": "Use a floating tag without control"
       },
       {
         "id": "d",
-        "text": "An external secrets manager"
+        "text": "Mount the root filesystem read-only"
       }
     ]
   },

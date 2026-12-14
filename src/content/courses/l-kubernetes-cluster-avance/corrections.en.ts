@@ -267,9 +267,9 @@ export const corrections: CourseCorrections = {
         "b",
         "d"
       ],
-      "explanation": "Encryption, RBAC and an external manager protect secrets. Putting them in images exposes them.",
+      "explanation": "The digest fixes the exact content; a non-root user and a read-only filesystem limit what a compromised container can do. A floating tag can change content without your knowledge.",
       "whyWrong": {
-        "c": "A secret in an image is copied wherever the image is distributed."
+        "c": "A floating tag can point to different content at each pull: you no longer know what runs."
       }
     },
     "k8a-q27": {

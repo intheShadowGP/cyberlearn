@@ -693,13 +693,13 @@ export const questions: Question[] = [
   },
   {
     "id": "noa-q33",
-    "prompt": "Quel sigle désigne l’inventaire des composants logiciels d’un produit ? (sigle)",
+    "prompt": "Comment nomme-t-on la clause qui permet à l’exploitant de récupérer sauvegardes et accès d’administration en fin de contrat avec un intégrateur ? (un mot)",
     "skills": [
       "n-adv-supply"
     ],
     "difficulty": 3,
     "type": "short",
-    "placeholder": "sigle"
+    "placeholder": "un mot"
   },
   {
     "id": "noa-q34",

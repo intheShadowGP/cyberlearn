@@ -594,7 +594,7 @@ export const questions: Question[] = [
   },
   {
     "id": "mzt-q28",
-    "prompt": "A hybrid key exchange combines a classic algorithm and a post-quantum algorithm.",
+    "prompt": "It is mainly today’s asymmetric algorithms, such as RSA and elliptic curves, that a sufficiently powerful quantum computer would threaten.",
     "skills": [
       "p-pqc"
     ],
