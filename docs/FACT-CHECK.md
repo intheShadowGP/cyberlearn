@@ -68,5 +68,11 @@ Section 11 : les informations évolutives sont listées ici avec leur statut. «
 | OWASP Top 10 pour les applications de LLM, édition 2025 : dix risques (injection de requêtes, divulgation d’informations sensibles, chaîne d’approvisionnement, empoisonnement des données et du modèle, gestion incorrecte des sorties, autonomie excessive, fuite du prompt système, faiblesses des vecteurs et des embeddings, désinformation, consommation non maîtrisée) ; une édition 2026 existe, non lue | genai.owasp.org | Vérifié le 2026-12-06 |
 | MITRE ATLAS | atlas.mitre.org | Non vérifié : la page ne renvoie que son titre (contenu rendu en JavaScript) (N) |
 | Liens EUR-Lex des nouveaux cours | eur-lex.europa.eu | `scripts/linkcheck.mjs` reçoit HTTP 202 sans corps : le script ne peut pas confirmer ces liens (N) ; la date de vérification de liens indiquée dans les fiches vaut pour le statut HTTP uniquement |
+| FIPS 203, 204, 205 (août 2024) ; HQC retenu en 2025 ; FN-DSA (FIPS 206) non confirmé ; NIST IR 8547 projet du 12 novembre 2024 | csrc.nist.gov | Vérifié le 2026-12-14 ; FIPS 206 et version finale de l’IR 8547 non confirmés (N) |
+| Feuille de route européenne coordonnée post-quantique (juin 2025) : début d’ici fin 2026, cas à haut risque d’ici fin 2030 | Commission européenne | Vérifié le 2026-12-14 |
+| SLSA v1.2, Sigstore (cosign, Fulcio, Rekor), in-toto, CycloneDX (ECMA-424), SPDX (ISO/IEC 5962:2021), OpenVEX | slsa.dev, sigstore.dev, cyclonedx.org, spdx.dev | Vérifié le 2026-12-14 ; OpenVEX en projet |
+| Kubernetes : Pod Security Standards, NetworkPolicy, RBAC, contrôleurs d’admission | kubernetes.io | Vérifié le 2026-12-14 (passages issus de résumés extraits) |
+| Model Context Protocol (spécification référencée 2026-07-28) ; OWASP Top 10 for Agentic Applications 2026 (ASI01 à ASI10) | modelcontextprotocol.io, owasp.org | Vérifié le 2026-12-14 ; édition 2026 du Top 10 LLM non lue |
+| ISO 19011, ISO/IEC 27001 (audit interne, certification) ; guides de gestion de crise de l’ANSSI ; NIST SP 800-61 (révision) | iso.org, cyber.gouv.fr, csrc.nist.gov | Non vérifié : sites inaccessibles ou pages d’accueil seulement référencées (N) |
 
 Toute contribution qui vérifie une ligne « non vérifié » doit indiquer la source consultée et la date.

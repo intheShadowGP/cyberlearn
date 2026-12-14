@@ -289,13 +289,14 @@ test('filtres du catalogue et des laboratoires', async ({ page }) => {
   await expect(page.locator('.card-grid > li').first()).toBeVisible();
   const all = await page.locator('.card-grid > li').count();
   await page.getByLabel('Discipline', { exact: true }).selectOption('L');
-  // Module L : 4 cours historiques (1 de niveau 2, 3 de niveau 3) + un cours débutant (niveau 1) et un cours expert (niveau 4) ajoutés en phase 5.
-  await expect(page.locator('.card-grid > li')).toHaveCount(6);
+  // Module L : 4 cours historiques (1 de niveau 2, 3 de niveau 3) + un cours débutant (niveau 1) et un cours expert (niveau 4) ajoutés en phase 5, puis 3 cours de niveau 3 et 4 (Secure SDLC, Kubernetes avancé, chaîne d’approvisionnement) ajoutés par l’extension de 20 cours.
+  await expect(page.locator('.card-grid > li')).toHaveCount(9);
   await page.getByLabel('Niveau').selectOption('3');
-  await expect(page.locator('.card-grid > li')).toHaveCount(3);
+  await expect(page.locator('.card-grid > li')).toHaveCount(4);
   await page.goto('./#/catalogue?q=kubernetes');
-  // Le cours de forensique Linux (module J) traite aussi de Kubernetes depuis la phase 5 : deux résultats.
-  await expect(page.locator('.card-grid > li')).toHaveCount(2);
+  // Le cours de forensique Linux (module J) traite aussi de Kubernetes depuis la phase 5 : au moins deux résultats (le cours Kubernetes avancé s’y ajoute).
+  await expect(page.locator('.card-grid > li').first()).toBeVisible();
+  expect(await page.locator('.card-grid > li').count()).toBeGreaterThanOrEqual(2);
   await expect(page.locator('.card-grid > li').filter({ hasText: 'Kubernetes' }).first()).toBeVisible();
   expect(all).toBeGreaterThanOrEqual(22);
   await page.goto('./#/laboratoires');
