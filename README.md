@@ -23,7 +23,7 @@ Les sujets non couverts apparaissent dans la cartographie comme « à venir », 
 
 ## Fonctionnalités
 
-- **Onboarding et positionnement** : à la première connexion, choix entre « débutant » (parcours guidé, sans test) et « initié » (test de positionnement de 20 questions réparties en 5 débutant, 5 intermédiaire, 5 avancé et 5 expert, tirées dans une banque de 52 ; validation à 14/20 et niveau conseillé par niveau). La réussite valide le niveau et active le mode libre ; niveau *déclaré* et niveau *validé* restent distincts. Résultats conservés localement (IndexedDB), (re)passage possible depuis Profil et Compétences.
+- **Onboarding et positionnement** : à la première connexion, choix entre « débutant » (parcours guidé, sans test) et « initié » (test de positionnement de 20 questions réparties en 5 débutant, 5 intermédiaire, 5 avancé et 5 expert, tirées dans une banque de 52 ; niveau conseillé par niveau). Moins de 5/20 : prérequis partout ; de 5 à 15 : cours débutant et intermédiaire en accès libre, cours avancés et experts sous prérequis ; 16 et plus : tout le site en accès libre ; niveau *déclaré* et niveau *validé* restent distincts. Résultats conservés localement (IndexedDB), (re)passage possible depuis Profil et Compétences.
 - **Accueil** : reprise du dernier cours, progression, recommandations, objectifs, disciplines.
 - **Tableau de bord** : progression par discipline, cours en cours et terminés, scores, temps d’étude mesuré et estimé, compétences acquises, points faibles, objectifs.
 - **Formations** : recherche, filtres (discipline, niveau, statut), cartographie complète.
