@@ -696,3 +696,27 @@ select.input { max-width: 100%; text-overflow: ellipsis; }
 .lang-btn:hover { background: var(--bg-elev-2); }
 .lang-btn[aria-pressed='true'] { background: var(--accent); color: var(--accent-ink); }
 .nav-lang-item { display: flex; align-items: center; }
+
+/* ---------- AI Lab ---------- */
+.ail-page .small { font-size: 0.875rem; }
+.ail-page .badge-danger { color: var(--danger); border-color: color-mix(in srgb, var(--danger) 50%, transparent); background: var(--danger-soft); }
+.ail-notes { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); margin: 1rem 0 1.5rem; }
+.ail-notes .panel { margin: 0; }
+.ail-tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 0.5rem; }
+.ail-toolbar { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.6rem; }
+.ail-textarea { width: 100%; min-height: 22rem; font-family: var(--font-mono); line-height: 1.5; }
+.ail-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1rem 0; align-items: center; }
+.ail-error { color: var(--danger); font-weight: 600; }
+.ail-meta { margin: 0.25rem 0; }
+.ail-preview { border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 0.8rem 1rem; background: var(--bg-elev); overflow-wrap: anywhere; }
+.ail-score { text-align: left; }
+.ail-score-num { font-size: 2.2rem; font-weight: 700; margin: 0; }
+.ail-criteria, .ail-history, .ail-refs { list-style: none; padding: 0; margin: 0.8rem 0; display: grid; gap: 0.6rem; }
+.ail-criteria .panel, .ail-history .panel, .ail-refs .panel { margin: 0; }
+.ail-criteria summary { cursor: pointer; }
+.ail-quote { margin: 0.3rem 0; padding: 0.3rem 0.8rem; border-left: 3px solid var(--border-strong); color: var(--text-muted); overflow-wrap: anywhere; }
+.ail-page .form-row select.input { min-width: 0; }
+@media (max-width: 600px) {
+  .ail-actions .btn { flex: 1 1 100%; text-align: center; }
+  .ail-score-num { font-size: 1.8rem; }
+}

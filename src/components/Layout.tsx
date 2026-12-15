@@ -95,6 +95,9 @@ export function Layout({ children }: { children: ReactNode }) {
                 <NavLink to="/tableau-de-bord" onClick={() => setMenuOpen(false)}>{t('nav.dashboard')}</NavLink>
               </li>
               <NavMenu label={t('nav.training')} items={FORMATION.map((i) => ({ to: i.to, label: t(i.key), end: i.end }))} onNavigate={() => setMenuOpen(false)} />
+              <li>
+                <NavLink to="/ai-lab" onClick={() => setMenuOpen(false)}>{t('nav.ailab')}</NavLink>
+              </li>
               <NavMenu label={t('nav.profile')} items={PROFIL.map((i) => ({ to: i.to, label: t(i.key), end: i.end }))} onNavigate={() => setMenuOpen(false)} />
               <li>
                 <NavLink to="/parametres" className="nav-settings" onClick={() => setMenuOpen(false)}>{t('nav.settings')}</NavLink>

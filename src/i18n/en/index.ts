@@ -15,6 +15,7 @@ import { browse } from './browse';
 import { ui } from './ui';
 import { docs } from './docs';
 import { errors } from './errors';
+import { ailab } from './ailab';
 import type { MsgKey } from '../fr';
 
 export const en: Record<MsgKey, string> = {
@@ -35,4 +36,5 @@ export const en: Record<MsgKey, string> = {
   ...ui,
   ...docs,
   ...errors,
+  ...ailab,
 };

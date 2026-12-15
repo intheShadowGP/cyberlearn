@@ -43,6 +43,7 @@ export function DataControls() {
       ) : (
         <p className="muted">{t('data.unavailable')}</p>
       )}
+      <p className="muted">{t('ail.settings.body')} <Link to="/ai-lab">{t('ail.dash.open')}</Link></p>
       <p className="muted">
         {t('data.ls')} {lsKeys.length ? lsKeys.map((k) => <code key={k}>{k} </code>) : t('data.noKey')}. {t('data.ls.after')} <Link to="/confidentialite">{t('data.privacyLink')}</Link>.
       </p>

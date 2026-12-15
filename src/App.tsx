@@ -30,6 +30,9 @@ const ProfilePage = lazy(() => import('./pages/ProfilePage'));
 const PositioningTestPage = lazy(() => import('./pages/PositioningTestPage'));
 const PrivacyPage = lazy(() => import('./pages/PrivacyPage'));
 const DocumentationPage = lazy(() => import('./pages/DocumentationPage'));
+const AiLabPage = lazy(() => import('./pages/AiLabPage'));
+const AiLabWorkspacePage = lazy(() => import('./pages/AiLabWorkspacePage'));
+const AiLabReferencesPage = lazy(() => import('./pages/AiLabReferencesPage'));
 
 /**
  * Les textes anglais des métadonnées sont chargés à la demande : tant qu'ils ne sont pas là,
@@ -68,6 +71,9 @@ export function App() {
               <Route path="/cours/:id" element={<CoursePage />} />
               <Route path="/laboratoires" element={<LabsPage />} />
               <Route path="/laboratoires/:id" element={<LabPage />} />
+              <Route path="/ai-lab" element={<AiLabPage />} />
+              <Route path="/ai-lab/references" element={<AiLabReferencesPage />} />
+              <Route path="/ai-lab/:id" element={<AiLabWorkspacePage />} />
               <Route path="/evaluations" element={<AssessmentsPage />} />
               <Route path="/evaluations/:id" element={<ExamPage />} />
               <Route path="/epreuve/:id" element={<ScenarioPage />} />

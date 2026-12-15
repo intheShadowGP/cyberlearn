@@ -9,6 +9,8 @@ import { moduleLevel, skillStatuses, weakSkills } from '../lib/levels';
 import { useSnapshot } from '../lib/useSnapshot';
 import { getExam } from '../content/exams';
 import { getScenario } from '../content/scenarios';
+import { AI_LAB_IDS } from '../data/ai-lab/ids';
+import { summarize } from '../lib/aiLab';
 import { usePageTitle } from '../lib/usePageTitle';
 import { useI18n, type I18n, type MsgKey } from '../i18n';
 
@@ -24,6 +26,7 @@ export default function DashboardPage() {
   const { data, ready, error } = useSnapshot();
   const courses = getCourses(lang);
   const modules = getModules(lang);
+  const ailSum = summarize(data.aiLab ?? [], [...AI_LAB_IDS]);
   const statuses = useMemo(() => skillStatuses(courses, data.skills), [courses, data.skills]);
   const acquired = statuses.filter((s) => s.state === 'acquired');
   const weak = weakSkills(statuses, 8);
@@ -77,6 +80,12 @@ export default function DashboardPage() {
             );
           })}
         </ul>
+      </section>
+
+      <section className="panel" aria-labelledby="ail-dash-h" data-testid="ail-dash">
+        <h2 id="ail-dash-h">{t('ail.dash.title')}</h2>
+        <p>{t('ail.dash.summary', { v: ailSum.validated, n: AI_LAB_IDS.length, s: ailSum.submissions })}</p>
+        <p><Link to="/ai-lab">{t('ail.dash.open')}</Link></p>
       </section>
 
       <div className="grid-2">
