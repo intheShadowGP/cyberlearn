@@ -1,4 +1,4 @@
-# CyberAcadémie — V1.6.6
+# CyberAcadémie — V1.6.7
 
 Plateforme d’apprentissage de la cybersécurité, du niveau débutant au niveau expert : cours structurés, laboratoires interactifs exécutés dans le navigateur, évaluations corrigées et expliquées, parcours métiers. Site **statique** (GitHub Pages), **hors ligne** (PWA), **sans compte ni traçage** : la progression reste dans le navigateur. Disponible en **français et en anglais**.
 
@@ -40,7 +40,7 @@ Les sujets non couverts apparaissent dans la cartographie comme « à venir », 
 - **Paramètres** : thème, taille du texte, réduction des animations, statut de positionnement (le mode libre s’obtient en réussissant le test, non par une bascule), données conservées, export/import JSON (format 3 avec empreinte ; formats 1 et 2 toujours acceptés), réinitialisation, suppression complète du profil local.
 - **Français / anglais** : sélecteur dans l’en-tête et dans les paramètres, préférence conservée localement, `<html lang>` mis à jour. Interface, cours, questions, corrections, laboratoires, parcours, examens, glossaire, recherche et test de positionnement existent dans les deux langues, avec les mêmes identifiants : la progression survit à un changement de langue.
 - **Banques de questions** : chaque cours a sa propre banque de 40 à 60 questions (types variés, trois niveaux de difficulté, explications, compétences associées). Les réponses sont réparties de façon reproductible entre les positions et la longueur des options ne trahit pas la bonne réponse (vérifié par des tests).
-- **AI Lab** (branche `feature/ai-lab-grc-engine`) : six laboratoires de rédaction de livrables GRC (PSSI, PCA, PRA, audit interne ISO 27001, EBIOS RM, TPRM). L’apprenant écrit ; un moteur de règles local et reproductible évalue le document sur un barème de 100 points (12 critères, critères bloquants, seuil de 70 configurable), avec preuves extraites, incohérences, recommandations, historique, comparaison de deux tentatives et suppression. Corpus de 20 références officielles (statut de vérification affiché). Aucun modèle d’IA, aucune API, aucune donnée envoyée ; ni certification ISO, ni validation juridique. Voir [docs/AI_LAB_ARCHITECTURE.md](docs/AI_LAB_ARCHITECTURE.md).
+- **AI Lab** (intégré, V1.6.6) : six laboratoires de rédaction de livrables GRC (PSSI, PCA, PRA, audit interne ISO 27001, EBIOS RM, TPRM), distincts des 43 laboratoires techniques. L’apprenant écrit ; un moteur d’évaluation **déterministe** (version 2.0.0) analyse le document dans son contexte (négations, gabarits, annexes, synonymes, valeurs chiffrées) et le note sur 100 points (12 critères par laboratoire, critères bloquants, seuil de 70), avec preuves localisées, indicateur de confiance, matrice de traçabilité critères ↔ exigences, historique et comparaison de deux tentatives. Tout fonctionne en local. Validation sur un corpus de **87 documents fictifs** (27 d’origine + 60 dérivés). Corpus de 20 références (10 vérifiées, 9 partielles, 1 remplacée ; aucune clause ISO lue). **Ce n’est pas une IA générative** : aucun modèle, aucune API, aucune donnée envoyée ; l’évaluation est une aide pédagogique, ni une certification, ni un audit professionnel, ni une validation juridique ou normative. L’évaluation humaine comparative n’a pas été réalisée. Voir [docs/AI_LAB_ARCHITECTURE.md](docs/AI_LAB_ARCHITECTURE.md).
 - **Documentation** et **confidentialité** intégrées au site.
 
 ## Architecture
@@ -133,9 +133,9 @@ Ce README est le point d’entrée. Chaque sujet a un seul document de référen
 | [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) | Déploiement sur GitHub Pages |
 | [docs/AUDIT.md](docs/AUDIT.md) | Journal des audits indépendants, constats et corrections |
 | [docs/AI_LAB_ARCHITECTURE.md](docs/AI_LAB_ARCHITECTURE.md) · [docs/AI_LAB_SCORING.md](docs/AI_LAB_SCORING.md) | AI Lab : architecture, barèmes et méthode de notation, limites |
-| [docs/AI_LAB_REFERENCE_CATALOG.md](docs/AI_LAB_REFERENCE_CATALOG.md) · [REFERENCE_CATALOG.md](REFERENCE_CATALOG.md) | AI Lab : les 20 références et leur statut de vérification |
+| [docs/AI_LAB_REFERENCE_CATALOG.md](docs/AI_LAB_REFERENCE_CATALOG.md) | AI Lab : les 20 références et leur statut de vérification |
 | [docs/AI_LAB_HUMAN_EVALUATION.md](docs/AI_LAB_HUMAN_EVALUATION.md) · [docs/AI_LAB_TRACEABILITY.md](docs/AI_LAB_TRACEABILITY.md) · [docs/AI_LAB_AUDIT_V1_6_6.md](docs/AI_LAB_AUDIT_V1_6_6.md) | AI Lab : évaluation humaine (non réalisée), traçabilité des 72 critères, audit |
-| [docs/AI_LAB_PRIVACY.md](docs/AI_LAB_PRIVACY.md) · [docs/AI_LAB_TESTING.md](docs/AI_LAB_TESTING.md) | AI Lab : confidentialité et sécurité, tests et résultats sur les 27 documents |
+| [docs/AI_LAB_PRIVACY.md](docs/AI_LAB_PRIVACY.md) · [docs/AI_LAB_TESTING.md](docs/AI_LAB_TESTING.md) | AI Lab : confidentialité et sécurité, tests et résultats sur les 87 documents |
 
 ## Licence
 

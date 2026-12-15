@@ -2,6 +2,10 @@
 
 Historique synthétique des versions et des évolutions importantes. Le détail se lit dans l’historique Git de `main` ; l’état actuel est dans [PROJECT_STATUS.md](PROJECT_STATUS.md). Les dates sont celles des commits ; les numéros de version sont ceux de `package.json` (V1.0.0, V1.4.3, V1.6.2, V1.6.3, V1.6.4 : aucun autre numéro n’a été publié).
 
+## V1.6.7 — consolidation documentaire
+
+- Documentation seulement, aucun changement fonctionnel : `PROJECT_STATUS.md` et `README.md` ne présentent plus AI Lab comme non fusionné et reprennent l’état V1.6.6 (moteur 2.0.0, 87 documents, 10 vérifiées / 9 partielles / 1 remplacée) ; `docs/TESTING.md` : 43 laboratoires techniques (et non 39) ; fiche ISO 19011 : titre aligné sur l’édition 2026 et réserve explicite sur la source (page iso.org inaccessible, information relayée par un moteur de recherche) ; ancien `REFERENCE_CATALOG.md` racine remplacé par un renvoi ; bloc de la branche `feature/ai-lab-grc-engine` reclassé comme historique.
+
 ## V1.6.6 — fiabilisation du moteur AI Lab
 
 - **AI Lab — fiabilisation du moteur (2.0.0).** Analyse contextuelle déterministe (négations, gabarits, injections, détail vérifiable, valeurs chiffrées exigées, annexes, synonymes), état « partiel », notation séparée de l'analyse, preuves localisées par ligne, motifs de perte, indicateur de confiance et éléments non analysables, versions du moteur/barème/référentiel dans le rapport.
@@ -11,7 +15,9 @@ Historique synthétique des versions et des évolutions importantes. Le détail 
 - Corpus de 87 documents fictifs, grille d'évaluation humaine vierge, métriques. **Évaluation humaine non réalisée.**
 - Sauvegardes : rapports V1.6.5 toujours relus. Documentation : `AI_LAB_HUMAN_EVALUATION.md`, `AI_LAB_TRACEABILITY.md`, `AI_LAB_AUDIT_V1_6_6.md` et mise à jour des cinq documents AI Lab.
 
-## Branche `feature/ai-lab-grc-engine` (non fusionnée, version affichée inchangée)
+## AI Lab — développement initial (2026-12-15, historique ; version affichée alors 1.6.5)
+
+État à l’époque, conservé tel quel à titre d’historique : la fonctionnalité a été développée sur la branche `feature/ai-lab-grc-engine`, dont les commits figurent dans l’historique linéaire de `main` (il n’existe plus de branche en attente). Les chiffres ci-dessous (20 références dont 4 non vérifiées, 27 documents, moteur 1) décrivent cet état initial ; l’état actuel (moteur 2.0.0, 87 documents, 10 vérifiées, 9 partielles, 1 remplacée) est décrit dans la section V1.6.6 ci-dessus et dans [PROJECT_STATUS.md](PROJECT_STATUS.md).
 
 - **AI Lab.** Nouvelle section de navigation : six laboratoires documentaires (PSSI, PCA, PRA, audit interne ISO 27001, EBIOS RM, TPRM) où l’apprenant rédige et un moteur de règles local évalue (six barèmes de 100 points, critères bloquants, seuil de 70, preuves, incohérences, recommandations, historique, comparaison de deux tentatives).
 - Corpus de 20 références officielles structurées (nature, autorité, statut de vérification) : 10 vérifiées, 6 partielles, 4 non vérifiées (ISO).

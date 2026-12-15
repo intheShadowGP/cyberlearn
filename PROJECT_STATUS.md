@@ -2,7 +2,7 @@
 
 État réel et actuel, vérifiable dans le dépôt. Historique : [CHANGELOG.md](CHANGELOG.md). Règles et décisions de conception : [PROJECT_RULES.md](PROJECT_RULES.md). Chiffres détaillés et générés : [docs/CURRICULUM.md](docs/CURRICULUM.md) et [docs/QUALITY_METRICS.md](docs/QUALITY_METRICS.md).
 
-**Version affichée : V1.6.6** (site : https://intheshadowgp.github.io/cyberlearn/, publié depuis `main` par GitHub Actions). Contenu et évolutions : [CHANGELOG.md](CHANGELOG.md).
+**Version affichée : V1.6.7** (site : https://intheshadowgp.github.io/cyberlearn/, publié depuis `main` par GitHub Actions). Contenu et évolutions : [CHANGELOG.md](CHANGELOG.md).
 
 ## Contenu (au dernier inventaire généré)
 
@@ -22,13 +22,21 @@
 
 Cours, évaluations et examens, parcours, progression persistante (IndexedDB), compétences, révisions de Leitner, glossaire et recherche, onboarding avec test de positionnement par paliers, profil local, export/import, interface et contenus en français et en anglais, PWA hors ligne. La traçabilité des contrôles fonctionnels est dans [docs/TESTING.md](docs/TESTING.md).
 
-## AI Lab (branche `feature/ai-lab-grc-engine`, non fusionnée dans `main`)
+## AI Lab (intégré à `main`, V1.6.6)
 
-Nouvelle section de navigation : six laboratoires de rédaction de livrables GRC (PSSI, PCA, PRA, audit interne ISO 27001, EBIOS RM, TPRM), évalués par un moteur de règles local (barèmes de 100 points, 12 critères, bloquants, seuil 70), corpus de 20 références (10 vérifiées, 6 partielles, 4 non vérifiées dont les 4 ISO), 27 documents de test fictifs, magasin IndexedDB `aiLab` (schéma v3), sauvegarde au format 3. Elle n’entre pas dans les décomptes de laboratoires (43) ni dans l’XP. Détail : [docs/AI_LAB_ARCHITECTURE.md](docs/AI_LAB_ARCHITECTURE.md), [docs/AI_LAB_SCORING.md](docs/AI_LAB_SCORING.md), [docs/AI_LAB_REFERENCE_CATALOG.md](docs/AI_LAB_REFERENCE_CATALOG.md), [docs/AI_LAB_PRIVACY.md](docs/AI_LAB_PRIVACY.md), [docs/AI_LAB_TESTING.md](docs/AI_LAB_TESTING.md).
+AI Lab est une fonctionnalité de CyberAcadémie présente sur `main` (développement initial le 2026-12-15, puis fiabilisation V1.6.6 fusionnée dans `main`). Aucune branche de fonctionnalité AI Lab n'est en attente de fusion. Six laboratoires documentaires GRC (PSSI, PCA, PRA, audit interne ISO 27001, EBIOS RM, TPRM) : l'apprenant rédige un livrable, un **moteur déterministe local** (version 2.0.0, sans modèle d'IA ni API) l'évalue sur un barème de 100 points (12 critères par laboratoire, 72 au total, seuil de 70), avec preuves localisées, indicateur de confiance, matrice de traçabilité critères ↔ exigences, historique et comparaison de deux tentatives. Magasin IndexedDB `aiLab` (schéma v3), sauvegarde au format 3. Ces six laboratoires **n'entrent pas** dans le décompte des **43 laboratoires techniques** ni dans l'XP.
 
-**V1.6.6** : moteur 2.0.0 (analyse contextuelle déterministe, notation séparée, confiance, preuves localisées), moteur de référentiel avec 72 critères tracés, 87 documents de test, statuts des références révisés (10 vérifiées, 9 partielles, 1 remplacée). **Évaluation humaine non réalisée** : aucune précision pédagogique mesurée. Voir [docs/AI_LAB_HUMAN_EVALUATION.md](docs/AI_LAB_HUMAN_EVALUATION.md), [docs/AI_LAB_TRACEABILITY.md](docs/AI_LAB_TRACEABILITY.md), [docs/AI_LAB_AUDIT_V1_6_6.md](docs/AI_LAB_AUDIT_V1_6_6.md).
+| Donnée | Valeur | Source de vérité |
+| --- | --- | --- |
+| Version du moteur | 2.0.0 | `src/core/ai-lab/engine.ts` (`ENGINE_VERSION`) |
+| Corpus de test | 87 documents fictifs (27 d'origine + 60 dérivés) | `src/core/ai-lab/__fixtures__/`, `docs/ai-lab-eval/engine-results.json` |
+| Références recensées | 20 : 10 vérifiées, 9 partielles, 1 remplacée | `src/data/ai-lab/references/`, `docs/AI_LAB_REFERENCE_CATALOG.md` |
 
-Limites propres à AI Lab (V1.6.5, toujours valables sauf précision) : moteur lexical et structurel, pas sémantique (ni certification, ni validation juridique, ni expertise humaine) ; barèmes non relus par un praticien ; textes ISO non lus (iso.org renvoie 403) ; date d’application de DORA reprise de FACT-CHECK sans relecture ; bourrage simple détecté, texte creux mais fluent non garanti détecté ; aucun fournisseur sémantique branché ; parcours non mesuré avec de vrais apprenants.
+Sens des statuts : **recensée** = présente au catalogue ; **vérifiée** = passages lus à la source primaire et consignés ; **partielle** = lue en partie, ou seules les métadonnées (édition, date) ont été relevées sans lecture du contenu (c'est le cas des trois normes ISO 22301, 27001 et 27007) ; **remplacée** = une édition plus récente existe (ISO 19011 : 2026 remplace 2018). Une référence recensée, partielle ou remplacée n'est **pas** une exigence normative vérifiée : seules les références vérifiées ou partielles peuvent fonder une attente précise, et une source de métadonnées seules ne produit aucune pénalité. **ISO 19011** : le remplacement par l'édition 2026 provient d'un extrait du catalogue iso.org relayé par un moteur de recherche ; la page iso.org elle-même reste inaccessible (vérification anti-robot, aucun contournement tenté) et n'a pas pu confirmer l'édition ni l'intitulé. Aucune clause ISO n'a été lue.
+
+**Évaluation humaine non réalisée** : aucune précision pédagogique n'est mesurée (grille vierge et métriques livrées seulement). Voir [docs/AI_LAB_HUMAN_EVALUATION.md](docs/AI_LAB_HUMAN_EVALUATION.md), [docs/AI_LAB_TRACEABILITY.md](docs/AI_LAB_TRACEABILITY.md), [docs/AI_LAB_AUDIT_V1_6_6.md](docs/AI_LAB_AUDIT_V1_6_6.md), [docs/AI_LAB_ARCHITECTURE.md](docs/AI_LAB_ARCHITECTURE.md), [docs/AI_LAB_SCORING.md](docs/AI_LAB_SCORING.md), [docs/AI_LAB_REFERENCE_CATALOG.md](docs/AI_LAB_REFERENCE_CATALOG.md), [docs/AI_LAB_PRIVACY.md](docs/AI_LAB_PRIVACY.md), [docs/AI_LAB_TESTING.md](docs/AI_LAB_TESTING.md).
+
+Limites propres à AI Lab : analyse lexicale, structurelle et contextuelle déterministe, pas sémantique (ni certification, ni audit professionnel, ni validation juridique ou normative, ni expertise humaine) ; barèmes non relus par un praticien ; textes ISO non lus ; erreurs réglementaires non détectées ; date d'application de DORA reprise de FACT-CHECK sans relecture ; bourrage simple détecté, texte creux mais fluent non garanti détecté ; aucun fournisseur sémantique branché ; parcours non mesuré avec de vrais apprenants.
 
 ## Limites connues et risques résiduels
 
