@@ -88,6 +88,16 @@ test('AI Lab : rédaction, enregistrement automatique, évaluation, bloquants, n
   await fill(page, fixture('pssi', 'excellent'));
   await page.getByRole('button', { name: 'Soumettre pour évaluation' }).click();
   await expect(page.getByTestId('ail-status')).toHaveText('Validé');
+  // Mention d’aide pédagogique, confiance distincte de la note, preuves localisées, limites et références mobilisées.
+  await expect(page.getByTestId('ail-disclaimer')).toContainText('aide pédagogique automatisée');
+  await expect(page.getByTestId('ail-disclaimer')).toContainText('ni une validation juridique ou normative');
+  await expect(page.getByTestId('ail-confidence')).toContainText('Confiance de l’analyse');
+  await expect(page.getByText(/Limites de cette analyse/)).toBeVisible();
+  await page.locator('[data-testid^="ail-crit-"] summary').first().click();
+  const firstCrit = page.locator('[data-testid^="ail-crit-"]').first();
+  await expect(firstCrit.getByText(/lignes? \d+/).first()).toBeVisible();
+  await expect(firstCrit.getByText('Références mobilisées')).toBeVisible();
+  await page.locator('[data-testid^="ail-crit-"] summary').first().click();
   const high = await page.getByTestId('ail-score').innerText();
   expect(high).not.toBe(low);
   await page.locator('[data-testid^="ail-crit-"] summary').first().click();
@@ -139,7 +149,9 @@ test('AI Lab : import contrôlé (extension refusée, HTML neutralisé) @ailab',
 test('AI Lab : corpus de 20 références, statuts honnêtes @ailab', async ({ page }) => {
   await page.goto('./#/ai-lab/references');
   await expect(page.getByTestId('ail-refs').locator('> li')).toHaveCount(20);
-  await expect(page.getByTestId('ail-refs-summary')).toContainText('4 non vérifiées');
+  // Statuts relevés le 2026-12-15 : les quatre normes ISO ne sont plus « non vérifiées » (métadonnées d’édition relevées), ISO 19011:2018 est remplacée.
+  await expect(page.getByTestId('ail-refs-summary')).toContainText('10 vérifiées');
+  await expect(page.getByTestId('ail-refs-summary')).toContainText('1 remplacée');
 });
 
 test('AI Lab : tableau de bord et sauvegarde incluent AI Lab @ailab', async ({ page }) => {

@@ -75,7 +75,7 @@ export function cohenKappa(a: boolean[], b: boolean[]): number | null {
 
 export function compareToHumans(engine: ReadonlyMap<string, Report>, rubrics: ReadonlyMap<string, Rubric>, grades: HumanGrade[], caseRubric: (caseId: string) => string): Metrics {
   const diffs: number[] = [];
-  let agree = 0, total = 0, tp = 0, fp = 0, fn = 0, tn = 0, bAgree = 0, bTotal = 0, bBad = 0;
+  let agree = 0, total = 0, tp = 0, fp = 0, fn = 0, bAgree = 0, bTotal = 0, bBad = 0;
   let cTp = 0, cFp = 0, cFn = 0, evRel = 0, evTot = 0, verdict = 0;
   const rec: number[] = [];
   for (const g of grades) {
@@ -91,7 +91,7 @@ export function compareToHumans(engine: ReadonlyMap<string, Report>, rubrics: Re
       const sat = !!cr.satisfied;
       total++;
       if (sat === hc.satisfied) agree++;
-      if (sat && hc.satisfied) tp++; else if (sat && !hc.satisfied) fp++; else if (!sat && hc.satisfied) fn++; else tn++;
+      if (sat && hc.satisfied) tp++; else if (sat && !hc.satisfied) fp++; else if (!sat && hc.satisfied) fn++;
       if (def.blocking) { bTotal++; if (sat === hc.satisfied) bAgree++; if (sat && !hc.satisfied) bBad++; }
       const eng = cr.violations.length > 0 || cr.state === 'contradictory';
       if (eng && hc.contradiction) cTp++; else if (eng && !hc.contradiction) cFp++; else if (!eng && hc.contradiction) cFn++;
