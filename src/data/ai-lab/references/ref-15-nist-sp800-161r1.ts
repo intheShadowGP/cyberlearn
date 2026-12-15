@@ -7,12 +7,18 @@ export const REF_15: Reference = {
     "fr": "NIST SP 800-161 Rev. 1 (mise à jour 1) : Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations (document en anglais)",
     "en": "NIST SP 800-161 Rev. 1 (update 1): Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations"
   },
-  "issuer": "NIST (États-Unis)",
+  "issuer": {
+    "fr": "NIST (États-Unis)",
+    "en": "NIST (United States)"
+  },
   "url": "https://doi.org/10.6028/NIST.SP.800-161r1-upd1",
   "pdf": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-161r1-upd1.pdf",
   "publishedOn": "2024-11-01",
   "lastVerifiedOn": "2026-12-15",
-  "version": "SP 800-161r1-upd1 (approuvée le 2024-09-25, intègre les mises à jour au 1er novembre 2024 ; remplace la révision 1 de mai 2022)",
+  "version": {
+    "fr": "SP 800-161r1-upd1 (approuvée le 2024-09-25, intègre les mises à jour au 1er novembre 2024 ; remplace la révision 1 de mai 2022)",
+    "en": "SP 800-161r1-upd1 (approved 2024-09-25, includes updates as of 1 November 2024; supersedes revision 1 of May 2022)"
+  },
   "language": "en",
   "domain": "tprm",
   "labs": [
@@ -23,12 +29,18 @@ export const REF_15: Reference = {
   "authority": 4,
   "requirements": [
     {
-      "loc": "page de titre",
+      "loc": {
+        "fr": "page de titre",
+        "en": "title page"
+      },
       "fr": "Pratiques de gestion du risque de chaîne d’approvisionnement cyber pour les systèmes et les organisations.",
       "en": "Cybersecurity supply chain risk management practices for systems and organisations."
     },
     {
-      "loc": "historique",
+      "loc": {
+        "fr": "historique",
+        "en": "history"
+      },
       "fr": "La révision 1 d’origine (mai 2022) porte une note de retrait : elle est remplacée par la mise à jour 1.",
       "en": "The original Revision 1 (May 2022) carries a withdrawal note: it is superseded by update 1."
     }

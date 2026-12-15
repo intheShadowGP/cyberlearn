@@ -7,11 +7,17 @@ export const REF_5: Reference = {
     "fr": "NIST SP 800-34 Rev. 1 : Contingency Planning Guide for Federal Information Systems (document en anglais)",
     "en": "NIST SP 800-34 Rev. 1: Contingency Planning Guide for Federal Information Systems"
   },
-  "issuer": "NIST (États-Unis)",
+  "issuer": {
+    "fr": "NIST (États-Unis)",
+    "en": "NIST (United States)"
+  },
   "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-34r1.pdf",
   "publishedOn": "2010-05",
   "lastVerifiedOn": "2026-12-15",
-  "version": "Révision 1 (mai 2010)",
+  "version": {
+    "fr": "Révision 1 (mai 2010)",
+    "en": "Revision 1 (May 2010)"
+  },
   "language": "en",
   "domain": "continuity",
   "labs": [
@@ -23,17 +29,26 @@ export const REF_5: Reference = {
   "authority": 4,
   "requirements": [
     {
-      "loc": "chapitre 3",
+      "loc": {
+        "fr": "chapitre 3",
+        "en": "chapter 3"
+      },
       "fr": "Processus de planification de contingence : politique, analyse d’impact sur l’activité (BIA, section 3.2), mesures préventives, stratégies de reprise, plan, tests et maintenance.",
       "en": "Contingency planning process: policy, business impact analysis (BIA, section 3.2), preventive controls, recovery strategies, plan, testing and maintenance."
     },
     {
-      "loc": "chapitre 4",
+      "loc": {
+        "fr": "chapitre 4",
+        "en": "chapter 4"
+      },
       "fr": "Phases d’un plan : activation et notification, reprise (recovery), reconstitution.",
       "en": "Phases of a plan: activation and notification, recovery, reconstitution."
     },
     {
-      "loc": "annexe B",
+      "loc": {
+        "fr": "annexe B",
+        "en": "appendix B"
+      },
       "fr": "Modèle d’analyse d’impact (BIA) en annexe.",
       "en": "Sample BIA and BIA template in an appendix."
     }

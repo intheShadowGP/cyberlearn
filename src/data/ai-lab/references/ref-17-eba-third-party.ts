@@ -7,12 +7,18 @@ export const REF_17: Reference = {
     "fr": "Orientations de l’ABE sur la gestion saine du risque lié aux tiers pour les services hors TIC (EBA/GL/2026/09 ; rapport final en anglais)",
     "en": "EBA Guidelines on the sound management of third-party risk regarding non-ICT services (EBA/GL/2026/09), final report"
   },
-  "issuer": "Autorité bancaire européenne (ABE)",
+  "issuer": {
+    "fr": "Autorité bancaire européenne (ABE)",
+    "en": "European Banking Authority (EBA)"
+  },
   "url": "https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/internal-governance/guidelines-third-party-risk-management",
   "pdf": "https://www.eba.europa.eu/sites/default/files/2026-09/dc9ccbb3-79b9-493d-b693-c21adeffbcc9/Final%20report%20on%20GL%20on%20third-party%20risk%20management.pdf",
   "publishedOn": "2026-09-18",
   "lastVerifiedOn": "2026-12-15",
-  "version": "EBA/GL/2026/09, rapport final (date du 18 septembre 2026 relevée sur le rapport et le communiqué)",
+  "version": {
+    "fr": "EBA/GL/2026/09, rapport final (date du 18 septembre 2026 relevée sur le rapport et le communiqué)",
+    "en": "EBA/GL/2026/09, final report (date of 18 September 2026 read on the report and the press release)"
+  },
   "language": "en",
   "domain": "tprm",
   "labs": [
@@ -23,12 +29,18 @@ export const REF_17: Reference = {
   "authority": 3,
   "requirements": [
     {
-      "loc": "page de l’ABE",
+      "loc": {
+        "fr": "page de l’ABE",
+        "en": "EBA page"
+      },
       "fr": "Une fois applicables, ces orientations abrogeront les orientations sur l’externalisation ; elles visent les arrangements avec des tiers soutenant des fonctions critiques ou importantes, en cohérence avec DORA.",
       "en": "Once applicable, these guidelines will repeal the guidelines on outsourcing arrangements; they focus on third-party arrangements supporting critical or important functions, aligned with DORA."
     },
     {
-      "loc": "sommaire du rapport",
+      "loc": {
+        "fr": "sommaire du rapport",
+        "en": "report contents"
+      },
       "fr": "Le rapport traite notamment des fonctions critiques ou importantes, de la politique contractuelle et de la sous-traitance des fonctions critiques ou importantes.",
       "en": "The report covers notably critical or important functions, the contractual policy and the subcontracting of critical or important functions."
     }

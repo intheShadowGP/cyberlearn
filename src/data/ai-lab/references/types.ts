@@ -23,7 +23,7 @@ export type Jurisdiction = 'FR' | 'EU' | 'INT' | 'US';
 
 export interface RefRequirement {
   /** Localisation dans la source (article, mesure, section) : sert à retrouver le passage. */
-  loc: string;
+  loc: L10n;
   fr: string;
   en: string;
 }
@@ -31,7 +31,7 @@ export interface RefRequirement {
 export interface Reference {
   id: string;
   title: L10n;
-  issuer: string;
+  issuer: L10n;
   /** URL officielle de la page ou du texte. */
   url: string;
   /** URL du document téléchargeable (PDF), si distincte. */
@@ -40,7 +40,7 @@ export interface Reference {
   publishedOn: string;
   /** Date de dernière vérification à la source, ou null si jamais vérifiée. */
   lastVerifiedOn: string | null;
-  version: string;
+  version: L10n;
   language: 'fr' | 'en';
   domain: RefDomain;
   labs: LabId[];

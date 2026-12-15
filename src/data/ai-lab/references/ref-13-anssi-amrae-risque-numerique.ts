@@ -7,12 +7,18 @@ export const REF_13: Reference = {
     "fr": "Maîtrise du risque numérique : l’atout confiance (ANSSI et AMRAE)",
     "en": "Controlling digital risk: the trust advantage (ANSSI and AMRAE; document in French)"
   },
-  "issuer": "ANSSI et AMRAE",
+  "issuer": {
+    "fr": "ANSSI et AMRAE",
+    "en": "ANSSI and AMRAE"
+  },
   "url": "https://messervices.cyber.gouv.fr/guides/maitrise-du-risque-numerique-latout-confiance",
   "pdf": "https://messervices.cyber.gouv.fr/documents-guides/anssi_amrae-guide-maitrise_risque_numerique-atout_confiance.pdf",
   "publishedOn": "2019-11-18",
   "lastVerifiedOn": "2026-12-15",
-  "version": "Édition 2019",
+  "version": {
+    "fr": "Édition 2019",
+    "en": "2019 edition"
+  },
   "language": "fr",
   "domain": "ebios-rm",
   "labs": [
@@ -24,7 +30,10 @@ export const REF_13: Reference = {
   "authority": 4,
   "requirements": [
     {
-      "loc": "sommaire",
+      "loc": {
+        "fr": "sommaire",
+        "en": "contents"
+      },
       "fr": "Neuf étapes : cadre de gouvernance du risque numérique, compréhension de l’activité numérique, seuil d’acceptation des risques, pires scénarios de risque, stratégie de sécurité numérique, assurances, facteur humain, homologation des services critiques, construction de la protection.",
       "en": "Nine steps: digital risk governance framework, understanding the digital activity, risk acceptance threshold, worst-case risk scenarios, digital security strategy, insurance, the human factor, approval of critical services, building protection."
     }

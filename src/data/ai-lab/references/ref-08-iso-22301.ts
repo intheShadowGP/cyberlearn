@@ -7,11 +7,17 @@ export const REF_8: Reference = {
     "fr": "ISO 22301:2019 – Sécurité et résilience : systèmes de management de la continuité d’activité – Exigences",
     "en": "ISO 22301:2019 – Security and resilience: business continuity management systems – Requirements"
   },
-  "issuer": "ISO",
+  "issuer": {
+    "fr": "ISO",
+    "en": "ISO"
+  },
   "url": "https://www.iso.org/standard/75106.html",
   "publishedOn": "2019",
   "lastVerifiedOn": null,
-  "version": "2e édition, 2019 (d’après la rédaction, non confirmé)",
+  "version": {
+    "fr": "2e édition, 2019 (d’après la rédaction, non confirmé)",
+    "en": "2nd edition, 2019 (from the author’s knowledge, not confirmed)"
+  },
   "language": "en",
   "domain": "continuity",
   "labs": [
@@ -23,7 +29,10 @@ export const REF_8: Reference = {
   "authority": 2,
   "requirements": [
     {
-      "loc": "métadonnées uniquement",
+      "loc": {
+        "fr": "métadonnées uniquement",
+        "en": "metadata only"
+      },
       "fr": "Norme d’exigences pour un système de management de la continuité d’activité (norme payante : aucune clause reproduite ici ; seule la finalité générale est rappelée).",
       "en": "Requirements standard for a business continuity management system (paid standard: no clause reproduced here; only the general purpose is recalled)."
     }

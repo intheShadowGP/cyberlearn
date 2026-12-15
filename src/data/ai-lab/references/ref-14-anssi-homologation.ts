@@ -7,12 +7,18 @@ export const REF_14: Reference = {
     "fr": "L’homologation de sécurité des systèmes d’information (fiche méthode pour les décideurs)",
     "en": "Security approval (homologation) of information systems: method sheet for decision makers (document in French)"
   },
-  "issuer": "ANSSI",
+  "issuer": {
+    "fr": "ANSSI",
+    "en": "ANSSI"
+  },
   "url": "https://messervices.cyber.gouv.fr/guides/lhomologation-de-securite-des-systemes-dinformation",
   "pdf": "https://messervices.cyber.gouv.fr/documents-guides/Fiche_methode_Lhomologation_pour_les_decideurs.pdf",
   "publishedOn": "2025-04-01",
   "lastVerifiedOn": "2026-12-15",
-  "version": "Fiche méthode (page publiée le 2025-04-01)",
+  "version": {
+    "fr": "Fiche méthode (page publiée le 2025-04-01)",
+    "en": "Method sheet (page published 2025-04-01)"
+  },
   "language": "fr",
   "domain": "ebios-rm",
   "labs": [
@@ -23,12 +29,18 @@ export const REF_14: Reference = {
   "authority": 3,
   "requirements": [
     {
-      "loc": "fiche pour les décideurs",
+      "loc": {
+        "fr": "fiche pour les décideurs",
+        "en": "decision-maker sheet"
+      },
       "fr": "L’homologation est l’étape qui autorise ou non la mise en route ou le maintien d’un système d’information ; la décision est prise par un responsable hiérarchique (l’autorité d’homologation) et peut engager sa responsabilité légale.",
       "en": "Approval is the step that authorises or not the start-up or continued use of an information system; the decision is taken by a line manager (the approval authority) and may engage their legal responsibility."
     },
     {
-      "loc": "fiche pour les décideurs",
+      "loc": {
+        "fr": "fiche pour les décideurs",
+        "en": "decision-maker sheet"
+      },
       "fr": "Elle est rendue obligatoire par de nombreux textes réglementaires dans certains contextes ; elle sert à connaître le niveau de cybersécurité et les impacts d’une attaque réussie.",
       "en": "It is made mandatory by many regulations in certain contexts; it serves to know the cybersecurity level and the impacts of a successful attack."
     }

@@ -7,12 +7,18 @@ export const REF_16: Reference = {
     "fr": "Good Practices for Supply Chain Cybersecurity (ENISA ; document en anglais)",
     "en": "Good Practices for Supply Chain Cybersecurity"
   },
-  "issuer": "ENISA",
+  "issuer": {
+    "fr": "ENISA",
+    "en": "ENISA"
+  },
   "url": "https://www.enisa.europa.eu/publications/good-practices-for-supply-chain-cybersecurity",
   "pdf": "https://www.enisa.europa.eu/sites/default/files/publications/Good%20Practices%20for%20Supply%20Chain%20Cybersecurity.pdf",
   "publishedOn": "2023-06-13",
   "lastVerifiedOn": "2026-12-15",
-  "version": "Édition de juin 2023",
+  "version": {
+    "fr": "Édition de juin 2023",
+    "en": "June 2023 edition"
+  },
   "language": "en",
   "domain": "tprm",
   "labs": [
@@ -26,12 +32,18 @@ export const REF_16: Reference = {
   "authority": 3,
   "requirements": [
     {
-      "loc": "section 1.1",
+      "loc": {
+        "fr": "section 1.1",
+        "en": "section 1.1"
+      },
       "fr": "Met en regard les bonnes pratiques et la directive NIS2 (sécurité de la chaîne d’approvisionnement).",
       "en": "Relates the good practices to the NIS2 Directive (supply chain security)."
     },
     {
-      "loc": "section 3",
+      "loc": {
+        "fr": "section 3",
+        "en": "section 3"
+      },
       "fr": "Bonnes pratiques regroupées en approche stratégique de l’entreprise, gestion du risque de chaîne d’approvisionnement, traitement des vulnérabilités, qualité des produits et des pratiques des fournisseurs.",
       "en": "Good practices grouped into strategic corporate approach, supply chain risk management, vulnerability handling, quality of suppliers’ products and practices."
     }

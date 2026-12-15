@@ -7,11 +7,17 @@ export const REF_11: Reference = {
     "fr": "ISO/IEC 27007:2020 – Lignes directrices pour l’audit des systèmes de management de la sécurité de l’information",
     "en": "ISO/IEC 27007:2020 – Guidelines for information security management systems auditing"
   },
-  "issuer": "ISO / IEC",
+  "issuer": {
+    "fr": "ISO / IEC",
+    "en": "ISO / IEC"
+  },
   "url": "https://www.iso.org/standard/77802.html",
   "publishedOn": "2020",
   "lastVerifiedOn": null,
-  "version": "Édition 2020 (d’après la rédaction, non confirmé)",
+  "version": {
+    "fr": "Édition 2020 (d’après la rédaction, non confirmé)",
+    "en": "2020 edition (from the author’s knowledge, not confirmed)"
+  },
   "language": "en",
   "domain": "iso27001",
   "labs": [
@@ -22,7 +28,10 @@ export const REF_11: Reference = {
   "authority": 4,
   "requirements": [
     {
-      "loc": "métadonnées uniquement",
+      "loc": {
+        "fr": "métadonnées uniquement",
+        "en": "metadata only"
+      },
       "fr": "Complète les lignes directrices générales d’audit pour les systèmes de management de la sécurité de l’information. Norme payante : rien n’est reproduit.",
       "en": "Complements the general audit guidelines for information security management systems. Paid standard: nothing reproduced."
     }

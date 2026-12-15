@@ -7,12 +7,18 @@ export const REF_3: Reference = {
     "fr": "Guide de la sécurité des données personnelles",
     "en": "Personal data security guide (document in French)"
   },
-  "issuer": "CNIL",
+  "issuer": {
+    "fr": "CNIL",
+    "en": "CNIL"
+  },
   "url": "https://www.cnil.fr/fr/guide-de-la-securite-des-donnees-personnelles-nouvelle-edition-2024",
   "pdf": "https://www.cnil.fr/sites/default/files/2026-05/cnil_guide_securite_personnelle.pdf",
   "publishedOn": "2024",
   "lastVerifiedOn": "2026-12-15",
-  "version": "Version 2024, mise à jour 2026 (mention de la page de titre du PDF)",
+  "version": {
+    "fr": "Version 2024, mise à jour 2026 (mention de la page de titre du PDF)",
+    "en": "Version 2024, updated 2026 (title page mention of the PDF)"
+  },
   "language": "fr",
   "domain": "pssi",
   "labs": [
@@ -24,12 +30,18 @@ export const REF_3: Reference = {
   "authority": 3,
   "requirements": [
     {
-      "loc": "présentation",
+      "loc": {
+        "fr": "présentation",
+        "en": "presentation"
+      },
       "fr": "Accompagne les organismes dans la mise en place de mesures de sécurité pour protéger les données personnelles ; s’adresse notamment aux délégués à la protection des données et aux responsables de la sécurité.",
       "en": "Helps organisations put in place security measures to protect personal data; addressed notably to data protection officers and security managers."
     },
     {
-      "loc": "page de présentation",
+      "loc": {
+        "fr": "page de présentation",
+        "en": "presentation page"
+      },
       "fr": "L’obligation de sécurité des traitements, inscrite dans la loi depuis 1978, est renforcée par le RGPD.",
       "en": "The security obligation for processing, in French law since 1978, is reinforced by the GDPR."
     }

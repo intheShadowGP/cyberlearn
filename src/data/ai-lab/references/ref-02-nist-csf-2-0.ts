@@ -7,12 +7,18 @@ export const REF_2: Reference = {
     "fr": "NIST Cybersecurity Framework (CSF) 2.0 (document en anglais)",
     "en": "The NIST Cybersecurity Framework (CSF) 2.0"
   },
-  "issuer": "NIST (États-Unis)",
+  "issuer": {
+    "fr": "NIST (États-Unis)",
+    "en": "NIST (United States)"
+  },
   "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf",
   "pdf": "https://doi.org/10.6028/NIST.CSWP.29",
   "publishedOn": "2024-02-26",
   "lastVerifiedOn": "2026-12-15",
-  "version": "CSWP 29, CSF 2.0",
+  "version": {
+    "fr": "CSWP 29, CSF 2.0",
+    "en": "CSWP 29, CSF 2.0"
+  },
   "language": "en",
   "domain": "pssi",
   "labs": [
@@ -23,12 +29,18 @@ export const REF_2: Reference = {
   "authority": 4,
   "requirements": [
     {
-      "loc": "CSF Core",
+      "loc": {
+        "fr": "CSF Core",
+        "en": "CSF Core"
+      },
       "fr": "Six fonctions : gouverner (GOVERN), identifier, protéger, détecter, répondre, rétablir ; la fonction GOVERN couvre la stratégie, les attentes et la politique de gestion du risque cyber de l’organisation.",
       "en": "Six functions: GOVERN, IDENTIFY, PROTECT, DETECT, RESPOND, RECOVER; GOVERN covers the organisation’s cybersecurity risk management strategy, expectations and policy."
     },
     {
-      "loc": "résumé",
+      "loc": {
+        "fr": "résumé",
+        "en": "abstract"
+      },
       "fr": "Le cadre décrit des résultats attendus, sans prescrire comment les atteindre.",
       "en": "The framework describes outcomes without prescribing how to achieve them."
     }

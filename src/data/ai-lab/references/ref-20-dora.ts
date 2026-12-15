@@ -7,11 +7,17 @@ export const REF_20: Reference = {
     "fr": "Règlement (UE) 2022/2554 (DORA) sur la résilience opérationnelle numérique du secteur financier, articles 12 et 30",
     "en": "Regulation (EU) 2022/2554 (DORA) on digital operational resilience for the financial sector, Articles 12 and 30 (French edition read)"
   },
-  "issuer": "Parlement européen et Conseil de l’UE",
+  "issuer": {
+    "fr": "Parlement européen et Conseil de l’UE",
+    "en": "European Parliament and Council of the EU"
+  },
   "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
   "publishedOn": "2022-12-27",
   "lastVerifiedOn": "2026-12-15",
-  "version": "JO L 333 du 27.12.2022, p. 1–79",
+  "version": {
+    "fr": "JO L 333 du 27.12.2022, p. 1–79",
+    "en": "OJ L 333, 27.12.2022, pp. 1–79"
+  },
   "language": "fr",
   "domain": "cross",
   "labs": [
@@ -23,12 +29,18 @@ export const REF_20: Reference = {
   "authority": 1,
   "requirements": [
     {
-      "loc": "art. 12 §1 et §2",
+      "loc": {
+        "fr": "art. 12 §1 et §2",
+        "en": "art. 12 §1 et §2"
+      },
       "fr": "Les entités financières définissent et documentent des politiques de sauvegarde (portée, fréquence minimale selon la criticité) et des procédures de restauration ; les systèmes de sauvegarde ne compromettent pas la sécurité ; les procédures sont testées périodiquement.",
       "en": "Financial entities define and document backup policies (scope, minimum frequency by criticality) and restoration procedures; backup systems do not compromise security; procedures are tested periodically."
     },
     {
-      "loc": "art. 30 §1 et §2 a",
+      "loc": {
+        "fr": "art. 30 §1 et §2 a",
+        "en": "art. 30 §1 et §2 a"
+      },
       "fr": "Droits et obligations écrits dans un contrat unique incluant les niveaux de service ; description complète des services TIC et conditions de la sous-traitance d’un service qui soutient une fonction critique ou importante.",
       "en": "Rights and obligations in writing in a single contract including service levels; complete description of ICT services and conditions for subcontracting a service supporting a critical or important function."
     }

@@ -7,12 +7,18 @@ export const REF_12: Reference = {
     "fr": "La méthode EBIOS Risk Manager – Le guide",
     "en": "EBIOS Risk Manager – The method (EN edition, version 1.0 of 2019)"
   },
-  "issuer": "ANSSI",
+  "issuer": {
+    "fr": "ANSSI",
+    "en": "ANSSI"
+  },
   "url": "https://messervices.cyber.gouv.fr/guides/la-methode-ebios-risk-manager-le-guide",
   "pdf": "https://messervices.cyber.gouv.fr/documents-guides/250129_np_anssi_guide_ebios_fr_final_collection_WEB.pdf",
   "publishedOn": "2018-10-09",
   "lastVerifiedOn": "2026-12-15",
-  "version": "Version 1.5 – septembre 2024 (ANSSI-PA-048) pour le PDF français ; l’édition anglaise (page « EBIOS Risk Manager – The method (EN) ») est la version 1.0 publiée le 2019-11-18",
+  "version": {
+    "fr": "Version 1.5 – septembre 2024 (ANSSI-PA-048) pour le PDF français ; l’édition anglaise (page « EBIOS Risk Manager – The method (EN) ») est la version 1.0 publiée le 2019-11-18",
+    "en": "Version 1.5 – September 2024 (ANSSI-PA-048) for the French PDF; the English edition (page “EBIOS Risk Manager – The method (EN)”) is version 1.0 published 2019-11-18"
+  },
   "language": "fr",
   "domain": "ebios-rm",
   "labs": [
@@ -24,12 +30,18 @@ export const REF_12: Reference = {
   "authority": 4,
   "requirements": [
     {
-      "loc": "sommaire",
+      "loc": {
+        "fr": "sommaire",
+        "en": "contents"
+      },
       "fr": "Démarche itérative en cinq ateliers : 1 cadrage et socle de sécurité, 2 sources de risque, 3 scénarios stratégiques, 4 scénarios opérationnels, 5 traitement du risque.",
       "en": "Iterative approach in five workshops: 1 scope and security baseline, 2 risk sources, 3 strategic scenarios, 4 operational scenarios, 5 risk treatment."
     },
     {
-      "loc": "ateliers",
+      "loc": {
+        "fr": "ateliers",
+        "en": "workshops"
+      },
       "fr": "Chaque atelier reprend les éléments des précédents ; les résultats se rattachent par identifiants, ce qui distingue la méthode d’une simple matrice de risques.",
       "en": "Each workshop reuses the elements of the previous ones; results are tied together by identifiers, which sets the method apart from a plain risk matrix."
     }

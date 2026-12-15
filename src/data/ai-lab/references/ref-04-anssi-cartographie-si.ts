@@ -7,12 +7,18 @@ export const REF_4: Reference = {
     "fr": "Cartographie du système d’information",
     "en": "Mapping the information system (document in French)"
   },
-  "issuer": "ANSSI",
+  "issuer": {
+    "fr": "ANSSI",
+    "en": "ANSSI"
+  },
   "url": "https://messervices.cyber.gouv.fr/guides/cartographie-du-systeme-dinformation",
   "pdf": "https://messervices.cyber.gouv.fr/documents-guides/20181213_anssi_guide_cartographie_v1b.pdf",
   "publishedOn": "2018-11-21",
   "lastVerifiedOn": "2026-12-15",
-  "version": "v1b (nom du fichier PDF)",
+  "version": {
+    "fr": "v1b (nom du fichier PDF)",
+    "en": "v1b (PDF file name)"
+  },
   "language": "fr",
   "domain": "pssi",
   "labs": [
@@ -25,12 +31,18 @@ export const REF_4: Reference = {
   "authority": 3,
   "requirements": [
     {
-      "loc": "niveaux de granularité",
+      "loc": {
+        "fr": "niveaux de granularité",
+        "en": "granularity levels"
+      },
       "fr": "Trois niveaux de granularité : niveau 1 (informations indispensables), niveau 2 (importantes), niveau 3 (utiles).",
       "en": "Three granularity levels: level 1 (essential information), level 2 (important), level 3 (useful)."
     },
     {
-      "loc": "schémas",
+      "loc": {
+        "fr": "schémas",
+        "en": "diagrams"
+      },
       "fr": "Chaque schéma comporte un titre, une date et un numéro de version ; conserver une version papier en cas de coupure du réseau.",
       "en": "Each diagram carries a title, a date and a version number; keep a paper copy in case of network outage."
     }

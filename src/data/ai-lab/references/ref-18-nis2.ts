@@ -7,11 +7,17 @@ export const REF_18: Reference = {
     "fr": "Directive (UE) 2022/2555 (NIS 2) concernant des mesures destinées à assurer un niveau élevé commun de cybersécurité dans l’ensemble de l’Union",
     "en": "Directive (EU) 2022/2555 (NIS 2) on measures for a high common level of cybersecurity across the Union (French edition read)"
   },
-  "issuer": "Parlement européen et Conseil de l’UE",
+  "issuer": {
+    "fr": "Parlement européen et Conseil de l’UE",
+    "en": "European Parliament and Council of the EU"
+  },
   "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj",
   "publishedOn": "2022-12-27",
   "lastVerifiedOn": "2026-12-15",
-  "version": "JO L 333 du 27.12.2022, p. 80–152 ; ELI http://data.europa.eu/eli/dir/2022/2555/oj",
+  "version": {
+    "fr": "JO L 333 du 27.12.2022, p. 80–152 ; ELI http://data.europa.eu/eli/dir/2022/2555/oj",
+    "en": "OJ L 333, 27.12.2022, pp. 80–152; ELI http://data.europa.eu/eli/dir/2022/2555/oj"
+  },
   "language": "fr",
   "domain": "cross",
   "labs": [
@@ -26,17 +32,26 @@ export const REF_18: Reference = {
   "authority": 1,
   "requirements": [
     {
-      "loc": "art. 21 §1",
+      "loc": {
+        "fr": "art. 21 §1",
+        "en": "art. 21 §1"
+      },
       "fr": "Les entités essentielles et importantes prennent des mesures techniques, opérationnelles et organisationnelles appropriées et proportionnées pour gérer les risques.",
       "en": "Essential and important entities take appropriate and proportionate technical, operational and organisational measures to manage risks."
     },
     {
-      "loc": "art. 21 §2 a, b, c, d",
+      "loc": {
+        "fr": "art. 21 §2 a, b, c, d",
+        "en": "art. 21 §2 a, b, c, d"
+      },
       "fr": "Les mesures comprennent au moins : politiques d’analyse des risques et de sécurité des systèmes d’information ; gestion des incidents ; continuité des activités (sauvegardes, reprise, gestion de crise) ; sécurité de la chaîne d’approvisionnement.",
       "en": "Measures include at least: risk analysis and information system security policies; incident handling; business continuity (backup management, recovery, crisis management); supply chain security."
     },
     {
-      "loc": "art. 21 §2 f, g, i",
+      "loc": {
+        "fr": "art. 21 §2 f, g, i",
+        "en": "art. 21 §2 f, g, i"
+      },
       "fr": "Évaluation de l’efficacité des mesures ; cyberhygiène et formation ; sécurité des ressources humaines, contrôle d’accès et gestion des actifs.",
       "en": "Assessment of measure effectiveness; cyber hygiene and training; human resources security, access control and asset management."
     }

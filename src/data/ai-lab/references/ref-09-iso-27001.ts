@@ -7,11 +7,17 @@ export const REF_9: Reference = {
     "fr": "ISO/IEC 27001:2022 – Sécurité de l’information, cybersécurité et protection de la vie privée : systèmes de management de la sécurité de l’information – Exigences",
     "en": "ISO/IEC 27001:2022 – Information security, cybersecurity and privacy protection: information security management systems – Requirements"
   },
-  "issuer": "ISO / IEC",
+  "issuer": {
+    "fr": "ISO / IEC",
+    "en": "ISO / IEC"
+  },
   "url": "https://www.iso.org/standard/27001",
   "publishedOn": "2022",
   "lastVerifiedOn": null,
-  "version": "Édition 2022 (d’après la rédaction ; déjà consignée « non vérifiée » dans docs/FACT-CHECK.md)",
+  "version": {
+    "fr": "Édition 2022 (d’après la rédaction ; déjà consignée « non vérifiée » dans docs/FACT-CHECK.md)",
+    "en": "2022 edition (from the author’s knowledge; already recorded as unverified in docs/FACT-CHECK.md)"
+  },
   "language": "en",
   "domain": "iso27001",
   "labs": [
@@ -23,7 +29,10 @@ export const REF_9: Reference = {
   "authority": 2,
   "requirements": [
     {
-      "loc": "métadonnées uniquement",
+      "loc": {
+        "fr": "métadonnées uniquement",
+        "en": "metadata only"
+      },
       "fr": "Norme d’exigences pour un système de management de la sécurité de l’information (clauses 4 à 10 et annexe A). Norme payante : aucune clause reproduite ; l’AI Lab n’évalue pas la conformité à la norme.",
       "en": "Requirements standard for an information security management system (clauses 4 to 10 and Annex A). Paid standard: no clause reproduced; AI Lab does not assess conformity to the standard."
     }

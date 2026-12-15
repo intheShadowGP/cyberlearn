@@ -7,12 +7,18 @@ export const REF_7: Reference = {
     "fr": "Crise d’origine cyber, les clés d’une gestion opérationnelle et stratégique",
     "en": "Cyber crisis: keys to operational and strategic management"
   },
-  "issuer": "ANSSI",
+  "issuer": {
+    "fr": "ANSSI",
+    "en": "ANSSI"
+  },
   "url": "https://messervices.cyber.gouv.fr/guides/crise-cyber-les-cles-dune-gestion-operationnelle-et-strategique",
   "pdf": "https://messervices.cyber.gouv.fr/documents-guides/anssi-guide-gestion_crise_cyber.pdf",
   "publishedOn": "2021-12-06",
   "lastVerifiedOn": "2026-12-15",
-  "version": "Version 1.0 – décembre 2021 (ANSSI-PA-089)",
+  "version": {
+    "fr": "Version 1.0 – décembre 2021 (ANSSI-PA-089)",
+    "en": "Version 1.0 – December 2021 (ANSSI-PA-089)"
+  },
   "language": "fr",
   "domain": "continuity",
   "labs": [
@@ -26,12 +32,18 @@ export const REF_7: Reference = {
   "authority": 3,
   "requirements": [
     {
-      "loc": "partie 1 (fiches 1 à 7)",
+      "loc": {
+        "fr": "partie 1 (fiches 1 à 7)",
+        "en": "part 1 (sheets 1 to 7)"
+      },
       "fr": "Se préparer : connaître et maîtriser ses systèmes d’information, socle de capacités opérationnelles, stratégie de communication de crise, organisation de crise adaptée au scénario cyber, capacités de réponse à incident, assurances, entraînement.",
       "en": "Prepare: know and control your information systems, operational capability baseline, crisis communication strategy, crisis organisation adapted to the cyber scenario, incident response capabilities, insurance, training."
     },
     {
-      "loc": "partie 2 (fiches 8 à 12)",
+      "loc": {
+        "fr": "partie 2 (fiches 8 à 12)",
+        "en": "part 2 (sheets 8 to 12)"
+      },
       "fr": "Réagir : activer et piloter le dispositif de crise, soutenir les équipes, activer les réseaux de soutien, communiquer efficacement.",
       "en": "Respond: activate and steer the crisis set-up, support teams, activate support networks, communicate effectively."
     }
