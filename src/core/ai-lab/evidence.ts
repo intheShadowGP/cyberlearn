@@ -17,7 +17,7 @@ export function rubricVocabulary(rubric: Rubric): string[] {
 }
 
 /** Nombre de jetons hors mots-outils couverts par le vocabulaire du barème (termes composés « a+b » éclatés). */
-function vocabularyTokens(folded: string, regexes: RegExp[]): number {
+function vocabularyIndexes(folded: string, regexes: RegExp[]): Set<number> {
   const covered = new Set<number>();
   const toks = [...folded.matchAll(/[a-z0-9]+/g)];
   for (const re of regexes) {
@@ -33,7 +33,7 @@ function vocabularyTokens(folded: string, regexes: RegExp[]): number {
       });
     }
   }
-  return covered.size;
+  return covered;
 }
 
 export interface SubstantiveInfo {
@@ -47,8 +47,9 @@ export interface SubstantiveInfo {
  *  - doublon exact d'un segment antérieur : non substantiel ;
  *  - en-tête de tableau : situe les colonnes, n'est pas une preuve ;
  *  - ligne de tableau : au moins deux cellules renseignées et une densité de mots du barème ≤ 70 % ;
- *  - phrase / élément de liste : au moins 5 mots, densité de mots du barème ≤ 50 %, au moins 15 % de
- *    mots-outils (ou 9 mots), et pas une énumération de mots-clés (séparateurs > 30 % des mots).
+ *  - phrase / élément de liste : au moins 5 mots, densité de mots du barème ≤ 50 %, au moins 2 mots libres
+ *    distincts, au moins 15 % de mots-outils (ou 9 mots), ni énumération de mots-clés (séparateurs > 30 %
+ *    des mots) ni gabarit répété (plus de 40 % de trigrammes en doublon).
  *  Une chaîne de mots-clés n'est donc jamais une preuve, même si chaque mot est « le bon ».
  */
 export function markSubstantive(doc: ParsedDoc, rubric: Rubric): SubstantiveInfo {
@@ -59,7 +60,8 @@ export function markSubstantive(doc: ParsedDoc, rubric: Rubric): SubstantiveInfo
   let duplicates = 0;
   for (const seg of doc.segments) {
     const toks = tokens(seg.folded);
-    const voc = vocabularyTokens(seg.folded, vocab);
+    const covered = vocabularyIndexes(seg.folded, vocab);
+    const voc = covered.size;
     const stop = toks.filter((t) => STOPWORDS.has(t)).length;
     const density = toks.length ? voc / toks.length : 0;
     const dup = seen.has(seg.folded);
@@ -75,7 +77,13 @@ export function markSubstantive(doc: ParsedDoc, rubric: Rubric): SubstantiveInfo
       const stopRatio = toks.length ? stop / toks.length : 0;
       const seps = (seg.text.match(/[,;/]/g) ?? []).length;
       const chain = seg.words > 0 && seps / seg.words > 0.3 && stopRatio < 0.25;
-      ok = seg.words >= 5 && density <= 0.5 && (stopRatio >= 0.15 || seg.words >= 9) && !chain && !dup;
+      // Mots « libres » distincts : ni mots-outils, ni vocabulaire du barème, ni nombres. Un gabarit répété
+      // (« et notre X et notre Y… ») n'en contient presque aucun.
+      const free = new Set(toks.filter((t, i) => !covered.has(i) && !STOPWORDS.has(t) && !/^\d+$/.test(t)));
+      const skeleton = toks.map((t, i) => (covered.has(i) ? 'T' : /^\d+$/.test(t) ? 'N' : t));
+      const grams = skeleton.slice(0, -2).map((_, i) => skeleton.slice(i, i + 3).join(' '));
+      const templated = grams.length >= 6 && (grams.length - new Set(grams).size) / grams.length >= 0.4;
+      ok = seg.words >= 5 && density <= 0.5 && free.size >= 2 && (stopRatio >= 0.15 || seg.words >= 9) && !chain && !templated && !dup;
     }
     seg.substantive = ok;
     if (voc > 0 && seg.kind !== 'header') {

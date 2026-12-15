@@ -44,10 +44,10 @@ export function sanitizeDocument(raw: string): { text: string; neutralized: numb
 const ABBR = /\b(art|al|ex|cf|etc|env|no|fig|ref|vs|resp|min|max|approx|c-à-d)\./gi;
 
 function splitSentences(paragraph: string): string[] {
-  const protectedText = paragraph.replace(ABBR, (m) => m.replace('.', '\u0001'));
+  const protectedText = paragraph.replace(ABBR, (m) => m.replace('.', '\uE000'));
   return protectedText
     .split(/(?<=[.!?;])\s+(?=[\p{Lu}\p{N}"«(])/u)
-    .map((s) => s.replace(/\u0001/g, '.').trim())
+    .map((s) => s.replace(/\uE000/g, '.').trim())
     .filter(Boolean);
 }
 

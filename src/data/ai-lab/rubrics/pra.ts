@@ -131,7 +131,7 @@ export const PRA_RUBRIC: Rubric = {
       els: [
         el('rto', 'RTO par application', 'RTO per application', 'rto|recovery time|temps de reprise'),
         el('rpo', 'RPO par application', 'RPO per application', 'rpo|recovery point|perte de donnees maximale|data loss'),
-        el('consistency', 'Cohérence avec sauvegarde et restauration', 'Consistency with backup and restoration', 'sauvegarde|replication|restauration|backup|restoration|coherent|consistent'),
+        el('consistency', 'Cohérence avec sauvegarde et restauration', 'Consistency with backup and restoration', 'sauvegarde|replication|repliq|restauration|backup|restoration|coherent|consistent'),
         el('validation', 'Validation par les métiers / la direction', 'Approval by the business / management', 'valide|metier|direction|approuv|approved|business'),
       ],
       minEl: 3, q: ['number', 'table', 'justification'], minQ: 2, words: 30,

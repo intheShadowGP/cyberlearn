@@ -98,17 +98,21 @@ function evaluateCriterion(doc: ParsedDoc, c: Criterion, violations: Violation[]
   let na = false;
   if (c.naAllowed) {
     const hints = [...c.headingHints, ...c.elements.flatMap((e) => e.terms)];
-    na = substantive.some((s) => NA_RE.test(s.folded) && matchesAny(s.folded, hints) && s.words >= 10 && JUSTIF_RE.test(s.folded));
+    // Le « non applicable » doit figurer sous le titre dédié (ou, sans titre dédié, quelque part) et être justifié.
+    na = substantive.some((s) => NA_RE.test(s.folded) && matchesAny(s.folded, hints) && s.words >= 10 && JUSTIF_RE.test(s.folded) && (!sectionFound || scope.has(s.section)));
   }
 
   const anyCount = covered.length;
   const base = anyCount === 0 && !na ? 'none' : 'some';
   let state: CriterionState;
-  if (na && anyCount < c.minElements) state = 'na-justified';
+  if (na && scopeCount < c.minElements) state = 'na-justified';
   else if (base === 'none') state = sectionFound ? 'mentioned' : 'absent';
   else if (scopeCount >= c.minElements && devWords >= c.minWords) state = detected.length >= c.minQuality ? 'justified' : 'developed';
   else if (anyCount >= c.minElements && evWords >= Math.floor(c.minWords * 0.5)) state = 'developed';
   else state = 'mentioned';
+
+  // Un critère bloquant exige une section dédiée : des mots épars dans d'autres sections ne suffisent pas.
+  if (c.blocking && !sectionFound && (state === 'developed' || state === 'justified')) state = 'mentioned';
 
   // Contradictions : une incohérence majeure sur le critère le fait passer à « contradictoire ».
   const mine = violations.filter((v) => v.criteria.includes(c.id));

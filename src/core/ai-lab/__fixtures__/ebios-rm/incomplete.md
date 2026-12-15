@@ -26,3 +26,28 @@ SS1 : le groupe cybercriminel SR1 chiffre le dossier patient en passant par le p
 ## Mesures
 
 Une authentification multifacteur et une sauvegarde hors ligne sont prévues pour réduire le risque.
+
+## Atelier 4 – Scénarios opérationnels
+
+| Scénario opérationnel | Scénario stratégique | Mode opératoire | Vraisemblance |
+| --- | --- | --- | --- |
+| SO1 Rançongiciel via accès de maintenance | SS1 | Reconnaissance, vol d'identifiants, intrusion, chiffrement | 3 |
+
+La vraisemblance de SO1 est de niveau 3, car l'accès distant n'est pas protégé par une authentification multifacteur.
+
+## Atelier 5 – Traitement du risque et mesures
+
+| Mesure | Scénarios traités | Stratégie | Responsable | Échéance |
+| --- | --- | --- | --- | --- |
+| M1 Authentification multifacteur sur les accès de maintenance | SO1 | Réduire | RSSI | 3 mois |
+| M2 Sauvegarde hors ligne du dossier patient | SO1 | Réduire | Responsable infrastructure | 6 mois |
+
+Le risque résiduel de SO1 est accepté par le directeur de l'établissement et suivi chaque trimestre.
+
+## Parties prenantes de l'écosystème
+
+| Partie prenante | Dépendance | Pénétration | Maturité | Confiance | Niveau de menace |
+| --- | --- | --- | --- | --- | --- |
+| Prestataire de maintenance | 3 | 4 | 2 | 2 | 3,0 |
+
+Le prestataire de maintenance présente le niveau de menace le plus élevé, car il dispose d'un accès distant peu contrôlé.

@@ -27,3 +27,18 @@ Une cellule de crise est activée par le directeur général lorsqu'une activit�
 ## 6. Tests
 
 Un exercice est organisé chaque année.
+
+## 7. Dépendances
+
+Chaque activité critique dépend d'applications, du réseau étendu, de l'alimentation électrique et d'un prestataire d'hébergement, que la DSI a listés dans une cartographie.
+Les fournisseurs critiques sont soumis à des engagements contractuels de reprise.
+
+## 8. Ressources de continuité
+
+Un site de repli de 40 postes est disponible à Lyon, et le télétravail est possible pour 150 collaborateurs équipés d'un poste portable.
+L'effectif minimal nécessaire à la reprise est de 35 personnes, car les activités critiques exigent des équipes d'astreinte.
+
+## 9. Stratégies de continuité
+
+Deux options ont été étudiées pour le pilotage des tournées : un site de secours dédié et un hébergement cloud de secours. L'hébergement cloud est retenu, car il atteint le RTO pour un coût annuel moindre.
+Le mode dégradé manuel reste le contournement en cas d'échec de la bascule.

@@ -129,7 +129,7 @@ export const TPRM_RUBRIC: Rubric = {
       den: 'The supplier’s subcontractors identified, prior authorisation, requirements passed down, or justified absence.',
       hints: 'sous traitance|cascade|quatrieme partie|subcontract|fourth part|chain',
       els: [
-        el('identified', 'Sous-traitants du fournisseur identifiés', 'Supplier’s subcontractors identified', 'sous traitant|quatrieme partie|subcontractor|fourth part'),
+        el('identified', 'Sous-traitants du fournisseur identifiés', 'Supplier’s subcontractors identified', 'sous traitant|sous traite|quatrieme partie|subcontractor|fourth part'),
         el('authorisation', 'Autorisation préalable', 'Prior authorisation', 'autorisation|accord prealable|authori|prior approval'),
         el('flowdown', 'Exigences répercutées', 'Requirements passed down', 'repercut|memes exigences|flow down|same requirements|pass down'),
         el('concentration', 'Dépendance commune / concentration', 'Common dependency / concentration', 'concentration|dependance commune|point unique|single point'),

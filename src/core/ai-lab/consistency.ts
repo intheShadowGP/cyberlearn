@@ -66,7 +66,7 @@ export function checkConsistency(doc: ParsedDoc, rules: ConsistencyRule[]): Viol
         const backups: number[] = [];
         let replication = false;
         for (const s of doc.segments) {
-          if (/replic|journalis|log shipping|synchrone|point in time|pitr|continuous data|transaction log|journaux de transaction/.test(s.folded)) replication = true;
+          if (/repliq|replic|miroir|mirror|journalis|log shipping|synchrone|point in time|pitr|continuous data|transaction log|journaux de transaction/.test(s.folded)) replication = true;
           if (/\brpo\b|pdma|perte de donnees maximale|data loss/.test(s.folded) && s.kind !== 'header') {
             const m = /(?:rpo|pdma|perte de donnees maximale|data loss)[^.;|\n]{0,50}?(\d+(?:[.,]\d+)?\s*[a-z]+)/.exec(s.folded);
             const d = m ? firstDuration(m[1] ?? '') : undefined;

@@ -24,3 +24,21 @@ Le RTO de l'application de paie est de 4 heures et son RPO de 24 heures, validé
 ## 6. Tests
 
 Un test de restauration est réalisé chaque année.
+
+## 7. Dépendances applicatives
+
+L'application de paie dépend de la base de données, de l'annuaire pour l'authentification et du DNS, comme le montre la cartographie tenue par l'équipe infrastructure.
+Les services socles (annuaire, DNS, réseau) doivent être disponibles avant toute application, car toutes en dépendent.
+
+## 8. Protection des sauvegardes
+
+Les sauvegardes sont chiffrées avant leur départ du site, car les copies hors site sont hébergées chez un tiers.
+Le contrôle d'accès repose sur des droits nominatifs limités à quatre administrateurs, sur une infrastructure indépendante de l'annuaire de production.
+
+## 9. Ordre de reprise
+
+La reprise suit une séquence en trois phases, justifiée par les dépendances : réseau, DNS et annuaire d'abord, puis la base de données, puis l'application de paie, prioritaire du fait de sa criticité.
+
+## 10. Responsabilités
+
+Le directeur général décide de l'activation du plan et le responsable infrastructure pilote la reprise technique avec les équipes d'exploitation. Chaque rôle a un suppléant et une astreinte est assurée.

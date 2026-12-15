@@ -83,7 +83,7 @@ export const PCA_RUBRIC: Rubric = {
       els: [
         el('rpo', 'RPO défini', 'RPO defined', 'rpo|pdma|perte de donnees maximale|recovery point|data loss'),
         el('per-data', 'Valeur par application ou donnée', 'Value per application or data set', 'par application|chaque|donnees critiques|per application|critical data'),
-        el('backup', 'Lien avec sauvegarde ou réplication', 'Link with backup or replication', 'sauvegarde|replication|journalisation|backup|log shipping'),
+        el('backup', 'Lien avec sauvegarde ou réplication', 'Link with backup or replication', 'sauvegarde|replication|repliq|journalisation|backup|log shipping'),
         el('validation', 'Validation par les métiers', 'Approval by the business', 'metier|valide|business|approved|validated'),
       ],
       minEl: 3, q: ['number', 'justification', 'table'], minQ: 2, words: 30,
@@ -134,7 +134,7 @@ export const PCA_RUBRIC: Rubric = {
         el('options', 'Options étudiées', 'Options considered', 'option|solution|variante|alternative'),
         el('choice', 'Choix retenu', 'Chosen option', 'retenu|choisi|selected|chosen|retained|decision'),
         el('degraded', 'Modes dégradés et contournements', 'Degraded modes and workarounds', 'mode degrade|manuel|procedure papier|contournement|degraded|manual|workaround'),
-        el('redundancy', 'Redondance, réplication, site secondaire', 'Redundancy, replication, secondary site', 'redondance|duplication|replication|site secondaire|mirror|redundan|secondary site|cloud'),
+        el('redundancy', 'Redondance, réplication, site secondaire', 'Redundancy, replication, secondary site', 'redondance|duplication|replication|repliq|site secondaire|mirror|redundan|secondary site|cloud'),
         el('cost', 'Rapport coût / bénéfice', 'Cost / benefit', 'cout|benefice|compromis|rapport|cost|trade off|tradeoff|proportionn'),
       ],
       minEl: 3, q: ['justification', 'number', 'role'], minQ: 2, words: 40,
