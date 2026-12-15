@@ -13,10 +13,10 @@ export const REF_9: Reference = {
   },
   "url": "https://www.iso.org/standard/27001",
   "publishedOn": "2022",
-  "lastVerifiedOn": null,
+  "lastVerifiedOn": "2026-12-15",
   "version": {
-    "fr": "Édition 2022 (d’après la rédaction ; déjà consignée « non vérifiée » dans docs/FACT-CHECK.md)",
-    "en": "2022 edition (from the author’s knowledge; already recorded as unverified in docs/FACT-CHECK.md)"
+    "fr": "ISO/IEC 27001:2022, avec l’amendement 1:2024 (action climatique)",
+    "en": "ISO/IEC 27001:2022, with Amendment 1:2024 (climate action)"
   },
   "language": "en",
   "domain": "iso27001",
@@ -41,9 +41,9 @@ export const REF_9: Reference = {
     "fr": "Norme payante non reproduite ; page iso.org inaccessible (HTTP 403). Un exercice AI Lab n’est ni un audit de certification ni une attestation de conformité.",
     "en": "Paid standard not reproduced; iso.org page inaccessible (HTTP 403). An AI Lab exercise is neither a certification audit nor an attestation of conformity."
   },
-  "status": "unverified",
+  "status": "partial",
   "verification": {
-    "fr": "Non vérifié : https://www.iso.org/standard/27001 a renvoyé HTTP 403 (« Just a moment ») le 2026-12-15. Aucun contournement tenté.",
-    "en": "Not verified: https://www.iso.org/standard/27001 returned HTTP 403 (“Just a moment”) on 2026-12-15. No bypass attempted."
+    "fr": "Partiellement vérifié : la page iso.org renvoie HTTP 403 aux clients automatisés (aucun contournement tenté) ; l’édition 2022 et l’amendement 1:2024 (iso.org/standard/88435, publié 2024-02) ont été relevés le 2026-12-15 dans les fiches du catalogue iso.org restituées par un moteur de recherche. Aucune clause lue.",
+    "en": "Partially verified: the iso.org page returns HTTP 403 to automated clients (no bypass attempted); the 2022 edition and Amendment 1:2024 (iso.org/standard/88435, published 2024-02) were noted on 2026-12-15 from iso.org catalogue entries returned by a search engine. No clause read."
   }
 };

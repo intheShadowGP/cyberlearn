@@ -8,12 +8,12 @@ import { crit, el } from './dsl';
 export const ISO_AUDIT_RUBRIC: Rubric = {
   id: 'iso-audit-rubric',
   labId: 'iso27001-audit',
-  version: '1.0.0',
+  version: '1.1.0',
   threshold: 70,
   totalPoints: 100,
   criteria: [
     crit({
-      id: 'scope', fr: 'Périmètre de l’audit', en: 'Audit scope', w: 8, crit: 'critical', block: true,
+      id: 'scope', fr: 'Périmètre de l’audit', en: 'Audit scope', w: 8, crit: 'critical',
       dfr: 'Le périmètre audité (processus, sites, mesures) et ses limites sont précisés.',
       den: 'The audited scope (processes, sites, controls) and its limits are stated.',
       hints: 'perimetre|champ|scope|portee',
@@ -61,7 +61,7 @@ export const ISO_AUDIT_RUBRIC: Rubric = {
       ten: 'State the size and selection of the sample: a conclusion on 3 cases is not worth one on 30.',
     }),
     crit({
-      id: 'evidence', fr: 'Preuves collectées', en: 'Evidence collected', w: 10, crit: 'critical', block: true,
+      id: 'evidence', fr: 'Preuves collectées', en: 'Evidence collected', w: 10, crit: 'critical',
       dfr: 'Des preuves vérifiables (documents, enregistrements, entretiens, observations) sont citées.',
       den: 'Verifiable evidence (documents, records, interviews, observations) is cited.',
       hints: 'preuve|constat|resultat|observation|evidence|finding|result',
@@ -92,7 +92,7 @@ export const ISO_AUDIT_RUBRIC: Rubric = {
       ten: 'An “identifier, requirement, evidence, rating” table makes every finding verifiable.',
     }),
     crit({
-      id: 'gaps', fr: 'Écarts identifiés', en: 'Gaps identified', w: 10, crit: 'critical', block: true,
+      id: 'gaps', fr: 'Écarts identifiés', en: 'Gaps identified', w: 10, crit: 'critical',
       dfr: 'Les écarts sont énoncés avec précision : ce qui est exigé, ce qui est constaté, l’écart.',
       den: 'Gaps are stated precisely: what is required, what is observed, the gap.',
       hints: 'ecart|non conformite|constat|gap|nonconformit|finding',
@@ -204,7 +204,7 @@ export const ISO_AUDIT_RUBRIC: Rubric = {
   consistency: [
     {
       id: 'certification-claim', kind: 'forbidden-claim', severity: 'major', criteria: ['report'],
-      patterns: ['nous certifions|certifiee? iso|certification (?:est )?(?:accordee|delivree|obtenue)|we certify|is certified|certification (?:is |was )?(?:granted|issued|awarded)'],
+      patterns: ['vaut certification|tient lieu de certification|equivaut a une certification|is equivalent to (?:a )?certification|serves as (?:a )?certification|nous certifions|certifiee? iso|certification (?:est )?(?:accordee|delivree|obtenue)|we certify|is certified|certification (?:is |was )?(?:granted|issued|awarded)'],
       message: { fr: 'Le rapport revendique une certification : un audit interne n’en délivre aucune.', en: 'The report claims a certification: an internal audit issues none.' },
     },
     {

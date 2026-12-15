@@ -2,7 +2,7 @@
 
 Corpus de **20 documents de référence** qui fondent les barèmes d’AI Lab. Chaque fiche structurée vit dans [src/data/ai-lab/references/](../src/data/ai-lab/references/) (une fiche par fichier, types dans `types.ts`) ; ce catalogue en est la lecture humaine. Il est conforme à la règle du dépôt : un fait non confronté à sa source est marqué « non vérifié » ([PROJECT_RULES.md](../PROJECT_RULES.md), [docs/FACT-CHECK.md](FACT-CHECK.md)).
 
-**Statuts** : 10 vérifié, 6 partiellement vérifié, 4 NON VÉRIFIÉ. **Répartition** : PSSI / gouvernance 4 · PCA / PRA 4 · ISO 27001 3 · EBIOS RM 3 · TPRM 3 · Transversal 3. Dernière vérification à la source : 2026-12-15.
+**Statuts (V1.6.6)** : 10 vérifiées, 9 partiellement vérifiées, 1 remplacée, 0 non vérifiée. Statuts possibles : vérifiée à la source primaire, partiellement vérifiée, non vérifiée, obsolète, remplacée, non applicable. Seules « vérifiée » et « partiellement vérifiée » peuvent fonder une attente précise ; une référence d’un autre statut ne produit **aucune** pénalité (voir [AI_LAB_TRACEABILITY.md](AI_LAB_TRACEABILITY.md)). Les exigences (rang « n » = `idRéférence#n`), leur catégorie et leurs liens vers les 72 critères vivent dans `src/core/ai-lab/reference-engine/` et `src/data/ai-lab/references/links.ts`. **Répartition** : PSSI / gouvernance 4 · PCA / PRA 4 · ISO 27001 3 · EBIOS RM 3 · TPRM 3 · Transversal 3. Dernière vérification à la source : 2026-12-15.
 
 Les références sont des **données** : le moteur d’évaluation ne les exécute jamais et ne s’en sert pas pour noter ; elles sont affichées avec chaque critère (« Sources ») pour que l’apprenant sache sur quoi s’appuie une attente. Aucun texte de norme payante n’est copié : les fiches ISO ne portent que des métadonnées.
 
@@ -26,10 +26,10 @@ Les références sont des **données** : le moteur d’évaluation ne les exécu
 | 05 | `nist-sp800-34r1` | NIST SP 800-34 Rev. 1 : Contingency Planning Guide for Federal Information Systems (document en anglais) | NIST (États-Unis) | PCA / PRA | bonne pratique (4) | US | 2010-05 | 2026-12-15 | vérifié |
 | 06 | `anssi-sauvegarde` | Les essentiels : sauvegarde des systèmes d’information | ANSSI | PCA / PRA | recommandation officielle (3) | FR | 2023-12-06 | 2026-12-15 | vérifié |
 | 07 | `anssi-crise-cyber` | Crise d’origine cyber, les clés d’une gestion opérationnelle et stratégique | ANSSI | PCA / PRA | recommandation officielle (3) | FR | 2021-12-06 | 2026-12-15 | vérifié |
-| 08 | `iso-22301` | ISO 22301:2019 – Sécurité et résilience : systèmes de management de la continuité d’activité – Exigences | ISO | PCA / PRA | exigence normative (2) | INT | 2019 | jamais | NON VÉRIFIÉ |
-| 09 | `iso-27001` | ISO/IEC 27001:2022 – Sécurité de l’information, cybersécurité et protection de la vie privée : systèmes de management de la sécurité de l’information – Exigences | ISO / IEC | ISO 27001 | exigence normative (2) | INT | 2022 | jamais | NON VÉRIFIÉ |
-| 10 | `iso-19011` | ISO 19011:2018 – Lignes directrices pour l’audit des systèmes de management | ISO | ISO 27001 | bonne pratique (4) | INT | 2018 | jamais | NON VÉRIFIÉ |
-| 11 | `iso-27007` | ISO/IEC 27007:2020 – Lignes directrices pour l’audit des systèmes de management de la sécurité de l’information | ISO / IEC | ISO 27001 | bonne pratique (4) | INT | 2020 | jamais | NON VÉRIFIÉ |
+| 08 | `iso-22301` | ISO 22301:2019 – Sécurité et résilience : systèmes de management de la continuité d’activité – Exigences | ISO | PCA / PRA | exigence normative (2) | INT | 2019 | 2026-12-15 (catalogue iso.org via moteur de recherche) | partiellement vérifié |
+| 09 | `iso-27001` | ISO/IEC 27001:2022 – Sécurité de l’information, cybersécurité et protection de la vie privée : systèmes de management de la sécurité de l’information – Exigences | ISO / IEC | ISO 27001 | exigence normative (2) | INT | 2022 | 2026-12-15 (catalogue iso.org via moteur de recherche) | partiellement vérifié |
+| 10 | `iso-19011` | ISO 19011:2026 (4e éd.) – Lignes directrices pour l’audit des systèmes de management ; remplace l’édition 2018 | ISO | ISO 27001 | bonne pratique (4) | INT | 2026-05 | 2026-12-15 (catalogue iso.org via moteur de recherche) | remplacée |
+| 11 | `iso-27007` | ISO/IEC 27007:2020 – Lignes directrices pour l’audit des systèmes de management de la sécurité de l’information | ISO / IEC | ISO 27001 | bonne pratique (4) | INT | 2020 | 2026-12-15 (catalogue iso.org via moteur de recherche) | partiellement vérifié |
 | 12 | `anssi-ebios-rm` | La méthode EBIOS Risk Manager – Le guide | ANSSI | EBIOS RM | exemple méthodologique (4) | FR | 2018-10-09 | 2026-12-15 | vérifié |
 | 13 | `anssi-amrae-risque-numerique` | Maîtrise du risque numérique : l’atout confiance (ANSSI et AMRAE) | ANSSI et AMRAE | EBIOS RM | bonne pratique (4) | FR | 2019-11-18 | 2026-12-15 | partiellement vérifié |
 | 14 | `anssi-homologation` | L’homologation de sécurité des systèmes d’information (fiche méthode pour les décideurs) | ANSSI | EBIOS RM | recommandation officielle (3) | FR | 2025-04-01 | 2026-12-15 | vérifié |
@@ -145,49 +145,49 @@ Les références sont des **données** : le moteur d’évaluation ne les exécu
 
 - **Identifiant** : `iso-22301` — **Émetteur** : ISO — **Langue** : anglais — **Juridiction** : INT
 - **URL officielle** : https://www.iso.org/standard/75106.html
-- **Publication** : 2019 — **Version / édition** : 2e édition, 2019 (d’après la rédaction, non confirmé)
-- **Dernière vérification** : jamais (source inaccessible) — **Statut** : NON VÉRIFIÉ
+- **Publication** : 2019 — **Version / édition** : 2e édition 2019 avec amendement 1:2024 ; 3e édition en projet
+- **Dernière vérification** : 2026-12-15 (catalogue iso.org via moteur de recherche ; page non lue directement) — **Statut** : PARTIELLEMENT VÉRIFIÉ
 - **Nature** : exigence normative (niveau 2) — **Domaine** : PCA / PRA — **Laboratoires** : pca-writing, pra-writing
 - **Exigences ou recommandations exploitables** (synthèses originales) :
   - *métadonnées uniquement* : Norme d’exigences pour un système de management de la continuité d’activité (norme payante : aucune clause reproduite ici ; seule la finalité générale est rappelée).
 - **Limites d’application** : Norme payante dont le contenu n’est pas reproduit ; la page iso.org renvoie une protection anti-robot (HTTP 403) : édition et date non confirmées à la source. À confirmer avant toute décision.
-- **Ce qui a réellement été lu** : Non vérifié : https://www.iso.org/standard/75106.html a renvoyé HTTP 403 (« Just a moment ») le 2026-12-15. Aucun contournement tenté. Métadonnées issues de la connaissance du rédacteur.
+- **Ce qui a réellement été lu** : Partiellement vérifié : édition 2019 + amendement 1:2024 (iso.org/standard/88412) et projet de 3e édition (iso.org/standard/93606) relevés dans le catalogue iso.org restitué par un moteur de recherche ; page non lue directement (HTTP 403, aucun contournement). Aucune clause lue.
 
 ### 09. ISO/IEC 27001:2022 – Sécurité de l’information, cybersécurité et protection de la vie privée : systèmes de management de la sécurité de l’information – Exigences
 
 - **Identifiant** : `iso-27001` — **Émetteur** : ISO / IEC — **Langue** : anglais — **Juridiction** : INT
 - **URL officielle** : https://www.iso.org/standard/27001
-- **Publication** : 2022 — **Version / édition** : Édition 2022 (d’après la rédaction ; déjà consignée « non vérifiée » dans docs/FACT-CHECK.md)
-- **Dernière vérification** : jamais (source inaccessible) — **Statut** : NON VÉRIFIÉ
+- **Publication** : 2022 — **Version / édition** : ISO/IEC 27001:2022 avec amendement 1:2024
+- **Dernière vérification** : 2026-12-15 (catalogue iso.org via moteur de recherche ; page non lue directement) — **Statut** : PARTIELLEMENT VÉRIFIÉ
 - **Nature** : exigence normative (niveau 2) — **Domaine** : ISO 27001 — **Laboratoires** : iso27001-audit, pssi-writing
 - **Exigences ou recommandations exploitables** (synthèses originales) :
   - *métadonnées uniquement* : Norme d’exigences pour un système de management de la sécurité de l’information (clauses 4 à 10 et annexe A). Norme payante : aucune clause reproduite ; l’AI Lab n’évalue pas la conformité à la norme.
 - **Limites d’application** : Norme payante non reproduite ; page iso.org inaccessible (HTTP 403). Un exercice AI Lab n’est ni un audit de certification ni une attestation de conformité.
-- **Ce qui a réellement été lu** : Non vérifié : https://www.iso.org/standard/27001 a renvoyé HTTP 403 (« Just a moment ») le 2026-12-15. Aucun contournement tenté.
+- **Ce qui a réellement été lu** : Partiellement vérifié : édition 2022 + amendement 1:2024 (iso.org/standard/88435, publié 2024-02) relevés dans le catalogue iso.org restitué par un moteur de recherche ; page non lue directement (HTTP 403). Aucune clause lue.
 
-### 10. ISO 19011:2018 – Lignes directrices pour l’audit des systèmes de management
+### 10. ISO 19011:2026 (remplace ISO 19011:2018) – Lignes directrices pour l’audit des systèmes de management
 
 - **Identifiant** : `iso-19011` — **Émetteur** : ISO — **Langue** : anglais — **Juridiction** : INT
-- **URL officielle** : https://www.iso.org/standard/70017.html
-- **Publication** : 2018 — **Version / édition** : 3e édition, 2018 (d’après la rédaction, non confirmé)
-- **Dernière vérification** : jamais (source inaccessible) — **Statut** : NON VÉRIFIÉ
+- **URL officielle** : https://www.iso.org/standard/19011
+- **Publication** : 2026-05 — **Version / édition** : 4e édition (ISO 19011:2026) ; la 3e édition (2018) est indiquée retirée
+- **Dernière vérification** : 2026-12-15 (catalogue iso.org restitué par un moteur de recherche ; page non lue directement, HTTP 403) — **Statut** : REMPLACÉE
 - **Nature** : bonne pratique (niveau 4) — **Domaine** : ISO 27001 — **Laboratoires** : iso27001-audit
 - **Exigences ou recommandations exploitables** (synthèses originales) :
   - *métadonnées uniquement* : Lignes directrices (non exigences) sur la gestion d’un programme d’audit, la conduite d’un audit et la compétence des auditeurs. Norme payante : rien n’est reproduit.
 - **Limites d’application** : Lignes directrices non certifiables ; page iso.org inaccessible (HTTP 403) : édition non confirmée.
-- **Ce qui a réellement été lu** : Non vérifié : https://www.iso.org/standard/70017.html a renvoyé HTTP 403 le 2026-12-15. Aucun contournement tenté.
+- **Ce qui a réellement été lu** : Remplacée : le catalogue iso.org restitué par un moteur de recherche le 2026-12-15 indique ISO 19011:2026 (4e édition, 2026-05) et l’édition 2018 retirée ; page non lue directement (HTTP 403). Le barème AI Lab repose sur des principes d’audit génériques, pas sur des clauses.
 
 ### 11. ISO/IEC 27007:2020 – Lignes directrices pour l’audit des systèmes de management de la sécurité de l’information
 
 - **Identifiant** : `iso-27007` — **Émetteur** : ISO / IEC — **Langue** : anglais — **Juridiction** : INT
 - **URL officielle** : https://www.iso.org/standard/77802.html
-- **Publication** : 2020 — **Version / édition** : Édition 2020 (d’après la rédaction, non confirmé)
-- **Dernière vérification** : jamais (source inaccessible) — **Statut** : NON VÉRIFIÉ
+- **Publication** : 2020 — **Version / édition** : ISO/IEC 27007:2020 (3e éd.) ; 4e édition en projet (DIS)
+- **Dernière vérification** : 2026-12-15 (catalogue iso.org via moteur de recherche ; page non lue directement) — **Statut** : PARTIELLEMENT VÉRIFIÉ
 - **Nature** : bonne pratique (niveau 4) — **Domaine** : ISO 27001 — **Laboratoires** : iso27001-audit
 - **Exigences ou recommandations exploitables** (synthèses originales) :
   - *métadonnées uniquement* : Complète les lignes directrices générales d’audit pour les systèmes de management de la sécurité de l’information. Norme payante : rien n’est reproduit.
 - **Limites d’application** : Lignes directrices non certifiables ; page iso.org inaccessible (HTTP 403) : édition non confirmée.
-- **Ce qui a réellement été lu** : Non vérifié : https://www.iso.org/standard/77802.html a renvoyé HTTP 403 le 2026-12-15. Aucun contournement tenté.
+- **Ce qui a réellement été lu** : Partiellement vérifié : édition 2020 (3e) et projet DIS de 4e édition (iso.org/standard/92416) relevés dans le catalogue iso.org restitué par un moteur de recherche ; page non lue directement (HTTP 403). Aucune clause lue.
 
 ### 12. La méthode EBIOS Risk Manager – Le guide
 
@@ -314,7 +314,7 @@ Les références sont des **données** : le moteur d’évaluation ne les exécu
 
 ## Écarts et réserves honnêtes
 
-- **ISO : quatre références non vérifiées** (ISO 22301, ISO/IEC 27001, ISO 19011, ISO/IEC 27007). `iso.org` répond HTTP 403 (protection anti-robot) ; aucun contournement n’a été tenté. Les trois références du domaine ISO 27001 (27001, 19011, 27007) sont toutes de ce type : **le domaine « audit ISO 27001 » repose donc sur des métadonnées non confirmées**. Les barèmes d’audit ne s’appuient que sur des principes d’audit (preuve, écart, qualification) et ne reprennent aucune clause. Aucune fiche n’est inventée pour compenser.
+- **ISO : quatre références dont aucune clause n’est lue** (ISO 22301, ISO/IEC 27001, ISO 19011, ISO/IEC 27007). `iso.org` répond HTTP 403 (protection anti-robot) ; aucun contournement n’a été tenté. Les éditions ont été relevées le 2026-12-15 dans les fiches du catalogue iso.org restituées par un moteur de recherche (pas par lecture directe des pages) : 22301:2019 + Amd 1:2024, 27001:2022 + Amd 1:2024, 27007:2020, et ISO 19011:2026 qui **remplace** l’édition 2018. Les quatre fiches ne portent que des métadonnées (`exploitable = false`) : elles ne produisent aucune règle de notation. Les 12 critères du barème d’audit ISO 27001 n’ont donc **aucun fondement exploitable vérifié** (« pédagogique ») : ils restent des attentes du laboratoire sur des principes d’audit, jamais présentées comme des exigences de norme.
 - **EUR-Lex** (NIS 2, RGPD, DORA) renvoie HTTP 202 sans contenu aux clients automatisés ; les textes ont été lus dans le navigateur intégré, ce qui ne démontre la lecture que des articles cités. Statut « partiellement vérifié ».
 - **cyber.gouv.fr** est protégé par un service anti-robot ; les guides de l’ANSSI ont été lus sur `messervices.cyber.gouv.fr`, qui héberge les mêmes publications.
 - **ABE (EBA/GL/2026/09)** : les dates de la page ne sont pas recoupées ; le statut « non encore applicable » est relevé tel quel.

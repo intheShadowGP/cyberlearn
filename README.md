@@ -1,4 +1,4 @@
-# CyberAcadémie — V1.6.5
+# CyberAcadémie — V1.6.6
 
 Plateforme d’apprentissage de la cybersécurité, du niveau débutant au niveau expert : cours structurés, laboratoires interactifs exécutés dans le navigateur, évaluations corrigées et expliquées, parcours métiers. Site **statique** (GitHub Pages), **hors ligne** (PWA), **sans compte ni traçage** : la progression reste dans le navigateur. Disponible en **français et en anglais**.
 
@@ -134,6 +134,7 @@ Ce README est le point d’entrée. Chaque sujet a un seul document de référen
 | [docs/AUDIT.md](docs/AUDIT.md) | Journal des audits indépendants, constats et corrections |
 | [docs/AI_LAB_ARCHITECTURE.md](docs/AI_LAB_ARCHITECTURE.md) · [docs/AI_LAB_SCORING.md](docs/AI_LAB_SCORING.md) | AI Lab : architecture, barèmes et méthode de notation, limites |
 | [docs/AI_LAB_REFERENCE_CATALOG.md](docs/AI_LAB_REFERENCE_CATALOG.md) · [REFERENCE_CATALOG.md](REFERENCE_CATALOG.md) | AI Lab : les 20 références et leur statut de vérification |
+| [docs/AI_LAB_HUMAN_EVALUATION.md](docs/AI_LAB_HUMAN_EVALUATION.md) · [docs/AI_LAB_TRACEABILITY.md](docs/AI_LAB_TRACEABILITY.md) · [docs/AI_LAB_AUDIT_V1_6_6.md](docs/AI_LAB_AUDIT_V1_6_6.md) | AI Lab : évaluation humaine (non réalisée), traçabilité des 72 critères, audit |
 | [docs/AI_LAB_PRIVACY.md](docs/AI_LAB_PRIVACY.md) · [docs/AI_LAB_TESTING.md](docs/AI_LAB_TESTING.md) | AI Lab : confidentialité et sécurité, tests et résultats sur les 27 documents |
 
 ## Licence

@@ -16,7 +16,13 @@ export type SourceNature =
 /** Niveau d'autorité : 1 = obligation légale, 2 = exigence normative, 3 = recommandation officielle, 4 = bonne pratique ou méthode. */
 export type AuthorityLevel = 1 | 2 | 3 | 4;
 
-export type VerificationStatus = 'verified' | 'partial' | 'unverified';
+/**
+ * Statut de vérification à la source primaire :
+ *  verified = métadonnées et passages exploités relus à la source ; partial = une partie seulement relue ;
+ *  unverified = non relue ; obsolete = retirée sans remplaçante ; superseded = remplacée par une édition plus récente ;
+ *  not-applicable = hors du champ du laboratoire. Seules « verified » et « partial » peuvent fonder une attente précise.
+ */
+export type VerificationStatus = 'verified' | 'partial' | 'unverified' | 'obsolete' | 'superseded' | 'not-applicable';
 export type RefDomain = 'pssi' | 'continuity' | 'iso27001' | 'ebios-rm' | 'tprm' | 'cross';
 export type LabId = 'pssi-writing' | 'pca-writing' | 'pra-writing' | 'iso27001-audit' | 'ebios-rm' | 'tprm';
 export type Jurisdiction = 'FR' | 'EU' | 'INT' | 'US';

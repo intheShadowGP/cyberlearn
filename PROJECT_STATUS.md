@@ -2,7 +2,7 @@
 
 État réel et actuel, vérifiable dans le dépôt. Historique : [CHANGELOG.md](CHANGELOG.md). Règles et décisions de conception : [PROJECT_RULES.md](PROJECT_RULES.md). Chiffres détaillés et générés : [docs/CURRICULUM.md](docs/CURRICULUM.md) et [docs/QUALITY_METRICS.md](docs/QUALITY_METRICS.md).
 
-**Version affichée : V1.6.5** (site : https://intheshadowgp.github.io/cyberlearn/, publié depuis `main` par GitHub Actions). Contenu et évolutions : [CHANGELOG.md](CHANGELOG.md).
+**Version affichée : V1.6.6** (site : https://intheshadowgp.github.io/cyberlearn/, publié depuis `main` par GitHub Actions). Contenu et évolutions : [CHANGELOG.md](CHANGELOG.md).
 
 ## Contenu (au dernier inventaire généré)
 
@@ -26,7 +26,9 @@ Cours, évaluations et examens, parcours, progression persistante (IndexedDB), c
 
 Nouvelle section de navigation : six laboratoires de rédaction de livrables GRC (PSSI, PCA, PRA, audit interne ISO 27001, EBIOS RM, TPRM), évalués par un moteur de règles local (barèmes de 100 points, 12 critères, bloquants, seuil 70), corpus de 20 références (10 vérifiées, 6 partielles, 4 non vérifiées dont les 4 ISO), 27 documents de test fictifs, magasin IndexedDB `aiLab` (schéma v3), sauvegarde au format 3. Elle n’entre pas dans les décomptes de laboratoires (43) ni dans l’XP. Détail : [docs/AI_LAB_ARCHITECTURE.md](docs/AI_LAB_ARCHITECTURE.md), [docs/AI_LAB_SCORING.md](docs/AI_LAB_SCORING.md), [docs/AI_LAB_REFERENCE_CATALOG.md](docs/AI_LAB_REFERENCE_CATALOG.md), [docs/AI_LAB_PRIVACY.md](docs/AI_LAB_PRIVACY.md), [docs/AI_LAB_TESTING.md](docs/AI_LAB_TESTING.md).
 
-Limites propres à AI Lab : moteur lexical et structurel, pas sémantique (ni certification, ni validation juridique, ni expertise humaine) ; barèmes non relus par un praticien ; textes ISO non lus (iso.org renvoie 403) ; date d’application de DORA reprise de FACT-CHECK sans relecture ; bourrage simple détecté, texte creux mais fluent non garanti détecté ; aucun fournisseur sémantique branché ; parcours non mesuré avec de vrais apprenants.
+**V1.6.6** : moteur 2.0.0 (analyse contextuelle déterministe, notation séparée, confiance, preuves localisées), moteur de référentiel avec 72 critères tracés, 87 documents de test, statuts des références révisés (10 vérifiées, 9 partielles, 1 remplacée). **Évaluation humaine non réalisée** : aucune précision pédagogique mesurée. Voir [docs/AI_LAB_HUMAN_EVALUATION.md](docs/AI_LAB_HUMAN_EVALUATION.md), [docs/AI_LAB_TRACEABILITY.md](docs/AI_LAB_TRACEABILITY.md), [docs/AI_LAB_AUDIT_V1_6_6.md](docs/AI_LAB_AUDIT_V1_6_6.md).
+
+Limites propres à AI Lab (V1.6.5, toujours valables sauf précision) : moteur lexical et structurel, pas sémantique (ni certification, ni validation juridique, ni expertise humaine) ; barèmes non relus par un praticien ; textes ISO non lus (iso.org renvoie 403) ; date d’application de DORA reprise de FACT-CHECK sans relecture ; bourrage simple détecté, texte creux mais fluent non garanti détecté ; aucun fournisseur sémantique branché ; parcours non mesuré avec de vrais apprenants.
 
 ## Limites connues et risques résiduels
 

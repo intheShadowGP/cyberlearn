@@ -172,4 +172,20 @@ describe('export et import (format 3)', () => {
     const tooMany = { ...raw, submissions: Array.from({ length: AI_LAB_MAX_SUBMISSIONS + 1 }, () => rec.submissions[0]) };
     expect(() => validateAiLabRecord(tooMany)).toThrow();
   });
+
+  it('relit un rapport V1.6.5 (sans champs du moteur 2) et refuse des champs du moteur 2 falsifiés', async () => {
+    await submit(R.labId, GOOD, R, 1);
+    const rec = (await listRecords())[0]!;
+    const rep = JSON.parse(JSON.stringify(rec.submissions[0]!.report)) as Record<string, unknown> & { criteria: Record<string, unknown>[]; confidence: { score: number }; unanalysable: { code: string }[] };
+    // Rapport du moteur 1 : méthode lexicale, aucun champ de confiance, de localisation ni de motifs.
+    const legacy = JSON.parse(JSON.stringify(rep)) as typeof rep;
+    legacy.method = 'lexical-structural';
+    for (const k of ['referentialVersion', 'rulesApplied', 'confidence', 'unanalysable', 'context', 'rejections', 'providerNotes']) delete legacy[k];
+    for (const c of legacy.criteria) for (const k of ['deepElements', 'negatedElements', 'satisfied', 'grounding', 'reasons', 'scopeVia']) delete c[k];
+    expect(validateReport(legacy).method).toBe('lexical-structural');
+    expect(validateReport(rep).confidence?.level).toBeDefined();
+    expect(() => validateReport({ ...rep, confidence: { ...rep.confidence, score: 500 } })).toThrow();
+    expect(() => validateReport({ ...rep, unanalysable: [{ code: 'x', count: 1 }] })).toThrow();
+    expect(() => validateReport({ ...rep, method: 'ai' })).toThrow();
+  });
 });

@@ -103,7 +103,8 @@ describe('barèmes', () => {
       expect(c.sources.length, c.id).toBeGreaterThan(0);
       expect(c.headingHints.length, c.id).toBeGreaterThan(0);
     }
-    expect(r.criteria.some((c) => c.blocking)).toBe(true);
+    // Le barème d'audit ISO n'a aucun fondement exploitable vérifié : décision V1.6.6, aucun critère bloquant.
+    expect(r.criteria.some((c) => c.blocking)).toBe(lab !== 'iso');
   });
 
   it.each(LAB_IDS)('%s : les règles de cohérence visent des critères existants', (lab) => {
@@ -114,9 +115,9 @@ describe('barèmes', () => {
 });
 
 describe('documents de test fictifs (24 documents français)', () => {
-  it.each(LAB_IDS)('%s : excellent = validé et au moins 80/100', (lab) => {
+  it.each(LAB_IDS)('%s : excellent = validé et au moins 75/100 (moteur 2 : exigence de détail vérifiable)', (lab) => {
     const r = run(lab, 'excellent');
-    expect(r.scoreCenti / 100).toBeGreaterThanOrEqual(80);
+    expect(r.scoreCenti / 100).toBeGreaterThanOrEqual(75);
     expect(r.status).toBe('validated');
     expect(r.blockers).toEqual([]);
     expect(r.violations).toEqual([]);
@@ -133,7 +134,8 @@ describe('documents de test fictifs (24 documents français)', () => {
     const r = run(lab, 'insufficient');
     expect(r.status).toBe('not-validated');
     expect(r.scoreCenti / 100).toBeLessThan(15);
-    expect(r.blockers.length).toBeGreaterThan(0);
+    if (lab === 'iso') expect(r.blockers).toEqual([]);
+    else expect(r.blockers.length).toBeGreaterThan(0);
     expect(r.recommendations.length).toBeGreaterThan(0);
   });
 
@@ -226,7 +228,7 @@ describe('états d’un critère : au-delà du mot-clé', () => {
   it('distingue absent, mentionné, développé sans justification et correctement justifié', () => {
     expect(crit(run('pssi', 'insufficient'), 'risk').state).toBe('absent');
     const states = new Set(run('pssi', 'incomplete').criteria.map((c) => c.state));
-    expect(states.has('mentioned')).toBe(true);
+    expect(states.has('partial')).toBe(true);
     expect(states.has('developed')).toBe(true);
     expect(crit(run('pssi', 'excellent'), 'risk').state).toBe('justified');
     // Les mêmes mots, sans développement : ni « développé » ni « justifié ».
@@ -378,7 +380,7 @@ describe('rapport : recommandations et comparaison de deux tentatives', () => {
     const r = run('pssi', 'excellent');
     const json = JSON.stringify(r);
     expect(json).not.toMatch(/https?:\/\//);
-    expect(r.method).toBe('lexical-structural');
+    expect(r.method).toBe('contextual');
   });
 });
 

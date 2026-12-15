@@ -73,19 +73,22 @@ export function parseDocument(raw: string, neutralized = 0): ParsedDoc {
   const stack: number[] = [0];
   let cur = 0;
   let para: string[] = [];
+  let paraStart = 0;
+  let lineNo = 1;
 
-  const push = (section: number, t: string, kind: Segment['kind'], table?: number) => {
+  const push = (section: number, t: string, kind: Segment['kind'], table?: number, from = lineNo, to = lineNo) => {
     const clean = t.replace(/\*\*|__|`/g, '').replace(/\s+/g, ' ').trim();
     if (!clean) return;
-    segments.push({ id: segments.length, section, text: clean, folded: fold(clean), words: countWords(clean), kind, table, substantive: true });
+    segments.push({ id: segments.length, section, text: clean, folded: fold(clean), words: countWords(clean), kind, table, substantive: true, line: from, lineEnd: to });
   };
   const flush = () => {
-    if (para.length) for (const s of splitSentences(para.join(' '))) push(cur, s, 'sentence');
+    if (para.length) for (const s of splitSentences(para.join(' '))) push(cur, s, 'sentence', undefined, paraStart, paraStart + para.length - 1);
     para = [];
   };
 
   for (let i = 0; i < lines.length; i++) {
     const line = lines[i] ?? '';
+    lineNo = i + 1;
     if (!line.trim()) { flush(); continue; }
     const h = HEADING.exec(line);
     if (h) {
@@ -109,6 +112,7 @@ export function parseDocument(raw: string, neutralized = 0): ParsedDoc {
       i += 1;
       while (i + 1 < lines.length && TABLE_ROW.test(lines[i + 1] ?? '') && (lines[i + 1] ?? '').trim() && (lines[i + 1]?.match(/\|/g)?.length ?? 0) >= 1) {
         i++;
+        lineNo = i + 1;
         const row = cells(lines[i] ?? '');
         t.rows.push(row);
         push(cur, row.join(' | '), 'row', t.index);
@@ -121,6 +125,7 @@ export function parseDocument(raw: string, neutralized = 0): ParsedDoc {
       push(cur, it[1] ?? '', 'item');
       continue;
     }
+    if (!para.length) paraStart = i + 1;
     para.push(line.trim());
   }
   flush();
