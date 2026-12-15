@@ -2,7 +2,7 @@
 
 Historique synthétique des versions et des évolutions importantes. Le détail se lit dans l’historique Git de `main` ; l’état actuel est dans [PROJECT_STATUS.md](PROJECT_STATUS.md). Les dates sont celles des commits ; les numéros de version sont ceux de `package.json` (V1.0.0, V1.4.3, V1.6.2, V1.6.3, V1.6.4 : aucun autre numéro n’a été publié).
 
-## Branche `feature/v1.6.6-ai-lab-reliability` (non fusionnée ; version affichée inchangée à 1.6.5 — décision de numérotation à prendre)
+## V1.6.6 — fiabilisation du moteur AI Lab
 
 - **AI Lab — fiabilisation du moteur (2.0.0).** Analyse contextuelle déterministe (négations, gabarits, injections, détail vérifiable, valeurs chiffrées exigées, annexes, synonymes), état « partiel », notation séparée de l'analyse, preuves localisées par ligne, motifs de perte, indicateur de confiance et éléments non analysables, versions du moteur/barème/référentiel dans le rapport.
 - Moteur de référentiel (`src/core/ai-lab/reference-engine/`) : exigences typées, liens critères ↔ exigences (72 critères tracés), filtrage par contexte, matrice de traçabilité ; une source non vérifiée ou de métadonnées ne produit aucune pénalité.
