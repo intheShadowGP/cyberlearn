@@ -1,6 +1,6 @@
 # AI Lab — architecture
 
-AI Lab est une section de rédaction et d’évaluation de livrables GRC (gouvernance, risques, conformité). L’apprenant écrit le document ; un moteur de règles local l’évalue critère par critère. Il n’y a ni chatbot, ni API externe, ni clé, ni modèle d’IA : le moteur est lexical et structurel (voir [AI_LAB_SCORING.md](AI_LAB_SCORING.md)).
+AI Lab est une section de rédaction et d’évaluation de livrables GRC (gouvernance, risques, conformité). L’apprenant écrit le document ; un moteur de règles local l’évalue critère par critère. Il n’y a ni chatbot, ni API externe, ni clé, ni modèle d’IA : depuis la V1.6.6 (moteur 2.0.0) le moteur est une **analyse contextuelle déterministe** (règles explicites sur la phrase, son détail, la structure et le contexte), suivie d’une notation séparée (voir [AI_LAB_SCORING.md](AI_LAB_SCORING.md)). Ce n’est **pas** une compréhension sémantique.
 
 ## Vue d’ensemble
 
@@ -23,20 +23,44 @@ src/i18n/{fr,en}/ailab.ts  messages de l’interface (clés ail.*)
 | `signals.ts` | Détecteurs d’indicateurs de qualité : valeur chiffrée, rôle, justification, référence, périodicité. |
 | `evidence.ts` | Segments « substantiels » (garde-fou contre le bourrage de mots-clés). |
 | `consistency.ts` | Règles de cohérence pilotées par les données du barème. |
-| `engine.ts` | Évaluation d’un critère (états, plafonds), score, bloquants, recommandations. |
+| `engine.ts` | Analyse (preuves, états proposés), cohérence, confiance, éléments non analysables, recommandations. Version 2.0.0. |
+| `scoring.ts` | Notation déterministe séparée de l'analyse : plafonds par état, poids des éléments, pénalités, motifs de perte. |
+| `semantic.ts` | Règles contextuelles : négation, gabarits « à définir », instructions injectées, détail vérifiable, valeurs chiffrées exigées, contexte déclaré (entité financière, NIS 2). |
+| `synonyms.ts` | Groupes de formulations équivalentes (FR/EN) étendant les termes attendus. |
+| `semantic-contract.ts` | Validation de la sortie d'un fournisseur sémantique (JSON, schéma, extraits retrouvables, références connues, injection). |
+| `reference-engine/` | Moteur de référentiel : exigences typées, liens critères ↔ exigences, filtrage par contexte, fondement des critères, matrice de traçabilité. |
+| `human-eval.ts`, `eval-cases.ts` | Métriques de comparaison à des évaluations humaines et corpus de cas (87 documents fictifs). |
 | `report.ts` | Comparaison de deux rapports, formatage des points. |
 | `client.ts` | Surface utilisée par l’interface (import, limites, comptage de mots). |
 
 Le moteur est déterministe : mêmes texte et barème, même rapport, octet pour octet (testé, y compris avec des fins de ligne CRLF). Le rapport est neutre vis-à-vis de la langue : il ne contient que des identifiants et des extraits du document. Les libellés viennent du barème et sont rendus en français ou en anglais par l’interface.
 
-### Interface d’un futur moteur sémantique
+### Pipeline (moteur 2.0.0)
 
-`EvidenceProvider.propose()` permet à un moteur sémantique (IA locale ou distante) de PROPOSER des extraits. Le moteur de règles ne retient une proposition que si l’extrait figure mot pour mot dans un segment substantiel du document, pour un élément et un critère qui existent. Les autres sont comptées dans `rejectedProposals`. Un fournisseur n’attribue jamais de points ni d’état. Aucun fournisseur n’est branché par défaut ; la détection par mots-clés n’est jamais présentée comme une compréhension sémantique.
+```
+Document → extraction (sections, phrases, tableaux, n° de ligne)
+        → exclusion des segments non probants (bourrage, doublons, gabarits, injections)
+        → ANALYSE par critère : éléments affirmés (jamais niés), détail vérifiable, section dédiée (titre ou annexe),
+          valeurs chiffrées exigées, « non applicable » justifié → état PROPOSÉ
+        → COHÉRENCE : règles du barème + contradiction générique « nié dans sa section, affirmé ailleurs »
+        → NOTATION (scoring.ts) : applique les poids du barème à l'état et aux mesures
+        → RAPPORT : note, statut, états, preuves localisées, motifs de perte, confiance, limites, versions
+```
+
+États de preuve : absent, mentionné, partiel, développé, justifié, contradictoire, non applicable justifié. Seuls développé, justifié et non applicable justifié **satisfont** un critère ; une mention ne le satisfait jamais.
+
+### Moteur de référentiel (`reference-engine/`)
+
+Indépendant de l'interface. Il charge les 20 fiches, en tire des **exigences** (`idRéférence#n`) typées — obligation légale, exigence normative, recommandation officielle, bonne pratique, élément pédagogique facultatif — avec périmètre, autorité, statut de vérification, critères concernés et règle (`context-dependent`, `indicative`, `none`). Les liens critère ↔ exigences sont explicites (`src/data/ai-lab/references/links.ts`), plusieurs-à-plusieurs, sans forcer une référence dans tous les labs. Une exigence dont la source n'est ni vérifiée ni partiellement vérifiée, ou qui n'est qu'une fiche de métadonnées, a la règle `none` : aucune pénalité. Détail : [AI_LAB_TRACEABILITY.md](AI_LAB_TRACEABILITY.md).
+
+### Fournisseur sémantique (interface seulement, aucun branché)
+
+Deux interfaces existent. `EvidenceProvider.propose()` (V1.6.5) propose des extraits. `SemanticProvider.analyze()` (V1.6.6) renvoie une sortie structurée (critère, état proposé, extraits, justification, incertitude, contradictions, éléments manquants, références). Le document est transmis comme une **donnée non fiable**. `semantic-contract.ts` valide : JSON invalide, schéma, critère ou élément inconnu, référence absente du catalogue (sortie entière rejetée), extrait introuvable mot pour mot dans un segment substantiel (écarté), affirmation « développé » sans extrait retrouvé (état ignoré), instruction dans le texte libre (texte vidé). Un fournisseur qui lève une exception est compté (`provider-error`). L'état et les points restent calculés par le moteur ; un désaccord de deux niveaux ou plus avec l'état calculé est noté (`providerNotes`) et réduit la confiance, sans effet sur la note. Aucune API payante, aucun appel réseau.
 
 ### Données (`src/data/ai-lab/`)
 
 - `rubrics/` : un fichier par laboratoire (`pssi`, `pca`, `pra`, `iso-audit`, `ebios-rm`, `tprm`), écrit avec un petit langage de description (`dsl.ts`).
-- `references/` : 20 fiches structurées et `types.ts` (nature, niveau d’autorité, statut de vérification). Voir [AI_LAB_REFERENCE_CATALOG.md](AI_LAB_REFERENCE_CATALOG.md).
+- `references/` : 20 fiches structurées, `types.ts` (nature, niveau d’autorité, statut de vérification), `links.ts` (liens critères ↔ exigences, surcharges d'applicabilité, version du référentiel). Voir [AI_LAB_REFERENCE_CATALOG.md](AI_LAB_REFERENCE_CATALOG.md).
 - `labs/` : mission, contexte d’entreprise fictive, objectif, consignes et informations de mission des six laboratoires, en français et en anglais. Jamais le livrable.
 - `ids.ts` : identifiants des laboratoires (léger, pour le tableau de bord).
 
@@ -60,9 +84,11 @@ Un champ texte (`<textarea>`), pas de contenu éditable : aucun HTML ne peut y v
 
 ## Décisions de conception
 
-- **Un moteur pur et testable** plutôt qu’une logique dans les composants : les 24 documents de test s’évaluent sans navigateur.
+- **Un moteur pur et testable** plutôt qu’une logique dans les composants : les 87 documents de test s’évaluent sans navigateur.
 - **Points en centièmes entiers** : aucune dérive de virgule flottante, comparaisons de seuil exactes.
 - **Barèmes en données** : ajouter un laboratoire ne demande ni code d’évaluation ni test d’interface propre ; les tests de structure (12 critères, 100 points) s’appliquent automatiquement.
+- **Notation séparée de l'analyse** : l'analyse propose un état, `scoring.ts` applique les poids ; aucun composant (ni futur modèle) ne décide librement d'une note.
+- **Stockage compatible** : les rapports V1.6.5 (moteur 1, méthode lexicale) restent lisibles ; les champs du moteur 2 sont optionnels dans `validateReport`.
 - **Magasin dédié** : aucune migration des données existantes ; la suppression d’AI Lab ne touche pas au reste de la progression.
 
 ## Limites

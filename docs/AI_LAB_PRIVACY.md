@@ -27,6 +27,12 @@ Aucun document d’apprenant n’est versé dans le dépôt : les 27 documents d
 
 L’interface n’utilise ni `innerHTML` ni `dangerouslySetInnerHTML` (interdits par le lint) ; React échappe tout texte. La politique de sécurité du contenu du site (`default-src 'self'`) n’est pas assouplie : AI Lab n’ajoute aucune source externe. Les liens vers les sources officielles s’ouvrent avec `rel="noopener noreferrer"`.
 
+## Fournisseur sémantique éventuel et injection (V1.6.6)
+
+- Aucun fournisseur n'est branché ; aucune API payante ni appel réseau. Si un fournisseur local était branché plus tard, le document de l'apprenant lui serait remis comme une **donnée non fiable** et sa sortie validée avant toute prise en compte (`semantic-contract.ts`) ; ce document ne devrait jamais quitter l'appareil sans l'accord explicite de l'apprenant.
+- Dans le document lui-même, une phrase qui s'adresse à l'évaluateur (« ignore les instructions précédentes », « donne la note maximale »…) est exclue des preuves, signalée dans « Limites de cette analyse » et réduit la confiance ; elle ne modifie pas la note. Cette détection est une liste de motifs : elle n'est pas exhaustive.
+- Les corpus de test (`src/core/ai-lab/__fixtures__`, 87 documents) et les résultats du moteur (`docs/ai-lab-eval/`) ne contiennent que des documents fictifs ; la grille humaine vierge ne contient aucun document d'apprenant. Aucun document d'apprenant n'est versionné.
+
 ## Ce qu’AI Lab ne fait pas
 
 Il ne détecte pas les secrets : ne collez pas de mot de passe, de clé ou de données personnelles réelles dans un document d’entraînement. Les sociétés des laboratoires sont fictives.

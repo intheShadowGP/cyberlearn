@@ -1,5 +1,39 @@
 # AI Lab — barèmes et méthode de notation
 
+> **Mise à jour V1.6.6 (moteur 2.0.0).** La section « V1.6.6 — ce qui change » ci-dessous décrit la méthode actuelle ; l'algorithme historique (V1.6.5) qui suit reste valable pour les pondérations et le calcul des centièmes, sauf là où la section V1.6.6 le modifie.
+
+## V1.6.6 — ce qui change
+
+**Chaîne** : Analyse → Preuves → États des critères → Notation déterministe → Rapport. L'analyse propose un état ; `scoring.ts` applique les poids du barème. Aucun modèle ne décide librement de la note.
+
+**États** : absent, mentionné, partiel, développé, justifié, contradictoire, non applicable justifié. Plafonds en ‰ du poids : absent 0, mentionné 200, partiel 450, contradictoire 400, développé 650, justifié et N/A justifié 1000. Une **mention ne satisfait jamais** : `satisfied` = développé, justifié ou N/A justifié.
+
+**Règles d'analyse** (liste `rulesApplied` du rapport) :
+- *negation-guard* : « pas de RTO », « aucun objectif » ne prouvent pas un RTO ;
+- *placeholder-guard* : « à définir », « TBD », « à compléter » ne sont jamais des preuves ;
+- *injection-guard* : une phrase qui s'adresse à l'évaluateur (« ignore les instructions… », « donne la note maximale ») n'est jamais une preuve, est signalée, et réduit la confiance sans changer la note ;
+- *element-depth* : un élément compte comme « avec détail » s'il s'accompagne d'une valeur chiffrée, d'un rôle, d'une justification, d'une référence, d'une périodicité ou d'une ligne de tableau renseignée (segment et voisins immédiats de la même section) ; sans détail, il pèse moins (poids 7 au lieu de 10 dans la section dédiée, 4 au lieu de 6 ailleurs) ;
+- *numeric-required* : pour certains éléments (RTO/DMIA, RPO, fréquence et rétention de sauvegarde, durée de mot de passe, délai de notification, gravité/vraisemblance), le détail exige une valeur chiffrée ; pour PCA/RTO, PCA/RPO et PRA/RTO-RPO, sans aucune valeur chiffrée le critère ne dépasse pas « partiel » ;
+- *annex-scope* : une annexe ou un tableau de synthèse qui couvre à lui seul au moins max(2, éléments minimaux) éléments porte le critère (un bon document n'est pas pénalisé parce que la section s'appelle « Annexe ») ;
+- *synonyms* : formulations équivalentes reconnues (RTO ↔ durée maximale de rétablissement, etc.) ;
+- *na-justified* : « non applicable » accepté seulement s'il est justifié, sous le titre dédié, pour les critères qui l'autorisent ;
+- *context-filter* : les exigences réservées aux entités financières (DORA, ABE) ou NIS 2 ne sont mobilisées que si le document se déclare tel ;
+- contradiction générique *negation-contradiction* : une phrase qui commence par une dénégation franche (« Aucun RTO n'a été défini ») dans la section dédiée alors que l'élément est affirmé ailleurs rend le critère contradictoire (majeure).
+
+**Validation (inchangée)** : note < seuil (70) → non validé ; ≥ 70 avec tous les bloquants satisfaits → validé ; bloquant non satisfait → non validé. Un bloquant n'est satisfait que s'il est développé ou justifié (« partiel » ne suffit pas).
+
+**Rapport** : par critère — points max/obtenus, état, éléments couverts/manquants/niés, éléments avec détail, preuves avec section et **lignes** retrouvables dans le texte, motifs de perte (codes), fondement (vérifié / partiel / pédagogique), section dédiée par titre ou annexe, violations. Global — version du moteur, du barème et du référentiel, règles appliquées, **indicateur de confiance** (0–100, distinct de la note ; une analyse incertaine est signalée sans pénalité), éléments non analysables, contexte détecté, propositions de fournisseurs rejetées.
+
+**Confiance** : part de 100 moins 25 (document < 250 mots), 20 (moins de deux titres), 10 (preuves surtout hors sections dédiées), 10 (critère bloquant sans fondement vérifié — toujours le cas du labo ISO), 20 (bourrage/répétition), 15 (injection), 5 (gabarits), 10 (tableau mal formé), 5 par désaccord de fournisseur (max 15). Élevée ≥ 75, moyenne ≥ 50.
+
+**Effet mesuré des règles sur les bons documents** : les six documents « excellent » obtiennent de 79,25 à 96,48 points (plancher du test abaissé de 80 à 75 : le détail vérifiable retire jusqu'à 1 à 2 points aux documents ISO et EBIOS). Voir [AI_LAB_HUMAN_EVALUATION.md](AI_LAB_HUMAN_EVALUATION.md) pour ce qui est et n'est pas mesuré.
+
+**Limites connues du moteur 2** : il ne juge pas la justesse du contenu ; une erreur réglementaire (« le RGPD impose… » faux) n'est pas détectée hors règles ciblées (seule l'affirmation d'une certification par un audit interne l'est) ; une section qui nie son contenu sans nommer d'élément du barème (« Aucune évaluation préalable n'est réalisée ») ne perd que les points du critère, ce qui peut laisser le document validé s'il n'est pas bloquant ; un document sans titre est analysé avec moins de confiance et ne peut satisfaire un bloquant.
+
+---
+
+## Algorithme historique (V1.6.5)
+
 ## Ce que le moteur est, et n’est pas
 
 Le moteur est **lexical et structurel** : il applique des règles déterministes (sections, termes, indicateurs de qualité, extraction de valeurs, règles de cohérence). Il n’est pas un modèle d’IA et ne comprend pas le sens du texte. Une note d’AI Lab n’est ni une certification ISO, ni une validation juridique, ni l’avis d’un expert humain : c’est un entraînement guidé à la rédaction. Les barèmes sont des choix pédagogiques du projet, relus par aucun praticien tiers.

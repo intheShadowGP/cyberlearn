@@ -14,6 +14,8 @@ import { compareToHumans, intentMismatch, type HumanGrade } from './human-eval';
 import { LAB_IDS } from './fixtures-index';
 import { RUBRICS } from '../../data/ai-lab/rubrics';
 import type { Report } from './types';
+import { REFERENCES } from '../../data/ai-lab/references';
+import { groundingOf, requirementsFor, REFERENTIAL_VERSION } from './reference-engine';
 
 const reports = new Map<string, Report>(EVAL_CASES.map((c) => [c.id, evaluateText(c.text, RUBRICS[c.lab])]));
 
@@ -71,6 +73,15 @@ describe.skipIf(!process.env.AILAB_EVAL)('production des résultats (npm run ail
     const rows = ['caseId;fichier;critere;poids;bloquant;satisfait(oui/non);points;contradiction(oui/non);commentaire;evaluateur'];
     for (const c of EVAL_CASES) for (const cr of RUBRICS[c.lab].criteria) rows.push([c.id, `src/core/ai-lab/__fixtures__/${c.lab === 'iso' ? 'iso-audit' : c.lab === 'ebios' ? 'ebios-rm' : c.lab}/${c.kind}.md`, cr.id, cr.weight, cr.blocking ? 'oui' : 'non', '', '', '', '', ''].join(';'));
     writeFileSync(`${dir}/human-grading-template.csv`, `${rows.join('\n')}\n`);
+    // Matrice de traçabilité générée : référence → exigence → critère → preuve attendue → règle de notation.
+    const md: string[] = [`# Matrice de traçabilité AI Lab (générée, référentiel ${REFERENTIAL_VERSION})`, '', 'Générée par `npm run ailab:eval` à partir des données du dépôt. Ne pas modifier à la main.', '', '| Barème | Critère | Poids | Bloquant | Fondement | Exigences liées (statut, règle) | Preuve attendue (éléments) | Règle de notation |', '| --- | --- | --- | --- | --- | --- | --- | --- |'];
+    for (const rb of Object.values(RUBRICS)) for (const c of rb.criteria) {
+      const rq = requirementsFor(rb.id, c.id).map((q) => `${q.id} (${q.verification}, ${q.rule})`).join(', ');
+      md.push(`| ${rb.id} | ${c.id} | ${c.weight} | ${c.blocking ? 'oui' : 'non'} | ${groundingOf(rb.id, c.id)} | ${rq} | ${c.elements.map((e) => e.label.fr).join(' ; ')} | ≥ ${c.minElements} éléments, ≥ ${c.minQuality} indicateurs, ≥ ${c.minWords} mots${c.naAllowed ? ', N/A justifiable' : ''} |`);
+    }
+    md.push('', '## Références sans exigence exploitable', '');
+    for (const r of REFERENCES.filter((x) => x.status !== 'verified' && x.status !== 'partial')) md.push(`- ${r.id} : ${r.status}`);
+    writeFileSync(`${dir}/traceability-matrix.md`, `${md.join('\n')}\n`);
     const file = `${dir}/human-grades.json`;
     if (!existsSync(file)) { console.log('Évaluation humaine : NON RÉALISÉE (aucun human-grades.json).'); return; }
     const grades = JSON.parse(readFileSync(file, 'utf8')) as HumanGrade[];
