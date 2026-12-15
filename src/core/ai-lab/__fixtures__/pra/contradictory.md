@@ -1,4 +1,4 @@
-# Plan de reprise d'activité informatique – Kérialys
+# Plan de reprise d'activité informatique – Keralys
 
 ## 1. Périmètre technique
 

@@ -1,4 +1,4 @@
-# Évaluation des risques tiers – Assurances Mérovia (société fictive)
+# Évaluation des risques tiers – Assurances Merovia (société fictive)
 
 ## 1. Inventaire des tiers
 

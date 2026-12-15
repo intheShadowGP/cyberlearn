@@ -2,6 +2,14 @@
 
 Historique synthétique des versions et des évolutions importantes. Le détail se lit dans l’historique Git de `main` ; l’état actuel est dans [PROJECT_STATUS.md](PROJECT_STATUS.md). Les dates sont celles des commits ; les numéros de version sont ceux de `package.json` (V1.0.0, V1.4.3, V1.6.2, V1.6.3, V1.6.4 : aucun autre numéro n’a été publié).
 
+## Branche `feature/ai-lab-grc-engine` (non fusionnée, version affichée inchangée)
+
+- **AI Lab.** Nouvelle section de navigation : six laboratoires documentaires (PSSI, PCA, PRA, audit interne ISO 27001, EBIOS RM, TPRM) où l’apprenant rédige et un moteur de règles local évalue (six barèmes de 100 points, critères bloquants, seuil de 70, preuves, incohérences, recommandations, historique, comparaison de deux tentatives).
+- Corpus de 20 références officielles structurées (nature, autorité, statut de vérification) : 10 vérifiées, 6 partielles, 4 non vérifiées (ISO).
+- Stockage : magasin IndexedDB `aiLab` (schéma v3), sauvegarde au format 3 (formats 1 et 2 toujours importables, sans effacer les documents AI Lab existants).
+- 27 documents de test fictifs, tests unitaires, d’intégration et e2e (axe, thèmes, FR/EN, absence de requête externe).
+- Cinq documents : [docs/AI_LAB_ARCHITECTURE.md](docs/AI_LAB_ARCHITECTURE.md), [AI_LAB_SCORING.md](docs/AI_LAB_SCORING.md), [AI_LAB_REFERENCE_CATALOG.md](docs/AI_LAB_REFERENCE_CATALOG.md), [AI_LAB_PRIVACY.md](docs/AI_LAB_PRIVACY.md), [AI_LAB_TESTING.md](docs/AI_LAB_TESTING.md).
+
 ## V1.6.5 — consolidation pédagogique et qualité
 
 - Quatre laboratoires évaluables : `k8s-cluster-policy-lab` (RBAC, NetworkPolicy, Pod Security), `supply-chain-provenance-lab` (signature, provenance, SBOM, VEX), `iso-audit-lab` (constat d’audit rédigé par l’apprenant, barème de 35 points), `crisis-simulation-lab` (injects, jauges, message de crise, RETEX) : 43 laboratoires.

@@ -15,6 +15,8 @@ interface Props {
   initial: string;
   onSubmit: (text: string) => Promise<void>;
   submitting: boolean;
+  /** Permet au parent d'annuler l'enregistrement différé en attente (avant une suppression). */
+  cancelRef?: { current: (() => void) | null };
 }
 
 /**
@@ -22,7 +24,7 @@ interface Props {
  * qui insère de la syntaxe Markdown, un aperçu construit en éléments React, l'enregistrement automatique
  * du brouillon et l'import contrôlé d'un fichier texte.
  */
-export function DocEditor({ labId, initial, onSubmit, submitting }: Props) {
+export function DocEditor({ labId, initial, onSubmit, submitting, cancelRef }: Props) {
   const { t, date } = useI18n();
   const [text, setText] = useState(initial);
   const [save, setSave] = useState<Save>('idle');
@@ -49,6 +51,12 @@ export function DocEditor({ labId, initial, onSubmit, submitting }: Props) {
         .catch(() => setSave('error'));
     }, AUTOSAVE_MS);
   };
+
+  useEffect(() => {
+    if (!cancelRef) return undefined;
+    cancelRef.current = () => { if (timer.current) clearTimeout(timer.current); timer.current = null; };
+    return () => { cancelRef.current = null; };
+  }, [cancelRef]);
 
   // Enregistre sans attendre quand l'apprenant quitte la page ou change de document.
   useEffect(() => () => {

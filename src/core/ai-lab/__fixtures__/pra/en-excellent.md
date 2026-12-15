@@ -1,4 +1,4 @@
-# IT disaster recovery plan – Kérialys (fictional payroll software company)
+# IT disaster recovery plan – Keralys (fictional payroll software company)
 
 ## 1. Technical scope
 

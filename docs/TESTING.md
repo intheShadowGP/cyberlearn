@@ -24,7 +24,7 @@
 | 7 | Progression mise à jour | `progress.test.ts`, `storage-v2.test.ts` ; e2e tableau de bord, profil (XP après lecture d’une section) |
 | 8 | Compétences selon les règles | `levels.test.ts`, `gamification.test.ts` (l’XP ne donne ni niveau ni déverrouillage), `unlock.test.ts` ; e2e déverrouillage par prérequis |
 | 9 | Persistance après fermeture du navigateur | e2e `persistance après fermeture et réouverture` (profil Chromium persistant) |
-| 10 | Export | e2e `sauvegarde : export puis import` ; `storage-v2.test.ts` (format 2, empreinte) |
+| 10 | Export | e2e `sauvegarde : export puis import` ; `storage-v2.test.ts` (format 3, empreinte) ; AI Lab : [AI_LAB_TESTING.md](AI_LAB_TESTING.md) |
 | 11 | Import | mêmes tests ; e2e déverrouillage par import |
 | 12 | Données malformées rejetées | `backup.test.ts` (9 cas), `storage-v2.test.ts` (empreinte, format, révision invalide) ; e2e import malveillant |
 | 13 | Suppression | e2e `paramètres : suppression complète` ; `storage-v2.test.ts` (base réellement détruite) |

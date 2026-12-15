@@ -10,7 +10,7 @@ La version affichée dans l’application est la page `#/confidentialite` (`src/
 | Aucune ressource tierce | CSP `default-src 'self'` (balise meta) ; polices système | Test e2e d’origine ; inspection de `dist/index.html` |
 | Pas de synchronisation | Aucun appel réseau sortant hors fichiers du site | Même test |
 | Données de progression jamais transmises à GitHub | Le service worker ne fait que des requêtes GET de fichiers statiques | Code de `sw-template.js` |
-| Contrôle utilisateur | Export JSON versionné (format 2, empreinte SHA-256), import validé avec confirmation, réinitialisation, suppression complète de la base | Tests unitaires `backup.test.ts`, `storage-v2.test.ts` ; e2e sauvegarde et suppression |
+| Contrôle utilisateur | Export JSON versionné (format 3, empreinte SHA-256 ; les documents AI Lab y sont inclus, voir [AI_LAB_PRIVACY.md](AI_LAB_PRIVACY.md)), import validé avec confirmation, réinitialisation, suppression complète de la base | Tests unitaires `backup.test.ts`, `storage-v2.test.ts` ; e2e sauvegarde et suppression |
 
 ## Ce que GitHub reçoit
 

@@ -22,6 +22,12 @@
 
 Cours, évaluations et examens, parcours, progression persistante (IndexedDB), compétences, révisions de Leitner, glossaire et recherche, onboarding avec test de positionnement par paliers, profil local, export/import, interface et contenus en français et en anglais, PWA hors ligne. La traçabilité des contrôles fonctionnels est dans [docs/TESTING.md](docs/TESTING.md).
 
+## AI Lab (branche `feature/ai-lab-grc-engine`, non fusionnée dans `main`)
+
+Nouvelle section de navigation : six laboratoires de rédaction de livrables GRC (PSSI, PCA, PRA, audit interne ISO 27001, EBIOS RM, TPRM), évalués par un moteur de règles local (barèmes de 100 points, 12 critères, bloquants, seuil 70), corpus de 20 références (10 vérifiées, 6 partielles, 4 non vérifiées dont les 4 ISO), 27 documents de test fictifs, magasin IndexedDB `aiLab` (schéma v3), sauvegarde au format 3. Elle n’entre pas dans les décomptes de laboratoires (43) ni dans l’XP. Détail : [docs/AI_LAB_ARCHITECTURE.md](docs/AI_LAB_ARCHITECTURE.md), [docs/AI_LAB_SCORING.md](docs/AI_LAB_SCORING.md), [docs/AI_LAB_REFERENCE_CATALOG.md](docs/AI_LAB_REFERENCE_CATALOG.md), [docs/AI_LAB_PRIVACY.md](docs/AI_LAB_PRIVACY.md), [docs/AI_LAB_TESTING.md](docs/AI_LAB_TESTING.md).
+
+Limites propres à AI Lab : moteur lexical et structurel, pas sémantique (ni certification, ni validation juridique, ni expertise humaine) ; barèmes non relus par un praticien ; textes ISO non lus (iso.org renvoie 403) ; date d’application de DORA reprise de FACT-CHECK sans relecture ; bourrage simple détecté, texte creux mais fluent non garanti détecté ; aucun fournisseur sémantique branché ; parcours non mesuré avec de vrais apprenants.
+
 ## Limites connues et risques résiduels
 
 - **Aucune relecture du contenu par un expert tiers.** Les fiches de vérification ne revendiquent qu’une confrontation du rédacteur à des sources.

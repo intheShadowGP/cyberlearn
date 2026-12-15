@@ -1,4 +1,4 @@
-# Third-party risk assessment – Mérovia Insurance (fictional company)
+# Third-party risk assessment – Merovia Insurance (fictional company)
 
 ## 1. Third-party inventory
 

@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { LevelBadge } from '../components/Badges';
 import { DocEditor } from '../components/ai-lab/DocEditor';
@@ -43,6 +43,7 @@ function Workspace({ labId, initialDraft }: { labId: string; initialDraft: strin
   const [tab, setTab] = useState<Tab>('mission');
   const [selected, setSelected] = useState<string | null>(null);
   const [submitting, setSubmitting] = useState(false);
+  const cancelRef = useRef<(() => void) | null>(null);
   const [notice, setNotice] = useState('');
   const [injected, setInjected] = useState<{ text: string; n: number } | null>(null);
 
@@ -125,7 +126,7 @@ function Workspace({ labId, initialDraft }: { labId: string; initialDraft: strin
 
       {/* L'éditeur reste monté (masqué) pour conserver le texte et l'enregistrement automatique. */}
       <div hidden={tab !== 'editor'}>
-          <DocEditor key={injected?.n ?? 0} labId={labId} initial={injected ? injected.text : initialDraft} onSubmit={onSubmit} submitting={submitting} />
+          <DocEditor key={injected?.n ?? 0} labId={labId} initial={injected ? injected.text : initialDraft} onSubmit={onSubmit} submitting={submitting} cancelRef={cancelRef} />
       </div>
 
       {tab === 'report' && (shown
@@ -138,6 +139,7 @@ function Workspace({ labId, initialDraft }: { labId: string; initialDraft: strin
           rubric={rubric}
           onView={(sid) => { setSelected(sid); setTab('report'); }}
           onRestore={(text) => { void saveDraft(labId, text); setInjected({ text, n: Date.now() }); setTab('editor'); }}
+          beforeDeleteLab={() => cancelRef.current?.()}
           onDeletedLab={() => { setInjected({ text: '', n: Date.now() }); setSelected(null); }}
         />
       )}

@@ -1,4 +1,4 @@
-# Plan de reprise d'activité – Kérialys
+# Plan de reprise d'activité – Keralys
 
 ## 1. Périmètre
 

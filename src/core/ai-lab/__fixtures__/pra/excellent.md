@@ -1,4 +1,4 @@
-# Plan de reprise d'activité informatique – Kérialys (société fictive de logiciels de paie)
+# Plan de reprise d'activité informatique – Keralys (société fictive de logiciels de paie)
 
 ## 1. Périmètre technique
 

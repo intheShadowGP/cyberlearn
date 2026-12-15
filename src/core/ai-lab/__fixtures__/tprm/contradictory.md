@@ -1,4 +1,4 @@
-# Évaluation des risques tiers – Assurances Mérovia
+# Évaluation des risques tiers – Assurances Merovia
 
 ## 1. Inventaire des tiers
 

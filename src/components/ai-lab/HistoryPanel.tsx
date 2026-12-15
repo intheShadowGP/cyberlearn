@@ -11,9 +11,11 @@ interface Props {
   onView: (id: string) => void;
   onRestore: (text: string) => void;
   onDeletedLab: () => void;
+  /** Appelé avant la suppression : le parent annule l'enregistrement différé du brouillon. */
+  beforeDeleteLab?: () => void;
 }
 
-export function HistoryPanel({ record, rubric, onView, onRestore, onDeletedLab }: Props) {
+export function HistoryPanel({ record, rubric, onView, onRestore, onDeletedLab, beforeDeleteLab }: Props) {
   const { t, lang, date } = useI18n();
   const fmt = (c: number) => formatPoints(c, LOCALE[lang]);
   const subs = record?.submissions ?? [];
@@ -34,6 +36,7 @@ export function HistoryPanel({ record, rubric, onView, onRestore, onDeletedLab }
   };
   const onDeleteLab = async () => {
     if (!window.confirm(t('ail.history.deleteLabConfirm'))) return;
+    beforeDeleteLab?.();
     await deleteLab(rubric.labId);
     setMsg(t('ail.history.deleted'));
     onDeletedLab();
