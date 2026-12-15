@@ -26,13 +26,13 @@ Le **contrôle d'intention d'auteur** compare le verdict du moteur à ce que le 
 | Moteur | Faux positifs vs intention (validé alors que non voulu) | Faux négatifs vs intention (refusé alors que voulu validé) |
 | --- | ---: | ---: |
 | V1.6.5 (main, 742b81f) | 9 (négations ×4, erreurs réglementaires ×5) | 2 (annexes PCA et PRA) |
-| V1.6.6 (moteur 2.0.0) | 7 (erreurs réglementaires ×5, négations PRA et TPRM) | 0 |
+| V1.6.6 (moteur 2.0.0) | 8 (erreurs réglementaires ×5, négations PRA, TPRM et ISO) | 0 |
 
-Détail dans `docs/ai-lab-eval/baseline-v1.6.5-comparison.json` (moteur 1 exécuté sur les mêmes 87 documents, hors dépôt). Les 7 écarts restants sont figés par un test (`KNOWN_LIMITS`) : les erreurs réglementaires insérées (un texte qui prête au RGPD, à NIS 2 ou à DORA une obligation fausse) ne sont pas détectées, sauf la revendication de certification dans l'audit ISO ; deux documents niant une section non liée à un élément nommé du barème restent validés.
+Détail dans `docs/ai-lab-eval/baseline-v1.6.5-comparison.json` (moteur 1 exécuté sur les mêmes 87 documents, hors dépôt, avant la décision sur les bloquants ISO : le chiffre V1.6.6 du tableau inclut cette décision, `iso/negated` y est ajouté). Les 8 écarts restants sont figés par un test (`KNOWN_LIMITS`) : les erreurs réglementaires insérées (un texte qui prête au RGPD, à NIS 2 ou à DORA une obligation fausse) ne sont pas détectées, sauf la revendication de certification dans l'audit ISO ; trois documents niant une section non liée à un élément nommé du barème restent validés.
 
 ## Faux positifs et faux négatifs connus (non humains)
 
 - Faux négatif métier : erreurs réglementaires non détectées (5 laboratoires sur 6).
 - Faux positif possible : « annexe » reconnue comme section dédiée seulement si elle couvre au moins max(2, éléments minimaux) éléments ; en dessous, un bon document peut perdre le bloquant.
 - Un document sans titre ne peut pas satisfaire un bloquant, même s'il est bon.
-- Les 12 critères du labo ISO n'ont aucun fondement exploitable vérifié : leur pertinence n'est pas démontrée par la source.
+- Les 12 critères du labo ISO n'ont aucun fondement exploitable vérifié (leur pertinence n'est pas démontrée par la source) ; depuis la décision V1.6.6 aucun n'est bloquant, d'où `iso/negated` validé (75) alors que sa section de preuves dit « aucune preuve collectée ».

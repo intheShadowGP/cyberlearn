@@ -20,7 +20,9 @@
 - *context-filter* : les exigences réservées aux entités financières (DORA, ABE) ou NIS 2 ne sont mobilisées que si le document se déclare tel ;
 - contradiction générique *negation-contradiction* : une phrase qui commence par une dénégation franche (« Aucun RTO n'a été défini ») dans la section dédiée alors que l'élément est affirmé ailleurs rend le critère contradictoire (majeure).
 
-**Validation (inchangée)** : note < seuil (70) → non validé ; ≥ 70 avec tous les bloquants satisfaits → validé ; bloquant non satisfait → non validé. Un bloquant n'est satisfait que s'il est développé ou justifié (« partiel » ne suffit pas).
+**Barème ISO 1.1.0** : aucun critère bloquant (aucun n'a de fondement exploitable vérifié) ; les autres barèmes sont inchangés.
+
+**Validation (règle inchangée)** : note < seuil (70) → non validé ; ≥ 70 avec tous les bloquants satisfaits → validé ; bloquant non satisfait → non validé. Un bloquant n'est satisfait que s'il est développé ou justifié (« partiel » ne suffit pas).
 
 **Rapport** : par critère — points max/obtenus, état, éléments couverts/manquants/niés, éléments avec détail, preuves avec section et **lignes** retrouvables dans le texte, motifs de perte (codes), fondement (vérifié / partiel / pédagogique), section dédiée par titre ou annexe, violations. Global — version du moteur, du barème et du référentiel, règles appliquées, **indicateur de confiance** (0–100, distinct de la note ; une analyse incertaine est signalée sans pénalité), éléments non analysables, contexte détecté, propositions de fournisseurs rejetées.
 

@@ -6,7 +6,7 @@ Historique synthétique des versions et des évolutions importantes. Le détail 
 
 - **AI Lab — fiabilisation du moteur (2.0.0).** Analyse contextuelle déterministe (négations, gabarits, injections, détail vérifiable, valeurs chiffrées exigées, annexes, synonymes), état « partiel », notation séparée de l'analyse, preuves localisées par ligne, motifs de perte, indicateur de confiance et éléments non analysables, versions du moteur/barème/référentiel dans le rapport.
 - Moteur de référentiel (`src/core/ai-lab/reference-engine/`) : exigences typées, liens critères ↔ exigences (72 critères tracés), filtrage par contexte, matrice de traçabilité ; une source non vérifiée ou de métadonnées ne produit aucune pénalité.
-- Références : statuts révisés le 2026-12-15 (10 vérifiées, 9 partielles, 1 remplacée : ISO 19011:2026 remplace l'édition 2018 ; aucune clause ISO lue). Les 12 critères du labo ISO n'ont pas de fondement exploitable vérifié.
+- Références : statuts révisés le 2026-12-15 (10 vérifiées, 9 partielles, 1 remplacée : ISO 19011:2026 remplace l'édition 2018 ; aucune clause ISO lue). Les 12 critères du labo ISO n'ont pas de fondement exploitable vérifié : leurs trois bloquants sont retirés (barème ISO 1.1.0, décision du propriétaire).
 - Contrat de fournisseur sémantique (interface seulement) avec validation stricte de la sortie.
 - Corpus de 87 documents fictifs, grille d'évaluation humaine vierge, métriques. **Évaluation humaine non réalisée.**
 - Sauvegardes : rapports V1.6.5 toujours relus. Documentation : `AI_LAB_HUMAN_EVALUATION.md`, `AI_LAB_TRACEABILITY.md`, `AI_LAB_AUDIT_V1_6_6.md` et mise à jour des cinq documents AI Lab.

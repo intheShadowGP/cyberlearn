@@ -103,7 +103,8 @@ describe('barèmes', () => {
       expect(c.sources.length, c.id).toBeGreaterThan(0);
       expect(c.headingHints.length, c.id).toBeGreaterThan(0);
     }
-    expect(r.criteria.some((c) => c.blocking)).toBe(true);
+    // Le barème d'audit ISO n'a aucun fondement exploitable vérifié : décision V1.6.6, aucun critère bloquant.
+    expect(r.criteria.some((c) => c.blocking)).toBe(lab !== 'iso');
   });
 
   it.each(LAB_IDS)('%s : les règles de cohérence visent des critères existants', (lab) => {
@@ -133,7 +134,8 @@ describe('documents de test fictifs (24 documents français)', () => {
     const r = run(lab, 'insufficient');
     expect(r.status).toBe('not-validated');
     expect(r.scoreCenti / 100).toBeLessThan(15);
-    expect(r.blockers.length).toBeGreaterThan(0);
+    if (lab === 'iso') expect(r.blockers).toEqual([]);
+    else expect(r.blockers.length).toBeGreaterThan(0);
     expect(r.recommendations.length).toBeGreaterThan(0);
   });
 

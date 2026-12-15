@@ -21,7 +21,7 @@ const reports = new Map<string, Report>(EVAL_CASES.map((c) => [c.id, evaluateTex
 
 /** Écarts connus à l'intention d'auteur : limites du moteur, documentées (faux négatifs). */
 const KNOWN_LIMITS = [
-  'ebios/regulatory-error', 'pra/negated', 'pra/regulatory-error', 'pca/regulatory-error', 'pssi/regulatory-error', 'tprm/negated', 'tprm/regulatory-error',
+  'ebios/regulatory-error', 'iso/negated', 'pra/negated', 'pra/regulatory-error', 'pca/regulatory-error', 'pssi/regulatory-error', 'tprm/negated', 'tprm/regulatory-error',
 ].sort();
 
 describe('corpus de cas AI Lab', () => {

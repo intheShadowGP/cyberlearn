@@ -116,6 +116,12 @@ describe('fondement des critères et pénalités', () => {
   });
 });
 
+describe('aucun bloquant sans fondement exploitable vérifié', () => {
+  it('un critère bloquant a toujours un fondement vérifié ou partiel', () => {
+    for (const { r, c } of criteria.filter((x) => x.c.blocking)) expect(groundingOf(r.id, c.id), `${r.id}/${c.id}`).not.toBe('pedagogical');
+  });
+});
+
 describe('contexte et matrice de traçabilité', () => {
   it('DORA et l’ABE ne s’appliquent qu’aux entités financières, NIS 2 aux entités NIS 2', () => {
     const dora = REQUIREMENT_BY_ID.get('dora#1')!;
