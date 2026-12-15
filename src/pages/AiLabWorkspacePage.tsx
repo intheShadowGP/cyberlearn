@@ -84,6 +84,7 @@ function Workspace({ labId, initialDraft }: { labId: string; initialDraft: strin
           </button>
         ))}
       </div>
+      <p className="muted small" role="note">{t('ail.report.disclaimer.official')}</p>
       <p role="status" className="muted">{notice}</p>
 
       {tab === 'mission' && (

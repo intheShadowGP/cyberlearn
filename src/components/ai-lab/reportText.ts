@@ -28,13 +28,15 @@ export function reportToMarkdown(report: Report, rubric: Rubric, lang: Lang, t: 
   L.push(`- ${t('ail.report.score')} : ${t('ail.report.outOf', { score: fmt(report.scoreCenti) })}`);
   L.push(`- ${t(`ail.report.status.${report.status}` as MsgKey)} (${t('ail.report.threshold', { n: report.threshold })})`);
   for (const r of report.reasons) L.push(`- ${t(`ail.report.reason.${r}` as MsgKey)}`);
+  if (report.confidence) L.push(`- ${t('ail.report.confidence', { level: t(`ail.report.confidence.${report.confidence.level}` as MsgKey), n: report.confidence.score })}`);
   L.push(`- ${t('ail.report.hash', { h: report.documentHash })}`, `- ${t('ail.report.engine', { v: report.engineVersion, r: report.rubricVersion })}`, '');
   L.push(`## ${t('ail.report.criteria')}`, '');
   for (const cr of report.criteria) {
     const c = critOf(rubric, cr.criterionId);
     L.push(`### ${c?.name[lang] ?? cr.criterionId} — ${t(`ail.report.state.${cr.state}` as MsgKey)} — ${t('ail.report.points', { got: fmt(cr.pointsCenti), max: fmt(cr.maxCenti) })}`);
     if (cr.missingElements.length) L.push(`- ${t('ail.report.missing')} : ${cr.missingElements.map((id) => c?.elements.find((e) => e.id === id)?.label[lang] ?? id).join(', ')}`);
-    for (const ev of cr.evidence) L.push(`- > ${ev.quote}`);
+    for (const r of cr.reasons ?? []) L.push(`- ${t(`ail.report.penalty.${r}` as MsgKey)}`);
+    for (const ev of cr.evidence) L.push(`- > ${ev.quote}${ev.line ? ` (${t('ail.report.location', { a: ev.line })})` : ''}`);
     L.push('');
   }
   if (report.violations.length) {
@@ -47,6 +49,11 @@ export function reportToMarkdown(report: Report, rubric: Rubric, lang: Lang, t: 
     for (const r of report.recommendations) L.push(`- ${recText(r, rubric, lang, t)}`);
     L.push('');
   }
-  L.push(`_${t('ail.report.disclaimer')}_`, '');
+  if (report.unanalysable?.length) {
+    L.push(`## ${t('ail.report.limits')}`, '');
+    for (const u of report.unanalysable) L.push(`- ${t(`ail.report.unan.${u.code}` as MsgKey, { n: u.count })}`);
+    L.push('');
+  }
+  L.push(`_${t('ail.report.disclaimer.official')}_`, '');
   return L.join('\n');
 }

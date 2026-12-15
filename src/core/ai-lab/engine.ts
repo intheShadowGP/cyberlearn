@@ -1,30 +1,42 @@
 /**
  * Moteur d'évaluation : document + barème → rapport. Pur, déterministe, sans E/S.
  *
- *  1. extraction et segmentation (extract.ts) ;
- *  2. analyse des preuves : segments substantiels, éléments attendus, section dédiée (evidence.ts) ;
- *  3. cohérence : contradictions par extraction de valeurs (consistency.ts) ;
- *  4. règles d'état et notation en centièmes de point (ici) ;
- *  5. recommandations ciblées (ici), sans jamais rédiger à la place de l'apprenant.
+ *  Analyse → Preuves → États des critères → Notation déterministe → Rapport
  *
- * Méthode : règles lexicales pondérées par la structure (titres, tableaux, valeurs chiffrées, rôles,
- * justifications). Ce n'est PAS une compréhension sémantique du texte. Un fournisseur sémantique
- * éventuel ne fait que proposer des extraits, vérifiés mot pour mot, il n'attribue aucun point.
+ *  1. extraction et segmentation (extract.ts) ;
+ *  2. exclusion des segments qui ne peuvent pas être des preuves : bourrage, doublons, gabarits, injections
+ *     (evidence.ts, semantic.ts) ;
+ *  3. analyse contextuelle par critère (ici) : éléments attendus affirmés (jamais niés), détail vérifiable, section
+ *     dédiée (titre ou annexe), valeurs chiffrées exigées pour certains éléments, « non applicable » justifié ;
+ *  4. cohérence : contradictions par extraction de valeurs (consistency.ts) ;
+ *  5. notation déterministe en centièmes de point (scoring.ts), indépendante de l'analyse ;
+ *  6. confiance, éléments non analysables et recommandations ciblées, sans jamais rédiger à la place de l'apprenant.
+ *
+ * Méthode : règles explicites pondérées par la structure (titres, tableaux, valeurs chiffrées, rôles, justifications).
+ * Ce n'est PAS une compréhension sémantique du texte. Un fournisseur sémantique éventuel ne fait que proposer des
+ * extraits, validés et vérifiés mot pour mot (semantic-contract.ts) ; il n'attribue aucun point.
  */
 import type {
-  CriterionResult, CriterionState, Criterion, EvaluateOptions, Evidence, ParsedDoc, QualityKind, Recommendation, Report, Rubric, Segment, Violation,
+  Confidence, ConfidenceReason, Criterion, CriterionResult, CriterionState, EvaluateOptions, Evidence, ParsedDoc, Recommendation, Report, Rubric, Segment, Unanalysable, Violation,
 } from './types';
 import { parseDocument, subtree } from './extract';
 import { markSubstantive } from './evidence';
 import { checkConsistency } from './consistency';
 import { detectQuality } from './signals';
 import { fold, matchesAny, matchesTerm } from './normalize';
+import { expandTerms } from './synonyms';
+import { NUMERIC_ELEMENTS, RULES_APPLIED, affirmedMatch, detailAround, detectContext, markExcluded, onlyNegated } from './semantic';
+import { isSatisfied, penaltyReasons, scoreCriterion } from './scoring';
+import { validateAssessment } from './semantic-contract';
+import { REFERENTIAL_VERSION, groundingOf } from './reference-engine';
+import { REFERENCES } from '../../data/ai-lab/references';
 
-export const ENGINE_VERSION = '1.0.0';
+export const ENGINE_VERSION = '2.0.0';
 
-const CEILING: Record<CriterionState, number> = { absent: 0, mentioned: 300, developed: 650, justified: 1000, contradictory: 400, 'na-justified': 1000 };
+const KNOWN_REFS: ReadonlySet<string> = new Set(REFERENCES.map((r) => r.id));
 const NA_RE = /non applicable|n est pas applicable|hors perimetre|hors du perimetre|ne s applique pas|not applicable|out of scope|does not apply|n a pas lieu d etre|no such/;
 const JUSTIF_RE = /car |parce que|puisque|en raison|du fait|because|since |due to|given that|aucun|sans |no |not |ne /;
+const ANNEX_RE = /\b(?:annexe|annex|appendi|tableau|table|synthese|summary|recapitulatif|fiche|schedule)/;
 
 function scopeSections(doc: ParsedDoc, hints: string[]): Set<number> {
   const out = new Set<number>();
@@ -35,105 +47,116 @@ function scopeSections(doc: ParsedDoc, hints: string[]): Set<number> {
   return out;
 }
 
-function sectionTitle(doc: ParsedDoc, seg: Segment): string {
-  return doc.sections[seg.section]?.title ?? '';
+/** Annexes et tableaux de synthèse qui portent à eux seuls le critère (au moins max(2, minElements) éléments affirmés). */
+function annexScope(doc: ParsedDoc, c: Criterion, substantive: Segment[]): Set<number> {
+  const out = new Set<number>();
+  for (const s of doc.sections) {
+    if (s.index === 0 || !s.scopeRoot || !ANNEX_RE.test(s.folded)) continue;
+    const sub = subtree(doc, s.index);
+    const segs = substantive.filter((x) => sub.has(x.section));
+    const hit = c.elements.filter((e) => segs.some((x) => affirmedMatch(x.folded, e.terms))).length;
+    if (hit >= Math.max(2, c.minElements)) for (const i of sub) out.add(i);
+  }
+  return out;
 }
 
+const sectionTitle = (doc: ParsedDoc, seg: Segment): string => doc.sections[seg.section]?.title ?? '';
 const clip = (s: string) => (s.length > 240 ? `${s.slice(0, 237)}…` : s);
 
-function evaluateCriterion(doc: ParsedDoc, c: Criterion, violations: Violation[], providers: NonNullable<EvaluateOptions['providers']>, stats: { rejected: number }): CriterionResult {
-  const scope = scopeSections(doc, c.headingHints);
-  const sectionFound = scope.size > 0;
+interface Proposal { elementId: string; seg: Segment; providerId: string }
+
+function evaluateCriterion(
+  doc: ParsedDoc, rubric: Rubric, c: Criterion, violations: Violation[], proposals: Proposal[],
+): CriterionResult {
   const substantive = doc.segments.filter((s) => s.substantive);
+  let scope = scopeSections(doc, c.headingHints);
+  let scopeVia: CriterionResult['scopeVia'] = scope.size > 0 ? 'title' : 'none';
+  if (!scope.size) {
+    scope = annexScope(doc, c, substantive);
+    if (scope.size) scopeVia = 'annex';
+  }
+  const sectionFound = scope.size > 0;
   const inScope = substantive.filter((s) => scope.has(s.section));
   const evidence: Evidence[] = [];
   const covered: string[] = [];
   const missing: string[] = [];
-  let scopeCount = 0;
-  let globalOnly = 0;
-
-  // Propositions d'un moteur sémantique éventuel : retenues seulement si l'extrait figure mot pour mot.
-  const proposed = new Map<string, Segment[]>();
-  for (const p of providers) {
-    for (const pr of p.propose({ doc, criterion: c })) {
-      const el = c.elements.find((e) => e.id === pr.elementId);
-      const q = fold(pr.quote ?? '');
-      const seg = el && pr.criterionId === c.id && q.length >= 12 ? substantive.find((s) => s.folded.includes(q)) : undefined;
-      if (!el || !seg) { stats.rejected++; continue; }
-      const k = `${el.id}|${p.id}`;
-      proposed.set(k, [...(proposed.get(k) ?? []), seg]);
-    }
-  }
+  const deep: string[] = [];
+  const negated: string[] = [];
+  const numericKey = NUMERIC_ELEMENTS[`${rubric.id}/${c.id}`] ?? [];
+  let scopeDeep = 0, scopeShallow = 0, globalDeep = 0, globalShallow = 0, numericShallow = 0;
 
   for (const e of c.elements) {
-    const own = inScope.find((s) => matchesAny(s.folded, e.terms));
-    const anywhere = own ?? substantive.find((s) => matchesAny(s.folded, e.terms));
-    let hit = anywhere;
+    const own = inScope.find((s) => affirmedMatch(s.folded, e.terms));
+    const hitSeg = own ?? substantive.find((s) => affirmedMatch(s.folded, e.terms));
+    let hit = hitSeg;
     let origin: Evidence['origin'] = own ? 'scope' : 'global';
     if (!hit) {
-      for (const [k, segs] of proposed) {
-        if (k.startsWith(`${e.id}|`) && segs[0]) { hit = segs[0]; origin = k.split('|')[1] ?? 'provider'; break; }
-      }
+      const p = proposals.find((x) => x.elementId === e.id);
+      if (p) { hit = p.seg; origin = p.providerId; }
     }
-    if (hit) {
-      covered.push(e.id);
-      if (origin === 'scope' || scope.has(hit.section)) scopeCount++;
-      else globalOnly++;
-      evidence.push({ elementId: e.id, quote: clip(hit.text), section: sectionTitle(doc, hit), origin: scope.has(hit.section) && origin !== 'scope' ? origin : origin });
-    } else missing.push(e.id);
+    if (!hit) {
+      if (substantive.some((s) => onlyNegated(s.folded, e.terms))) negated.push(e.id);
+      missing.push(e.id);
+      continue;
+    }
+    const info = detailAround(doc, hit);
+    const needNum = numericKey.includes(e.id);
+    const isDeep = needNum ? info.numeric : info.detailed;
+    const inSec = scope.has(hit.section);
+    covered.push(e.id);
+    if (isDeep) { deep.push(e.id); if (inSec) scopeDeep++; else globalDeep++; }
+    else { if (inSec) scopeShallow++; else globalShallow++; if (needNum) numericShallow++; }
+    evidence.push({ elementId: e.id, quote: clip(hit.text), section: sectionTitle(doc, hit), origin, line: hit.line, lineEnd: hit.lineEnd, segmentId: hit.id, detailed: isDeep });
   }
 
-  const N = Math.max(1, c.elements.length);
-  const devWords = new Set(inScope).size ? inScope.reduce((n, s) => n + s.words, 0) : 0;
-  const evWords = evidence.length ? evidence.reduce((n, e) => n + e.quote.split(/\s+/).length, 0) : 0;
+  const scopeCount = scopeDeep + scopeShallow;
+  const anyCount = covered.length;
+  const devWords = inScope.reduce((n, s) => n + s.words, 0);
+  const evWords = evidence.reduce((n, e) => n + e.quote.split(/\s+/).length, 0);
 
   // Qualité : mesurée dans la section dédiée si elle existe, sinon sur les extraits retenus.
-  const qualSegs = inScope.length ? inScope : substantive.filter((s) => evidence.some((e) => e.quote === clip(s.text)));
+  const qualSegs = inScope.length ? inScope : substantive.filter((s) => evidence.some((e) => e.segmentId === s.id));
   const tablesInScope = doc.tables.filter((t) => scope.has(t.section) && t.rows.length >= 2 && t.header.length >= 3).length;
   const listItems = inScope.filter((s) => s.kind === 'item').length;
   const detected = detectQuality(qualSegs.map((s) => s.folded), c.quality, tablesInScope > 0, listItems);
   const qualityMissing = c.quality.filter((k) => !detected.includes(k));
 
-  // Non applicable justifié.
+  // Non applicable justifié : sous le titre dédié (ou, sans titre dédié, quelque part), avec une justification.
   let na = false;
   if (c.naAllowed) {
-    const hints = [...c.headingHints, ...c.elements.flatMap((e) => e.terms)];
-    // Le « non applicable » doit figurer sous le titre dédié (ou, sans titre dédié, quelque part) et être justifié.
+    const hints = expandTerms([...c.headingHints, ...c.elements.flatMap((e) => e.terms)]);
     na = substantive.some((s) => NA_RE.test(s.folded) && matchesAny(s.folded, hints) && s.words >= 10 && JUSTIF_RE.test(s.folded) && (!sectionFound || scope.has(s.section)));
   }
 
-  const anyCount = covered.length;
-  const base = anyCount === 0 && !na ? 'none' : 'some';
+  const needDeep = Math.max(1, c.minElements - 1);
   let state: CriterionState;
   if (na && scopeCount < c.minElements) state = 'na-justified';
-  else if (base === 'none') state = sectionFound ? 'mentioned' : 'absent';
-  else if (scopeCount >= c.minElements && devWords >= c.minWords) state = detected.length >= c.minQuality ? 'justified' : 'developed';
-  else if (anyCount >= c.minElements && evWords >= Math.floor(c.minWords * 0.5)) state = 'developed';
+  else if (anyCount === 0) state = sectionFound ? 'mentioned' : 'absent';
+  else if (scopeCount >= c.minElements && devWords >= c.minWords && deep.length >= needDeep) state = detected.length >= c.minQuality && deep.length >= c.minElements ? 'justified' : 'developed';
+  else if (anyCount >= c.minElements && evWords >= Math.floor(c.minWords * 0.5) && deep.length >= needDeep) state = 'developed';
+  else if (deep.length >= 1 || anyCount >= c.minElements) state = 'partial';
   else state = 'mentioned';
 
   // Un critère bloquant exige une section dédiée : des mots épars dans d'autres sections ne suffisent pas.
-  if (c.blocking && !sectionFound && (state === 'developed' || state === 'justified')) state = 'mentioned';
+  let blockerNeedsSection = false;
+  if (c.blocking && !sectionFound && (state === 'developed' || state === 'justified')) { state = 'partial'; blockerNeedsSection = true; }
 
   // Contradictions : une incohérence majeure sur le critère le fait passer à « contradictoire ».
   const mine = violations.filter((v) => v.criteria.includes(c.id));
   const major = mine.some((v) => v.severity === 'major');
-  if (major && (state === 'developed' || state === 'justified' || state === 'mentioned')) state = 'contradictory';
+  if (major && (state === 'developed' || state === 'justified' || state === 'partial' || state === 'mentioned')) state = 'contradictory';
 
-  const effNum = 5 * scopeCount + 3 * globalOnly;
-  const eff = Math.min(1, effNum / (5 * N));
-  const qFrac = c.minQuality > 0 ? Math.min(1, detected.length / c.minQuality) : eff;
-  let permille = state === 'na-justified' ? 1000 : Math.round(1000 * (0.6 * eff + 0.4 * qFrac));
-  permille = Math.min(permille, CEILING[state]);
-  if (!major && mine.length) permille = Math.round(permille * 0.85);
-  const maxCenti = c.weight * 100;
-  const pointsCenti = Math.round((maxCenti * permille) / 1000);
-
-  const blockerUnmet = !!c.blocking && (state === 'absent' || state === 'mentioned' || state === 'contradictory');
+  const scored = scoreCriterion(c, {
+    state, elementCount: c.elements.length, scopeDeep, scopeShallow, globalDeep, globalShallow, qualityDetected: detected.length,
+    majorViolation: major, minorViolations: major ? 0 : mine.length,
+  });
+  const satisfied = isSatisfied(state);
+  const blockerUnmet = !!c.blocking && !satisfied;
   return {
     criterionId: c.id,
     state,
-    pointsCenti,
-    maxCenti,
+    pointsCenti: scored.pointsCenti,
+    maxCenti: scored.maxCenti,
     coveredElements: covered,
     missingElements: missing,
     qualityDetected: detected,
@@ -143,6 +166,15 @@ function evaluateCriterion(doc: ParsedDoc, c: Criterion, violations: Violation[]
     blocking: !!c.blocking,
     blockerUnmet,
     violations: mine.map((v) => v.ruleId),
+    deepElements: deep,
+    negatedElements: negated,
+    satisfied,
+    grounding: groundingOf(rubric.id, c.id),
+    scopeVia,
+    reasons: penaltyReasons({
+      state, scored, sectionFound, missing: missing.length, shallow: scopeShallow + globalShallow, numericShallow, negated: negated.length,
+      qualityMissing: qualityMissing.length, major, minor: mine.length > 0 && !major, blockerNeedsSection, globalOnly: globalDeep + globalShallow,
+    }),
   };
 }
 
@@ -169,6 +201,25 @@ function recommendations(rubric: Rubric, results: CriterionResult[], violations:
     .slice(0, 40);
 }
 
+/** Indicateur de confiance : fiabilité de l'ANALYSE, distincte de la note ; une analyse incertaine n'est jamais pénalisée. */
+function computeConfidence(doc: ParsedDoc, results: CriterionResult[], counts: { placeholders: number; injections: number; malformed: number }, integrity: Report['integrity'], providerDisagreements: number): Confidence {
+  const reasons: ConfidenceReason[] = [];
+  let score = 100;
+  const sub = (r: ConfidenceReason, n: number) => { reasons.push(r); score -= n; };
+  if (doc.words < 250) sub('short-document', 25);
+  if (!doc.sections.some((s) => s.index > 0 && s.scopeRoot)) sub('no-headings', 20);
+  const sat = results.filter((r) => r.satisfied && r.state !== 'na-justified');
+  if (sat.length >= 2 && sat.filter((r) => !r.sectionFound).length / sat.length >= 0.5) sub('global-evidence', 10);
+  if (results.some((r) => r.blocking && r.grounding === 'pedagogical')) sub('unverified-grounding', 10);
+  if (integrity.stuffing || integrity.repetition) sub('integrity', 20);
+  if (counts.injections > 0) sub('injection', 15);
+  if (counts.placeholders > 0) sub('placeholders', 5);
+  if (counts.malformed > 0) sub('malformed-table', 10);
+  if (providerDisagreements > 0) sub('provider-disagreement', Math.min(15, 5 * providerDisagreements));
+  score = Math.max(0, score);
+  return { score, level: score >= 75 ? 'high' : score >= 50 ? 'medium' : 'low', reasons };
+}
+
 /** Évalue un texte avec un barème. Même texte + même barème (+ mêmes fournisseurs) ⇒ même rapport. */
 export function evaluateText(text: string, rubric: Rubric, opts: EvaluateOptions = {}): Report {
   return evaluateParsed(parseDocument(text), rubric, opts);
@@ -176,9 +227,39 @@ export function evaluateText(text: string, rubric: Rubric, opts: EvaluateOptions
 
 export function evaluateParsed(doc: ParsedDoc, rubric: Rubric, opts: EvaluateOptions = {}): Report {
   const sub = markSubstantive(doc, rubric);
+  const excluded = markExcluded(doc);
   const violations = checkConsistency(doc, rubric.consistency);
-  const stats = { rejected: 0 };
-  const results = rubric.criteria.map((c) => evaluateCriterion(doc, c, violations, opts.providers ?? [], stats));
+  const rejectedBy = new Map<string, number>();
+  const reject = (code: string) => rejectedBy.set(code, (rejectedBy.get(code) ?? 0) + 1);
+  let rejected = 0;
+  const substantive = doc.segments.filter((s) => s.substantive);
+
+  // Propositions de fournisseurs : retenues seulement si l'extrait figure mot pour mot dans un segment substantiel.
+  const proposalsOf = new Map<string, Proposal[]>();
+  const semanticState = new Map<string, { provider: string; state: CriterionState }[]>();
+  const addProposal = (cid: string, p: Proposal) => proposalsOf.set(cid, [...(proposalsOf.get(cid) ?? []), p]);
+  for (const c of rubric.criteria) {
+    for (const p of opts.providers ?? []) {
+      for (const pr of p.propose({ doc, criterion: c })) {
+        const el = c.elements.find((e) => e.id === pr.elementId);
+        const q = fold(pr.quote ?? '');
+        const seg = el && pr.criterionId === c.id && q.length >= 12 ? substantive.find((s) => s.folded.includes(q)) : undefined;
+        if (!el || !seg) { rejected++; reject('quote-not-found'); continue; }
+        addProposal(c.id, { elementId: el.id, seg, providerId: p.id });
+      }
+    }
+    for (const p of opts.semantic ?? []) {
+      let raw: unknown;
+      try { raw = p.analyze({ document: doc.text, criterion: c, referenceIds: [...KNOWN_REFS] }); } catch { rejected++; reject('provider-error'); continue; }
+      const v = validateAssessment(raw, doc, c, KNOWN_REFS);
+      for (const code of v.rejections) { rejected++; reject(code); }
+      if (!v.assessment) continue;
+      for (const a of v.accepted) { const seg = doc.segments[a.segmentId]; if (seg) addProposal(c.id, { elementId: a.elementId, seg, providerId: p.id }); }
+      if (v.accepted.length || v.assessment.proposedState === 'absent' || v.assessment.proposedState === 'mentioned') semanticState.set(c.id, [...(semanticState.get(c.id) ?? []), { provider: p.id, state: v.assessment.proposedState }]);
+    }
+  }
+
+  const results = rubric.criteria.map((c) => evaluateCriterion(doc, rubric, c, violations, proposalsOf.get(c.id) ?? []));
   const scoreCenti = results.reduce((n, r) => n + r.pointsCenti, 0);
   const threshold = opts.threshold ?? rubric.threshold;
   const blockers = results.filter((r) => r.blockerUnmet).map((r) => r.criterionId);
@@ -194,11 +275,30 @@ export function evaluateParsed(doc: ParsedDoc, rubric: Rubric, opts: EvaluateOpt
   if (scoreCenti < threshold * 100) reasons.push('below-threshold');
   if (blockers.length) reasons.push('blocker');
   if (integrity.stuffing || integrity.repetition) reasons.push('integrity');
+
+  const ORDER: CriterionState[] = ['absent', 'mentioned', 'partial', 'developed', 'justified'];
+  const providerNotes: NonNullable<Report['providerNotes']> = [];
+  for (const [cid, list] of semanticState) {
+    const computed = results.find((r) => r.criterionId === cid)?.state;
+    if (!computed) continue;
+    for (const x of list) if (ORDER.indexOf(x.state) >= 0 && ORDER.indexOf(computed) >= 0 && Math.abs(ORDER.indexOf(x.state) - ORDER.indexOf(computed)) >= 2) providerNotes.push({ criterionId: cid, provider: x.provider, proposed: x.state, computed });
+  }
+  const malformed = doc.tables.filter((t) => t.rows.some((r) => r.length !== t.header.length)).length;
+  const unanalysable: Unanalysable[] = [];
+  if (!doc.sections.some((s) => s.index > 0 && s.scopeRoot)) unanalysable.push({ code: 'no-headings', count: 1 });
+  if (doc.neutralized > 0) unanalysable.push({ code: 'html-neutralized', count: doc.neutralized });
+  if (excluded.injections > 0) unanalysable.push({ code: 'injection', count: excluded.injections });
+  if (excluded.placeholders > 0) unanalysable.push({ code: 'placeholder', count: excluded.placeholders });
+  if (malformed > 0) unanalysable.push({ code: 'malformed-table', count: malformed });
+  if (doc.words < 120) unanalysable.push({ code: 'too-short', count: 1 });
+
   return {
     rubricId: rubric.id,
     rubricVersion: rubric.version,
     engineVersion: ENGINE_VERSION,
-    method: 'lexical-structural',
+    method: 'contextual',
+    referentialVersion: REFERENTIAL_VERSION,
+    rulesApplied: [...RULES_APPLIED],
     documentHash: doc.hash,
     words: doc.words,
     scoreCenti,
@@ -212,9 +312,13 @@ export function evaluateParsed(doc: ParsedDoc, rubric: Rubric, opts: EvaluateOpt
     blockers,
     integrity,
     recommendations: recommendations(rubric, results, violations, integrity),
-    rejectedProposals: stats.rejected,
+    rejectedProposals: rejected,
+    rejections: [...rejectedBy].map(([code, count]) => ({ code, count })).sort((a, b) => a.code.localeCompare(b.code)),
+    providerNotes,
+    confidence: computeConfidence(doc, results, { ...excluded, malformed }, integrity, providerNotes.length),
+    unanalysable,
+    context: detectContext(doc),
   };
 }
 
 export { matchesTerm };
-export type { QualityKind };

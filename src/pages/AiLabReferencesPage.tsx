@@ -5,7 +5,7 @@ import { AI_LAB_IDS } from '../data/ai-lab/ids';
 import { usePageTitle } from '../lib/usePageTitle';
 import { useI18n, type MsgKey } from '../i18n';
 
-const STATUS_CLASS = { verified: 'badge badge-ok', partial: 'badge badge-warn', unverified: 'badge badge-muted' } as const;
+const STATUS_CLASS = { verified: 'badge badge-ok', partial: 'badge badge-warn', unverified: 'badge badge-muted', obsolete: 'badge badge-muted', superseded: 'badge badge-muted', 'not-applicable': 'badge badge-muted' } as const;
 
 export default function AiLabReferencesPage() {
   const { t, lang, date } = useI18n();
@@ -20,7 +20,7 @@ export default function AiLabReferencesPage() {
       <p><Link to="/ai-lab">{t('ail.back')}</Link></p>
       <h1>{t('ail.refs.title')}</h1>
       <p className="lead">{t('ail.refs.lead')}</p>
-      <p data-testid="ail-refs-summary">{t('ail.refs.summary', { v: count('verified'), p: count('partial'), u: count('unverified') })}</p>
+      <p data-testid="ail-refs-summary">{t('ail.refs.summary', { v: count('verified'), p: count('partial'), u: count('unverified'), o: count('superseded') + count('obsolete') })}</p>
       <div>
         <label htmlFor={fid}>{t('ail.refs.filter')}</label>
         <select id={fid} className="input" value={lab} onChange={(e) => setLab(e.target.value)}>

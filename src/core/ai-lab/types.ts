@@ -89,6 +89,11 @@ export interface Segment {
   table?: number;
   /** Segment « substantiel » : phrase ou ligne de tableau portant un contenu, pas une chaîne de mots-clés. */
   substantive: boolean;
+  /** Lignes (1 = première) du texte normalisé qui portent le segment : sert à retrouver une preuve dans le document. */
+  line: number;
+  lineEnd: number;
+  /** Raison pour laquelle un segment n'est pas une preuve, si elle est connue (gabarit, instruction injectée…). */
+  excluded?: 'placeholder' | 'injection';
 }
 
 export interface Section {
@@ -123,9 +128,18 @@ export interface ParsedDoc {
 
 /* ---------- Résultats ---------- */
 
+/**
+ * États de preuve d'un critère, du plus faible au plus fort :
+ *  absent : aucune preuve ; mentioned : le sujet est nommé, sans contenu précis ;
+ *  partial : du contenu précis existe mais insuffisant (éléments ou détails manquants) ;
+ *  developed : éléments attendus traités avec des détails vérifiables ; justified : développé, justifié et chiffré/attribué ;
+ *  contradictory : une incohérence majeure est détectée ; na-justified : « non applicable » avec une justification.
+ * Une simple mention ne satisfait jamais un critère : seuls developed, justified et na-justified le satisfont.
+ */
 export type CriterionState =
   | 'absent'
   | 'mentioned'
+  | 'partial'
   | 'developed'
   | 'justified'
   | 'contradictory'
@@ -137,6 +151,12 @@ export interface Evidence {
   section: string;
   /** « scope » : sous le titre dédié ; « global » : ailleurs dans le document ; sinon identifiant du fournisseur sémantique. */
   origin: 'scope' | 'global' | string;
+  /** Localisation dans le texte normalisé du document (lignes, 1 = première) : l'extrait y est retrouvable. */
+  line?: number;
+  lineEnd?: number;
+  segmentId?: number;
+  /** Le détail (valeur chiffrée, rôle, justification, référence, ligne de tableau) accompagne l'élément. */
+  detailed?: boolean;
 }
 
 export interface CriterionResult {
@@ -155,7 +175,32 @@ export interface CriterionResult {
   blocking: boolean;
   blockerUnmet: boolean;
   violations: string[];
+  /** Éléments couverts avec détail vérifiable (valeur, rôle, justification, référence, tableau). */
+  deepElements?: string[];
+  /** Éléments dont la seule trace est niée (« pas de RTO ») ou à compléter (« à définir ») : jamais comptés. */
+  negatedElements?: string[];
+  /** Critère satisfait : developed, justified ou na-justified. Une mention ne satisfait jamais. */
+  satisfied?: boolean;
+  /** Fondement du critère dans les références : vérifié, partiel ou purement pédagogique (aucune source exploitable vérifiée). */
+  grounding?: 'verified' | 'partial' | 'pedagogical';
+  /** Motifs de perte de points (codes), pour expliquer pourquoi le critère n'a pas tous ses points. */
+  reasons?: PenaltyReason[];
+  /** Section dédiée reconnue par son titre, par une annexe, ou non reconnue. */
+  scopeVia?: 'title' | 'annex' | 'none';
 }
+
+export type PenaltyReason =
+  | 'no-section'
+  | 'missing-elements'
+  | 'mention-only'
+  | 'no-detail'
+  | 'numeric-missing'
+  | 'negated'
+  | 'quality-missing'
+  | 'contradiction'
+  | 'minor-inconsistency'
+  | 'blocker-needs-section'
+  | 'global-only';
 
 export interface Violation {
   ruleId: string;
@@ -191,13 +236,57 @@ export interface IntegrityFlags {
   nonSubstantivePct: number;
 }
 
+export interface Confidence {
+  /** 0–100 : fiabilité de l'analyse, distincte de la note. Une analyse incertaine n'est jamais pénalisée. */
+  score: number;
+  level: 'high' | 'medium' | 'low';
+  reasons: ConfidenceReason[];
+}
+export type ConfidenceReason =
+  | 'short-document'
+  | 'no-headings'
+  | 'global-evidence'
+  | 'unverified-grounding'
+  | 'integrity'
+  | 'injection'
+  | 'provider-disagreement'
+  | 'placeholders'
+  | 'malformed-table';
+
+export interface Unanalysable {
+  code: 'no-headings' | 'html-neutralized' | 'injection' | 'placeholder' | 'malformed-table' | 'too-short';
+  /** Nombre d'occurrences (segments, tableaux ou balises). */
+  count: number;
+}
+
+export interface DocContext {
+  /** Le document se déclare entité financière (secteur bancaire, assurance, paiement). */
+  financial: boolean;
+  /** Le document se déclare entité essentielle ou importante au sens de NIS 2. */
+  nis2: boolean;
+}
+
 export type ValidationStatus = 'validated' | 'not-validated';
 
 export interface Report {
   rubricId: string;
   rubricVersion: string;
   engineVersion: string;
-  method: 'lexical-structural';
+  /** « lexical-structural » : moteur 1.x (rapports anciens) ; « contextual » : moteur 2.x (analyse contextuelle déterministe). */
+  method: 'lexical-structural' | 'contextual';
+  /** Version du référentiel (références + exigences + liens) utilisée ; absente des rapports anciens. */
+  referentialVersion?: string;
+  /** Règles d'analyse appliquées (identifiants), pour la reproductibilité. */
+  rulesApplied?: string[];
+  confidence?: Confidence;
+  /** Éléments que le moteur n'a pas pu analyser, signalés sans pénalité. */
+  unanalysable?: Unanalysable[];
+  /** Contexte détecté dans le document (secteur, directive) qui filtre les exigences applicables. */
+  context?: DocContext;
+  /** Détail des propositions d'un fournisseur sémantique écartées, par motif. */
+  rejections?: { code: string; count: number }[];
+  /** Désaccords entre l'état proposé par un fournisseur et l'état calculé (information, aucun effet sur la note). */
+  providerNotes?: { criterionId: string; provider: string; proposed: CriterionState; computed: CriterionState }[];
   documentHash: string;
   words: number;
   scoreCenti: number;
@@ -237,6 +326,34 @@ export interface EvidenceProvider {
 
 export interface EvaluateOptions {
   providers?: EvidenceProvider[];
+  /** Fournisseurs sémantiques à contrat structuré (voir semantic-contract.ts). */
+  semantic?: SemanticProvider[];
   /** Seuil de validation propre à l'appel (sinon celui du barème). */
   threshold?: number;
+}
+
+/* ---------- Contrat d'un fournisseur sémantique (aucun fournisseur n'est branché) ---------- */
+
+/** Sortie structurée attendue d'un fournisseur. Elle est validée par le moteur (semantic-contract.ts), jamais crue. */
+export interface SemanticAssessment {
+  criterionId: string;
+  proposedState: CriterionState;
+  evidence: { elementId: string; quote: string }[];
+  justification: string;
+  /** 0 (certain) à 1 (très incertain). */
+  uncertainty: number;
+  contradictions: string[];
+  missing: string[];
+  /** Identifiants de références du catalogue invoquées ; tout identifiant inconnu fait rejeter la sortie. */
+  references?: string[];
+}
+
+/**
+ * Un fournisseur sémantique (IA locale ou distante) reçoit le document comme une DONNÉE non fiable et renvoie
+ * une sortie brute (objet ou texte JSON). Le moteur la valide ; seuls des extraits retrouvables mot pour mot
+ * dans le document sont retenus ; l'état et les points restent calculés par les règles du moteur.
+ */
+export interface SemanticProvider {
+  id: string;
+  analyze(input: { document: string; criterion: Criterion; referenceIds: string[] }): unknown;
 }

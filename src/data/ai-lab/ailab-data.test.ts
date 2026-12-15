@@ -30,7 +30,7 @@ describe('catalogue de références AI Lab', () => {
       expect(r.requirements.length, r.id).toBeGreaterThan(0);
       expect(r.limits.fr && r.limits.en && r.verification.fr && r.verification.en, r.id).toBeTruthy();
       expect(r.authority, r.id).toBe(AUTHORITY_OF[r.nature]);
-      expect(['verified', 'partial', 'unverified']).toContain(r.status);
+      expect(['verified', 'partial', 'unverified', 'obsolete', 'superseded', 'not-applicable']).toContain(r.status);
     }
   });
 
@@ -41,7 +41,10 @@ describe('catalogue de références AI Lab', () => {
     }
     const iso = REFERENCES.filter((r) => r.url.includes('iso.org'));
     expect(iso).toHaveLength(4);
-    expect(iso.every((r) => r.status === 'unverified')).toBe(true);
+    // Les quatre normes ISO : pages iso.org illisibles (HTTP 403) ; seules des métadonnées d'édition ont été relevées
+    // par un moteur de recherche. Aucune n'est « vérifiée », aucune clause n'est lue.
+    expect(iso.every((r) => r.status !== 'verified')).toBe(true);
+    expect(iso.every((r) => r.requirements.every((q) => /métadonnées|metadata/i.test(q.loc.fr)))).toBe(true);
   });
 
   it('chaque source citée par un barème existe, et chaque laboratoire a des références', () => {
