@@ -17,7 +17,8 @@
     "lint": "eslint .",
     "inventory": "node scripts/inventory.mjs",
     "banks": "node scripts/gen-banks.mjs",
-    "metrics": "node scripts/metrics.mjs"
+    "metrics": "node scripts/metrics.mjs",
+    "ailab:eval": "node scripts/ailab-eval.mjs"
   },
   "dependencies": {
     "react": "19.3.1",

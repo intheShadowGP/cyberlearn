@@ -244,4 +244,5 @@ export const ailab = {
   'ail.report.ver.not-applicable': 'non applicable',
   'ail.report.contradictions': 'Contradictions',
   'ail.report.locate': 'Passage retrouvable dans votre document',
+  'ail.report.rule.negation-contradiction': 'Un élément est nié dans sa section dédiée (« aucun… », « pas de… ») alors qu’il est affirmé ailleurs dans le document.',
 } as const;

@@ -25,7 +25,7 @@ import { checkConsistency } from './consistency';
 import { detectQuality } from './signals';
 import { fold, matchesAny, matchesTerm } from './normalize';
 import { expandTerms } from './synonyms';
-import { NUMERIC_CORE, NUMERIC_ELEMENTS, RULES_APPLIED, affirmedMatch, detailAround, detectContext, markExcluded, onlyNegated } from './semantic';
+import { NUMERIC_CORE, NUMERIC_ELEMENTS, RULES_APPLIED, affirmedMatch, detailAround, detectContext, isDenial, markExcluded, onlyNegated } from './semantic';
 import { isSatisfied, penaltyReasons, scoreCriterion } from './scoring';
 import { validateAssessment } from './semantic-contract';
 import { REFERENTIAL_VERSION, groundingOf } from './reference-engine';
@@ -65,8 +65,11 @@ const clip = (s: string) => (s.length > 240 ? `${s.slice(0, 237)}…` : s);
 
 interface Proposal { elementId: string; seg: Segment; providerId: string }
 
+/** Identifiant de la règle générique « un élément est nié dans sa section dédiée mais affirmé ailleurs ». */
+export const NEGATION_RULE = 'negation-contradiction';
+
 function evaluateCriterion(
-  doc: ParsedDoc, rubric: Rubric, c: Criterion, violations: Violation[], proposals: Proposal[],
+  doc: ParsedDoc, rubric: Rubric, c: Criterion, baseViolations: Violation[], proposals: Proposal[], generated: Violation[],
 ): CriterionResult {
   const substantive = doc.segments.filter((s) => s.substantive);
   let scope = scopeSections(doc, c.headingHints);
@@ -126,6 +129,20 @@ function evaluateCriterion(
   if (c.naAllowed) {
     const hints = expandTerms([...c.headingHints, ...c.elements.flatMap((e) => e.terms)]);
     na = substantive.some((s) => NA_RE.test(s.folded) && matchesAny(s.folded, hints) && s.words >= 10 && JUSTIF_RE.test(s.folded) && (!sectionFound || scope.has(s.section)));
+  }
+
+  // Négation dans la section dédiée d'un élément affirmé ailleurs : contradiction interne (règle générique, majeure).
+  const denied = c.elements.filter((e) => covered.includes(e.id) && inScope.some((s) => isDenial(s, e.terms)));
+  const violations = [...baseViolations];
+  if (sectionFound && !na && denied.length) {
+    const ex = denied.flatMap((e) => {
+      const neg = inScope.find((s) => isDenial(s, e.terms));
+      const aff = evidence.find((x) => x.elementId === e.id);
+      return [neg?.text, aff?.quote].filter((x): x is string => !!x).map(clip);
+    });
+    const v: Violation = { ruleId: NEGATION_RULE, severity: 'major', excerpts: [...new Set(ex)].slice(0, 3), criteria: [c.id] };
+    violations.push(v);
+    generated.push(v);
   }
 
   const needDeep = Math.max(1, c.minElements - 1);
@@ -231,7 +248,7 @@ export function evaluateText(text: string, rubric: Rubric, opts: EvaluateOptions
 export function evaluateParsed(doc: ParsedDoc, rubric: Rubric, opts: EvaluateOptions = {}): Report {
   const sub = markSubstantive(doc, rubric);
   const excluded = markExcluded(doc);
-  const violations = checkConsistency(doc, rubric.consistency);
+  const violations: Violation[] = checkConsistency(doc, rubric.consistency);
   const rejectedBy = new Map<string, number>();
   const reject = (code: string) => rejectedBy.set(code, (rejectedBy.get(code) ?? 0) + 1);
   let rejected = 0;
@@ -262,7 +279,15 @@ export function evaluateParsed(doc: ParsedDoc, rubric: Rubric, opts: EvaluateOpt
     }
   }
 
-  const results = rubric.criteria.map((c) => evaluateCriterion(doc, rubric, c, violations, proposalsOf.get(c.id) ?? []));
+  const generated: Violation[] = [];
+  const results = rubric.criteria.map((c) => evaluateCriterion(doc, rubric, c, violations, proposalsOf.get(c.id) ?? [], generated));
+  // Une même règle générique déclenchée sur plusieurs critères est rapportée une fois.
+  const merged = new Map<string, Violation>();
+  for (const g of generated) {
+    const m = merged.get(g.ruleId);
+    if (m) { m.criteria = [...new Set([...m.criteria, ...g.criteria])]; m.excerpts = [...new Set([...m.excerpts, ...g.excerpts])].slice(0, 3); } else merged.set(g.ruleId, { ...g, criteria: [...g.criteria], excerpts: [...g.excerpts] });
+  }
+  violations.push(...merged.values());
   const scoreCenti = results.reduce((n, r) => n + r.pointsCenti, 0);
   const threshold = opts.threshold ?? rubric.threshold;
   const blockers = results.filter((r) => r.blockerUnmet).map((r) => r.criterionId);

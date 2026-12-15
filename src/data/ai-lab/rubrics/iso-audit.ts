@@ -204,7 +204,7 @@ export const ISO_AUDIT_RUBRIC: Rubric = {
   consistency: [
     {
       id: 'certification-claim', kind: 'forbidden-claim', severity: 'major', criteria: ['report'],
-      patterns: ['nous certifions|certifiee? iso|certification (?:est )?(?:accordee|delivree|obtenue)|we certify|is certified|certification (?:is |was )?(?:granted|issued|awarded)'],
+      patterns: ['vaut certification|tient lieu de certification|equivaut a une certification|is equivalent to (?:a )?certification|serves as (?:a )?certification|nous certifions|certifiee? iso|certification (?:est )?(?:accordee|delivree|obtenue)|we certify|is certified|certification (?:is |was )?(?:granted|issued|awarded)'],
       message: { fr: 'Le rapport revendique une certification : un audit interne n’en délivre aucune.', en: 'The report claims a certification: an internal audit issues none.' },
     },
     {

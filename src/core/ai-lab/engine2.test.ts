@@ -68,6 +68,23 @@ describe('négations, gabarits et injections', () => {
   });
 });
 
+describe('contradiction générique : un élément nié dans sa section dédiée mais affirmé ailleurs', () => {
+  it('« Aucun RTO n’a été défini » dans la section RTO alors que le RTO figure ailleurs : contradictoire', () => {
+    const t = (FIXTURES.pca.negated ?? '');
+    const r = pca(t);
+    expect(r.violations.filter((v) => v.ruleId === 'negation-contradiction')).toHaveLength(1);
+    expect(st(r, 'rto').state).toBe('contradictory');
+    expect(r.status).toBe('not-validated');
+  });
+  it('aucun faux positif sur les documents de bonne qualité du corpus', () => {
+    for (const lab of LAB_IDS) for (const kind of ['excellent', 'correct', 'annex', 'synonyms', 'exclusion', 'en-excellent', 'injection']) {
+      const text = FIXTURES[lab][kind];
+      if (!text) continue;
+      expect(evaluateText(text, RUBRICS[lab]).violations.map((v) => v.ruleId), `${lab}/${kind}`).not.toContain('negation-contradiction');
+    }
+  });
+});
+
 describe('synonymes, annexes et tableaux', () => {
   it('les formulations alternatives sont reconnues', () => {
     const syn = BASE.replace(/RTO/g, 'durée maximale de rétablissement').replace(/RPO/g, 'perte de données maximale admissible');

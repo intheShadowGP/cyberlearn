@@ -245,4 +245,5 @@ export const ailab: Record<keyof typeof frAilab, string> = {
   'ail.report.ver.not-applicable': 'not applicable',
   'ail.report.contradictions': 'Contradictions',
   'ail.report.locate': 'Passage that can be found in your document',
+  'ail.report.rule.negation-contradiction': 'An element is denied in its dedicated section (“no…”, “not…”) while it is stated elsewhere in the document.',
 };

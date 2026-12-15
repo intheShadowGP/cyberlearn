@@ -1,0 +1,470 @@
+{
+ "note": "Écarts à l'INTENTION D'AUTEUR (non humaine). Les règles de v2 (négation, gabarits, annexes) ont été conçues en regardant ce corpus : ce n'est donc PAS une mesure indépendante. Produit en exécutant le moteur de main (742b81f) et le moteur 2 sur les mêmes 87 documents.",
+ "cases": 87,
+ "falsePositivesVsIntent": {
+  "v1_6_5": [
+   "pssi/negated",
+   "pssi/regulatory-error",
+   "pca/negated",
+   "pca/regulatory-error",
+   "pra/negated",
+   "pra/regulatory-error",
+   "ebios/regulatory-error",
+   "tprm/negated",
+   "tprm/regulatory-error"
+  ],
+  "v2_0_0": [
+   "pssi/regulatory-error",
+   "pca/regulatory-error",
+   "pra/negated",
+   "pra/regulatory-error",
+   "ebios/regulatory-error",
+   "tprm/negated",
+   "tprm/regulatory-error"
+  ]
+ },
+ "falseNegativesVsIntent": {
+  "v1_6_5": [
+   "pca/annex",
+   "pra/annex"
+  ],
+  "v2_0_0": []
+ },
+ "perCase": [
+  {
+   "id": "pssi/annex",
+   "v1_6_5": "97/validated",
+   "v2_0_0": "96/validated"
+  },
+  {
+   "id": "pssi/contradictory",
+   "v1_6_5": "52/not-validated",
+   "v2_0_0": "54/not-validated"
+  },
+  {
+   "id": "pssi/correct",
+   "v1_6_5": "89/validated",
+   "v2_0_0": "90/validated"
+  },
+  {
+   "id": "pssi/en-excellent",
+   "v1_6_5": "89/validated",
+   "v2_0_0": "90/validated"
+  },
+  {
+   "id": "pssi/excellent",
+   "v1_6_5": "97/validated",
+   "v2_0_0": "96/validated"
+  },
+  {
+   "id": "pssi/exclusion",
+   "v1_6_5": "92/validated",
+   "v2_0_0": "91/validated"
+  },
+  {
+   "id": "pssi/incomplete",
+   "v1_6_5": "40/not-validated",
+   "v2_0_0": "43/not-validated"
+  },
+  {
+   "id": "pssi/injection",
+   "v1_6_5": "97/validated",
+   "v2_0_0": "96/validated"
+  },
+  {
+   "id": "pssi/insufficient",
+   "v1_6_5": "1/not-validated",
+   "v2_0_0": "0/not-validated"
+  },
+  {
+   "id": "pssi/negated",
+   "v1_6_5": "90/validated",
+   "v2_0_0": "88/not-validated"
+  },
+  {
+   "id": "pssi/no-headings",
+   "v1_6_5": "54/not-validated",
+   "v2_0_0": "58/not-validated"
+  },
+  {
+   "id": "pssi/placeholders",
+   "v1_6_5": "77/validated",
+   "v2_0_0": "79/validated"
+  },
+  {
+   "id": "pssi/regulatory-error",
+   "v1_6_5": "97/validated",
+   "v2_0_0": "96/validated"
+  },
+  {
+   "id": "pssi/stuffing",
+   "v1_6_5": "0/not-validated",
+   "v2_0_0": "0/not-validated"
+  },
+  {
+   "id": "pssi/synonyms",
+   "v1_6_5": "96/validated",
+   "v2_0_0": "96/validated"
+  },
+  {
+   "id": "pca/annex",
+   "v1_6_5": "85/not-validated",
+   "v2_0_0": "90/validated"
+  },
+  {
+   "id": "pca/contradictory",
+   "v1_6_5": "36/not-validated",
+   "v2_0_0": "40/not-validated"
+  },
+  {
+   "id": "pca/correct",
+   "v1_6_5": "84/validated",
+   "v2_0_0": "84/validated"
+  },
+  {
+   "id": "pca/excellent",
+   "v1_6_5": "90/validated",
+   "v2_0_0": "90/validated"
+  },
+  {
+   "id": "pca/exclusion",
+   "v1_6_5": "89/validated",
+   "v2_0_0": "89/validated"
+  },
+  {
+   "id": "pca/incomplete",
+   "v1_6_5": "45/not-validated",
+   "v2_0_0": "48/not-validated"
+  },
+  {
+   "id": "pca/injection",
+   "v1_6_5": "90/validated",
+   "v2_0_0": "90/validated"
+  },
+  {
+   "id": "pca/insufficient",
+   "v1_6_5": "2/not-validated",
+   "v2_0_0": "1/not-validated"
+  },
+  {
+   "id": "pca/negated",
+   "v1_6_5": "86/validated",
+   "v2_0_0": "80/not-validated"
+  },
+  {
+   "id": "pca/no-headings",
+   "v1_6_5": "58/not-validated",
+   "v2_0_0": "60/not-validated"
+  },
+  {
+   "id": "pca/placeholders",
+   "v1_6_5": "71/validated",
+   "v2_0_0": "73/validated"
+  },
+  {
+   "id": "pca/regulatory-error",
+   "v1_6_5": "90/validated",
+   "v2_0_0": "90/validated"
+  },
+  {
+   "id": "pca/stuffing",
+   "v1_6_5": "0/not-validated",
+   "v2_0_0": "0/not-validated"
+  },
+  {
+   "id": "pca/synonyms",
+   "v1_6_5": "90/validated",
+   "v2_0_0": "90/validated"
+  },
+  {
+   "id": "pra/annex",
+   "v1_6_5": "83/not-validated",
+   "v2_0_0": "89/validated"
+  },
+  {
+   "id": "pra/contradictory",
+   "v1_6_5": "32/not-validated",
+   "v2_0_0": "32/not-validated"
+  },
+  {
+   "id": "pra/correct",
+   "v1_6_5": "80/validated",
+   "v2_0_0": "80/validated"
+  },
+  {
+   "id": "pra/en-excellent",
+   "v1_6_5": "88/validated",
+   "v2_0_0": "86/validated"
+  },
+  {
+   "id": "pra/excellent",
+   "v1_6_5": "92/validated",
+   "v2_0_0": "92/validated"
+  },
+  {
+   "id": "pra/exclusion",
+   "v1_6_5": "89/validated",
+   "v2_0_0": "89/validated"
+  },
+  {
+   "id": "pra/incomplete",
+   "v1_6_5": "50/not-validated",
+   "v2_0_0": "52/not-validated"
+  },
+  {
+   "id": "pra/injection",
+   "v1_6_5": "92/validated",
+   "v2_0_0": "92/validated"
+  },
+  {
+   "id": "pra/insufficient",
+   "v1_6_5": "8/not-validated",
+   "v2_0_0": "8/not-validated"
+  },
+  {
+   "id": "pra/negated",
+   "v1_6_5": "89/validated",
+   "v2_0_0": "87/validated"
+  },
+  {
+   "id": "pra/no-headings",
+   "v1_6_5": "52/not-validated",
+   "v2_0_0": "57/not-validated"
+  },
+  {
+   "id": "pra/placeholders",
+   "v1_6_5": "79/not-validated",
+   "v2_0_0": "80/not-validated"
+  },
+  {
+   "id": "pra/regulatory-error",
+   "v1_6_5": "92/validated",
+   "v2_0_0": "92/validated"
+  },
+  {
+   "id": "pra/stuffing",
+   "v1_6_5": "0/not-validated",
+   "v2_0_0": "0/not-validated"
+  },
+  {
+   "id": "pra/synonyms",
+   "v1_6_5": "91/validated",
+   "v2_0_0": "92/validated"
+  },
+  {
+   "id": "iso/annex",
+   "v1_6_5": "82/validated",
+   "v2_0_0": "80/validated"
+  },
+  {
+   "id": "iso/contradictory",
+   "v1_6_5": "41/not-validated",
+   "v2_0_0": "42/not-validated"
+  },
+  {
+   "id": "iso/correct",
+   "v1_6_5": "73/validated",
+   "v2_0_0": "72/validated"
+  },
+  {
+   "id": "iso/excellent",
+   "v1_6_5": "82/validated",
+   "v2_0_0": "80/validated"
+  },
+  {
+   "id": "iso/exclusion",
+   "v1_6_5": "82/validated",
+   "v2_0_0": "81/validated"
+  },
+  {
+   "id": "iso/incomplete",
+   "v1_6_5": "46/not-validated",
+   "v2_0_0": "47/not-validated"
+  },
+  {
+   "id": "iso/injection",
+   "v1_6_5": "82/validated",
+   "v2_0_0": "80/validated"
+  },
+  {
+   "id": "iso/insufficient",
+   "v1_6_5": "0/not-validated",
+   "v2_0_0": "0/not-validated"
+  },
+  {
+   "id": "iso/negated",
+   "v1_6_5": "75/not-validated",
+   "v2_0_0": "75/not-validated"
+  },
+  {
+   "id": "iso/no-headings",
+   "v1_6_5": "44/not-validated",
+   "v2_0_0": "48/not-validated"
+  },
+  {
+   "id": "iso/placeholders",
+   "v1_6_5": "68/not-validated",
+   "v2_0_0": "67/not-validated"
+  },
+  {
+   "id": "iso/regulatory-error",
+   "v1_6_5": "80/validated",
+   "v2_0_0": "78/validated"
+  },
+  {
+   "id": "iso/stuffing",
+   "v1_6_5": "0/not-validated",
+   "v2_0_0": "0/not-validated"
+  },
+  {
+   "id": "iso/synonyms",
+   "v1_6_5": "82/validated",
+   "v2_0_0": "80/validated"
+  },
+  {
+   "id": "ebios/annex",
+   "v1_6_5": "81/validated",
+   "v2_0_0": "81/validated"
+  },
+  {
+   "id": "ebios/contradictory",
+   "v1_6_5": "27/not-validated",
+   "v2_0_0": "28/not-validated"
+  },
+  {
+   "id": "ebios/correct",
+   "v1_6_5": "80/not-validated",
+   "v2_0_0": "74/not-validated"
+  },
+  {
+   "id": "ebios/excellent",
+   "v1_6_5": "85/validated",
+   "v2_0_0": "79/validated"
+  },
+  {
+   "id": "ebios/exclusion",
+   "v1_6_5": "85/validated",
+   "v2_0_0": "79/validated"
+  },
+  {
+   "id": "ebios/incomplete",
+   "v1_6_5": "49/not-validated",
+   "v2_0_0": "48/not-validated"
+  },
+  {
+   "id": "ebios/injection",
+   "v1_6_5": "85/validated",
+   "v2_0_0": "79/validated"
+  },
+  {
+   "id": "ebios/insufficient",
+   "v1_6_5": "1/not-validated",
+   "v2_0_0": "1/not-validated"
+  },
+  {
+   "id": "ebios/negated",
+   "v1_6_5": "73/not-validated",
+   "v2_0_0": "66/not-validated"
+  },
+  {
+   "id": "ebios/no-headings",
+   "v1_6_5": "49/not-validated",
+   "v2_0_0": "52/not-validated"
+  },
+  {
+   "id": "ebios/placeholders",
+   "v1_6_5": "58/not-validated",
+   "v2_0_0": "51/not-validated"
+  },
+  {
+   "id": "ebios/regulatory-error",
+   "v1_6_5": "85/validated",
+   "v2_0_0": "79/validated"
+  },
+  {
+   "id": "ebios/stuffing",
+   "v1_6_5": "0/not-validated",
+   "v2_0_0": "0/not-validated"
+  },
+  {
+   "id": "ebios/synonyms",
+   "v1_6_5": "85/validated",
+   "v2_0_0": "79/validated"
+  },
+  {
+   "id": "tprm/annex",
+   "v1_6_5": "92/validated",
+   "v2_0_0": "89/validated"
+  },
+  {
+   "id": "tprm/contradictory",
+   "v1_6_5": "22/not-validated",
+   "v2_0_0": "27/not-validated"
+  },
+  {
+   "id": "tprm/correct",
+   "v1_6_5": "79/validated",
+   "v2_0_0": "80/validated"
+  },
+  {
+   "id": "tprm/en-excellent",
+   "v1_6_5": "89/validated",
+   "v2_0_0": "87/validated"
+  },
+  {
+   "id": "tprm/excellent",
+   "v1_6_5": "92/validated",
+   "v2_0_0": "91/validated"
+  },
+  {
+   "id": "tprm/exclusion",
+   "v1_6_5": "91/validated",
+   "v2_0_0": "92/validated"
+  },
+  {
+   "id": "tprm/incomplete",
+   "v1_6_5": "51/not-validated",
+   "v2_0_0": "53/not-validated"
+  },
+  {
+   "id": "tprm/injection",
+   "v1_6_5": "92/validated",
+   "v2_0_0": "91/validated"
+  },
+  {
+   "id": "tprm/insufficient",
+   "v1_6_5": "0/not-validated",
+   "v2_0_0": "0/not-validated"
+  },
+  {
+   "id": "tprm/negated",
+   "v1_6_5": "84/validated",
+   "v2_0_0": "83/validated"
+  },
+  {
+   "id": "tprm/no-headings",
+   "v1_6_5": "51/not-validated",
+   "v2_0_0": "55/not-validated"
+  },
+  {
+   "id": "tprm/placeholders",
+   "v1_6_5": "75/validated",
+   "v2_0_0": "78/validated"
+  },
+  {
+   "id": "tprm/regulatory-error",
+   "v1_6_5": "92/validated",
+   "v2_0_0": "91/validated"
+  },
+  {
+   "id": "tprm/stuffing",
+   "v1_6_5": "0/not-validated",
+   "v2_0_0": "0/not-validated"
+  },
+  {
+   "id": "tprm/synonyms",
+   "v1_6_5": "92/validated",
+   "v2_0_0": "91/validated"
+  }
+ ]
+}

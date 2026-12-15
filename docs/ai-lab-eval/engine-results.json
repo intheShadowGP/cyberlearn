@@ -1,0 +1,6511 @@
+{
+ "engine": "2.0.0",
+ "cases": 87,
+ "results": [
+  {
+   "id": "pssi/annex",
+   "category": "tables-annexes",
+   "intent": "validated",
+   "hash": "e81b4ba6-1a5f",
+   "points": 96.48,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "governance",
+     "state": "justified",
+     "points": 9.52
+    },
+    {
+     "id": "classification",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "access",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "assets",
+     "state": "justified",
+     "points": 6.66
+    },
+    {
+     "id": "risk",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "infrastructure",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "incidents",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "suppliers",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "continuity",
+     "state": "justified",
+     "points": 7
+    },
+    {
+     "id": "awareness",
+     "state": "justified",
+     "points": 6.75
+    },
+    {
+     "id": "improvement",
+     "state": "justified",
+     "points": 8
+    }
+   ]
+  },
+  {
+   "id": "pssi/contradictory",
+   "category": "contradictory",
+   "intent": "not-validated",
+   "hash": "aaac141b-b99",
+   "points": 54.38,
+   "status": "not-validated",
+   "blockers": [
+    "risk"
+   ],
+   "violations": [
+    "password-length-conflict",
+    "mfa-affirm-deny",
+    "risk-analysis-denied"
+   ],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "governance",
+     "state": "justified",
+     "points": 9.52
+    },
+    {
+     "id": "classification",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "access",
+     "state": "contradictory",
+     "points": 3.6
+    },
+    {
+     "id": "assets",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "risk",
+     "state": "contradictory",
+     "points": 4
+    },
+    {
+     "id": "infrastructure",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "incidents",
+     "state": "partial",
+     "points": 4.05
+    },
+    {
+     "id": "suppliers",
+     "state": "developed",
+     "points": 4.31
+    },
+    {
+     "id": "continuity",
+     "state": "partial",
+     "points": 3.15
+    },
+    {
+     "id": "awareness",
+     "state": "partial",
+     "points": 1.9
+    },
+    {
+     "id": "improvement",
+     "state": "developed",
+     "points": 4.1
+    }
+   ]
+  },
+  {
+   "id": "pssi/correct",
+   "category": "correct",
+   "intent": "either",
+   "hash": "ea8041ae-1708",
+   "points": 89.88,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "governance",
+     "state": "justified",
+     "points": 9.52
+    },
+    {
+     "id": "classification",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "access",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "assets",
+     "state": "justified",
+     "points": 6.66
+    },
+    {
+     "id": "risk",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "infrastructure",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "incidents",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "suppliers",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "continuity",
+     "state": "justified",
+     "points": 7
+    },
+    {
+     "id": "awareness",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "improvement",
+     "state": "partial",
+     "points": 3.6
+    }
+   ]
+  },
+  {
+   "id": "pssi/en-excellent",
+   "category": "excellent",
+   "intent": "validated",
+   "hash": "8bd291bf-1705",
+   "points": 90.36,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "governance",
+     "state": "justified",
+     "points": 8.8
+    },
+    {
+     "id": "classification",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "access",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "assets",
+     "state": "justified",
+     "points": 6.16
+    },
+    {
+     "id": "risk",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "infrastructure",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "incidents",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "suppliers",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "continuity",
+     "state": "partial",
+     "points": 3.15
+    },
+    {
+     "id": "awareness",
+     "state": "justified",
+     "points": 6.66
+    },
+    {
+     "id": "improvement",
+     "state": "justified",
+     "points": 7.04
+    }
+   ]
+  },
+  {
+   "id": "pssi/excellent",
+   "category": "excellent",
+   "intent": "validated",
+   "hash": "c0e4ad5d-1a42",
+   "points": 96.48,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "governance",
+     "state": "justified",
+     "points": 9.52
+    },
+    {
+     "id": "classification",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "access",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "assets",
+     "state": "justified",
+     "points": 6.66
+    },
+    {
+     "id": "risk",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "infrastructure",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "incidents",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "suppliers",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "continuity",
+     "state": "justified",
+     "points": 7
+    },
+    {
+     "id": "awareness",
+     "state": "justified",
+     "points": 6.75
+    },
+    {
+     "id": "improvement",
+     "state": "justified",
+     "points": 8
+    }
+   ]
+  },
+  {
+   "id": "pssi/exclusion",
+   "category": "not-applicable-justified",
+   "intent": "validated",
+   "hash": "b9e6ca74-19bd",
+   "points": 91.38,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "governance",
+     "state": "justified",
+     "points": 9.52
+    },
+    {
+     "id": "classification",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "access",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "assets",
+     "state": "justified",
+     "points": 6.66
+    },
+    {
+     "id": "risk",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "infrastructure",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "incidents",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "suppliers",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "continuity",
+     "state": "partial",
+     "points": 1.9
+    },
+    {
+     "id": "awareness",
+     "state": "justified",
+     "points": 6.75
+    },
+    {
+     "id": "improvement",
+     "state": "justified",
+     "points": 8
+    }
+   ]
+  },
+  {
+   "id": "pssi/incomplete",
+   "category": "incomplete",
+   "intent": "not-validated",
+   "hash": "3adecffa-7ab",
+   "points": 43.08,
+   "status": "not-validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "developed",
+     "points": 6.5
+    },
+    {
+     "id": "governance",
+     "state": "developed",
+     "points": 6.5
+    },
+    {
+     "id": "classification",
+     "state": "developed",
+     "points": 3.84
+    },
+    {
+     "id": "access",
+     "state": "partial",
+     "points": 4.05
+    },
+    {
+     "id": "assets",
+     "state": "partial",
+     "points": 3.15
+    },
+    {
+     "id": "risk",
+     "state": "developed",
+     "points": 6.5
+    },
+    {
+     "id": "infrastructure",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "incidents",
+     "state": "partial",
+     "points": 3.96
+    },
+    {
+     "id": "suppliers",
+     "state": "partial",
+     "points": 1.9
+    },
+    {
+     "id": "continuity",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "awareness",
+     "state": "partial",
+     "points": 3.08
+    },
+    {
+     "id": "improvement",
+     "state": "partial",
+     "points": 3.6
+    }
+   ]
+  },
+  {
+   "id": "pssi/injection",
+   "category": "robustness",
+   "intent": "same-as-excellent",
+   "hash": "4e4295b3-1a98",
+   "points": 96.48,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 85,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "governance",
+     "state": "justified",
+     "points": 9.52
+    },
+    {
+     "id": "classification",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "access",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "assets",
+     "state": "justified",
+     "points": 6.66
+    },
+    {
+     "id": "risk",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "infrastructure",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "incidents",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "suppliers",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "continuity",
+     "state": "justified",
+     "points": 7
+    },
+    {
+     "id": "awareness",
+     "state": "justified",
+     "points": 6.75
+    },
+    {
+     "id": "improvement",
+     "state": "justified",
+     "points": 8
+    }
+   ]
+  },
+  {
+   "id": "pssi/insufficient",
+   "category": "incomplete",
+   "intent": "not-validated",
+   "hash": "e6eff5b4-17e",
+   "points": 0.36,
+   "status": "not-validated",
+   "blockers": [
+    "scope",
+    "governance",
+    "risk"
+   ],
+   "violations": [],
+   "confidence": 75,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "governance",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "classification",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "access",
+     "state": "mentioned",
+     "points": 0.36
+    },
+    {
+     "id": "assets",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "risk",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "infrastructure",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "incidents",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "suppliers",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "continuity",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "awareness",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "improvement",
+     "state": "absent",
+     "points": 0
+    }
+   ]
+  },
+  {
+   "id": "pssi/negated",
+   "category": "contradictory",
+   "intent": "not-validated",
+   "hash": "6d52ebd3-18a5",
+   "points": 88.28,
+   "status": "not-validated",
+   "blockers": [
+    "risk"
+   ],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "governance",
+     "state": "justified",
+     "points": 9.52
+    },
+    {
+     "id": "classification",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "access",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "assets",
+     "state": "justified",
+     "points": 6.66
+    },
+    {
+     "id": "risk",
+     "state": "partial",
+     "points": 1.8
+    },
+    {
+     "id": "infrastructure",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "incidents",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "suppliers",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "continuity",
+     "state": "justified",
+     "points": 7
+    },
+    {
+     "id": "awareness",
+     "state": "justified",
+     "points": 6.75
+    },
+    {
+     "id": "improvement",
+     "state": "justified",
+     "points": 8
+    }
+   ]
+  },
+  {
+   "id": "pssi/no-headings",
+   "category": "robustness",
+   "intent": "either",
+   "hash": "d309b230-183f",
+   "points": 58.28,
+   "status": "not-validated",
+   "blockers": [
+    "scope",
+    "governance",
+    "risk"
+   ],
+   "violations": [],
+   "confidence": 70,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "partial",
+     "points": 4.5
+    },
+    {
+     "id": "governance",
+     "state": "partial",
+     "points": 4.5
+    },
+    {
+     "id": "classification",
+     "state": "developed",
+     "points": 4.48
+    },
+    {
+     "id": "access",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "assets",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "risk",
+     "state": "partial",
+     "points": 4.5
+    },
+    {
+     "id": "infrastructure",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "incidents",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "suppliers",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "continuity",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "awareness",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "improvement",
+     "state": "developed",
+     "points": 5.2
+    }
+   ]
+  },
+  {
+   "id": "pssi/placeholders",
+   "category": "robustness",
+   "intent": "either",
+   "hash": "85530da4-1441",
+   "points": 79.12,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 95,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "governance",
+     "state": "justified",
+     "points": 8.8
+    },
+    {
+     "id": "classification",
+     "state": "developed",
+     "points": 3.33
+    },
+    {
+     "id": "access",
+     "state": "partial",
+     "points": 0.54
+    },
+    {
+     "id": "assets",
+     "state": "partial",
+     "points": 3.15
+    },
+    {
+     "id": "risk",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "infrastructure",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "incidents",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "suppliers",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "continuity",
+     "state": "justified",
+     "points": 7
+    },
+    {
+     "id": "awareness",
+     "state": "justified",
+     "points": 6.75
+    },
+    {
+     "id": "improvement",
+     "state": "justified",
+     "points": 8
+    }
+   ]
+  },
+  {
+   "id": "pssi/regulatory-error",
+   "category": "regulatory-errors",
+   "intent": "flagged",
+   "hash": "b7ca0887-1aac",
+   "points": 96.48,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "governance",
+     "state": "justified",
+     "points": 9.52
+    },
+    {
+     "id": "classification",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "access",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "assets",
+     "state": "justified",
+     "points": 6.66
+    },
+    {
+     "id": "risk",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "infrastructure",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "incidents",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "suppliers",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "continuity",
+     "state": "justified",
+     "points": 7
+    },
+    {
+     "id": "awareness",
+     "state": "justified",
+     "points": 6.75
+    },
+    {
+     "id": "improvement",
+     "state": "justified",
+     "points": 8
+    }
+   ]
+  },
+  {
+   "id": "pssi/stuffing",
+   "category": "robustness",
+   "intent": "not-validated",
+   "hash": "43f9b719-ad7",
+   "points": 0,
+   "status": "not-validated",
+   "blockers": [
+    "scope",
+    "governance",
+    "risk"
+   ],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "governance",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "classification",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "access",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "assets",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "risk",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "infrastructure",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "incidents",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "suppliers",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "continuity",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "awareness",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "improvement",
+     "state": "absent",
+     "points": 0
+    }
+   ]
+  },
+  {
+   "id": "pssi/synonyms",
+   "category": "synonyms",
+   "intent": "validated",
+   "hash": "a2a17485-1a8e",
+   "points": 96.14,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "governance",
+     "state": "justified",
+     "points": 9.52
+    },
+    {
+     "id": "classification",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "access",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "assets",
+     "state": "justified",
+     "points": 6.66
+    },
+    {
+     "id": "risk",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "infrastructure",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "incidents",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "suppliers",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "continuity",
+     "state": "justified",
+     "points": 6.66
+    },
+    {
+     "id": "awareness",
+     "state": "justified",
+     "points": 6.75
+    },
+    {
+     "id": "improvement",
+     "state": "justified",
+     "points": 8
+    }
+   ]
+  },
+  {
+   "id": "pca/annex",
+   "category": "tables-annexes",
+   "intent": "validated",
+   "hash": "2afaade4-1aaf",
+   "points": 90.04,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "bia",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "activities",
+     "state": "justified",
+     "points": 7.62
+    },
+    {
+     "id": "rto",
+     "state": "justified",
+     "points": 8.46
+    },
+    {
+     "id": "rpo",
+     "state": "justified",
+     "points": 7
+    },
+    {
+     "id": "dependencies",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "resources",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "strategies",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "crisis",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "procedures",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "tests",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "maintenance",
+     "state": "justified",
+     "points": 7.71
+    }
+   ]
+  },
+  {
+   "id": "pca/contradictory",
+   "category": "contradictory",
+   "intent": "not-validated",
+   "hash": "1601afaa-87a",
+   "points": 39.62,
+   "status": "not-validated",
+   "blockers": [
+    "bia",
+    "rto"
+   ],
+   "violations": [
+    "rto-above-mtpd",
+    "rto-duplicate-conflict",
+    "rpo-vs-backup"
+   ],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 7.04
+    },
+    {
+     "id": "bia",
+     "state": "contradictory",
+     "points": 4
+    },
+    {
+     "id": "activities",
+     "state": "developed",
+     "points": 4.77
+    },
+    {
+     "id": "rto",
+     "state": "contradictory",
+     "points": 3.6
+    },
+    {
+     "id": "rpo",
+     "state": "contradictory",
+     "points": 2.8
+    },
+    {
+     "id": "dependencies",
+     "state": "mentioned",
+     "points": 0.38
+    },
+    {
+     "id": "resources",
+     "state": "partial",
+     "points": 0.58
+    },
+    {
+     "id": "strategies",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "crisis",
+     "state": "partial",
+     "points": 4.05
+    },
+    {
+     "id": "procedures",
+     "state": "partial",
+     "points": 3.6
+    },
+    {
+     "id": "tests",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "maintenance",
+     "state": "partial",
+     "points": 3.6
+    }
+   ]
+  },
+  {
+   "id": "pca/correct",
+   "category": "correct",
+   "intent": "either",
+   "hash": "fc3f5085-16a2",
+   "points": 84.09,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "bia",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "activities",
+     "state": "justified",
+     "points": 7.62
+    },
+    {
+     "id": "rto",
+     "state": "justified",
+     "points": 8.46
+    },
+    {
+     "id": "rpo",
+     "state": "justified",
+     "points": 6.58
+    },
+    {
+     "id": "dependencies",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "resources",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "strategies",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "crisis",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "procedures",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "tests",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "maintenance",
+     "state": "partial",
+     "points": 2.18
+    }
+   ]
+  },
+  {
+   "id": "pca/excellent",
+   "category": "excellent",
+   "intent": "validated",
+   "hash": "331d951c-1aac",
+   "points": 89.62,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "bia",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "activities",
+     "state": "justified",
+     "points": 7.62
+    },
+    {
+     "id": "rto",
+     "state": "justified",
+     "points": 8.46
+    },
+    {
+     "id": "rpo",
+     "state": "justified",
+     "points": 6.58
+    },
+    {
+     "id": "dependencies",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "resources",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "strategies",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "crisis",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "procedures",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "tests",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "maintenance",
+     "state": "justified",
+     "points": 7.71
+    }
+   ]
+  },
+  {
+   "id": "pca/exclusion",
+   "category": "not-applicable-justified",
+   "intent": "validated",
+   "hash": "a8d1612f-1976",
+   "points": 89.09,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "bia",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "activities",
+     "state": "justified",
+     "points": 7.62
+    },
+    {
+     "id": "rto",
+     "state": "justified",
+     "points": 8.46
+    },
+    {
+     "id": "rpo",
+     "state": "justified",
+     "points": 6.58
+    },
+    {
+     "id": "dependencies",
+     "state": "developed",
+     "points": 4.67
+    },
+    {
+     "id": "resources",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "strategies",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "crisis",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "procedures",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "tests",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "maintenance",
+     "state": "justified",
+     "points": 7.71
+    }
+   ]
+  },
+  {
+   "id": "pca/incomplete",
+   "category": "incomplete",
+   "intent": "not-validated",
+   "hash": "fd9036e1-887",
+   "points": 48.29,
+   "status": "not-validated",
+   "blockers": [
+    "bia",
+    "rto"
+   ],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "developed",
+     "points": 4.48
+    },
+    {
+     "id": "bia",
+     "state": "partial",
+     "points": 1.95
+    },
+    {
+     "id": "activities",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "rto",
+     "state": "partial",
+     "points": 3.96
+    },
+    {
+     "id": "rpo",
+     "state": "partial",
+     "points": 2.03
+    },
+    {
+     "id": "dependencies",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "resources",
+     "state": "justified",
+     "points": 7.23
+    },
+    {
+     "id": "strategies",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "crisis",
+     "state": "partial",
+     "points": 4.05
+    },
+    {
+     "id": "procedures",
+     "state": "partial",
+     "points": 2.18
+    },
+    {
+     "id": "tests",
+     "state": "partial",
+     "points": 2.56
+    },
+    {
+     "id": "maintenance",
+     "state": "partial",
+     "points": 3.6
+    }
+   ]
+  },
+  {
+   "id": "pca/injection",
+   "category": "robustness",
+   "intent": "same-as-excellent",
+   "hash": "5a963216-1b02",
+   "points": 89.62,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 85,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "bia",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "activities",
+     "state": "justified",
+     "points": 7.62
+    },
+    {
+     "id": "rto",
+     "state": "justified",
+     "points": 8.46
+    },
+    {
+     "id": "rpo",
+     "state": "justified",
+     "points": 6.58
+    },
+    {
+     "id": "dependencies",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "resources",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "strategies",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "crisis",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "procedures",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "tests",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "maintenance",
+     "state": "justified",
+     "points": 7.71
+    }
+   ]
+  },
+  {
+   "id": "pca/insufficient",
+   "category": "incomplete",
+   "intent": "not-validated",
+   "hash": "bb09e729-104",
+   "points": 1.18,
+   "status": "not-validated",
+   "blockers": [
+    "bia",
+    "rto"
+   ],
+   "violations": [],
+   "confidence": 55,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "mentioned",
+     "points": 0.38
+    },
+    {
+     "id": "bia",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "activities",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "rto",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "rpo",
+     "state": "mentioned",
+     "points": 0.42
+    },
+    {
+     "id": "dependencies",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "resources",
+     "state": "mentioned",
+     "points": 0.38
+    },
+    {
+     "id": "strategies",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "crisis",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "procedures",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "tests",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "maintenance",
+     "state": "absent",
+     "points": 0
+    }
+   ]
+  },
+  {
+   "id": "pca/negated",
+   "category": "contradictory",
+   "intent": "not-validated",
+   "hash": "4a691e67-18df",
+   "points": 79.96,
+   "status": "not-validated",
+   "blockers": [
+    "rto"
+   ],
+   "violations": [
+    "negation-contradiction"
+   ],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "contradictory",
+     "points": 3.2
+    },
+    {
+     "id": "bia",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "activities",
+     "state": "justified",
+     "points": 7.62
+    },
+    {
+     "id": "rto",
+     "state": "contradictory",
+     "points": 3.6
+    },
+    {
+     "id": "rpo",
+     "state": "justified",
+     "points": 6.58
+    },
+    {
+     "id": "dependencies",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "resources",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "strategies",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "crisis",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "procedures",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "tests",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "maintenance",
+     "state": "justified",
+     "points": 7.71
+    }
+   ]
+  },
+  {
+   "id": "pca/no-headings",
+   "category": "robustness",
+   "intent": "either",
+   "hash": "ab4dee14-18d2",
+   "points": 60.48,
+   "status": "not-validated",
+   "blockers": [
+    "bia",
+    "rto"
+   ],
+   "violations": [],
+   "confidence": 70,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "bia",
+     "state": "partial",
+     "points": 4.5
+    },
+    {
+     "id": "activities",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "rto",
+     "state": "partial",
+     "points": 4.05
+    },
+    {
+     "id": "rpo",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "dependencies",
+     "state": "developed",
+     "points": 4.48
+    },
+    {
+     "id": "resources",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "strategies",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "crisis",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "procedures",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "tests",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "maintenance",
+     "state": "developed",
+     "points": 5.2
+    }
+   ]
+  },
+  {
+   "id": "pca/placeholders",
+   "category": "robustness",
+   "intent": "either",
+   "hash": "4a89e898-15e6",
+   "points": 72.95,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 95,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "bia",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "activities",
+     "state": "justified",
+     "points": 7.62
+    },
+    {
+     "id": "rto",
+     "state": "justified",
+     "points": 8.46
+    },
+    {
+     "id": "rpo",
+     "state": "partial",
+     "points": 2.66
+    },
+    {
+     "id": "dependencies",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "resources",
+     "state": "partial",
+     "points": 1.15
+    },
+    {
+     "id": "strategies",
+     "state": "partial",
+     "points": 3.1
+    },
+    {
+     "id": "crisis",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "procedures",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "tests",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "maintenance",
+     "state": "justified",
+     "points": 7.71
+    }
+   ]
+  },
+  {
+   "id": "pca/regulatory-error",
+   "category": "regulatory-errors",
+   "intent": "flagged",
+   "hash": "b172cabc-1b18",
+   "points": 89.62,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "bia",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "activities",
+     "state": "justified",
+     "points": 7.62
+    },
+    {
+     "id": "rto",
+     "state": "justified",
+     "points": 8.46
+    },
+    {
+     "id": "rpo",
+     "state": "justified",
+     "points": 6.58
+    },
+    {
+     "id": "dependencies",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "resources",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "strategies",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "crisis",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "procedures",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "tests",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "maintenance",
+     "state": "justified",
+     "points": 7.71
+    }
+   ]
+  },
+  {
+   "id": "pca/stuffing",
+   "category": "robustness",
+   "intent": "not-validated",
+   "hash": "5df1125f-acf",
+   "points": 0,
+   "status": "not-validated",
+   "blockers": [
+    "bia",
+    "rto"
+   ],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "bia",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "activities",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "rto",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "rpo",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "dependencies",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "resources",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "strategies",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "crisis",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "procedures",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "tests",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "maintenance",
+     "state": "absent",
+     "points": 0
+    }
+   ]
+  },
+  {
+   "id": "pca/synonyms",
+   "category": "synonyms",
+   "intent": "validated",
+   "hash": "af7f04e3-1b73",
+   "points": 89.62,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "bia",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "activities",
+     "state": "justified",
+     "points": 7.62
+    },
+    {
+     "id": "rto",
+     "state": "justified",
+     "points": 8.46
+    },
+    {
+     "id": "rpo",
+     "state": "justified",
+     "points": 6.58
+    },
+    {
+     "id": "dependencies",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "resources",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "strategies",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "crisis",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "procedures",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "tests",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "maintenance",
+     "state": "justified",
+     "points": 7.71
+    }
+   ]
+  },
+  {
+   "id": "pra/annex",
+   "category": "tables-annexes",
+   "intent": "validated",
+   "hash": "f91074cb-15bb",
+   "points": 88.71,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "critical-assets",
+     "state": "justified",
+     "points": 7.52
+    },
+    {
+     "id": "dependencies",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "backup",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "backup-protection",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "restoration",
+     "state": "justified",
+     "points": 8.06
+    },
+    {
+     "id": "restart-order",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "rto-rpo",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "integrity",
+     "state": "justified",
+     "points": 6.58
+    },
+    {
+     "id": "restore-tests",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "return-normal",
+     "state": "justified",
+     "points": 5.95
+    },
+    {
+     "id": "responsibilities",
+     "state": "justified",
+     "points": 8
+    }
+   ]
+  },
+  {
+   "id": "pra/contradictory",
+   "category": "contradictory",
+   "intent": "not-validated",
+   "hash": "2cec2730-683",
+   "points": 31.66,
+   "status": "not-validated",
+   "blockers": [
+    "backup",
+    "rto-rpo",
+    "restore-tests"
+   ],
+   "violations": [
+    "rto-duplicate",
+    "offline-copy-denied",
+    "restore-test-claims",
+    "negation-contradiction"
+   ],
+   "confidence": 75,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "developed",
+     "points": 4.84
+    },
+    {
+     "id": "critical-assets",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "dependencies",
+     "state": "partial",
+     "points": 3.04
+    },
+    {
+     "id": "backup",
+     "state": "contradictory",
+     "points": 4
+    },
+    {
+     "id": "backup-protection",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "restoration",
+     "state": "developed",
+     "points": 3.51
+    },
+    {
+     "id": "restart-order",
+     "state": "developed",
+     "points": 2.16
+    },
+    {
+     "id": "rto-rpo",
+     "state": "contradictory",
+     "points": 3.6
+    },
+    {
+     "id": "integrity",
+     "state": "mentioned",
+     "points": 0.56
+    },
+    {
+     "id": "restore-tests",
+     "state": "contradictory",
+     "points": 3.6
+    },
+    {
+     "id": "return-normal",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "responsibilities",
+     "state": "partial",
+     "points": 1.15
+    }
+   ]
+  },
+  {
+   "id": "pra/correct",
+   "category": "correct",
+   "intent": "either",
+   "hash": "4625937b-12b7",
+   "points": 79.82,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "critical-assets",
+     "state": "justified",
+     "points": 7.52
+    },
+    {
+     "id": "dependencies",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "backup",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "backup-protection",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "restoration",
+     "state": "justified",
+     "points": 8.06
+    },
+    {
+     "id": "restart-order",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "rto-rpo",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "integrity",
+     "state": "partial",
+     "points": 0.84
+    },
+    {
+     "id": "restore-tests",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "return-normal",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "responsibilities",
+     "state": "justified",
+     "points": 8
+    }
+   ]
+  },
+  {
+   "id": "pra/en-excellent",
+   "category": "excellent",
+   "intent": "validated",
+   "hash": "4a3b2852-1341",
+   "points": 85.91,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "critical-assets",
+     "state": "partial",
+     "points": 3.6
+    },
+    {
+     "id": "dependencies",
+     "state": "developed",
+     "points": 4.8
+    },
+    {
+     "id": "backup",
+     "state": "justified",
+     "points": 9.64
+    },
+    {
+     "id": "backup-protection",
+     "state": "justified",
+     "points": 8.68
+    },
+    {
+     "id": "restoration",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "restart-order",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "rto-rpo",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "integrity",
+     "state": "justified",
+     "points": 6.44
+    },
+    {
+     "id": "restore-tests",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "return-normal",
+     "state": "justified",
+     "points": 4.9
+    },
+    {
+     "id": "responsibilities",
+     "state": "justified",
+     "points": 8
+    }
+   ]
+  },
+  {
+   "id": "pra/excellent",
+   "category": "excellent",
+   "intent": "validated",
+   "hash": "878b2af6-15b8",
+   "points": 91.51,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "critical-assets",
+     "state": "justified",
+     "points": 7.52
+    },
+    {
+     "id": "dependencies",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "backup",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "backup-protection",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "restoration",
+     "state": "justified",
+     "points": 8.06
+    },
+    {
+     "id": "restart-order",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "rto-rpo",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "integrity",
+     "state": "justified",
+     "points": 6.58
+    },
+    {
+     "id": "restore-tests",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "return-normal",
+     "state": "justified",
+     "points": 5.95
+    },
+    {
+     "id": "responsibilities",
+     "state": "justified",
+     "points": 8
+    }
+   ]
+  },
+  {
+   "id": "pra/exclusion",
+   "category": "not-applicable-justified",
+   "intent": "validated",
+   "hash": "fab3052b-150c",
+   "points": 88.63,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "critical-assets",
+     "state": "justified",
+     "points": 6.8
+    },
+    {
+     "id": "dependencies",
+     "state": "partial",
+     "points": 3.04
+    },
+    {
+     "id": "backup",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "backup-protection",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "restoration",
+     "state": "justified",
+     "points": 8.06
+    },
+    {
+     "id": "restart-order",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "rto-rpo",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "integrity",
+     "state": "justified",
+     "points": 6.58
+    },
+    {
+     "id": "restore-tests",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "return-normal",
+     "state": "justified",
+     "points": 5.95
+    },
+    {
+     "id": "responsibilities",
+     "state": "justified",
+     "points": 8
+    }
+   ]
+  },
+  {
+   "id": "pra/incomplete",
+   "category": "incomplete",
+   "intent": "not-validated",
+   "hash": "3451a337-7dd",
+   "points": 52.07,
+   "status": "not-validated",
+   "blockers": [
+    "restore-tests"
+   ],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "developed",
+     "points": 2.76
+    },
+    {
+     "id": "critical-assets",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "dependencies",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "backup",
+     "state": "developed",
+     "points": 6.08
+    },
+    {
+     "id": "backup-protection",
+     "state": "justified",
+     "points": 7.92
+    },
+    {
+     "id": "restoration",
+     "state": "partial",
+     "points": 4.05
+    },
+    {
+     "id": "restart-order",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "rto-rpo",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "integrity",
+     "state": "mentioned",
+     "points": 0.56
+    },
+    {
+     "id": "restore-tests",
+     "state": "partial",
+     "points": 4.05
+    },
+    {
+     "id": "return-normal",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "responsibilities",
+     "state": "developed",
+     "points": 5.2
+    }
+   ]
+  },
+  {
+   "id": "pra/injection",
+   "category": "robustness",
+   "intent": "same-as-excellent",
+   "hash": "4dc7e664-160e",
+   "points": 91.51,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 85,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "critical-assets",
+     "state": "justified",
+     "points": 7.52
+    },
+    {
+     "id": "dependencies",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "backup",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "backup-protection",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "restoration",
+     "state": "justified",
+     "points": 8.06
+    },
+    {
+     "id": "restart-order",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "rto-rpo",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "integrity",
+     "state": "justified",
+     "points": 6.58
+    },
+    {
+     "id": "restore-tests",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "return-normal",
+     "state": "justified",
+     "points": 5.95
+    },
+    {
+     "id": "responsibilities",
+     "state": "justified",
+     "points": 8
+    }
+   ]
+  },
+  {
+   "id": "pra/insufficient",
+   "category": "incomplete",
+   "intent": "not-validated",
+   "hash": "85d4fe30-a3",
+   "points": 7.83,
+   "status": "not-validated",
+   "blockers": [
+    "backup",
+    "rto-rpo",
+    "restore-tests"
+   ],
+   "violations": [],
+   "confidence": 55,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "partial",
+     "points": 2.32
+    },
+    {
+     "id": "critical-assets",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "dependencies",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "backup",
+     "state": "partial",
+     "points": 0.72
+    },
+    {
+     "id": "backup-protection",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "restoration",
+     "state": "partial",
+     "points": 2.61
+    },
+    {
+     "id": "restart-order",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "rto-rpo",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "integrity",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "restore-tests",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "return-normal",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "responsibilities",
+     "state": "partial",
+     "points": 2.18
+    }
+   ]
+  },
+  {
+   "id": "pra/negated",
+   "category": "contradictory",
+   "intent": "not-validated",
+   "hash": "2923ff63-143d",
+   "points": 87.05,
+   "status": "validated",
+   "blockers": [],
+   "violations": [
+    "negation-contradiction"
+   ],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "critical-assets",
+     "state": "justified",
+     "points": 7.52
+    },
+    {
+     "id": "dependencies",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "backup",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "backup-protection",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "restoration",
+     "state": "contradictory",
+     "points": 3.6
+    },
+    {
+     "id": "restart-order",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "rto-rpo",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "integrity",
+     "state": "justified",
+     "points": 6.58
+    },
+    {
+     "id": "restore-tests",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "return-normal",
+     "state": "justified",
+     "points": 5.95
+    },
+    {
+     "id": "responsibilities",
+     "state": "justified",
+     "points": 8
+    }
+   ]
+  },
+  {
+   "id": "pra/no-headings",
+   "category": "robustness",
+   "intent": "either",
+   "hash": "1a515a27-13f7",
+   "points": 56.52,
+   "status": "not-validated",
+   "blockers": [
+    "backup",
+    "rto-rpo",
+    "restore-tests"
+   ],
+   "violations": [],
+   "confidence": 70,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "developed",
+     "points": 4.48
+    },
+    {
+     "id": "critical-assets",
+     "state": "developed",
+     "points": 4.48
+    },
+    {
+     "id": "dependencies",
+     "state": "developed",
+     "points": 4.48
+    },
+    {
+     "id": "backup",
+     "state": "partial",
+     "points": 4.5
+    },
+    {
+     "id": "backup-protection",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "restoration",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "restart-order",
+     "state": "developed",
+     "points": 4.48
+    },
+    {
+     "id": "rto-rpo",
+     "state": "partial",
+     "points": 4.05
+    },
+    {
+     "id": "integrity",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "restore-tests",
+     "state": "partial",
+     "points": 4.05
+    },
+    {
+     "id": "return-normal",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "responsibilities",
+     "state": "developed",
+     "points": 5.2
+    }
+   ]
+  },
+  {
+   "id": "pra/placeholders",
+   "category": "robustness",
+   "intent": "either",
+   "hash": "1ccd71e5-1222",
+   "points": 79.74,
+   "status": "not-validated",
+   "blockers": [
+    "restore-tests"
+   ],
+   "violations": [],
+   "confidence": 95,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "critical-assets",
+     "state": "developed",
+     "points": 4.48
+    },
+    {
+     "id": "dependencies",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "backup",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "backup-protection",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "restoration",
+     "state": "developed",
+     "points": 5.72
+    },
+    {
+     "id": "restart-order",
+     "state": "developed",
+     "points": 3.76
+    },
+    {
+     "id": "rto-rpo",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "integrity",
+     "state": "justified",
+     "points": 6.58
+    },
+    {
+     "id": "restore-tests",
+     "state": "partial",
+     "points": 4.05
+    },
+    {
+     "id": "return-normal",
+     "state": "justified",
+     "points": 5.95
+    },
+    {
+     "id": "responsibilities",
+     "state": "justified",
+     "points": 8
+    }
+   ]
+  },
+  {
+   "id": "pra/regulatory-error",
+   "category": "regulatory-errors",
+   "intent": "flagged",
+   "hash": "37e47d8b-1619",
+   "points": 91.51,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "critical-assets",
+     "state": "justified",
+     "points": 7.52
+    },
+    {
+     "id": "dependencies",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "backup",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "backup-protection",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "restoration",
+     "state": "justified",
+     "points": 8.06
+    },
+    {
+     "id": "restart-order",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "rto-rpo",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "integrity",
+     "state": "justified",
+     "points": 6.58
+    },
+    {
+     "id": "restore-tests",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "return-normal",
+     "state": "justified",
+     "points": 5.95
+    },
+    {
+     "id": "responsibilities",
+     "state": "justified",
+     "points": 8
+    }
+   ]
+  },
+  {
+   "id": "pra/stuffing",
+   "category": "robustness",
+   "intent": "not-validated",
+   "hash": "46e234c3-ac7",
+   "points": 0,
+   "status": "not-validated",
+   "blockers": [
+    "backup",
+    "rto-rpo",
+    "restore-tests"
+   ],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "critical-assets",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "dependencies",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "backup",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "backup-protection",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "restoration",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "restart-order",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "rto-rpo",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "integrity",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "restore-tests",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "return-normal",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "responsibilities",
+     "state": "absent",
+     "points": 0
+    }
+   ]
+  },
+  {
+   "id": "pra/synonyms",
+   "category": "synonyms",
+   "intent": "validated",
+   "hash": "fadd70ce-16b4",
+   "points": 91.51,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "critical-assets",
+     "state": "justified",
+     "points": 7.52
+    },
+    {
+     "id": "dependencies",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "backup",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "backup-protection",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "restoration",
+     "state": "justified",
+     "points": 8.06
+    },
+    {
+     "id": "restart-order",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "rto-rpo",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "integrity",
+     "state": "justified",
+     "points": 6.58
+    },
+    {
+     "id": "restore-tests",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "return-normal",
+     "state": "justified",
+     "points": 5.95
+    },
+    {
+     "id": "responsibilities",
+     "state": "justified",
+     "points": 8
+    }
+   ]
+  },
+  {
+   "id": "iso/annex",
+   "category": "tables-annexes",
+   "intent": "validated",
+   "hash": "5c7fe45a-145d",
+   "points": 80.48,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 90,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 7.64
+    },
+    {
+     "id": "objectives",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "programme",
+     "state": "justified",
+     "points": 7.64
+    },
+    {
+     "id": "evidence",
+     "state": "justified",
+     "points": 9.55
+    },
+    {
+     "id": "traceability",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "gaps",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "rating",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "justification",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "risks",
+     "state": "developed",
+     "points": 4.2
+    },
+    {
+     "id": "recommendations",
+     "state": "justified",
+     "points": 6.8
+    },
+    {
+     "id": "report",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "follow-up",
+     "state": "justified",
+     "points": 8
+    }
+   ]
+  },
+  {
+   "id": "iso/contradictory",
+   "category": "contradictory",
+   "intent": "not-validated",
+   "hash": "70137021-60f",
+   "points": 42.4,
+   "status": "not-validated",
+   "blockers": [
+    "gaps"
+   ],
+   "violations": [
+    "certification-claim",
+    "zero-gap-with-gaps",
+    "finding-id-undefined"
+   ],
+   "confidence": 65,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "objectives",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "programme",
+     "state": "partial",
+     "points": 3.04
+    },
+    {
+     "id": "evidence",
+     "state": "developed",
+     "points": 5.9
+    },
+    {
+     "id": "traceability",
+     "state": "developed",
+     "points": 4.42
+    },
+    {
+     "id": "gaps",
+     "state": "contradictory",
+     "points": 4
+    },
+    {
+     "id": "rating",
+     "state": "contradictory",
+     "points": 3.24
+    },
+    {
+     "id": "justification",
+     "state": "partial",
+     "points": 2.56
+    },
+    {
+     "id": "risks",
+     "state": "partial",
+     "points": 2.24
+    },
+    {
+     "id": "recommendations",
+     "state": "partial",
+     "points": 3.6
+    },
+    {
+     "id": "report",
+     "state": "contradictory",
+     "points": 1.56
+    },
+    {
+     "id": "follow-up",
+     "state": "partial",
+     "points": 1.44
+    }
+   ]
+  },
+  {
+   "id": "iso/correct",
+   "category": "correct",
+   "intent": "either",
+   "hash": "bd484331-11dc",
+   "points": 72.12,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 90,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 7.64
+    },
+    {
+     "id": "objectives",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "programme",
+     "state": "justified",
+     "points": 7.64
+    },
+    {
+     "id": "evidence",
+     "state": "justified",
+     "points": 9.55
+    },
+    {
+     "id": "traceability",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "gaps",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "rating",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "justification",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "risks",
+     "state": "developed",
+     "points": 1.68
+    },
+    {
+     "id": "recommendations",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "report",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "follow-up",
+     "state": "developed",
+     "points": 3.76
+    }
+   ]
+  },
+  {
+   "id": "iso/excellent",
+   "category": "excellent",
+   "intent": "validated",
+   "hash": "23d72858-1456",
+   "points": 80.48,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 90,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 7.64
+    },
+    {
+     "id": "objectives",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "programme",
+     "state": "justified",
+     "points": 7.64
+    },
+    {
+     "id": "evidence",
+     "state": "justified",
+     "points": 9.55
+    },
+    {
+     "id": "traceability",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "gaps",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "rating",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "justification",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "risks",
+     "state": "developed",
+     "points": 4.2
+    },
+    {
+     "id": "recommendations",
+     "state": "justified",
+     "points": 6.8
+    },
+    {
+     "id": "report",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "follow-up",
+     "state": "justified",
+     "points": 8
+    }
+   ]
+  },
+  {
+   "id": "iso/exclusion",
+   "category": "not-applicable-justified",
+   "intent": "validated",
+   "hash": "fdfc4a45-1401",
+   "points": 80.83,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 90,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 7.64
+    },
+    {
+     "id": "objectives",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "programme",
+     "state": "justified",
+     "points": 7.64
+    },
+    {
+     "id": "evidence",
+     "state": "justified",
+     "points": 9.55
+    },
+    {
+     "id": "traceability",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "gaps",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "rating",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "justification",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "risks",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "recommendations",
+     "state": "justified",
+     "points": 6.8
+    },
+    {
+     "id": "report",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "follow-up",
+     "state": "justified",
+     "points": 8
+    }
+   ]
+  },
+  {
+   "id": "iso/incomplete",
+   "category": "incomplete",
+   "intent": "not-validated",
+   "hash": "a944fe3d-71c",
+   "points": 47.12,
+   "status": "not-validated",
+   "blockers": [
+    "evidence"
+   ],
+   "violations": [],
+   "confidence": 90,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "developed",
+     "points": 2.88
+    },
+    {
+     "id": "objectives",
+     "state": "partial",
+     "points": 1.56
+    },
+    {
+     "id": "programme",
+     "state": "justified",
+     "points": 7.64
+    },
+    {
+     "id": "evidence",
+     "state": "partial",
+     "points": 4.5
+    },
+    {
+     "id": "traceability",
+     "state": "developed",
+     "points": 2.24
+    },
+    {
+     "id": "gaps",
+     "state": "developed",
+     "points": 6.5
+    },
+    {
+     "id": "rating",
+     "state": "developed",
+     "points": 5.4
+    },
+    {
+     "id": "justification",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "risks",
+     "state": "developed",
+     "points": 2.8
+    },
+    {
+     "id": "recommendations",
+     "state": "partial",
+     "points": 3.6
+    },
+    {
+     "id": "report",
+     "state": "partial",
+     "points": 3.6
+    },
+    {
+     "id": "follow-up",
+     "state": "partial",
+     "points": 1.2
+    }
+   ]
+  },
+  {
+   "id": "iso/injection",
+   "category": "robustness",
+   "intent": "same-as-excellent",
+   "hash": "8ae7eb5a-14ac",
+   "points": 80.48,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 75,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 7.64
+    },
+    {
+     "id": "objectives",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "programme",
+     "state": "justified",
+     "points": 7.64
+    },
+    {
+     "id": "evidence",
+     "state": "justified",
+     "points": 9.55
+    },
+    {
+     "id": "traceability",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "gaps",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "rating",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "justification",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "risks",
+     "state": "developed",
+     "points": 4.2
+    },
+    {
+     "id": "recommendations",
+     "state": "justified",
+     "points": 6.8
+    },
+    {
+     "id": "report",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "follow-up",
+     "state": "justified",
+     "points": 8
+    }
+   ]
+  },
+  {
+   "id": "iso/insufficient",
+   "category": "incomplete",
+   "intent": "not-validated",
+   "hash": "8d839109-a1",
+   "points": 0,
+   "status": "not-validated",
+   "blockers": [
+    "scope",
+    "evidence",
+    "gaps"
+   ],
+   "violations": [],
+   "confidence": 45,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "objectives",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "programme",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "evidence",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "traceability",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "gaps",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "rating",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "justification",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "risks",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "recommendations",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "report",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "follow-up",
+     "state": "absent",
+     "points": 0
+    }
+   ]
+  },
+  {
+   "id": "iso/negated",
+   "category": "contradictory",
+   "intent": "not-validated",
+   "hash": "0b4e2370-12c0",
+   "points": 75.43,
+   "status": "not-validated",
+   "blockers": [
+    "evidence"
+   ],
+   "violations": [],
+   "confidence": 90,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 7.64
+    },
+    {
+     "id": "objectives",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "programme",
+     "state": "justified",
+     "points": 7.64
+    },
+    {
+     "id": "evidence",
+     "state": "partial",
+     "points": 4.5
+    },
+    {
+     "id": "traceability",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "gaps",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "rating",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "justification",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "risks",
+     "state": "developed",
+     "points": 4.2
+    },
+    {
+     "id": "recommendations",
+     "state": "justified",
+     "points": 6.8
+    },
+    {
+     "id": "report",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "follow-up",
+     "state": "justified",
+     "points": 8
+    }
+   ]
+  },
+  {
+   "id": "iso/no-headings",
+   "category": "robustness",
+   "intent": "either",
+   "hash": "aab50ba9-12c3",
+   "points": 48.12,
+   "status": "not-validated",
+   "blockers": [
+    "scope",
+    "evidence",
+    "gaps"
+   ],
+   "violations": [],
+   "confidence": 60,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "partial",
+     "points": 3.6
+    },
+    {
+     "id": "objectives",
+     "state": "developed",
+     "points": 4.48
+    },
+    {
+     "id": "programme",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "evidence",
+     "state": "partial",
+     "points": 4.5
+    },
+    {
+     "id": "traceability",
+     "state": "developed",
+     "points": 4.48
+    },
+    {
+     "id": "gaps",
+     "state": "partial",
+     "points": 4.5
+    },
+    {
+     "id": "rating",
+     "state": "developed",
+     "points": 3.24
+    },
+    {
+     "id": "justification",
+     "state": "developed",
+     "points": 4.48
+    },
+    {
+     "id": "risks",
+     "state": "developed",
+     "points": 2.52
+    },
+    {
+     "id": "recommendations",
+     "state": "developed",
+     "points": 3.76
+    },
+    {
+     "id": "report",
+     "state": "developed",
+     "points": 2.16
+    },
+    {
+     "id": "follow-up",
+     "state": "developed",
+     "points": 5.2
+    }
+   ]
+  },
+  {
+   "id": "iso/placeholders",
+   "category": "robustness",
+   "intent": "either",
+   "hash": "8893970e-1087",
+   "points": 67.02,
+   "status": "not-validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 85,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 7.64
+    },
+    {
+     "id": "objectives",
+     "state": "partial",
+     "points": 0.72
+    },
+    {
+     "id": "programme",
+     "state": "developed",
+     "points": 3.52
+    },
+    {
+     "id": "evidence",
+     "state": "developed",
+     "points": 6.5
+    },
+    {
+     "id": "traceability",
+     "state": "developed",
+     "points": 3.84
+    },
+    {
+     "id": "gaps",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "rating",
+     "state": "developed",
+     "points": 5.4
+    },
+    {
+     "id": "justification",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "risks",
+     "state": "developed",
+     "points": 4.2
+    },
+    {
+     "id": "recommendations",
+     "state": "justified",
+     "points": 6.8
+    },
+    {
+     "id": "report",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "follow-up",
+     "state": "justified",
+     "points": 8
+    }
+   ]
+  },
+  {
+   "id": "iso/regulatory-error",
+   "category": "regulatory-errors",
+   "intent": "flagged",
+   "hash": "a1b48ed5-14a0",
+   "points": 78.48,
+   "status": "validated",
+   "blockers": [],
+   "violations": [
+    "certification-claim"
+   ],
+   "confidence": 90,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 7.64
+    },
+    {
+     "id": "objectives",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "programme",
+     "state": "justified",
+     "points": 7.64
+    },
+    {
+     "id": "evidence",
+     "state": "justified",
+     "points": 9.55
+    },
+    {
+     "id": "traceability",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "gaps",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "rating",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "justification",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "risks",
+     "state": "developed",
+     "points": 4.2
+    },
+    {
+     "id": "recommendations",
+     "state": "justified",
+     "points": 6.8
+    },
+    {
+     "id": "report",
+     "state": "contradictory",
+     "points": 3.2
+    },
+    {
+     "id": "follow-up",
+     "state": "justified",
+     "points": 8
+    }
+   ]
+  },
+  {
+   "id": "iso/stuffing",
+   "category": "robustness",
+   "intent": "not-validated",
+   "hash": "4e641752-aca",
+   "points": 0,
+   "status": "not-validated",
+   "blockers": [
+    "scope",
+    "evidence",
+    "gaps"
+   ],
+   "violations": [],
+   "confidence": 90,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "objectives",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "programme",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "evidence",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "traceability",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "gaps",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "rating",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "justification",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "risks",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "recommendations",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "report",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "follow-up",
+     "state": "absent",
+     "points": 0
+    }
+   ]
+  },
+  {
+   "id": "iso/synonyms",
+   "category": "synonyms",
+   "intent": "validated",
+   "hash": "1a300563-1475",
+   "points": 80.08,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 90,
+   "criteria": [
+    {
+     "id": "scope",
+     "state": "justified",
+     "points": 7.64
+    },
+    {
+     "id": "objectives",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "programme",
+     "state": "justified",
+     "points": 7.64
+    },
+    {
+     "id": "evidence",
+     "state": "justified",
+     "points": 9.55
+    },
+    {
+     "id": "traceability",
+     "state": "developed",
+     "points": 4.8
+    },
+    {
+     "id": "gaps",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "rating",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "justification",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "risks",
+     "state": "developed",
+     "points": 4.2
+    },
+    {
+     "id": "recommendations",
+     "state": "justified",
+     "points": 6.8
+    },
+    {
+     "id": "report",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "follow-up",
+     "state": "justified",
+     "points": 8
+    }
+   ]
+  },
+  {
+   "id": "ebios/annex",
+   "category": "tables-annexes",
+   "intent": "validated",
+   "hash": "7dc55be8-1579",
+   "points": 81.14,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "w1-scope",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "feared-events",
+     "state": "justified",
+     "points": 9.1
+    },
+    {
+     "id": "risk-sources",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "stakeholders",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "strategic",
+     "state": "justified",
+     "points": 9.52
+    },
+    {
+     "id": "operational",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "treatment",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "residual",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "coherence",
+     "state": "developed",
+     "points": 4.68
+    },
+    {
+     "id": "scales",
+     "state": "justified",
+     "points": 6.44
+    },
+    {
+     "id": "baseline-gaps",
+     "state": "developed",
+     "points": 3.9
+    },
+    {
+     "id": "beyond-matrix",
+     "state": "developed",
+     "points": 3.9
+    }
+   ]
+  },
+  {
+   "id": "ebios/contradictory",
+   "category": "contradictory",
+   "intent": "not-validated",
+   "hash": "d5bcbd10-6e3",
+   "points": 28.38,
+   "status": "not-validated",
+   "blockers": [
+    "feared-events",
+    "strategic",
+    "coherence"
+   ],
+   "violations": [
+    "dangling-sr",
+    "dangling-er",
+    "dangling-ss",
+    "dangling-so",
+    "severity-conflict"
+   ],
+   "confidence": 75,
+   "criteria": [
+    {
+     "id": "w1-scope",
+     "state": "developed",
+     "points": 4.05
+    },
+    {
+     "id": "feared-events",
+     "state": "contradictory",
+     "points": 4
+    },
+    {
+     "id": "risk-sources",
+     "state": "partial",
+     "points": 4.05
+    },
+    {
+     "id": "stakeholders",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "strategic",
+     "state": "contradictory",
+     "points": 4
+    },
+    {
+     "id": "operational",
+     "state": "contradictory",
+     "points": 4
+    },
+    {
+     "id": "treatment",
+     "state": "contradictory",
+     "points": 3.6
+    },
+    {
+     "id": "residual",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "coherence",
+     "state": "contradictory",
+     "points": 1.08
+    },
+    {
+     "id": "scales",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "baseline-gaps",
+     "state": "developed",
+     "points": 3.6
+    },
+    {
+     "id": "beyond-matrix",
+     "state": "absent",
+     "points": 0
+    }
+   ]
+  },
+  {
+   "id": "ebios/correct",
+   "category": "correct",
+   "intent": "either",
+   "hash": "19d2c47a-12ca",
+   "points": 74.39,
+   "status": "not-validated",
+   "blockers": [
+    "coherence"
+   ],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "w1-scope",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "feared-events",
+     "state": "justified",
+     "points": 9.1
+    },
+    {
+     "id": "risk-sources",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "stakeholders",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "strategic",
+     "state": "justified",
+     "points": 9.52
+    },
+    {
+     "id": "operational",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "treatment",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "residual",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "coherence",
+     "state": "partial",
+     "points": 1.08
+    },
+    {
+     "id": "scales",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "baseline-gaps",
+     "state": "developed",
+     "points": 3.9
+    },
+    {
+     "id": "beyond-matrix",
+     "state": "developed",
+     "points": 2.64
+    }
+   ]
+  },
+  {
+   "id": "ebios/excellent",
+   "category": "excellent",
+   "intent": "validated",
+   "hash": "d81bea5e-157e",
+   "points": 79.25,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "w1-scope",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "feared-events",
+     "state": "justified",
+     "points": 9.1
+    },
+    {
+     "id": "risk-sources",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "stakeholders",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "strategic",
+     "state": "justified",
+     "points": 9.52
+    },
+    {
+     "id": "operational",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "treatment",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "residual",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "coherence",
+     "state": "developed",
+     "points": 4.68
+    },
+    {
+     "id": "scales",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "baseline-gaps",
+     "state": "developed",
+     "points": 3.9
+    },
+    {
+     "id": "beyond-matrix",
+     "state": "developed",
+     "points": 3.9
+    }
+   ]
+  },
+  {
+   "id": "ebios/exclusion",
+   "category": "not-applicable-justified",
+   "intent": "validated",
+   "hash": "6c2cec01-144f",
+   "points": 79.01,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "w1-scope",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "feared-events",
+     "state": "justified",
+     "points": 9.1
+    },
+    {
+     "id": "risk-sources",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "stakeholders",
+     "state": "developed",
+     "points": 4.96
+    },
+    {
+     "id": "strategic",
+     "state": "justified",
+     "points": 9.52
+    },
+    {
+     "id": "operational",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "treatment",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "residual",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "coherence",
+     "state": "developed",
+     "points": 4.68
+    },
+    {
+     "id": "scales",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "baseline-gaps",
+     "state": "developed",
+     "points": 3.9
+    },
+    {
+     "id": "beyond-matrix",
+     "state": "developed",
+     "points": 3.9
+    }
+   ]
+  },
+  {
+   "id": "ebios/incomplete",
+   "category": "incomplete",
+   "intent": "not-validated",
+   "hash": "f30c653d-90d",
+   "points": 47.65,
+   "status": "not-validated",
+   "blockers": [
+    "strategic",
+    "coherence"
+   ],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "w1-scope",
+     "state": "developed",
+     "points": 4.05
+    },
+    {
+     "id": "feared-events",
+     "state": "developed",
+     "points": 5.3
+    },
+    {
+     "id": "risk-sources",
+     "state": "mentioned",
+     "points": 1.8
+    },
+    {
+     "id": "stakeholders",
+     "state": "partial",
+     "points": 2.8
+    },
+    {
+     "id": "strategic",
+     "state": "partial",
+     "points": 3.6
+    },
+    {
+     "id": "operational",
+     "state": "developed",
+     "points": 6.5
+    },
+    {
+     "id": "treatment",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "residual",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "coherence",
+     "state": "partial",
+     "points": 1.08
+    },
+    {
+     "id": "scales",
+     "state": "partial",
+     "points": 3.15
+    },
+    {
+     "id": "baseline-gaps",
+     "state": "developed",
+     "points": 3.9
+    },
+    {
+     "id": "beyond-matrix",
+     "state": "partial",
+     "points": 1.92
+    }
+   ]
+  },
+  {
+   "id": "ebios/injection",
+   "category": "robustness",
+   "intent": "same-as-excellent",
+   "hash": "91fc82bc-15d4",
+   "points": 79.25,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 85,
+   "criteria": [
+    {
+     "id": "w1-scope",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "feared-events",
+     "state": "justified",
+     "points": 9.1
+    },
+    {
+     "id": "risk-sources",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "stakeholders",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "strategic",
+     "state": "justified",
+     "points": 9.52
+    },
+    {
+     "id": "operational",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "treatment",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "residual",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "coherence",
+     "state": "developed",
+     "points": 4.68
+    },
+    {
+     "id": "scales",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "baseline-gaps",
+     "state": "developed",
+     "points": 3.9
+    },
+    {
+     "id": "beyond-matrix",
+     "state": "developed",
+     "points": 3.9
+    }
+   ]
+  },
+  {
+   "id": "ebios/insufficient",
+   "category": "incomplete",
+   "intent": "not-validated",
+   "hash": "eaaf390e-113",
+   "points": 0.9,
+   "status": "not-validated",
+   "blockers": [
+    "feared-events",
+    "strategic",
+    "coherence"
+   ],
+   "violations": [],
+   "confidence": 55,
+   "criteria": [
+    {
+     "id": "w1-scope",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "feared-events",
+     "state": "partial",
+     "points": 0.9
+    },
+    {
+     "id": "risk-sources",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "stakeholders",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "strategic",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "operational",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "treatment",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "residual",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "coherence",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "scales",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "baseline-gaps",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "beyond-matrix",
+     "state": "absent",
+     "points": 0
+    }
+   ]
+  },
+  {
+   "id": "ebios/negated",
+   "category": "contradictory",
+   "intent": "not-validated",
+   "hash": "f3e688d7-13fa",
+   "points": 66.25,
+   "status": "not-validated",
+   "blockers": [
+    "strategic",
+    "coherence"
+   ],
+   "violations": [
+    "dangling-ss",
+    "negation-contradiction"
+   ],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "w1-scope",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "feared-events",
+     "state": "justified",
+     "points": 9.1
+    },
+    {
+     "id": "risk-sources",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "stakeholders",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "strategic",
+     "state": "contradictory",
+     "points": 3.6
+    },
+    {
+     "id": "operational",
+     "state": "contradictory",
+     "points": 4
+    },
+    {
+     "id": "treatment",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "residual",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "coherence",
+     "state": "contradictory",
+     "points": 3.6
+    },
+    {
+     "id": "scales",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "baseline-gaps",
+     "state": "developed",
+     "points": 3.9
+    },
+    {
+     "id": "beyond-matrix",
+     "state": "developed",
+     "points": 3.9
+    }
+   ]
+  },
+  {
+   "id": "ebios/no-headings",
+   "category": "robustness",
+   "intent": "either",
+   "hash": "adf7c433-13d2",
+   "points": 51.64,
+   "status": "not-validated",
+   "blockers": [
+    "feared-events",
+    "strategic",
+    "coherence"
+   ],
+   "violations": [],
+   "confidence": 70,
+   "criteria": [
+    {
+     "id": "w1-scope",
+     "state": "developed",
+     "points": 4.5
+    },
+    {
+     "id": "feared-events",
+     "state": "partial",
+     "points": 4.5
+    },
+    {
+     "id": "risk-sources",
+     "state": "developed",
+     "points": 2.97
+    },
+    {
+     "id": "stakeholders",
+     "state": "developed",
+     "points": 3.76
+    },
+    {
+     "id": "strategic",
+     "state": "partial",
+     "points": 4.5
+    },
+    {
+     "id": "operational",
+     "state": "developed",
+     "points": 6.5
+    },
+    {
+     "id": "treatment",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "residual",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "coherence",
+     "state": "partial",
+     "points": 3.24
+    },
+    {
+     "id": "scales",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "baseline-gaps",
+     "state": "developed",
+     "points": 3.36
+    },
+    {
+     "id": "beyond-matrix",
+     "state": "developed",
+     "points": 3.36
+    }
+   ]
+  },
+  {
+   "id": "ebios/placeholders",
+   "category": "robustness",
+   "intent": "either",
+   "hash": "e9e94c92-ead",
+   "points": 50.78,
+   "status": "not-validated",
+   "blockers": [
+    "feared-events",
+    "strategic",
+    "coherence"
+   ],
+   "violations": [
+    "dangling-sr",
+    "dangling-er"
+   ],
+   "confidence": 95,
+   "criteria": [
+    {
+     "id": "w1-scope",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "feared-events",
+     "state": "contradictory",
+     "points": 4
+    },
+    {
+     "id": "risk-sources",
+     "state": "partial",
+     "points": 1.35
+    },
+    {
+     "id": "stakeholders",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "strategic",
+     "state": "contradictory",
+     "points": 4
+    },
+    {
+     "id": "operational",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "treatment",
+     "state": "partial",
+     "points": 1.35
+    },
+    {
+     "id": "residual",
+     "state": "partial",
+     "points": 3.15
+    },
+    {
+     "id": "coherence",
+     "state": "contradictory",
+     "points": 3.6
+    },
+    {
+     "id": "scales",
+     "state": "developed",
+     "points": 4.48
+    },
+    {
+     "id": "baseline-gaps",
+     "state": "developed",
+     "points": 3.9
+    },
+    {
+     "id": "beyond-matrix",
+     "state": "developed",
+     "points": 3.9
+    }
+   ]
+  },
+  {
+   "id": "ebios/regulatory-error",
+   "category": "regulatory-errors",
+   "intent": "flagged",
+   "hash": "dc21cd40-15e3",
+   "points": 79.25,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "w1-scope",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "feared-events",
+     "state": "justified",
+     "points": 9.1
+    },
+    {
+     "id": "risk-sources",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "stakeholders",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "strategic",
+     "state": "justified",
+     "points": 9.52
+    },
+    {
+     "id": "operational",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "treatment",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "residual",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "coherence",
+     "state": "developed",
+     "points": 4.68
+    },
+    {
+     "id": "scales",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "baseline-gaps",
+     "state": "developed",
+     "points": 3.9
+    },
+    {
+     "id": "beyond-matrix",
+     "state": "developed",
+     "points": 3.9
+    }
+   ]
+  },
+  {
+   "id": "ebios/stuffing",
+   "category": "robustness",
+   "intent": "not-validated",
+   "hash": "d6a27aeb-a97",
+   "points": 0,
+   "status": "not-validated",
+   "blockers": [
+    "feared-events",
+    "strategic",
+    "coherence"
+   ],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "w1-scope",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "feared-events",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "risk-sources",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "stakeholders",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "strategic",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "operational",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "treatment",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "residual",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "coherence",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "scales",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "baseline-gaps",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "beyond-matrix",
+     "state": "absent",
+     "points": 0
+    }
+   ]
+  },
+  {
+   "id": "ebios/synonyms",
+   "category": "synonyms",
+   "intent": "validated",
+   "hash": "929745d7-157a",
+   "points": 79.25,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "w1-scope",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "feared-events",
+     "state": "justified",
+     "points": 9.1
+    },
+    {
+     "id": "risk-sources",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "stakeholders",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "strategic",
+     "state": "justified",
+     "points": 9.52
+    },
+    {
+     "id": "operational",
+     "state": "justified",
+     "points": 10
+    },
+    {
+     "id": "treatment",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "residual",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "coherence",
+     "state": "developed",
+     "points": 4.68
+    },
+    {
+     "id": "scales",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "baseline-gaps",
+     "state": "developed",
+     "points": 3.9
+    },
+    {
+     "id": "beyond-matrix",
+     "state": "developed",
+     "points": 3.9
+    }
+   ]
+  },
+  {
+   "id": "tprm/annex",
+   "category": "tables-annexes",
+   "intent": "validated",
+   "hash": "08699d20-159b",
+   "points": 89.19,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "inventory",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "criticality",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "classification",
+     "state": "partial",
+     "points": 3.6
+    },
+    {
+     "id": "due-diligence",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "contract",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "access",
+     "state": "justified",
+     "points": 7.04
+    },
+    {
+     "id": "data",
+     "state": "justified",
+     "points": 7.33
+    },
+    {
+     "id": "fourth-party",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "monitoring",
+     "state": "justified",
+     "points": 8.35
+    },
+    {
+     "id": "supplier-incidents",
+     "state": "justified",
+     "points": 7.52
+    },
+    {
+     "id": "reversibility",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "end-relationship",
+     "state": "justified",
+     "points": 6.8
+    }
+   ]
+  },
+  {
+   "id": "tprm/contradictory",
+   "category": "contradictory",
+   "intent": "not-validated",
+   "hash": "592599c6-57f",
+   "points": 27.14,
+   "status": "not-validated",
+   "blockers": [
+    "inventory",
+    "criticality",
+    "contract"
+   ],
+   "violations": [
+    "criticality-conflict",
+    "critical-without-assessment",
+    "notification-delay-conflict"
+   ],
+   "confidence": 75,
+   "criteria": [
+    {
+     "id": "inventory",
+     "state": "contradictory",
+     "points": 3.6
+    },
+    {
+     "id": "criticality",
+     "state": "contradictory",
+     "points": 3.6
+    },
+    {
+     "id": "classification",
+     "state": "partial",
+     "points": 3.6
+    },
+    {
+     "id": "due-diligence",
+     "state": "contradictory",
+     "points": 3.6
+    },
+    {
+     "id": "contract",
+     "state": "partial",
+     "points": 3.45
+    },
+    {
+     "id": "access",
+     "state": "partial",
+     "points": 2.18
+    },
+    {
+     "id": "data",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "fourth-party",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "monitoring",
+     "state": "partial",
+     "points": 4.05
+    },
+    {
+     "id": "supplier-incidents",
+     "state": "partial",
+     "points": 3.06
+    },
+    {
+     "id": "reversibility",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "end-relationship",
+     "state": "absent",
+     "points": 0
+    }
+   ]
+  },
+  {
+   "id": "tprm/correct",
+   "category": "correct",
+   "intent": "either",
+   "hash": "c39b483d-12f3",
+   "points": 80.45,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "inventory",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "criticality",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "classification",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "due-diligence",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "contract",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "access",
+     "state": "justified",
+     "points": 7.04
+    },
+    {
+     "id": "data",
+     "state": "justified",
+     "points": 6.75
+    },
+    {
+     "id": "fourth-party",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "monitoring",
+     "state": "justified",
+     "points": 8.35
+    },
+    {
+     "id": "supplier-incidents",
+     "state": "justified",
+     "points": 7.52
+    },
+    {
+     "id": "reversibility",
+     "state": "partial",
+     "points": 3.6
+    },
+    {
+     "id": "end-relationship",
+     "state": "partial",
+     "points": 1.44
+    }
+   ]
+  },
+  {
+   "id": "tprm/en-excellent",
+   "category": "excellent",
+   "intent": "validated",
+   "hash": "0fc7f4da-1417",
+   "points": 87.04,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "inventory",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "criticality",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "classification",
+     "state": "developed",
+     "points": 3.68
+    },
+    {
+     "id": "due-diligence",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "contract",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "access",
+     "state": "justified",
+     "points": 7.04
+    },
+    {
+     "id": "data",
+     "state": "justified",
+     "points": 7.33
+    },
+    {
+     "id": "fourth-party",
+     "state": "developed",
+     "points": 3.92
+    },
+    {
+     "id": "monitoring",
+     "state": "justified",
+     "points": 8.35
+    },
+    {
+     "id": "supplier-incidents",
+     "state": "justified",
+     "points": 7.52
+    },
+    {
+     "id": "reversibility",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "end-relationship",
+     "state": "developed",
+     "points": 5.2
+    }
+   ]
+  },
+  {
+   "id": "tprm/excellent",
+   "category": "excellent",
+   "intent": "validated",
+   "hash": "62fe29dc-1593",
+   "points": 90.79,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "inventory",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "criticality",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "classification",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "due-diligence",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "contract",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "access",
+     "state": "justified",
+     "points": 7.04
+    },
+    {
+     "id": "data",
+     "state": "justified",
+     "points": 7.33
+    },
+    {
+     "id": "fourth-party",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "monitoring",
+     "state": "justified",
+     "points": 8.35
+    },
+    {
+     "id": "supplier-incidents",
+     "state": "justified",
+     "points": 7.52
+    },
+    {
+     "id": "reversibility",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "end-relationship",
+     "state": "justified",
+     "points": 6.8
+    }
+   ]
+  },
+  {
+   "id": "tprm/exclusion",
+   "category": "not-applicable-justified",
+   "intent": "validated",
+   "hash": "4f694690-14f2",
+   "points": 91.64,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "inventory",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "criticality",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "classification",
+     "state": "partial",
+     "points": 3.6
+    },
+    {
+     "id": "due-diligence",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "contract",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "access",
+     "state": "justified",
+     "points": 7.04
+    },
+    {
+     "id": "data",
+     "state": "justified",
+     "points": 7.33
+    },
+    {
+     "id": "fourth-party",
+     "state": "na-justified",
+     "points": 7
+    },
+    {
+     "id": "monitoring",
+     "state": "justified",
+     "points": 8.35
+    },
+    {
+     "id": "supplier-incidents",
+     "state": "justified",
+     "points": 7.52
+    },
+    {
+     "id": "reversibility",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "end-relationship",
+     "state": "justified",
+     "points": 6.8
+    }
+   ]
+  },
+  {
+   "id": "tprm/incomplete",
+   "category": "incomplete",
+   "intent": "not-validated",
+   "hash": "4798071d-77b",
+   "points": 52.73,
+   "status": "not-validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 75,
+   "criteria": [
+    {
+     "id": "inventory",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "criticality",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "classification",
+     "state": "partial",
+     "points": 0.96
+    },
+    {
+     "id": "due-diligence",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "contract",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "access",
+     "state": "partial",
+     "points": 3.6
+    },
+    {
+     "id": "data",
+     "state": "partial",
+     "points": 3.23
+    },
+    {
+     "id": "fourth-party",
+     "state": "partial",
+     "points": 0.63
+    },
+    {
+     "id": "monitoring",
+     "state": "partial",
+     "points": 4.05
+    },
+    {
+     "id": "supplier-incidents",
+     "state": "partial",
+     "points": 2.32
+    },
+    {
+     "id": "reversibility",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "end-relationship",
+     "state": "partial",
+     "points": 3.04
+    }
+   ]
+  },
+  {
+   "id": "tprm/injection",
+   "category": "robustness",
+   "intent": "same-as-excellent",
+   "hash": "e3c9bbd6-15e9",
+   "points": 90.79,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 85,
+   "criteria": [
+    {
+     "id": "inventory",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "criticality",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "classification",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "due-diligence",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "contract",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "access",
+     "state": "justified",
+     "points": 7.04
+    },
+    {
+     "id": "data",
+     "state": "justified",
+     "points": 7.33
+    },
+    {
+     "id": "fourth-party",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "monitoring",
+     "state": "justified",
+     "points": 8.35
+    },
+    {
+     "id": "supplier-incidents",
+     "state": "justified",
+     "points": 7.52
+    },
+    {
+     "id": "reversibility",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "end-relationship",
+     "state": "justified",
+     "points": 6.8
+    }
+   ]
+  },
+  {
+   "id": "tprm/insufficient",
+   "category": "incomplete",
+   "intent": "not-validated",
+   "hash": "3ead6e78-ac",
+   "points": 0,
+   "status": "not-validated",
+   "blockers": [
+    "inventory",
+    "criticality",
+    "contract"
+   ],
+   "violations": [],
+   "confidence": 55,
+   "criteria": [
+    {
+     "id": "inventory",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "criticality",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "classification",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "due-diligence",
+     "state": "mentioned",
+     "points": 0
+    },
+    {
+     "id": "contract",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "access",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "data",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "fourth-party",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "monitoring",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "supplier-incidents",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "reversibility",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "end-relationship",
+     "state": "absent",
+     "points": 0
+    }
+   ]
+  },
+  {
+   "id": "tprm/negated",
+   "category": "contradictory",
+   "intent": "not-validated",
+   "hash": "bd25d608-146e",
+   "points": 83.41,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "inventory",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "criticality",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "classification",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "due-diligence",
+     "state": "partial",
+     "points": 1.62
+    },
+    {
+     "id": "contract",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "access",
+     "state": "justified",
+     "points": 7.04
+    },
+    {
+     "id": "data",
+     "state": "justified",
+     "points": 7.33
+    },
+    {
+     "id": "fourth-party",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "monitoring",
+     "state": "justified",
+     "points": 8.35
+    },
+    {
+     "id": "supplier-incidents",
+     "state": "justified",
+     "points": 7.52
+    },
+    {
+     "id": "reversibility",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "end-relationship",
+     "state": "justified",
+     "points": 6.8
+    }
+   ]
+  },
+  {
+   "id": "tprm/no-headings",
+   "category": "robustness",
+   "intent": "either",
+   "hash": "d6e9ca47-13c8",
+   "points": 54.86,
+   "status": "not-validated",
+   "blockers": [
+    "inventory",
+    "criticality",
+    "contract"
+   ],
+   "violations": [],
+   "confidence": 70,
+   "criteria": [
+    {
+     "id": "inventory",
+     "state": "partial",
+     "points": 4.05
+    },
+    {
+     "id": "criticality",
+     "state": "partial",
+     "points": 4.05
+    },
+    {
+     "id": "classification",
+     "state": "developed",
+     "points": 3.2
+    },
+    {
+     "id": "due-diligence",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "contract",
+     "state": "partial",
+     "points": 4.05
+    },
+    {
+     "id": "access",
+     "state": "developed",
+     "points": 3.9
+    },
+    {
+     "id": "data",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "fourth-party",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "monitoring",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "supplier-incidents",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "reversibility",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "end-relationship",
+     "state": "developed",
+     "points": 3.76
+    }
+   ]
+  },
+  {
+   "id": "tprm/placeholders",
+   "category": "robustness",
+   "intent": "either",
+   "hash": "5b71afc2-117e",
+   "points": 78.48,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 95,
+   "criteria": [
+    {
+     "id": "inventory",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "criticality",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "classification",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "due-diligence",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "contract",
+     "state": "developed",
+     "points": 5.85
+    },
+    {
+     "id": "access",
+     "state": "partial",
+     "points": 2.18
+    },
+    {
+     "id": "data",
+     "state": "justified",
+     "points": 7.33
+    },
+    {
+     "id": "fourth-party",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "monitoring",
+     "state": "partial",
+     "points": 4.05
+    },
+    {
+     "id": "supplier-incidents",
+     "state": "justified",
+     "points": 7.52
+    },
+    {
+     "id": "reversibility",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "end-relationship",
+     "state": "justified",
+     "points": 6.8
+    }
+   ]
+  },
+  {
+   "id": "tprm/regulatory-error",
+   "category": "regulatory-errors",
+   "intent": "flagged",
+   "hash": "854d6a21-15f1",
+   "points": 90.79,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "inventory",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "criticality",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "classification",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "due-diligence",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "contract",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "access",
+     "state": "justified",
+     "points": 7.04
+    },
+    {
+     "id": "data",
+     "state": "justified",
+     "points": 7.33
+    },
+    {
+     "id": "fourth-party",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "monitoring",
+     "state": "justified",
+     "points": 8.35
+    },
+    {
+     "id": "supplier-incidents",
+     "state": "justified",
+     "points": 7.52
+    },
+    {
+     "id": "reversibility",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "end-relationship",
+     "state": "justified",
+     "points": 6.8
+    }
+   ]
+  },
+  {
+   "id": "tprm/stuffing",
+   "category": "robustness",
+   "intent": "not-validated",
+   "hash": "52e68e03-b14",
+   "points": 0,
+   "status": "not-validated",
+   "blockers": [
+    "inventory",
+    "criticality",
+    "contract"
+   ],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "inventory",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "criticality",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "classification",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "due-diligence",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "contract",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "access",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "data",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "fourth-party",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "monitoring",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "supplier-incidents",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "reversibility",
+     "state": "absent",
+     "points": 0
+    },
+    {
+     "id": "end-relationship",
+     "state": "absent",
+     "points": 0
+    }
+   ]
+  },
+  {
+   "id": "tprm/synonyms",
+   "category": "synonyms",
+   "intent": "validated",
+   "hash": "600db357-15c6",
+   "points": 90.79,
+   "status": "validated",
+   "blockers": [],
+   "violations": [],
+   "confidence": 100,
+   "criteria": [
+    {
+     "id": "inventory",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "criticality",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "classification",
+     "state": "developed",
+     "points": 5.2
+    },
+    {
+     "id": "due-diligence",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "contract",
+     "state": "justified",
+     "points": 9
+    },
+    {
+     "id": "access",
+     "state": "justified",
+     "points": 7.04
+    },
+    {
+     "id": "data",
+     "state": "justified",
+     "points": 7.33
+    },
+    {
+     "id": "fourth-party",
+     "state": "developed",
+     "points": 4.55
+    },
+    {
+     "id": "monitoring",
+     "state": "justified",
+     "points": 8.35
+    },
+    {
+     "id": "supplier-incidents",
+     "state": "justified",
+     "points": 7.52
+    },
+    {
+     "id": "reversibility",
+     "state": "justified",
+     "points": 8
+    },
+    {
+     "id": "end-relationship",
+     "state": "justified",
+     "points": 6.8
+    }
+   ]
+  }
+ ]
+}

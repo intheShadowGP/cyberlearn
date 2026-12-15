@@ -6,6 +6,13 @@ type T = (key: MsgKey, params?: Params) => string;
 
 export const critOf = (rubric: Rubric, id?: string): Criterion | undefined => rubric.criteria.find((c) => c.id === id);
 
+/** Message d'une règle de cohérence : propre au barème, ou générique (« negation-contradiction »). */
+export function ruleMessage(rubric: Rubric, ruleId: string | undefined, lang: Lang, t: T): string {
+  const own = rubric.consistency.find((x) => x.id === ruleId)?.message[lang];
+  if (own) return own;
+  return ruleId === 'negation-contradiction' ? t('ail.report.rule.negation-contradiction') : (ruleId ?? '');
+}
+
 /** Phrase de recommandation : assemblée à partir d'identifiants et des libellés du barème, dans la langue active. */
 export function recText(r: Recommendation, rubric: Rubric, lang: Lang, t: T): string {
   const c = critOf(rubric, r.criterionId);
@@ -15,7 +22,7 @@ export function recText(r: Recommendation, rubric: Rubric, lang: Lang, t: T): st
     case 'missing-element': return t('ail.report.rec.missing-element', { c: cn, e: c?.elements.find((e) => e.id === r.elementId)?.label[lang] ?? '' });
     case 'missing-quality': return t('ail.report.rec.missing-quality', { c: cn, q: t(`ail.quality.${r.quality as QualityKind}` as MsgKey) });
     case 'structure': return t('ail.report.rec.structure', { c: cn });
-    case 'inconsistency': return t('ail.report.rec.inconsistency', { m: rubric.consistency.find((x) => x.id === r.ruleId)?.message[lang] ?? '' });
+    case 'inconsistency': return t('ail.report.rec.inconsistency', { m: ruleMessage(rubric, r.ruleId, lang, t) });
     case 'stuffing': return t('ail.report.rec.stuffing');
     case 'length': return t('ail.report.rec.length');
   }
@@ -41,7 +48,7 @@ export function reportToMarkdown(report: Report, rubric: Rubric, lang: Lang, t: 
   }
   if (report.violations.length) {
     L.push(`## ${t('ail.report.violations')}`, '');
-    for (const v of report.violations) L.push(`- ${rubric.consistency.find((x) => x.id === v.ruleId)?.message[lang] ?? v.ruleId}`);
+    for (const v of report.violations) L.push(`- ${ruleMessage(rubric, v.ruleId, lang, t)}`);
     L.push('');
   }
   if (report.recommendations.length) {

@@ -94,6 +94,16 @@ export function onlyNegated(folded: string, terms: readonly string[]): boolean {
   return matchesAny(folded, expandTerms(terms)) && !affirmedMatch(folded, terms);
 }
 
+/**
+ * Dénégation franche : la phrase (hors tableau) commence par une négation d'existence (« Aucun RTO n'a été défini »,
+ * « Il n'existe pas de… », « No RTO has been defined ») et l'élément n'y figure que nié. Les négations incidentes
+ * (« sans écart », « aucun impact » dans une définition) ne sont pas des dénégations.
+ */
+const DENIAL_START = /^(?:(?:il )?(?:n existe|n y a) (?:aucun|pas)|aucun(?:e|s)?\b|pas (?:de|d)\b|nous n avons (?:pas|aucun)|(?:l entreprise|la societe|l organisation) n a (?:pas|aucun)|there (?:is|are) no\b|no [a-z ]{1,40}(?:has|have|is|are|was|were) (?:been )?(?:defined|set|documented|performed|done|planned)|we (?:have|do) not|we have no\b)/;
+export function isDenial(seg: Segment, terms: readonly string[]): boolean {
+  return seg.kind !== 'row' && seg.kind !== 'header' && DENIAL_START.test(seg.folded) && onlyNegated(seg.folded, terms);
+}
+
 /* ---------- Détail et valeurs chiffrées ---------- */
 
 /** Éléments qui exigent une valeur chiffrée à proximité pour compter comme développés (critère → éléments). */

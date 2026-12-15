@@ -141,7 +141,8 @@ describe('confidentialité : aucun envoi réseau dans AI Lab', () => {
     expect(files).toBeGreaterThan(5);
     const dir = 'src/core/ai-lab/__fixtures__';
     const all = readdirSync(dir).flatMap((d) => readdirSync(join(dir, d)).map((f) => readFileSync(join(dir, d, f), 'utf8')));
-    expect(all).toHaveLength(27);
+    // 27 documents d'origine + 60 dérivés par scripts/gen-ailab-cases.mjs (87 au total).
+    expect(all).toHaveLength(87);
     for (const t of all) expect(t).not.toMatch(/[\w.+-]+@(?!example\.(?:com|org|fr))[\w-]+\.[a-z]{2,}/i);
   });
 });

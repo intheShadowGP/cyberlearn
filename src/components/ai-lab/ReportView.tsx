@@ -3,7 +3,7 @@ import { formatPoints } from '../../core/ai-lab';
 import type { Report, Rubric } from '../../core/ai-lab/types';
 import { useI18n, LOCALE, type MsgKey } from '../../i18n';
 import { downloadText } from './download';
-import { critOf, recText, reportToMarkdown } from './reportText';
+import { critOf, recText, reportToMarkdown, ruleMessage } from './reportText';
 import { filterByContext, referenceOf } from '../../core/ai-lab/reference-engine';
 
 const STATE_CLASS: Record<string, string> = {
@@ -135,7 +135,7 @@ export function ReportView({ report, rubric, at, filename }: { report: Report; r
           {report.violations.map((v, i) => (
             <li key={i}>
               <span className={v.severity === 'major' ? 'badge badge-danger' : 'badge badge-warn'}>{t(`ail.report.severity.${v.severity}` as MsgKey)}</span>{' '}
-              {rubric.consistency.find((r) => r.id === v.ruleId)?.message[lang] ?? v.ruleId}
+              {ruleMessage(rubric, v.ruleId, lang, t)}
               {v.excerpts.map((x, j) => <blockquote key={j} className="ail-quote">{x}</blockquote>)}
             </li>
           ))}

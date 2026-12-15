@@ -3,7 +3,7 @@
  * le brouillon en cours, les soumissions et leurs rapports. Tout est local (IndexedDB) ; un fichier
  * importé est une donnée non fiable, reconstruite champ par champ.
  */
-import type { CriterionResult, CriterionState, IntegrityFlags, QualityKind, Recommendation, Report, Violation } from '../core/ai-lab/types';
+import type { Confidence, ConfidenceReason, CriterionResult, CriterionState, DocContext, Evidence, IntegrityFlags, PenaltyReason, QualityKind, Recommendation, Report, Unanalysable, Violation } from '../core/ai-lab/types';
 import { MAX_DOC_CHARS } from '../core/ai-lab/extract';
 
 export const AI_LAB_MAX_SUBMISSIONS = 8;
@@ -66,7 +66,11 @@ const oneOf = <T extends string>(v: unknown, what: string, values: readonly T[])
   typeof v === 'string' && (values as readonly string[]).includes(v) ? (v as T) : bad(what);
 
 const QUALITY: readonly QualityKind[] = ['number', 'role', 'table', 'justification', 'reference', 'frequency', 'list'];
-const STATES: readonly CriterionState[] = ['absent', 'mentioned', 'developed', 'justified', 'contradictory', 'na-justified'];
+const STATES: readonly CriterionState[] = ['absent', 'mentioned', 'partial', 'developed', 'justified', 'contradictory', 'na-justified'];
+const PENALTY: readonly PenaltyReason[] = ['no-section', 'missing-elements', 'mention-only', 'no-detail', 'numeric-missing', 'negated', 'quality-missing', 'contradiction', 'minor-inconsistency', 'blocker-needs-section', 'global-only'];
+const CONF_REASONS: readonly ConfidenceReason[] = ['short-document', 'no-headings', 'global-evidence', 'unverified-grounding', 'integrity', 'injection', 'provider-disagreement', 'placeholders', 'malformed-table'];
+const UNAN_CODES: readonly Unanalysable['code'][] = ['no-headings', 'html-neutralized', 'injection', 'placeholder', 'malformed-table', 'too-short'];
+const opt = <T,>(v: unknown, f: (x: unknown) => T): T | undefined => (v === undefined ? undefined : f(v));
 const REC_KINDS = ['blocker', 'missing-element', 'missing-quality', 'structure', 'inconsistency', 'stuffing', 'length'] as const;
 
 function vCriterion(v: unknown): CriterionResult {
@@ -80,15 +84,31 @@ function vCriterion(v: unknown): CriterionResult {
     missingElements: list(v.missingElements, 'missing', 30).map((x) => id(x, 'missing')),
     qualityDetected: list(v.qualityDetected, 'quality', 10).map((x) => oneOf(x, 'quality', QUALITY)),
     qualityMissing: list(v.qualityMissing, 'qualityMissing', 10).map((x) => oneOf(x, 'qualityMissing', QUALITY)),
-    evidence: list(v.evidence, 'evidence', 30).map((e) => {
+    evidence: list(v.evidence, 'evidence', 30).map((e): Evidence => {
       if (!isObj(e)) return bad('evidence');
-      return { elementId: id(e.elementId, 'elementId'), quote: str(e.quote, 'quote', 300), section: str(e.section, 'section', 300), origin: str(e.origin, 'origin', 64) };
+      const ev: Evidence = { elementId: id(e.elementId, 'elementId'), quote: str(e.quote, 'quote', 300), section: str(e.section, 'section', 300), origin: str(e.origin, 'origin', 64) };
+      if (e.line !== undefined) ev.line = int(e.line, 'line', 1, 1_000_000);
+      if (e.lineEnd !== undefined) ev.lineEnd = int(e.lineEnd, 'lineEnd', 1, 1_000_000);
+      if (e.segmentId !== undefined) ev.segmentId = int(e.segmentId, 'segmentId', 0, 1_000_000);
+      if (e.detailed !== undefined) ev.detailed = bool(e.detailed, 'detailed');
+      return ev;
     }),
     sectionFound: bool(v.sectionFound, 'sectionFound'),
     blocking: bool(v.blocking, 'blocking'),
     blockerUnmet: bool(v.blockerUnmet, 'blockerUnmet'),
     violations: list(v.violations, 'violations', 20).map((x) => id(x, 'violation')),
+    ...(v.deepElements !== undefined ? { deepElements: list(v.deepElements, 'deep', 30).map((x) => id(x, 'deep')) } : {}),
+    ...(v.negatedElements !== undefined ? { negatedElements: list(v.negatedElements, 'negated', 30).map((x) => id(x, 'negated')) } : {}),
+    ...(v.satisfied !== undefined ? { satisfied: bool(v.satisfied, 'satisfied') } : {}),
+    ...(v.grounding !== undefined ? { grounding: oneOf(v.grounding, 'grounding', ['verified', 'partial', 'pedagogical'] as const) } : {}),
+    ...(v.reasons !== undefined ? { reasons: list(v.reasons, 'reasons', 15).map((x) => oneOf(x, 'reason', PENALTY)) } : {}),
+    ...(v.scopeVia !== undefined ? { scopeVia: oneOf(v.scopeVia, 'scopeVia', ['title', 'annex', 'none'] as const) } : {}),
   };
+}
+
+function vConfidence(v: unknown): Confidence {
+  if (!isObj(v)) return bad('confidence');
+  return { score: int(v.score, 'score', 0, 100), level: oneOf(v.level, 'level', ['high', 'medium', 'low'] as const), reasons: list(v.reasons, 'reasons', 15).map((x) => oneOf(x, 'reason', CONF_REASONS)) };
 }
 
 function vViolation(v: unknown): Violation {
@@ -124,7 +144,7 @@ export function validateReport(v: unknown): Report {
     rubricId: id(v.rubricId, 'rubricId'),
     rubricVersion: str(v.rubricVersion, 'rubricVersion', 32),
     engineVersion: str(v.engineVersion, 'engineVersion', 32),
-    method: oneOf(v.method, 'method', ['lexical-structural'] as const),
+    method: oneOf(v.method, 'method', ['lexical-structural', 'contextual'] as const),
     documentHash: str(v.documentHash, 'documentHash', 40),
     words: int(v.words, 'words', 0, 1_000_000),
     scoreCenti: int(v.scoreCenti, 'scoreCenti', 0, 10_000),
@@ -139,6 +159,16 @@ export function validateReport(v: unknown): Report {
     integrity,
     recommendations: list(v.recommendations, 'recommendations', 60).map(vRecommendation),
     rejectedProposals: int(v.rejectedProposals, 'rejected', 0, 100_000),
+    ...(v.referentialVersion !== undefined ? { referentialVersion: str(v.referentialVersion, 'referentialVersion', 40) } : {}),
+    ...(v.rulesApplied !== undefined ? { rulesApplied: list(v.rulesApplied, 'rulesApplied', 30).map((x) => id(x, 'rule')) } : {}),
+    ...(v.confidence !== undefined ? { confidence: opt(v.confidence, vConfidence) } : {}),
+    ...(v.unanalysable !== undefined ? { unanalysable: list(v.unanalysable, 'unanalysable', 10).map((u): Unanalysable => {
+      if (!isObj(u)) return bad('unanalysable');
+      return { code: oneOf(u.code, 'code', UNAN_CODES), count: int(u.count, 'count', 0, 1_000_000) };
+    }) } : {}),
+    ...(v.context !== undefined ? { context: ((c): DocContext => { if (!isObj(c)) return bad('context'); return { financial: bool(c.financial, 'financial'), nis2: bool(c.nis2, 'nis2') }; })(v.context) } : {}),
+    ...(v.rejections !== undefined ? { rejections: list(v.rejections, 'rejections', 20).map((r) => { if (!isObj(r)) return bad('rejection'); return { code: id(r.code, 'code'), count: int(r.count, 'count', 0, 1_000_000) }; }) } : {}),
+    ...(v.providerNotes !== undefined ? { providerNotes: list(v.providerNotes, 'providerNotes', 30).map((n) => { if (!isObj(n)) return bad('note'); return { criterionId: id(n.criterionId, 'criterionId'), provider: id(n.provider, 'provider'), proposed: oneOf(n.proposed, 'proposed', STATES), computed: oneOf(n.computed, 'computed', STATES) }; }) } : {}),
   };
 }
 
