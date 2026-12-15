@@ -1,6 +1,7 @@
 import { accessLevelFor } from './access';
 import { get, getAll, req, withTx, type StoreName } from './db';
 import { PASS_THRESHOLD, type QuizScore } from './quiz';
+import type { AiLabRecord } from './aiLabTypes';
 
 export interface CourseProgress {
   courseId: string;
@@ -521,10 +522,12 @@ export interface Snapshot {
   profile: Profile[];
   activity: Activity[];
   reviews: ReviewItem[];
+  /** AI Lab (format de sauvegarde 3). Absent d'une sauvegarde plus ancienne : l'import conserve alors les données locales. */
+  aiLab?: AiLabRecord[];
 }
 
 export async function loadSnapshot(): Promise<Snapshot> {
-  const [progress, labProgress, attempts, skills, goals, meta, profile, activity, reviews] = await Promise.all([
+  const [progress, labProgress, attempts, skills, goals, meta, profile, activity, reviews, aiLab] = await Promise.all([
     getAll<CourseProgress>('progress'),
     getAll<LabProgress>('labProgress'),
     getAll<Attempt>('attempts'),
@@ -534,10 +537,11 @@ export async function loadSnapshot(): Promise<Snapshot> {
     getAll<Profile>('profile'),
     getAll<Activity>('activity'),
     getAll<ReviewItem>('reviews'),
+    getAll<AiLabRecord>('aiLab'),
   ]);
-  return { progress, labProgress, attempts, skills, goals, meta, profile, activity, reviews };
+  return { progress, labProgress, attempts, skills, goals, meta, profile, activity, reviews, aiLab };
 }
 
 export function emptySnapshot(): Snapshot {
-  return { progress: [], labProgress: [], attempts: [], skills: [], goals: [], meta: [], profile: [], activity: [], reviews: [] };
+  return { progress: [], labProgress: [], attempts: [], skills: [], goals: [], meta: [], profile: [], activity: [], reviews: [], aiLab: [] };
 }

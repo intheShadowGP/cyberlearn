@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, it } from 'vitest';
-import { __resetDbForTests, clearAll, DB_NAME, deleteDatabase, openDb, countAll } from './db';
+import { __resetDbForTests, clearAll, DB_NAME, DB_VERSION, deleteDatabase, openDb, countAll } from './db';
 import { answerReview, loadSnapshot, recordCourseAttempt, saveProfile, scheduleReview, sanitizePseudonym, markSection, LEITNER_DAYS } from './progress';
-import { exportBackup, ImportError, parseBackupFile, safeParse, validateBackup } from './backup';
+import { BACKUP_FORMAT, exportBackup, ImportError, parseBackupFile, safeParse, validateBackup } from './backup';
 import type { QuizScore } from './quiz';
 
 const fileOf = (text: string) => ({ size: text.length, text: async () => text }) as unknown as File;
@@ -13,7 +13,7 @@ const score = (results: { id: string; ok: boolean }[]): QuizScore => ({
   bySkill: { k: { points: results.filter((r) => r.ok).length, total: results.length } },
 });
 
-describe('migration du schéma IndexedDB v1 → v2', () => {
+describe('migration du schéma IndexedDB v1 → version courante', () => {
   it('conserve les données existantes et crée les nouveaux magasins', async () => {
     await deleteDatabase().catch(() => undefined);
     __resetDbForTests();
@@ -38,8 +38,8 @@ describe('migration du schéma IndexedDB v1 → v2', () => {
       r.onerror = () => reject(r.error);
     });
     const db = await openDb();
-    expect(db.version).toBe(2);
-    expect([...db.objectStoreNames].sort()).toEqual(['activity', 'attempts', 'goals', 'labProgress', 'meta', 'profile', 'progress', 'reviews', 'skills']);
+    expect(db.version).toBe(DB_VERSION);
+    expect([...db.objectStoreNames].sort()).toEqual(['activity', 'aiLab', 'attempts', 'goals', 'labProgress', 'meta', 'profile', 'progress', 'reviews', 'skills']);
     const snap = await loadSnapshot();
     expect(snap.progress[0]).toMatchObject({ courseId: 'b-osi-tcpip', status: 'validated' });
   });
@@ -101,7 +101,7 @@ describe('ordonnancement de Leitner', () => {
   });
 });
 
-describe('sauvegarde format 2', () => {
+describe('sauvegarde (format courant)', () => {
   beforeEach(async () => {
     __resetDbForTests();
     await openDb();
@@ -112,7 +112,7 @@ describe('sauvegarde format 2', () => {
     await saveProfile({ pseudonym: 'Ada' });
     const json = await exportBackup();
     const raw = JSON.parse(json);
-    expect(raw.format).toBe(2);
+    expect(raw.format).toBe(BACKUP_FORMAT);
     expect(raw.integrity.value).toMatch(/^[0-9a-f]{64}$/);
     const snap = await parseBackupFile(fileOf(json));
     expect(snap.profile[0]?.pseudonym).toBe('Ada');
@@ -130,7 +130,7 @@ describe('sauvegarde format 2', () => {
   it('format 1 accepté, format inconnu refusé, révision malformée refusée', async () => {
     const v1 = { app: 'cyberacademie', format: 1, data: { progress: [], labProgress: [], attempts: [], skills: [], goals: [], meta: [] } };
     expect(validateBackup(v1).reviews).toEqual([]);
-    expect(() => validateBackup({ ...v1, format: 3 })).toThrow(/format/);
+    expect(() => validateBackup({ ...v1, format: 99 })).toThrow(/format/);
     const bad = { app: 'cyberacademie', format: 2, data: { ...v1.data, profile: [], activity: [], reviews: [{ itemId: 'q:x', kind: 'question', owner: 'c', ownerKind: 'course', box: 9, due: 1, lapses: 0, updatedAt: 1 }] } };
     expect(() => validateBackup(safeParse(JSON.stringify(bad)))).toThrow(ImportError);
   });

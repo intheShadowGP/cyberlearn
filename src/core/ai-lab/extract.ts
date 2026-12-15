@@ -5,7 +5,7 @@
 import type { ParsedDoc, Section, Segment, Table } from './types';
 import { countWords, fold, hashText, neutralizeActive, normalizeText } from './normalize';
 
-export const MAX_DOC_CHARS = 60_000;
+export const MAX_DOC_CHARS = 40_000;
 export const MAX_IMPORT_BYTES = 200 * 1024;
 const ALLOWED_EXT = /\.(md|markdown|txt)$/i;
 

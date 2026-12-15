@@ -6,11 +6,11 @@
 import { t } from '../i18n';
 
 export const DB_NAME = 'cyberacademie';
-export const DB_VERSION = 2;
+export const DB_VERSION = 3;
 
 export type StoreName =
   | 'progress' | 'labProgress' | 'attempts' | 'skills' | 'goals' | 'meta'
-  | 'profile' | 'activity' | 'reviews';
+  | 'profile' | 'activity' | 'reviews' | 'aiLab';
 
 type StoreDef = { keyPath: string; autoIncrement?: boolean; indexes?: string[] };
 
@@ -25,6 +25,8 @@ export const STORES: Record<StoreName, StoreDef> = {
   profile: { keyPath: 'key' },
   activity: { keyPath: 'id', autoIncrement: true, indexes: ['date', 'type'] },
   reviews: { keyPath: 'itemId', indexes: ['due'] },
+  // Version 3 : AI Lab (livrables, rapports et historique, un enregistrement par laboratoire)
+  aiLab: { keyPath: 'labId' },
 };
 
 type Migration = (db: IDBDatabase, tx: IDBTransaction) => void;
@@ -42,6 +44,7 @@ function createStores(db: IDBDatabase, names: StoreName[]): void {
 const MIGRATIONS: Migration[] = [
   (db) => createStores(db, ['progress', 'labProgress', 'attempts', 'skills', 'goals', 'meta']),
   (db) => createStores(db, ['profile', 'activity', 'reviews']),
+  (db) => createStores(db, ['aiLab']),
 ];
 
 let dbPromise: Promise<IDBDatabase> | null = null;
@@ -157,10 +160,14 @@ export async function del(store: StoreName, key: IDBValidKey): Promise<void> {
   await done(tx);
 }
 
-/** Remplace atomiquement le contenu de plusieurs magasins (utilisé par l'import). */
-export async function replaceAll(data: Partial<Record<StoreName, unknown[]>>): Promise<void> {
+/**
+ * Remplace atomiquement le contenu de plusieurs magasins (utilisé par l'import).
+ * Les magasins de `preserve` ne sont ni vidés ni réécrits : un import d'un ancien format de sauvegarde
+ * (sans AI Lab) ne doit pas effacer les livrables de l'apprenant.
+ */
+export async function replaceAll(data: Partial<Record<StoreName, unknown[]>>, preserve: StoreName[] = []): Promise<void> {
   const db = await openDb();
-  const names = Object.keys(STORES) as StoreName[];
+  const names = (Object.keys(STORES) as StoreName[]).filter((n) => !preserve.includes(n));
   const tx = db.transaction(names, 'readwrite');
   for (const name of names) {
     const s = tx.objectStore(name);

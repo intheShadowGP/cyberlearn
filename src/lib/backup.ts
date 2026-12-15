@@ -1,4 +1,5 @@
 import { replaceAll } from './db';
+import { AiLabValidationError, validateAiLabRecord, type AiLabRecord } from './aiLabTypes';
 import { translate, type MsgKey, type Params } from '../i18n';
 import type { Lang } from './prefs';
 import {
@@ -14,9 +15,9 @@ import {
  * et reconstruction d'objets neufs ne contenant que les champs attendus.
  */
 
-/** Format courant. Le format 1 (sans profil, activité ni révisions) reste accepté à l'import. */
-export const BACKUP_FORMAT = 2;
-export const SUPPORTED_FORMATS = [1, 2] as const;
+/** Format courant (3 : ajoute AI Lab). Les formats 1 (sans profil, activité ni révisions) et 2 restent acceptés à l'import. */
+export const BACKUP_FORMAT = 3;
+export const SUPPORTED_FORMATS = [1, 2, 3] as const;
 export const MAX_IMPORT_BYTES = 5 * 1024 * 1024;
 const MAX_RECORDS = 20_000;
 const MAX_STR = 2_000;
@@ -273,6 +274,15 @@ function vReview(v: unknown): ReviewItem {
   };
 }
 
+function vAiLab(v: unknown): AiLabRecord {
+  try {
+    return validateAiLabRecord(v);
+  } catch (e) {
+    if (e instanceof AiLabValidationError) throw new ImportError('Livrable AI Lab invalide : ' + e.message, 'backup.err.record', { what: 'AI Lab' });
+    throw e;
+  }
+}
+
 export function validateBackup(raw: unknown): Snapshot {
   if (!isObj(raw)) throw new ImportError('Fichier de sauvegarde invalide.', 'backup.err.file');
   if (raw.app !== 'cyberacademie') throw new ImportError('Ce fichier ne provient pas de CyberAcadémie.', 'backup.err.notOurs');
@@ -281,12 +291,15 @@ export function validateBackup(raw: unknown): Snapshot {
   }
   const d = raw.data;
   if (!isObj(d)) throw new ImportError('Données absentes.', 'backup.err.noData');
-  const v2 = raw.format === 2;
+  const v2 = raw.format === 2 || raw.format === 3;
+  const v3 = raw.format === 3;
   const profile = v2 ? arr(d.profile, 'profile', 1).map(vProfile) : [];
   return {
     profile,
     activity: v2 ? arr(d.activity, 'activity', 100_000).map(vActivity) : [],
     reviews: v2 ? arr(d.reviews, 'reviews').map(vReview) : [],
+    // Sauvegarde sans AI Lab (formats 1 et 2) : champ absent, les données locales d'AI Lab sont conservées à l'import.
+    ...(v3 ? { aiLab: arr(d.aiLab, 'aiLab', 100).map(vAiLab) } : {}),
     progress: arr(d.progress, 'progress').map(vProgress),
     labProgress: arr(d.labProgress, 'labProgress').map(vLab),
     attempts: arr(d.attempts, 'attempts').map(vAttempt),
@@ -309,7 +322,7 @@ export async function parseBackupFile(file: File): Promise<Snapshot> {
   }
   const snapshot = validateBackup(raw);
   // Contrôle d'intégrité (format 2) : détection d'une altération accidentelle.
-  if (isObj(raw) && raw.format === 2) {
+  if (isObj(raw) && (raw.format === 2 || raw.format === 3)) {
     const integ = raw.integrity;
     if (!isObj(integ) || integ.alg !== 'SHA-256' || typeof integ.value !== 'string') {
       throw new ImportError('Empreinte d’intégrité absente ou invalide.', 'backup.err.noIntegrity');
@@ -321,6 +334,7 @@ export async function parseBackupFile(file: File): Promise<Snapshot> {
 }
 
 export async function applyBackup(snapshot: Snapshot): Promise<void> {
-  await replaceAll({ ...snapshot });
+  // Une sauvegarde d'un format sans AI Lab ne doit pas effacer les livrables locaux.
+  await replaceAll({ ...snapshot }, snapshot.aiLab === undefined ? ['aiLab'] : []);
   notify();
 }
