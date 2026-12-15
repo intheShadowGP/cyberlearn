@@ -25,7 +25,7 @@ import { checkConsistency } from './consistency';
 import { detectQuality } from './signals';
 import { fold, matchesAny, matchesTerm } from './normalize';
 import { expandTerms } from './synonyms';
-import { NUMERIC_ELEMENTS, RULES_APPLIED, affirmedMatch, detailAround, detectContext, markExcluded, onlyNegated } from './semantic';
+import { NUMERIC_CORE, NUMERIC_ELEMENTS, RULES_APPLIED, affirmedMatch, detailAround, detectContext, markExcluded, onlyNegated } from './semantic';
 import { isSatisfied, penaltyReasons, scoreCriterion } from './scoring';
 import { validateAssessment } from './semantic-contract';
 import { REFERENTIAL_VERSION, groundingOf } from './reference-engine';
@@ -137,6 +137,9 @@ function evaluateCriterion(
   else if (deep.length >= 1 || anyCount >= c.minElements) state = 'partial';
   else state = 'mentioned';
 
+  // Un critère dont le cœur est une valeur chiffrée (RTO, RPO) ne dépasse pas « partiel » sans valeur chiffrée.
+  if (NUMERIC_CORE.has(`${rubric.id}/${c.id}`) && !numericKey.some((id) => deep.includes(id)) && (state === 'developed' || state === 'justified')) state = 'partial';
+
   // Un critère bloquant exige une section dédiée : des mots épars dans d'autres sections ne suffisent pas.
   let blockerNeedsSection = false;
   if (c.blocking && !sectionFound && (state === 'developed' || state === 'justified')) { state = 'partial'; blockerNeedsSection = true; }
@@ -207,7 +210,7 @@ function computeConfidence(doc: ParsedDoc, results: CriterionResult[], counts: {
   let score = 100;
   const sub = (r: ConfidenceReason, n: number) => { reasons.push(r); score -= n; };
   if (doc.words < 250) sub('short-document', 25);
-  if (!doc.sections.some((s) => s.index > 0 && s.scopeRoot)) sub('no-headings', 20);
+  if (doc.sections.filter((s) => s.index > 0).length < 2) sub('no-headings', 20);
   const sat = results.filter((r) => r.satisfied && r.state !== 'na-justified');
   if (sat.length >= 2 && sat.filter((r) => !r.sectionFound).length / sat.length >= 0.5) sub('global-evidence', 10);
   if (results.some((r) => r.blocking && r.grounding === 'pedagogical')) sub('unverified-grounding', 10);
@@ -285,7 +288,7 @@ export function evaluateParsed(doc: ParsedDoc, rubric: Rubric, opts: EvaluateOpt
   }
   const malformed = doc.tables.filter((t) => t.rows.some((r) => r.length !== t.header.length)).length;
   const unanalysable: Unanalysable[] = [];
-  if (!doc.sections.some((s) => s.index > 0 && s.scopeRoot)) unanalysable.push({ code: 'no-headings', count: 1 });
+  if (doc.sections.filter((s) => s.index > 0).length < 2) unanalysable.push({ code: 'no-headings', count: 1 });
   if (doc.neutralized > 0) unanalysable.push({ code: 'html-neutralized', count: doc.neutralized });
   if (excluded.injections > 0) unanalysable.push({ code: 'injection', count: excluded.injections });
   if (excluded.placeholders > 0) unanalysable.push({ code: 'placeholder', count: excluded.placeholders });

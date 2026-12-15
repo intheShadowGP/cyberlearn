@@ -98,17 +98,20 @@ export function onlyNegated(folded: string, terms: readonly string[]): boolean {
 
 /** Éléments qui exigent une valeur chiffrée à proximité pour compter comme développés (critère → éléments). */
 export const NUMERIC_ELEMENTS: Record<string, readonly string[]> = {
-  'pca/rto': ['rto', 'mtpd'],
-  'pca/rpo': ['rpo'],
-  'pra/rto-rpo': ['rto', 'rpo'],
-  'pra/backup': ['frequency', 'retention'],
-  'pssi/access': ['passwords'],
-  'tprm/contract': ['notification'],
-  'ebios/feared-events': ['severity'],
-  'ebios/scales': ['severity', 'likelihood'],
+  'pca-rubric/rto': ['rto', 'mtpd'],
+  'pca-rubric/rpo': ['rpo'],
+  'pra-rubric/rto-rpo': ['rto', 'rpo'],
+  'pra-rubric/backup': ['frequency', 'retention'],
+  'pssi-rubric/access': ['passwords'],
+  'tprm-rubric/contract': ['notification'],
+  'ebios-rm-rubric/feared-events': ['severity'],
+  'ebios-rm-rubric/scales': ['severity', 'likelihood'],
 };
 
-const HAS_NUMBER = /\d/;
+/** Critères dont la valeur chiffrée est le cœur : sans au moins une valeur chiffrée sur un de leurs éléments numériques, ils restent « partiels ». */
+export const NUMERIC_CORE = new Set(['pca-rubric/rto', 'pca-rubric/rpo', 'pra-rubric/rto-rpo']);
+
+const HAS_NUMBER = /\d|\b(?:un|une|deux|trois|quatre|cinq|six|sept|huit|neuf|dix|douze|vingt|trente|quarante|soixante|one|two|three|four|five|seven|eight|nine|ten|twelve|twenty|thirty|forty|sixty)\s+(?:minutes?|heures?|jours?|semaines?|mois|hours?|days?|weeks?|months?)\b|\b(?:quotidien|quotidienne|horaire|hebdomadaire|mensuel|daily|hourly|weekly|monthly)/;
 
 export interface DetailInfo { detailed: boolean; numeric: boolean }
 
@@ -118,10 +121,18 @@ export interface DetailInfo { detailed: boolean; numeric: boolean }
  */
 export function detailAround(doc: ParsedDoc, seg: Segment): DetailInfo {
   const near: Segment[] = [seg];
-  const prev = doc.segments[seg.id - 1];
-  const next = doc.segments[seg.id + 1];
-  if (prev && prev.section === seg.section && prev.kind !== 'header') near.push(prev);
-  if (next && next.section === seg.section && next.kind !== 'header') near.push(next);
+  const take = (from: number, step: 1 | -1, n: number) => {
+    let got = 0;
+    for (let i = from; i >= 0 && i < doc.segments.length && got < n; i += step) {
+      const x = doc.segments[i];
+      if (!x || x.section !== seg.section) break;
+      if (x.kind === 'header') continue;
+      near.push(x);
+      got++;
+    }
+  };
+  take(seg.id - 1, -1, 1);
+  take(seg.id + 1, 1, 2);
   const own = seg.folded;
   const joined = near.map((s) => s.folded).join(' ');
   const rowOk = seg.kind === 'row' && seg.text.split('|').filter((c) => c.trim()).length >= 3;

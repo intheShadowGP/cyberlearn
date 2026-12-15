@@ -22,7 +22,8 @@ export const REF_5: Reference = {
   "domain": "continuity",
   "labs": [
     "pca-writing",
-    "pra-writing"
+    "pra-writing",
+    "pssi-writing"
   ],
   "jurisdiction": "US",
   "nature": "good-practice",
