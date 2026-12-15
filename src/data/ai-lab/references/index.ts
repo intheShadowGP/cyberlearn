@@ -22,7 +22,7 @@ import { REF_20 } from './ref-20-dora';
 
 export * from './types';
 
-/** Corpus de référence : 20 documents, ordre du catalogue (voir REFERENCE_CATALOG.md). */
+/** Corpus de référence : 20 documents, ordre du catalogue (voir docs/AI_LAB_REFERENCE_CATALOG.md). */
 export const REFERENCES: Reference[] = [
   REF_1,
   REF_2,

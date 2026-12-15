@@ -14,7 +14,7 @@
 - Tous les documents AI Lab : page AI Lab.
 - Toutes les données de l’application : Paramètres (suppression de la base).
 
-Aucun document d’apprenant n’est versé dans le dépôt : les 27 documents de test sont fictifs et vivent dans `src/core/ai-lab/__fixtures__/`.
+Aucun document d’apprenant n’est versé dans le dépôt : les 87 documents de test (27 d’origine et 60 dérivés) sont fictifs et vivent dans `src/core/ai-lab/__fixtures__/`.
 
 ## Entrées non fiables
 

@@ -174,8 +174,8 @@ Les références sont des **données** : le moteur d’évaluation ne les exécu
 - **Nature** : bonne pratique (niveau 4) — **Domaine** : ISO 27001 — **Laboratoires** : iso27001-audit
 - **Exigences ou recommandations exploitables** (synthèses originales) :
   - *métadonnées uniquement* : Lignes directrices (non exigences) sur la gestion d’un programme d’audit, la conduite d’un audit et la compétence des auditeurs. Norme payante : rien n’est reproduit.
-- **Limites d’application** : Lignes directrices non certifiables ; page iso.org inaccessible (HTTP 403) : édition non confirmée.
-- **Ce qui a réellement été lu** : Remplacée : le catalogue iso.org restitué par un moteur de recherche le 2026-12-15 indique ISO 19011:2026 (4e édition, 2026-05) et l’édition 2018 retirée ; page non lue directement (HTTP 403). Le barème AI Lab repose sur des principes d’audit génériques, pas sur des clauses.
+- **Limites d’application** : Lignes directrices non certifiables. Édition 2026 et remplacement de l’édition 2018 **non confirmés à la source primaire** (page iso.org derrière une vérification anti-robot) ; intitulé exact de l’édition 2026 non relu.
+- **Ce qui a réellement été lu** : Remplacée, d’après une source SECONDAIRE : le catalogue iso.org restitué par un moteur de recherche le 2026-12-15 indique ISO 19011:2026 (4e édition, 2026-05) et l’édition 2018 retirée ; page non lue directement (HTTP 403). Le barème AI Lab repose sur des principes d’audit génériques, pas sur des clauses.
 
 ### 11. ISO/IEC 27007:2020 – Lignes directrices pour l’audit des systèmes de management de la sécurité de l’information
 
