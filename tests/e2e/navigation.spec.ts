@@ -21,7 +21,7 @@ async function onboard(page: Page) {
   await expect(page).toHaveURL(/#\/parcours/);
 }
 
-test('accueil : boutons vers Formation et CTF, « Objectif personnel » remplacé par « CTF recommandé pour vous » @cross', async ({ page }) => {
+test('accueil : boutons vers Formation et CTF, « Objectif personnel » remplacé par la section « CTF recommandé pour vous » @cross', async ({ page }) => {
   const errors = watchErrors(page);
   await onboard(page);
   await page.goto('./#/');
@@ -30,8 +30,10 @@ test('accueil : boutons vers Formation et CTF, « Objectif personnel » remplac�
   await expect(hero.getByRole('link', { name: 'Découvrir les CTF' })).toHaveAttribute('href', /#\/ctf$/);
   await expect(page.getByRole('heading', { name: /objectifs? personnels?/i })).toHaveCount(0);
   await expect(page.getByLabel('Nouvel objectif')).toHaveCount(0);
-  const reco = page.getByRole('link', { name: 'CTF recommandé pour vous' });
-  await expect(reco).toHaveAttribute('href', /#\/ctf$/);
+  // Section de recommandation CTF avec progression CTF (comme la progression et les recommandations de cours).
+  await expect(page.getByRole('heading', { name: 'Progression CTF' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'CTF recommandé pour vous' })).toBeVisible();
+  await expect(page.getByRole('link', { name: 'CTF recommandé pour vous' })).toHaveCount(0);
   await hero.getByRole('link', { name: 'Accéder à la formation' }).click();
   await expect(page).toHaveURL(/#\/formation/);
   await page.goto('./#/');
@@ -46,6 +48,8 @@ test('page Formation : huit cartes, VM Lab en construction, AI Lab et anciennes 
   await page.goto('./#/formation');
   await expect(page.getByRole('heading', { level: 1, name: 'Formation' })).toBeVisible();
   const cards = page.locator('[data-testid^="section-card-"]');
+  await expect(page.getByRole('heading', { name: 'Votre progression' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Recommandé pour vous' })).toBeVisible();
   await expect(cards).toHaveCount(8);
   const titles = await cards.locator('h3').allInnerTexts();
   expect(titles).toEqual(['Catalogue des cours', 'Laboratoires', 'AI Lab', 'VM Lab', 'Évaluations', 'Parcours', 'Révisions', 'Glossaire']);
@@ -81,6 +85,9 @@ test('page CTF : onze disciplines, toutes en construction @cross', async ({ page
   await expect(page.getByRole('heading', { level: 1, name: 'CTF' })).toBeVisible();
   await expect(page.getByRole('note')).toContainText('bientôt');
   const cards = page.locator('[data-testid^="section-card-"]');
+  await expect(page.getByRole('heading', { name: 'Progression CTF' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'CTF recommandé pour vous' })).toBeVisible();
+  await expect(page.getByText('Aucune épreuve CTF n’est encore disponible')).toBeVisible();
   await expect(cards).toHaveCount(11);
   expect(await cards.locator('h3').allInnerTexts()).toEqual(CTF);
   await expect(cards.locator('.badge', { hasText: 'En construction' })).toHaveCount(11);

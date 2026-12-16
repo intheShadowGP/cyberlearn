@@ -723,7 +723,6 @@ select.input { max-width: 100%; text-overflow: ellipsis; }
 
 /* V1.6.7 — pages Formation / CTF, accueil, fenêtre d'XP */
 .formation-page .module-card .card-foot, .ctf-page .module-card .card-foot { margin-top: auto; }
-.ctf-reco { display: flex; justify-content: center; margin: 1rem 0; }
 .under-construction .panel { max-width: 640px; }
 .xp-popup {
   position: fixed;

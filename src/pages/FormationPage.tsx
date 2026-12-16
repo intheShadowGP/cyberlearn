@@ -2,6 +2,7 @@ import { AI_LABS } from '../data/ai-lab/labs';
 import { COURSES, LABS } from '../content/registry';
 import { PATHS } from '../content/paths';
 import { EXAMS } from '../content/exams';
+import { ProgressRecoPanels } from '../components/ProgressRecoPanels';
 import { SectionCards, type SectionCard } from '../components/SectionCards';
 import { usePageTitle } from '../lib/usePageTitle';
 import { useI18n } from '../i18n';
@@ -24,6 +25,7 @@ export default function FormationPage() {
     <div className="formation-page">
       <h1>{t('formation.title')}</h1>
       <p className="lead">{t('formation.lead')}</p>
+      <ProgressRecoPanels idPrefix="formation" />
       <SectionCards cards={cards} label={t('nav.formation.aria')} />
     </div>
   );

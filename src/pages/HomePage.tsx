@@ -1,30 +1,21 @@
 import { Link } from 'react-router-dom';
 import { getModules } from '../content/catalog';
-import { COURSES, LABS, coursesOfModule, getCourse } from '../content/registry';
+import { COURSES, LABS, coursesOfModule } from '../content/registry';
 import { useSnapshot } from '../lib/useSnapshot';
-import { usePrefs } from '../lib/prefs';
-import { effectiveFreeMode } from '../lib/unlock';
+import { ProgressRecoPanels } from '../components/ProgressRecoPanels';
 import { OnboardingWelcome } from '../components/Onboarding';
-import { recommendations } from '../lib/recommend';
-import { ProgressBar } from '../components/Badges';
 import { Logo } from '../components/Logo';
 import { usePageTitle } from '../lib/usePageTitle';
 import { useI18n } from '../i18n';
 
 export function HomePage() {
   usePageTitle('');
-  const { t, tp, lang } = useI18n();
+  const { t, lang } = useI18n();
   const { data, ready } = useSnapshot();
-  const prefs = usePrefs();
   const onboarding = data.profile[0]?.onboarding;
   // Première connexion (ou utilisateur légataire sans onboarding) : écran de bienvenue.
   if (ready && !onboarding) return <OnboardingWelcome />;
   const modules = getModules(lang);
-  const validated = data.progress.filter((p) => p.status === 'validated').length;
-  const lastId = data.meta.find((m) => m.key === 'lastCourse')?.value;
-  const last = typeof lastId === 'string' ? getCourse(lastId, lang) : undefined;
-  const lastProgress = last ? data.progress.find((p) => p.courseId === last.id) : undefined;
-  const recos = recommendations(data, effectiveFreeMode(onboarding, prefs.freeMode));
   const totalQuestions = COURSES.reduce((n, c) => n + c.questionCount, 0);
 
   return (
@@ -54,48 +45,9 @@ export function HomePage() {
         </div>
       </section>
 
-      <div className="grid-2">
-        <section className="panel" aria-labelledby="prog-title">
-          <h2 id="prog-title">{t('home.progress.title')}</h2>
-          {!ready ? (
-            <p className="muted">{t('home.loading')}</p>
-          ) : (
-            <>
-              <p>{tp('home.validated', validated, { total: COURSES.length })}</p>
-              <ProgressBar value={validated} max={COURSES.length} label={t('home.validatedBar')} />
-              {last && lastProgress && (
-                <p className="muted">
-                  {t('home.last')} <Link to={`/cours/${last.id}`}>{last.title}</Link>
-                  {lastProgress.bestPercent != null && t('home.bestScore', { n: lastProgress.bestPercent })}.
-                </p>
-              )}
-              <p>
-                <Link to="/tableau-de-bord">{t('home.dashboardLink')}</Link>
-              </p>
-            </>
-          )}
-        </section>
+      <ProgressRecoPanels idPrefix="home" />
 
-        <section className="panel" aria-labelledby="reco-title">
-          <h2 id="reco-title">{t('home.reco.title')}</h2>
-          {recos.length === 0 ? (
-            <p className="muted">{t('home.reco.none')}</p>
-          ) : (
-            <ul className="reco-list">
-              {recos.map((r) => (
-                <li key={r.course.id}>
-                  <Link to={`/cours/${r.course.id}`}>{r.course.title}</Link>
-                  <span className="muted">{r.reason}</span>
-                </li>
-              ))}
-            </ul>
-          )}
-        </section>
-      </div>
-
-      <section className="panel ctf-reco" aria-label={t('home.ctfReco.aria')}>
-        <Link className="btn btn-primary" to="/ctf">{t('home.ctfReco')}</Link>
-      </section>
+      <ProgressRecoPanels variant="ctf" idPrefix="home-ctf" />
 
       <section aria-labelledby="disc-title">
         <h2 id="disc-title">{t('home.disciplines')}</h2>

@@ -21,6 +21,12 @@ export const nav = {
   'ctf.title': 'CTF',
   'ctf.lead': 'Les épreuves Capture The Flag, par discipline. Cette rubrique est en cours de construction : aucune épreuve n’est encore ouverte.',
   'ctf.banner': 'Les épreuves CTF arrivent bientôt. Les disciplines ci-dessous annoncent ce qui sera proposé.',
+  'ctf.progress.none': 'Aucune épreuve CTF n’est encore disponible : {n} disciplines annoncées, 0 épreuve réussie.',
+  'ctf.progress.bar': 'Épreuves CTF réussies',
+  'ctf.reco.none': 'Aucune recommandation pour l’instant : elles apparaîtront dès l’ouverture des premières épreuves CTF.',
+  'ctf.progress.title': 'Progression CTF',
+  'ctf.reco.title': 'CTF recommandé pour vous',
+  'ctf.seeAll': 'Voir les disciplines CTF →',
   'ctf.grid.aria': 'Disciplines CTF',
   'ctf.d.app-script': 'App - Script',
   'ctf.d.app-systeme': 'App - Système',
@@ -58,8 +64,6 @@ export const nav = {
   /* Accueil */
   'home.start': 'Accéder à la formation',
   'home.ctfBrowse': 'Découvrir les CTF',
-  'home.ctfReco': 'CTF recommandé pour vous',
-  'home.ctfReco.aria': 'Épreuves CTF',
 
   /* Fenêtre d'XP */
   'xp.popup.title.course': 'Cours réussi',

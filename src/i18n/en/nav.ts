@@ -20,6 +20,12 @@ export const nav: Record<keyof typeof frNav, string> = {
   'ctf.title': 'CTF',
   'ctf.lead': 'Capture The Flag challenges, by discipline. This section is under construction: no challenge is open yet.',
   'ctf.banner': 'CTF challenges are coming soon. The disciplines below announce what will be offered.',
+  'ctf.progress.none': 'No CTF challenge is available yet: {n} disciplines announced, 0 challenges passed.',
+  'ctf.progress.bar': 'CTF challenges passed',
+  'ctf.reco.none': 'No recommendation for now: they will appear once the first CTF challenges open.',
+  'ctf.progress.title': 'CTF progress',
+  'ctf.reco.title': 'CTF recommended for you',
+  'ctf.seeAll': 'See the CTF disciplines →',
   'ctf.grid.aria': 'CTF disciplines',
   'ctf.d.app-script': 'App - Script',
   'ctf.d.app-systeme': 'App - System',
@@ -55,8 +61,6 @@ export const nav: Record<keyof typeof frNav, string> = {
 
   'home.start': 'Go to the training',
   'home.ctfBrowse': 'Discover the CTFs',
-  'home.ctfReco': 'CTF recommended for you',
-  'home.ctfReco.aria': 'CTF challenges',
 
   'xp.popup.title.course': 'Course passed',
   'xp.popup.title.lab': 'Lab passed',

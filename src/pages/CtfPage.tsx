@@ -1,4 +1,5 @@
 import { CTF_DISCIPLINES, ctfDesc, ctfName } from '../content/ctf';
+import { ProgressRecoPanels } from '../components/ProgressRecoPanels';
 import { SectionCards, type SectionCard } from '../components/SectionCards';
 import { usePageTitle } from '../lib/usePageTitle';
 import { useI18n } from '../i18n';
@@ -19,6 +20,7 @@ export default function CtfPage() {
       <h1>{t('ctf.title')}</h1>
       <p className="lead">{t('ctf.lead')}</p>
       <p className="panel validation" role="note">{t('ctf.banner')}</p>
+      <ProgressRecoPanels variant="ctf" idPrefix="ctf" />
       <SectionCards cards={cards} label={t('ctf.grid.aria')} />
     </div>
   );
