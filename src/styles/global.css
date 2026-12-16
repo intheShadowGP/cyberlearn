@@ -744,3 +744,6 @@ select.input { max-width: 100%; text-overflow: ellipsis; }
   .xp-popup { left: 1rem; right: 1rem; width: auto; }
 }
 @media print { .xp-popup { display: none; } }
+
+.home-progress .stack { display: grid; gap: 1rem; align-content: start; }
+.home-progress .stack .panel { margin: 0; }
