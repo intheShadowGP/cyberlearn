@@ -4,6 +4,10 @@
 
 **Version affichée : V1.6.7** (site : https://intheshadowgp.github.io/cyberlearn/, publié depuis `main` par GitHub Actions). Contenu et évolutions : [CHANGELOG.md](CHANGELOG.md).
 
+## Navigation, Formation et CTF (branche `feature/v1.6.7-navigation-formation-ctf`, non fusionnée)
+
+Le header propose Accueil, Tableau de bord, **Formation** (lien vers `#/formation`), **CTF** (lien vers `#/ctf`), Profil (menu), Paramètres, recherche, langue. AI Lab est une rubrique de Formation (route `#/ai-lab` inchangée). VM Lab (`#/vm-lab`) et les onze disciplines CTF (`#/ctf/:discipline`) sont des pages « en construction » : **aucune épreuve CTF ni machine virtuelle n'existe**. Une fenêtre d'XP s'affiche après chaque réussite (cours, laboratoire, examen, révision, AI Lab) ; AI Lab, VM Lab et CTF **ne rapportent aucune XP** (aucune règle définie, décision du propriétaire attendue). Le numéro de version affiché reste 1.6.7 (déjà utilisé par la consolidation documentaire) : voir le [CHANGELOG](CHANGELOG.md).
+
 ## Contenu (au dernier inventaire généré)
 
 | Élément | Quantité |

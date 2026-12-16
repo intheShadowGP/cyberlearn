@@ -29,7 +29,8 @@ L’arborescence proposée (section 13) est indicative. Le dépôt sépare de la
 3. La notation (`quiz.ts`) est pure ; le résultat est enregistré par `progress.ts` dans **une seule transaction** IndexedDB couvrant tentatives, compétences, progression, révisions et journal d’activité.
 4. Les vues (tableau de bord, profil, compétences, parcours) lisent un instantané (`useSnapshot`) et **dérivent** XP, rangs, badges, séries, niveaux et états des cours : rien de tout cela n’est stocké, donc rien ne peut se désynchroniser.
 
-5. **AI Lab** (section autonome) : un moteur pur `src/core/ai-lab/` évalue le texte écrit par l’apprenant avec un barème de `src/data/ai-lab/` ; `src/lib/aiLab.ts` enregistre brouillons et soumissions dans le magasin `aiLab`. Voir [AI_LAB_ARCHITECTURE.md](AI_LAB_ARCHITECTURE.md).
+5. **Navigation** : le header lie vers les pages `Formation` (`#/formation`) et `CTF` (`#/ctf`), construites avec `SectionCards` ; `#/vm-lab` et `#/ctf/:discipline` sont des pages « en construction » (`UnderConstructionPage`). La fenêtre d'XP (`XpPopup`, `src/lib/xpPopup.ts`) est alimentée par les pages après un enregistrement réussi : gain = différence du total dérivé (`computeXp`) avant/après ; les types sans règle d'XP (AI Lab, VM Lab, CTF) affichent +0 XP.
+6. **AI Lab** (section autonome, rubrique de Formation) : un moteur pur `src/core/ai-lab/` évalue le texte écrit par l’apprenant avec un barème de `src/data/ai-lab/` ; `src/lib/aiLab.ts` enregistre brouillons et soumissions dans le magasin `aiLab`. Voir [AI_LAB_ARCHITECTURE.md](AI_LAB_ARCHITECTURE.md).
 
 ## Règles de conception
 

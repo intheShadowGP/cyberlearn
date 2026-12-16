@@ -2,6 +2,18 @@
 
 Historique synthétique des versions et des évolutions importantes. Le détail se lit dans l’historique Git de `main` ; l’état actuel est dans [PROJECT_STATUS.md](PROJECT_STATUS.md). Les dates sont celles des commits ; les numéros de version sont ceux de `package.json` (V1.0.0, V1.4.3, V1.6.2, V1.6.3, V1.6.4 : aucun autre numéro n’a été publié).
 
+## Mise à jour navigation, Formation et CTF — numéro de version à confirmer
+
+> Le numéro **1.6.7** est déjà porté sur `main` par la consolidation documentaire ci-dessous. Cette mise à jour, demandée comme « V1.6.7 officielle », **ne modifie pas le numéro affiché** (`package.json`, pied de page, `README.md`, `PROJECT_STATUS.md`) tant que la numérotation n'est pas tranchée par le propriétaire.
+
+- **Header** : « Formation » devient un lien vers la page Formation (plus de menu déroulant) ; le bouton « AI Lab » est remplacé par un bouton « CTF » ; « Profil » est inchangé. Les boutons Formation restent marqués actifs sur toutes les rubriques de formation (catalogue, cours, laboratoires, AI Lab, évaluations, parcours, révisions, glossaire).
+- **Page Formation** (`#/formation`) : huit cartes (catalogue des cours, laboratoires, AI Lab, VM Lab, évaluations, parcours, révisions, glossaire), même système de cartes que les disciplines de l'accueil. **VM Lab** (`#/vm-lab`) est une page « en cours de construction ».
+- **Page CTF** (`#/ctf`) : onze disciplines (App - Script, App - Système, Cracking, Cryptanalyse, Forensic, Programmation, Réaliste, Réseau, Stéganographie, Web - Client, Web - Serveur), toutes « en construction » (`#/ctf/:discipline`). Aucune épreuve n'existe encore.
+- **Accueil** : le bouton principal mène à Formation, le second (« Découvrir les CTF ») à CTF ; le panneau « Objectifs » de l'accueil est remplacé par le bouton « CTF recommandé pour vous » (vers `#/ctf`, aucune recommandation réelle tant qu'il n'y a pas d'épreuve). Les objectifs personnels et leurs données restent disponibles sur le tableau de bord et le profil.
+- **Fenêtre d'XP** : après un cours, un laboratoire, un examen ou une épreuve réussis (≥ 70 %), une révision réussie (≥ 70 % de bonnes réponses) ou une soumission AI Lab validée, une fenêtre indique l'XP gagnée, le rang actuel et l'XP manquante pour le rang suivant. L'XP gagnée est la différence du total dérivé avant/après l'enregistrement : aucune règle d'XP nouvelle. **AI Lab, VM Lab et CTF ne rapportent pas d'XP** (inchangé : aucune règle n'a été définie) ; la fenêtre affiche +0 XP avec la mention explicite. Décision à prendre par le propriétaire si ces activités doivent en rapporter.
+- Accessibilité : étiquette accessible des boutons de langue alignée sur le texte visible (« FR – Français »), correction d'un défaut axe (étiquette dans le nom) visible en affichage large.
+- Anciennes routes (`#/catalogue`, `#/laboratoires`, `#/ai-lab`, `#/evaluations`, `#/parcours`, `#/revisions`, `#/glossaire`) inchangées ; aucun contenu retiré.
+
 ## V1.6.7 — consolidation documentaire
 
 - Documentation seulement, aucun changement fonctionnel : `PROJECT_STATUS.md` et `README.md` ne présentent plus AI Lab comme non fusionné et reprennent l’état V1.6.6 (moteur 2.0.0, 87 documents, 10 vérifiées / 9 partielles / 1 remplacée) ; `docs/TESTING.md` : 43 laboratoires techniques (et non 39) ; fiche ISO 19011 : titre aligné sur l’édition 2026 et réserve explicite sur la source (page iso.org inaccessible, information relayée par un moteur de recherche) ; ancien `REFERENCE_CATALOG.md` racine remplacé par un renvoi ; bloc de la branche `feature/ai-lab-grc-engine` reclassé comme historique.
