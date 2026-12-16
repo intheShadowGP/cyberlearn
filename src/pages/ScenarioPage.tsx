@@ -6,6 +6,7 @@ import type { Block } from '../content/types';
 import { LevelBadge } from '../components/Badges';
 import { Blocks } from '../components/Blocks';
 import { Quiz } from '../components/Quiz';
+import { announceXp, passed, xpMark } from '../lib/xpPopup';
 import { recordExamAttempt } from '../lib/progress';
 import { usePageTitle } from '../lib/usePageTitle';
 import { useI18n } from '../i18n';
@@ -95,7 +96,11 @@ function ScenarioView({ meta }: { meta: ScenarioMeta }) {
               setDebrief(c.debrief);
               return c.questions;
             }}
-            onFinished={(score, d) => recordExamAttempt(meta.id, score, d)}
+            onFinished={async (score, d) => {
+              const before = await xpMark();
+              await recordExamAttempt(meta.id, score, d);
+              if (passed(score.percent)) void announceXp('exam', before);
+            }}
             retryLabel={t('scn.retry')}
             onRetry={() => {
               setDebrief(null);

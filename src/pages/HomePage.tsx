@@ -9,7 +9,6 @@ import { recommendations } from '../lib/recommend';
 import { ProgressBar } from '../components/Badges';
 import { Logo } from '../components/Logo';
 import { usePageTitle } from '../lib/usePageTitle';
-import { GoalsPanel } from '../components/GoalsPanel';
 import { useI18n } from '../i18n';
 
 export function HomePage() {
@@ -36,17 +35,11 @@ export function HomePage() {
           <h1 id="hero-title">{t('home.title')}</h1>
           <p className="lead">{t('home.lead')}</p>
           <div className="hero-actions">
-            {last ? (
-              <Link className="btn btn-primary" to={`/cours/${last.id}`}>
-                {t('home.resume', { title: last.title })}
-              </Link>
-            ) : (
-              <Link className="btn btn-primary" to="/parcours">
-                {t('home.choosePath')}
-              </Link>
-            )}
-            <Link className="btn" to="/catalogue">
-              {t('home.explore')}
+            <Link className="btn btn-primary" to="/formation">
+              {t('home.start')}
+            </Link>
+            <Link className="btn" to="/ctf">
+              {t('home.ctfBrowse')}
             </Link>
           </div>
           <ul className="stats" aria-label={t('home.stats.aria')}>
@@ -100,7 +93,9 @@ export function HomePage() {
         </section>
       </div>
 
-      <GoalsPanel />
+      <section className="panel ctf-reco" aria-label={t('home.ctfReco.aria')}>
+        <Link className="btn btn-primary" to="/ctf">{t('home.ctfReco')}</Link>
+      </section>
 
       <section aria-labelledby="disc-title">
         <h2 id="disc-title">{t('home.disciplines')}</h2>

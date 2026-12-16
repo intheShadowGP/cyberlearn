@@ -30,6 +30,9 @@ const ProfilePage = lazy(() => import('./pages/ProfilePage'));
 const PositioningTestPage = lazy(() => import('./pages/PositioningTestPage'));
 const PrivacyPage = lazy(() => import('./pages/PrivacyPage'));
 const DocumentationPage = lazy(() => import('./pages/DocumentationPage'));
+const FormationPage = lazy(() => import('./pages/FormationPage'));
+const CtfPage = lazy(() => import('./pages/CtfPage'));
+const UnderConstructionPage = lazy(() => import('./pages/UnderConstructionPage'));
 const AiLabPage = lazy(() => import('./pages/AiLabPage'));
 const AiLabWorkspacePage = lazy(() => import('./pages/AiLabWorkspacePage'));
 const AiLabReferencesPage = lazy(() => import('./pages/AiLabReferencesPage'));
@@ -66,6 +69,10 @@ export function App() {
               <Route path="/bienvenue" element={<OnboardingWelcome />} />
               <Route path="/positionnement" element={<PositioningTestPage />} />
               <Route path="/tableau-de-bord" element={<DashboardPage />} />
+              <Route path="/formation" element={<FormationPage />} />
+              <Route path="/ctf" element={<CtfPage />} />
+              <Route path="/ctf/:discipline" element={<UnderConstructionPage kind="ctf" />} />
+              <Route path="/vm-lab" element={<UnderConstructionPage kind="vmlab" />} />
               <Route path="/catalogue" element={<CatalogPage />} />
               <Route path="/module/:id" element={<ModulePage />} />
               <Route path="/cours/:id" element={<CoursePage />} />

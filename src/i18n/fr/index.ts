@@ -16,6 +16,7 @@ import { ui } from './ui';
 import { docs } from './docs';
 import { errors } from './errors';
 import { ailab } from './ailab';
+import { nav } from './nav';
 
 /** Source de vérité des messages : le français. Un fichier par zone fonctionnelle. */
 export const fr = {
@@ -37,6 +38,7 @@ export const fr = {
   ...docs,
   ...errors,
   ...ailab,
+  ...nav,
 } as const;
 
 export type MsgKey = keyof typeof fr;
