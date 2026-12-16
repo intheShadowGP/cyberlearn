@@ -13,6 +13,7 @@ Historique synthétique des versions et des évolutions importantes. Le détail 
 - **Formation et CTF** : la page Formation reprend la progression et les recommandations de cours ; la page CTF reprend la progression et la recommandation CTF.
 - **Fenêtre d'XP** : après un cours, un laboratoire, un examen ou une épreuve réussis (≥ 70 %), une révision réussie (≥ 70 % de bonnes réponses) ou une soumission AI Lab validée, une fenêtre indique l'XP gagnée, le rang actuel et l'XP manquante pour le rang suivant. L'XP gagnée est la différence du total dérivé avant/après l'enregistrement : aucune règle d'XP nouvelle. **AI Lab, VM Lab et CTF ne rapportent pas d'XP** (inchangé : aucune règle n'a été définie) ; la fenêtre affiche +0 XP avec la mention explicite. Décision à prendre par le propriétaire si ces activités doivent en rapporter.
 - Accessibilité : étiquette accessible des boutons de langue alignée sur le texte visible (« FR – Français »), correction d'un défaut axe (étiquette dans le nom) visible en affichage large.
+- Pied de page : seul « CyberAcadémie V1.6.7 » est affiché (le texte « Version <date> » est retiré ; l'identifiant de build reste lisible dans l'attribut `data-build`, utilisé par le test de mise à jour).
 - Anciennes routes (`#/catalogue`, `#/laboratoires`, `#/ai-lab`, `#/evaluations`, `#/parcours`, `#/revisions`, `#/glossaire`) inchangées ; aucun contenu retiré.
 
 ## V1.6.7 (première étape) — consolidation documentaire

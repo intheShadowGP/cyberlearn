@@ -145,8 +145,7 @@ export function Layout({ children }: { children: ReactNode }) {
           <nav aria-label={t('footer.links.aria')}>
             <Link to="/documentation">{t('footer.docs')}</Link> · <Link to="/confidentialite">{t('footer.privacy')}</Link> · <Link to="/a-propos">{t('footer.about')}</Link> · <Link to="/parametres">{t('footer.data')}</Link>
           </nav>
-          <p className="muted" data-testid="app-version">{t('footer.version', { v: __APP_VERSION__ })}</p>
-          <p className="muted" data-testid="build-id">{t('footer.build', { id: __BUILD_ID__ })}</p>
+          <p className="muted" data-testid="app-version" data-build={__BUILD_ID__}>{t('footer.version', { v: __APP_VERSION__ })}</p>
         </div>
       </footer>
     </>

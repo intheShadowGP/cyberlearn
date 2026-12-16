@@ -34,7 +34,6 @@ export const layout = {
   'footer.about': 'À propos et éthique',
   'footer.data': 'Données et paramètres',
   'footer.version': 'CyberAcadémie V{v}',
-  'footer.build': 'Version {id}',
   'title.suffix': 'CyberAcadémie',
   'meta.description': 'CyberAcadémie : plateforme gratuite d’apprentissage de la cybersécurité, du niveau débutant au niveau expert. Cours, laboratoires interactifs et évaluations, hors ligne et sans compte.',
 } as const;

@@ -312,7 +312,7 @@ test('mise à jour du service worker : bannière, nouvelle version, progression 
   const BASE = 'http://localhost:4174/cyberacademie/';
   await request.get('http://localhost:4174/__switch?to=v1');
   await page.goto(BASE);
-  await expect(page.getByTestId('build-id')).toHaveText('Version test-v1');
+  await expect(page.getByTestId('app-version')).toHaveAttribute('data-build', 'test-v1');
   await page.evaluate(async () => (await navigator.serviceWorker.ready).active?.state);
   await page.reload();
   await expect.poll(() => page.evaluate(() => !!navigator.serviceWorker.controller)).toBe(true);
@@ -329,7 +329,7 @@ test('mise à jour du service worker : bannière, nouvelle version, progression 
   await page.reload(); // déclenche la vérification de sw.js
   await expect(page.getByText('Une nouvelle version est disponible.')).toBeVisible({ timeout: 20_000 });
   await Promise.all([page.waitForEvent('load'), page.getByRole('button', { name: 'Mettre à jour' }).click()]);
-  await expect(page.getByTestId('build-id')).toHaveText('Version test-v2');
+  await expect(page.getByTestId('app-version')).toHaveAttribute('data-build', 'test-v2');
   await expect(page.getByText('Objectif avant mise à jour')).toBeVisible();
 });
 
