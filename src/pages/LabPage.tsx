@@ -8,6 +8,7 @@ import { Blocks } from '../components/Blocks';
 import { Hints } from '../components/Hints';
 import { Inline } from '../components/Inline';
 import { Quiz } from '../components/Quiz';
+import { announceXp, passed, xpMark } from '../lib/xpPopup';
 import { recordLabAttempt } from '../lib/progress';
 import { usePageTitle } from '../lib/usePageTitle';
 import { useI18n } from '../i18n';
@@ -102,7 +103,11 @@ function LabView({ meta }: { meta: LabMeta }) {
               setDebrief(c.debrief);
               return c.questions;
             }}
-            onFinished={(score, d) => recordLabAttempt(meta.id, score, d)}
+            onFinished={async (score, d) => {
+              const before = await xpMark();
+              await recordLabAttempt(meta.id, score, d);
+              if (passed(score.percent)) void announceXp('lab', before);
+            }}
             retryLabel={t('lab.retry')}
             onRetry={() => {
               setDebrief(null);

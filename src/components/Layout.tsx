@@ -4,18 +4,14 @@ import { onUpdateAvailable } from '../sw/register';
 import { Logo } from './Logo';
 import { NavMenu } from './NavMenu';
 import { LanguageSwitch } from './LanguageSwitch';
+import { XpPopup } from './XpPopup';
 import { useI18n, type MsgKey } from '../i18n';
 
-// « Formation » regroupe les fonctionnalités d'apprentissage. Le catalogue (Formations)
-// y figure en tête pour rester accessible malgré la simplification de la barre principale.
-const FORMATION: { to: string; key: MsgKey; end?: boolean }[] = [
-  { to: '/catalogue', key: 'nav.catalog' },
-  { to: '/laboratoires', key: 'nav.labs' },
-  { to: '/evaluations', key: 'nav.assessments' },
-  { to: '/parcours', key: 'nav.paths' },
-  { to: '/revisions', key: 'nav.review' },
-  { to: '/glossaire', key: 'nav.glossary' },
-];
+// « Formation » est une page (et non plus un menu) : elle regroupe les rubriques d'apprentissage.
+// Le bouton reste marqué actif sur chacune de ces rubriques et sur les pages de cours.
+const FORMATION_PATHS = ['/formation', '/catalogue', '/module', '/cours', '/laboratoires', '/ai-lab', '/vm-lab', '/evaluations', '/epreuve', '/parcours', '/revisions', '/glossaire'];
+const CTF_PATH = '/ctf';
+const inSection = (pathname: string, base: string) => pathname === base || pathname.startsWith(`${base}/`);
 
 const PROFIL: { to: string; key: MsgKey; end?: boolean }[] = [
   { to: '/profil', key: 'nav.myProfile', end: true },
@@ -94,9 +90,11 @@ export function Layout({ children }: { children: ReactNode }) {
               <li>
                 <NavLink to="/tableau-de-bord" onClick={() => setMenuOpen(false)}>{t('nav.dashboard')}</NavLink>
               </li>
-              <NavMenu label={t('nav.training')} items={FORMATION.map((i) => ({ to: i.to, label: t(i.key), end: i.end }))} onNavigate={() => setMenuOpen(false)} />
               <li>
-                <NavLink to="/ai-lab" onClick={() => setMenuOpen(false)}>{t('nav.ailab')}</NavLink>
+                <NavLink to="/formation" className={FORMATION_PATHS.some((b) => inSection(location.pathname, b)) ? 'active' : ''} onClick={() => setMenuOpen(false)}>{t('nav.training')}</NavLink>
+              </li>
+              <li>
+                <NavLink to={CTF_PATH} onClick={() => setMenuOpen(false)}>{t('nav.ctf')}</NavLink>
               </li>
               <NavMenu label={t('nav.profile')} items={PROFIL.map((i) => ({ to: i.to, label: t(i.key), end: i.end }))} onNavigate={() => setMenuOpen(false)} />
               <li>
@@ -136,6 +134,8 @@ export function Layout({ children }: { children: ReactNode }) {
         {children}
       </main>
 
+      <XpPopup />
+
       <footer className="site-footer">
         <div className="footer-inner">
           <p>
@@ -145,8 +145,7 @@ export function Layout({ children }: { children: ReactNode }) {
           <nav aria-label={t('footer.links.aria')}>
             <Link to="/documentation">{t('footer.docs')}</Link> · <Link to="/confidentialite">{t('footer.privacy')}</Link> · <Link to="/a-propos">{t('footer.about')}</Link> · <Link to="/parametres">{t('footer.data')}</Link>
           </nav>
-          <p className="muted" data-testid="app-version">{t('footer.version', { v: __APP_VERSION__ })}</p>
-          <p className="muted" data-testid="build-id">{t('footer.build', { id: __BUILD_ID__ })}</p>
+          <p className="muted" data-testid="app-version" data-build={__BUILD_ID__}>{t('footer.version', { v: __APP_VERSION__ })}</p>
         </div>
       </footer>
     </>

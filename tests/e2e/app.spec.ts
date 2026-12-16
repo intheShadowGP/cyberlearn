@@ -55,31 +55,36 @@ async function runPositioning(page: Page, correct: number) {
   }
 }
 
-test('header : menu déroulant Formation (clic, clavier, Échap, page active)', async ({ page }) => {
+test('header : Formation et CTF sont des liens, Profil reste un menu déroulant (clic, clavier, Échap, page active)', async ({ page }) => {
   await page.setViewportSize({ width: 1400, height: 900 });
   await page.goto('./#/tableau-de-bord');
   const nav = page.getByRole('navigation', { name: 'Navigation principale' });
-  const formation = nav.getByRole('button', { name: 'Formation' });
-  const labo = nav.getByRole('link', { name: 'Laboratoires' });
-  await expect(formation).toHaveAttribute('aria-expanded', 'false');
-  await expect(labo).toBeHidden();
-  // clic : ouverture
-  await formation.click();
-  await expect(formation).toHaveAttribute('aria-expanded', 'true');
-  await expect(labo).toBeVisible();
-  // Échap : fermeture et focus rendu au bouton
+  // Formation n'est plus un menu : un lien vers la page Formation.
+  await expect(nav.getByRole('button', { name: 'Formation' })).toHaveCount(0);
+  await expect(nav.getByRole('link', { name: 'Formation' })).toHaveAttribute('href', /#\/formation$/);
+  await expect(nav.getByRole('link', { name: 'CTF' })).toHaveAttribute('href', /#\/ctf$/);
+  await expect(nav.getByRole('link', { name: 'AI Lab' })).toHaveCount(0);
+  // Profil : menu déroulant inchangé.
+  const profil = nav.getByRole('button', { name: 'Profil' });
+  const skills = nav.getByRole('link', { name: 'Compétences' });
+  await expect(profil).toHaveAttribute('aria-expanded', 'false');
+  await expect(skills).toBeHidden();
+  await profil.click();
+  await expect(profil).toHaveAttribute('aria-expanded', 'true');
+  await expect(skills).toBeVisible();
   await page.keyboard.press('Escape');
-  await expect(labo).toBeHidden();
-  await expect(formation).toBeFocused();
-  // clavier : flèche bas ouvre et place le focus sur la première entrée
-  await formation.press('ArrowDown');
-  await expect(nav.getByRole('link', { name: 'Catalogue des cours' })).toBeFocused();
-  // navigation via une entrée du menu
-  await labo.click();
-  await expect(page).toHaveURL(/#\/laboratoires/);
-  // indication de page active : la rubrique Profil est marquée sur /competences
-  await page.goto('./#/competences');
+  await expect(skills).toBeHidden();
+  await expect(profil).toBeFocused();
+  await profil.press('ArrowDown');
+  await expect(nav.getByRole('link', { name: 'Mon profil' })).toBeFocused();
+  await skills.click();
+  await expect(page).toHaveURL(/#\/competences/);
   await expect(nav.locator('.nav-menu.is-active > .nav-menu-trigger')).toHaveText(/Profil/);
+  // Navigation au clavier vers la page Formation.
+  await nav.getByRole('link', { name: 'Formation' }).focus();
+  await page.keyboard.press('Enter');
+  await expect(page).toHaveURL(/#\/formation/);
+  await expect(page.getByRole('heading', { level: 1, name: 'Formation' })).toBeVisible();
 });
 
 test('tableau de bord : chaque discipline a une carte avec icône', async ({ page }) => {
@@ -119,8 +124,8 @@ test('accueil sous un sous-chemin, sans erreur ni violation CSP', async ({ page 
   const toggle = page.getByRole('button', { name: 'Menu' });
   if (await toggle.isVisible()) await toggle.click();
   const nav = page.getByRole('navigation', { name: 'Navigation principale' });
-  await nav.getByRole('button', { name: 'Formation' }).click();
-  await nav.getByRole('link', { name: 'Catalogue des cours' }).click();
+  await nav.getByRole('link', { name: 'Formation' }).click();
+  await page.getByRole('main').getByRole('link', { name: 'Catalogue des cours' }).click();
   await expect(page).toHaveURL(/#\/catalogue/);
   await expect(page.getByRole('heading', { level: 1, name: 'Formations' })).toBeVisible();
   expect(errors).toEqual([]);
@@ -307,14 +312,14 @@ test('mise à jour du service worker : bannière, nouvelle version, progression 
   const BASE = 'http://localhost:4174/cyberacademie/';
   await request.get('http://localhost:4174/__switch?to=v1');
   await page.goto(BASE);
-  await expect(page.getByTestId('build-id')).toHaveText('Version test-v1');
+  await expect(page.getByTestId('app-version')).toHaveAttribute('data-build', 'test-v1');
   await page.evaluate(async () => (await navigator.serviceWorker.ready).active?.state);
   await page.reload();
   await expect.poll(() => page.evaluate(() => !!navigator.serviceWorker.controller)).toBe(true);
-  // L'accueil (panneau Objectifs) n'est accessible qu'une fois le niveau de départ choisi.
+  // Le niveau de départ doit être choisi avant d'accéder aux pages ; les objectifs vivent sur le tableau de bord.
   await page.getByRole('button', { name: /Démarrer en débutant/ }).click();
   await expect(page).toHaveURL(/#\/parcours/);
-  await page.goto(BASE);
+  await page.goto(BASE + '#/tableau-de-bord');
   // Donnée locale à préserver
   await page.getByLabel('Nouvel objectif').fill('Objectif avant mise à jour');
   await page.getByRole('button', { name: 'Ajouter' }).click();
@@ -324,7 +329,7 @@ test('mise à jour du service worker : bannière, nouvelle version, progression 
   await page.reload(); // déclenche la vérification de sw.js
   await expect(page.getByText('Une nouvelle version est disponible.')).toBeVisible({ timeout: 20_000 });
   await Promise.all([page.waitForEvent('load'), page.getByRole('button', { name: 'Mettre à jour' }).click()]);
-  await expect(page.getByTestId('build-id')).toHaveText('Version test-v2');
+  await expect(page.getByTestId('app-version')).toHaveAttribute('data-build', 'test-v2');
   await expect(page.getByText('Objectif avant mise à jour')).toBeVisible();
 });
 

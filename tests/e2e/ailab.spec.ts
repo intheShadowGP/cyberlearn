@@ -51,9 +51,12 @@ test('AI Lab : accessible depuis la navigation, six laboratoires, menus existant
   await page.setViewportSize({ width: 1400, height: 900 });
   await page.goto('./#/');
   const nav = page.getByRole('navigation', { name: 'Navigation principale' });
-  await expect(nav.getByRole('button', { name: 'Formation' })).toBeVisible();
+  await expect(nav.getByRole('link', { name: 'Formation' })).toBeVisible();
   await expect(nav.getByRole('button', { name: 'Profil' })).toBeVisible();
-  await nav.getByRole('link', { name: 'AI Lab' }).click();
+  // V1.6.7 : plus de bouton AI Lab dans le header, il devient une rubrique de la page Formation.
+  await expect(nav.getByRole('link', { name: 'AI Lab' })).toHaveCount(0);
+  await nav.getByRole('link', { name: 'Formation' }).click();
+  await page.getByRole('main').getByRole('link', { name: 'AI Lab' }).click();
   await expect(page.getByRole('heading', { level: 1, name: 'AI Lab' })).toBeVisible();
   await expect(page.locator('[data-testid^="ail-card-"]')).toHaveCount(6);
   await expect(page.getByTestId('ail-status-pssi-writing')).toHaveText('Non commencé');

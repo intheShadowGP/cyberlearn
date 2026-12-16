@@ -5,6 +5,7 @@ import { getCourse, loadCourseBody, loadCourseCorrections } from '../content/reg
 import type { Correction, Question } from '../content/types';
 import { Quiz } from '../components/Quiz';
 import { drawQuestions, cryptoRandom } from '../lib/quiz';
+import { announceXp, passed, xpMark } from '../lib/xpPopup';
 import { recordExamAttempt } from '../lib/progress';
 import { usePageTitle } from '../lib/usePageTitle';
 import { useI18n, type Lang } from '../i18n';
@@ -134,7 +135,11 @@ function ExamView({ exam }: { exam: ExamDef }) {
               setDeadline(null);
               return merged;
             }}
-            onFinished={(score, d) => recordExamAttempt(exam.id, score, d, data.owner)}
+            onFinished={async (score, d) => {
+              const before = await xpMark();
+              await recordExamAttempt(exam.id, score, d, data.owner);
+              if (passed(score.percent)) void announceXp('exam', before);
+            }}
             onRetry={() => setRound((r) => r + 1)}
             autoValidate={remaining === 0}
           />

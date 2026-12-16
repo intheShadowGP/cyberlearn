@@ -14,6 +14,7 @@ import { useI18n, LOCALE, type MsgKey } from '../i18n';
 import { formatPoints } from '../core/ai-lab';
 import { STATUS_BADGE } from './AiLabPage';
 import NotFoundPage from './NotFoundPage';
+import { announceXp } from '../lib/xpPopup';
 
 type Tab = 'mission' | 'editor' | 'report' | 'history';
 const TABS: Tab[] = ['mission', 'editor', 'report', 'history'];
@@ -57,6 +58,7 @@ function Workspace({ labId, initialDraft }: { labId: string; initialDraft: strin
     setNotice('');
     try {
       const s = await submit(labId, text, rubric);
+      if (s.report.status === 'validated') void announceXp('ailab', 0);
       setSelected(s.id);
       setTab('report');
       setNotice(t('ail.editor.submitted', { score: formatPoints(s.report.scoreCenti, LOCALE[lang]) }));

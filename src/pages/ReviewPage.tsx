@@ -1,4 +1,4 @@
-import { useEffect, useId, useMemo, useState } from 'react';
+import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { getModule, getModules } from '../content/catalog';
 import { COURSES, getCourse, getLab, loadCourseBody, loadCourseCorrections, loadLabBody, loadLabCorrections } from '../content/registry';
@@ -7,6 +7,7 @@ import { Inline } from '../components/Inline';
 import { answerReview, type ReviewItem } from '../lib/progress';
 import { loadGlossary, type GlossaryEntry } from '../lib/contentIndex';
 import { shuffle } from '../lib/quiz';
+import { announceXp, passed, xpMark } from '../lib/xpPopup';
 import { skillStatuses, weakSkills } from '../lib/levels';
 import { useSnapshot } from '../lib/useSnapshot';
 import { usePageTitle } from '../lib/usePageTitle';
@@ -136,6 +137,7 @@ export default function ReviewPage() {
   const [loadedGlossary, setLoadedGlossary] = useState<{ lang: Lang; entries: GlossaryEntry[] } | null>(null);
   const [nowTs] = useState(() => Date.now());
   const modId = useId();
+  const markRef = useRef(0);
   const glossary = loadedGlossary?.lang === lang ? loadedGlossary.entries : null;
 
   useEffect(() => {
@@ -158,6 +160,7 @@ export default function ReviewPage() {
 
   function start(list: Card[]) {
     setResult(null);
+    void xpMark().then((v) => { markRef.current = v; });
     setCards(list.length ? list : null);
   }
 
@@ -179,7 +182,12 @@ export default function ReviewPage() {
     return (
       <div>
         <h1>{t('review.title')}</h1>
-        <FlashSession key={cards.map((c) => c.itemId).join('|')} cards={cards} onDone={(s) => { setCards(null); setResult(s); }} />
+        <FlashSession key={cards.map((c) => c.itemId).join('|')} cards={cards} onDone={(s) => {
+          setCards(null);
+          setResult(s);
+          // Révision réussie : au moins 70 % de bonnes réponses (seuil de validation de la plateforme).
+          if (s.ok + s.ko > 0 && passed((s.ok / (s.ok + s.ko)) * 100)) void announceXp('review', markRef.current);
+        }} />
         <button type="button" className="btn btn-ghost" onClick={() => setCards(null)}>{t('review.stop')}</button>
       </div>
     );

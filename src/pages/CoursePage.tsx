@@ -8,6 +8,7 @@ import { Inline } from '../components/Inline';
 import { Quiz } from '../components/Quiz';
 import { LevelBadge } from '../components/Badges';
 import { drawQuestions, PASS_THRESHOLD, type QuizScore } from '../lib/quiz';
+import { announceXp, passed, xpMark } from '../lib/xpPopup';
 import { addTime, markPractice, markSection, recordCourseAttempt, touchCourse } from '../lib/progress';
 import { useSnapshot } from '../lib/useSnapshot';
 import { usePrefs } from '../lib/prefs';
@@ -99,7 +100,9 @@ function CourseView({ meta }: { meta: CourseMeta }) {
 
   const onFinished = useCallback(
     async (score: QuizScore, duration: number) => {
+      const before = await xpMark();
       const r = await recordCourseAttempt(meta.id, score, duration);
+      if (passed(score.percent)) void announceXp('course', before);
       if (r.firstValidation) {
         const unlockedNext = getCourses(getLang()).filter((c) => c.prerequisites.includes(meta.id));
         setValidationMsg(

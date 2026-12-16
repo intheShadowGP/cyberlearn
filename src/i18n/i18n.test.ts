@@ -52,7 +52,7 @@ describe('dictionnaires FR / EN', () => {
   });
 
   it('interpole les variables et choisit le bon pluriel', () => {
-    expect(translate('en', 'home.resume', { title: 'X' })).toBe('Resume: X');
+    expect(translate('en', 'xp.popup.missing', { n: 5, rank: 'X' })).toBe('You need 5 more XP to reach the “X” rank.');
     expect(translatePlural('fr', 'catalog.results', 1)).toBe('1 cours correspondant.');
     expect(translatePlural('fr', 'catalog.results', 0)).toBe('0 cours correspondant.');
     expect(translatePlural('fr', 'catalog.results', 2)).toBe('2 cours correspondants.');

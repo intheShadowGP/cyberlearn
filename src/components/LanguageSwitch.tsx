@@ -15,7 +15,7 @@ export function LanguageSwitch() {
             lang={l}
             className="lang-btn"
             aria-pressed={lang === l}
-            aria-label={name}
+            aria-label={`${l.toUpperCase()} – ${name}`}
             title={name}
             data-testid={`lang-${l}`}
             onClick={() => setPrefs({ lang: l })}
