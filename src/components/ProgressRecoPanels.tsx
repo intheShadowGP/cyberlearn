@@ -131,14 +131,14 @@ export function ProgressRecoPanels({ variant = 'training', idPrefix = 'pr' }: { 
   );
 }
 
-/** Accueil : colonne de gauche = progressions (formation, CTF, puis globale) ; colonne de droite = recommandations. */
+/** Accueil : colonne de gauche = progression globale, puis formation et CTF ; colonne de droite = recommandations. */
 export function HomeProgressSection() {
   return (
     <div className="grid-2 home-progress">
       <div className="stack">
+        <GlobalProgressPanel id="home-global" />
         <TrainingProgressPanel id="home-prog" />
         <CtfProgressPanel id="home-ctf-prog" />
-        <GlobalProgressPanel id="home-global" />
       </div>
       <div className="stack">
         <TrainingRecoPanel id="home-reco" />

@@ -35,12 +35,12 @@ test('accueil : boutons vers Formation et CTF, « Objectif personnel » remplac�
   await expect(page.getByRole('heading', { name: 'Progression CTF' })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'CTF recommandé pour vous' })).toBeVisible();
   await expect(page.getByRole('link', { name: 'CTF recommandé pour vous' })).toHaveCount(0);
-  // Progression globale sous les progressions formation et CTF ; recommandations dans l'autre colonne.
-  const [yProg, yCtf, yGlobal] = (await Promise.all(['Votre progression', 'Progression CTF', 'Progression globale'].map(async (n) => (await page.getByRole('heading', { name: n }).boundingBox())!.y))) as [number, number, number];
+  // Progression globale avant les progressions formation et CTF ; recommandations dans l'autre colonne.
+  const [yGlobal, yProg, yCtf] = (await Promise.all(['Progression globale', 'Progression formation', 'Progression CTF'].map(async (n) => (await page.getByRole('heading', { name: n }).boundingBox())!.y))) as [number, number, number];
+  expect(yGlobal).toBeLessThan(yProg);
   expect(yProg).toBeLessThan(yCtf);
-  expect(yCtf).toBeLessThan(yGlobal);
-  const xReco = (await page.getByRole('heading', { name: 'Recommandé pour vous', exact: true }).boundingBox())!.x;
-  expect(xReco).toBeGreaterThan((await page.getByRole('heading', { name: 'Votre progression' }).boundingBox())!.x + 100);
+  const xReco = (await page.getByRole('heading', { name: 'Cours recommandé pour vous' }).boundingBox())!.x;
+  expect(xReco).toBeGreaterThan((await page.getByRole('heading', { name: 'Progression formation' }).boundingBox())!.x + 100);
   await expect(page.getByTestId('global-progress')).toContainText('0 éléments réussis');
   await hero.getByRole('link', { name: 'Accéder à la formation' }).click();
   await expect(page).toHaveURL(/#\/formation/);
@@ -56,8 +56,8 @@ test('page Formation : huit cartes, VM Lab en construction, AI Lab et anciennes 
   await page.goto('./#/formation');
   await expect(page.getByRole('heading', { level: 1, name: 'Formation' })).toBeVisible();
   const cards = page.locator('[data-testid^="section-card-"]');
-  await expect(page.getByRole('heading', { name: 'Votre progression' })).toBeVisible();
-  await expect(page.getByRole('heading', { name: 'Recommandé pour vous' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Progression formation' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Cours recommandé pour vous' })).toBeVisible();
   await expect(cards).toHaveCount(8);
   const titles = await cards.locator('h3').allInnerTexts();
   expect(titles).toEqual(['Catalogue des cours', 'Laboratoires', 'AI Lab', 'VM Lab', 'Évaluations', 'Parcours', 'Révisions', 'Glossaire']);
