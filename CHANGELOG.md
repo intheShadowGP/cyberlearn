@@ -2,9 +2,9 @@
 
 Historique synthétique des versions et des évolutions importantes. Le détail se lit dans l’historique Git de `main` ; l’état actuel est dans [PROJECT_STATUS.md](PROJECT_STATUS.md). Les dates sont celles des commits ; les numéros de version sont ceux de `package.json` (V1.0.0, V1.4.3, V1.6.2, V1.6.3, V1.6.4 : aucun autre numéro n’a été publié).
 
-## Mise à jour navigation, Formation et CTF — numéro de version à confirmer
+## V1.6.7 — navigation, Formation et CTF
 
-> Le numéro **1.6.7** est déjà porté sur `main` par la consolidation documentaire ci-dessous. Cette mise à jour, demandée comme « V1.6.7 officielle », **ne modifie pas le numéro affiché** (`package.json`, pied de page, `README.md`, `PROJECT_STATUS.md`) tant que la numérotation n'est pas tranchée par le propriétaire.
+> Décision du propriétaire : cette mise à jour est la V1.6.7 officielle. La consolidation documentaire fusionnée auparavant sous le même numéro est conservée ci-dessous comme première étape de la V1.6.7 (aucun autre changement de numéro).
 
 - **Header** : « Formation » devient un lien vers la page Formation (plus de menu déroulant) ; le bouton « AI Lab » est remplacé par un bouton « CTF » ; « Profil » est inchangé. Les boutons Formation restent marqués actifs sur toutes les rubriques de formation (catalogue, cours, laboratoires, AI Lab, évaluations, parcours, révisions, glossaire).
 - **Page Formation** (`#/formation`) : huit cartes (catalogue des cours, laboratoires, AI Lab, VM Lab, évaluations, parcours, révisions, glossaire), même système de cartes que les disciplines de l'accueil. **VM Lab** (`#/vm-lab`) est une page « en cours de construction ».
@@ -14,7 +14,7 @@ Historique synthétique des versions et des évolutions importantes. Le détail 
 - Accessibilité : étiquette accessible des boutons de langue alignée sur le texte visible (« FR – Français »), correction d'un défaut axe (étiquette dans le nom) visible en affichage large.
 - Anciennes routes (`#/catalogue`, `#/laboratoires`, `#/ai-lab`, `#/evaluations`, `#/parcours`, `#/revisions`, `#/glossaire`) inchangées ; aucun contenu retiré.
 
-## V1.6.7 — consolidation documentaire
+## V1.6.7 (première étape) — consolidation documentaire
 
 - Documentation seulement, aucun changement fonctionnel : `PROJECT_STATUS.md` et `README.md` ne présentent plus AI Lab comme non fusionné et reprennent l’état V1.6.6 (moteur 2.0.0, 87 documents, 10 vérifiées / 9 partielles / 1 remplacée) ; `docs/TESTING.md` : 43 laboratoires techniques (et non 39) ; fiche ISO 19011 : titre aligné sur l’édition 2026 et réserve explicite sur la source (page iso.org inaccessible, information relayée par un moteur de recherche) ; ancien `REFERENCE_CATALOG.md` racine remplacé par un renvoi ; bloc de la branche `feature/ai-lab-grc-engine` reclassé comme historique.
 
