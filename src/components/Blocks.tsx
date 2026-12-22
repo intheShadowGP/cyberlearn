@@ -1,7 +1,27 @@
+import { useState } from 'react';
 import type { Block } from '../content/types';
 import { Inline } from './Inline';
 import { DIAGRAMS } from './diagrams';
 import { useI18n, type MsgKey } from '../i18n';
+
+/** Définition ; en mode « définitions masquées », elle se révèle à la demande (auto-test). */
+function Definition({ term, text }: { term: string; text: string }) {
+  const { t } = useI18n();
+  const [shown, setShown] = useState(false);
+  return (
+    <dl className={`definition ${shown ? 'def-shown' : ''}`}>
+      <dt>{term}</dt>
+      <dd>
+        <span className="def-text">
+          <Inline text={text} />
+        </span>
+        <button type="button" className="btn btn-small def-reveal" onClick={() => setShown(true)}>
+          {t('ux.defs.reveal')}
+        </button>
+      </dd>
+    </dl>
+  );
+}
 
 export function Blocks({ blocks }: { blocks: Block[] }) {
   return (
@@ -79,14 +99,7 @@ function BlockView({ block: b }: { block: Block }) {
         </div>
       );
     case 'def':
-      return (
-        <dl className="definition">
-          <dt>{b.term}</dt>
-          <dd>
-            <Inline text={b.text} />
-          </dd>
-        </dl>
-      );
+      return <Definition term={b.term} text={b.text} />;
     case 'diagram': {
       const D = DIAGRAMS[b.id];
       return (

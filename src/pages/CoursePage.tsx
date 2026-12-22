@@ -6,6 +6,8 @@ import { type CourseBody, type CourseMeta, type PracticeSolution, type Question 
 import { Blocks } from '../components/Blocks';
 import { Inline } from '../components/Inline';
 import { Quiz } from '../components/Quiz';
+import { SectionCheck } from '../components/SectionCheck';
+import { CHECKPOINTS } from '../content/checkpoints';
 import { LevelBadge } from '../components/Badges';
 import { drawQuestions, PASS_THRESHOLD, type QuizScore } from '../lib/quiz';
 import { announceXp, passed, xpMark } from '../lib/xpPopup';
@@ -69,6 +71,7 @@ function CourseView({ meta }: { meta: CourseMeta }) {
   const { t, tp, lang } = useI18n();
   usePageTitle(meta.title);
   const [body, setBody] = useState<CourseBody | null>(null);
+  const [hideDefs, setHideDefs] = useState(false);
   const [loadError, setLoadError] = useState(false);
   const snap = useSnapshot();
   const prefs = usePrefs();
@@ -119,6 +122,16 @@ function CourseView({ meta }: { meta: CourseMeta }) {
   const sectionsRead = new Set(p?.sectionsRead ?? []);
   const practiceDone = new Set(p?.practiceDone ?? []);
   const totalSections = body?.lesson.sections.length ?? 0;
+  // Les questions des points de contrôle, déjà corrigées dans la leçon, sont écartées du tirage noté.
+  const checkpoints = CHECKPOINTS[meta.id] ?? {};
+  const checkpointIds = new Set(Object.values(checkpoints).flat());
+  const quizPool = body ? body.questions.filter((q) => !checkpointIds.has(q.id)) : [];
+  const checkpointOf = (section: string): Question[] => (checkpoints[section] ?? []).flatMap((qid) => body?.questions.find((q) => q.id === qid) ?? []);
+  const loadCorrections = async () => {
+    const c = await loadCourseCorrections(meta.id, lang);
+    if (!c) throw new Error('corrections absentes');
+    return c.questions;
+  };
   const readCount = body ? body.lesson.sections.filter((s) => sectionsRead.has(s.id)).length : 0;
   const verification = getVerification(meta.id, lang);
   const nextSection = body?.lesson.sections.find((s) => !sectionsRead.has(s.id));
@@ -225,15 +238,20 @@ function CourseView({ meta }: { meta: CourseMeta }) {
 
           <div className="course-main">
             {/* 2. Leçon */}
-            <section id="lecon" aria-labelledby="lecon-title" className="lesson">
+            <section id="lecon" aria-labelledby="lecon-title" className={`lesson ${hideDefs ? 'hide-defs' : ''}`}>
               <h2 id="lecon-title">{t('course.lesson')}</h2>
               <p className="lead"><Inline text={body.lesson.intro} /></p>
+              <button type="button" className="btn btn-small" aria-pressed={hideDefs} onClick={() => setHideDefs((v) => !v)}>
+                {t('ux.defs.hide')}
+              </button>
+              {hideDefs && <p className="muted">{t('ux.defs.hint')}</p>}
               {body.lesson.sections.map((s, i) => (
                 <section key={s.id} id={`s-${s.id}`} className="lesson-section" aria-labelledby={`h-${s.id}`}>
                   <h3 id={`h-${s.id}`}>
                     <span className="section-num">{i + 1}.</span> {s.title}
                   </h3>
                   <Blocks blocks={s.blocks} />
+                  {checkpointOf(s.id).length > 0 && <SectionCheck questions={checkpointOf(s.id)} loadCorrections={loadCorrections} />}
                   <label className="read-toggle">
                     <input type="checkbox" checked={sectionsRead.has(s.id)} onChange={(e) => void markSection(meta.id, s.id, e.target.checked)} />
                     {t('course.sectionRead')}
@@ -292,12 +310,12 @@ function CourseView({ meta }: { meta: CourseMeta }) {
                 </div>
               ) : !quizStarted ? (
                 <div className="panel">
-                  <p>{t('course.eval.intro', { size: meta.quizSize, count: meta.questionCount, threshold: PASS_THRESHOLD })}</p>
+                  <p>{t('course.eval.intro', { size: meta.quizSize, count: quizPool.length || meta.questionCount, threshold: PASS_THRESHOLD })}</p>
                   {readCount < totalSections && (
                     <p className="muted">{tp('course.eval.tip', readCount, { total: totalSections })}</p>
                   )}
                   <button type="button" className="btn btn-primary" onClick={() => {
-                      if (body) setDrawn(drawQuestions(body.questions, meta.quizSize));
+                      if (body) setDrawn(drawQuestions(quizPool, meta.quizSize));
                       setQuizStarted(true);
                     }}>
                     {t('course.eval.start')}
@@ -310,15 +328,11 @@ function CourseView({ meta }: { meta: CourseMeta }) {
                     sessionKey={`${meta.id}-${quizRound}`}
                     questions={drawn}
                     skillLabels={skillLabels}
-                    loadCorrections={async () => {
-                      const c = await loadCourseCorrections(meta.id, lang);
-                      if (!c) throw new Error('corrections absentes');
-                      return c.questions;
-                    }}
+                    loadCorrections={loadCorrections}
                     onFinished={onFinished}
                     onRetry={() => {
                       setValidationMsg(null);
-                      if (body) setDrawn(drawQuestions(body.questions, meta.quizSize));
+                      if (body) setDrawn(drawQuestions(quizPool, meta.quizSize));
                       setQuizRound((r) => r + 1);
                     }}
                     recommendation={(s) => recommendationFor(meta, s)}

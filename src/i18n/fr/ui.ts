@@ -39,4 +39,13 @@ export const ui = {
   'ux.next.title': 'Votre prochaine étape',
   'ux.next.start': 'Commencer ce cours',
   'ux.next.resume': 'Reprendre ce cours',
+  'ux.check.open_one': 'Tester cette section (1 question)',
+  'ux.check.open_other': 'Tester cette section ({n} questions)',
+  'ux.check.close': 'Fermer le point de contrôle',
+  'ux.check.hint': 'Entraînement libre : correction immédiate, rien n’est noté ni enregistré.',
+  'ux.check.verify': 'Vérifier',
+  'ux.check.retry': 'Recommencer',
+  'ux.defs.hide': 'Masquer les définitions',
+  'ux.defs.hint': 'Retrouvez chaque définition de mémoire avant de l’afficher.',
+  'ux.defs.reveal': 'Afficher la définition',
 } as const;

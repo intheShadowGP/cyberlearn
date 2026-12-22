@@ -41,4 +41,13 @@ export const ui: Record<keyof typeof frUi, string> = {
   'ux.next.title': 'Your next step',
   'ux.next.start': 'Start this course',
   'ux.next.resume': 'Resume this course',
+  'ux.check.open_one': 'Test this section (1 question)',
+  'ux.check.open_other': 'Test this section ({n} questions)',
+  'ux.check.close': 'Close the checkpoint',
+  'ux.check.hint': 'Free practice: instant feedback, nothing is graded or saved.',
+  'ux.check.verify': 'Check',
+  'ux.check.retry': 'Try again',
+  'ux.defs.hide': 'Hide definitions',
+  'ux.defs.hint': 'Recall each definition from memory before revealing it.',
+  'ux.defs.reveal': 'Show definition',
 };

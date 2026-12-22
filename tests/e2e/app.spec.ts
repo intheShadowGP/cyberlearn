@@ -531,3 +531,32 @@ test('nouveau logo : image chargée dans l’en-tête, favicons et manifeste à 
     expect(r.headers()['content-type'], src).toContain('image/png');
   }
 });
+
+test('cours : point de contrôle d’une section et auto-test des définitions', async ({ page }) => {
+  const errors = watchErrors(page);
+  const requested: string[] = [];
+  page.on('request', (r) => requested.push(r.url()));
+  await page.goto('./#/cours/b-osi-tcpip');
+  const check = page.locator('#s-couches .checkpoint');
+  await expect(check.locator('input')).toHaveCount(0);
+  await check.getByRole('button', { name: /Tester cette section/ }).click();
+  const item = check.locator('.check-item').first();
+  await expect(item.getByRole('button', { name: 'Vérifier' })).toBeDisabled();
+  expect(requested.some((u) => /\/corrections-[^/]+\.js$/.test(u))).toBe(false);
+  await item.locator('input').first().check();
+  await item.getByRole('button', { name: 'Vérifier' }).click();
+  await expect(item.locator('.check-feedback')).toBeVisible();
+
+  await page.getByRole('button', { name: 'Masquer les définitions' }).click();
+  const def = page.locator('#s-couches .definition').first();
+  await expect(def.locator('.def-text')).toBeHidden();
+  await def.getByRole('button', { name: 'Afficher la définition' }).click();
+  await expect(def.locator('.def-text')).toBeVisible();
+
+  for (const theme of ['dark', 'light']) {
+    await page.evaluate((t) => { document.documentElement.dataset.theme = t; }, theme);
+    const r = await new AxeBuilder({ page }).include('#lecon').withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze();
+    expect(r.violations.map((v) => `${theme} ${v.id} : ${v.nodes.slice(0, 2).map((n) => n.target.join(' ')).join(' | ')}`)).toEqual([]);
+  }
+  expect(errors).toEqual([]);
+});

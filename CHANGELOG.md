@@ -2,6 +2,13 @@
 
 Historique synthétique des versions et des évolutions importantes. Le détail se lit dans l’historique Git de `main` ; l’état actuel est dans [PROJECT_STATUS.md](PROJECT_STATUS.md). Les dates sont celles des commits ; les numéros de version sont ceux de `package.json` (V1.0.0, V1.4.3, V1.6.2, V1.6.3, V1.6.4 : aucun autre numéro n’a été publié).
 
+## Non publié — cours interactifs
+
+- **Points de contrôle** dans les leçons : 688 sections sur 752 proposent une à deux questions avec correction immédiate, sans note ni enregistrement (1 296 questions au total). Les sections sans question clairement liée n'en affichent pas.
+- Ces questions sont **écartées du tirage noté** du cours ; il reste toujours au moins deux fois la taille du tirage.
+- **Auto-test des définitions** : un bouton les masque, chacune se révèle à la demande.
+- La correspondance est proposée par `npm run checkpoints` (rapprochement lexical) dans `src/content/checkpoints.ts`. Elle n'a été relue que sur un échantillon de cours.
+
 ## Non publié — ergonomie et moteur AI Lab 2.1.0
 
 - **Ergonomie** : menu complet à partir de 1001 px (au lieu du bouton « Menu » jusqu’à 1280 px) ; accueil avec « Votre prochaine étape » ; pages de cours avec un bouton « Commencer / Reprendre la leçon » ; catalogue trié par discipline puis niveau, 24 cours à la fois, réinitialisation des filtres, cartographie repliée par défaut ; recherche de laboratoires ; filtre par type d’évaluation ; touche « / » pour la recherche ; bouton de retour en haut.
