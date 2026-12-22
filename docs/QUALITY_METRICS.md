@@ -7,15 +7,15 @@
 
 | Mesure | Valeur |
 | --- | --- |
-| Cours | 109 |
+| Cours | 110 |
 | Mots de leçon, médiane (FR) | 1759 |
-| Mots de leçon, minimum / maximum (FR) | 1063 / 2613 |
-| Cours de moins de 1 500 mots (FR) | 3 |
+| Mots de leçon, minimum / maximum (FR) | 1013 / 2613 |
+| Cours de moins de 1 500 mots (FR) | 4 |
 | Rapport mots EN / FR, minimum – maximum | 0.79 – 0.94 |
 | Cours avec au moins un exercice lié à un laboratoire | 36 |
 | Cours sans aucune ressource externe HTTPS | 0 |
 | Questions à choix avec « pourquoi c’est faux » (moyenne des cours) | 100 % |
-| Explications de mauvaises réponses creuses (« Sans rapport. », « Ce n’est pas son rôle. »), sur le total (FR) | 0 sur 7578 |
+| Explications de mauvaises réponses creuses (« Sans rapport. », « Ce n’est pas son rôle. »), sur le total (FR) | 0 sur 7656 |
 | Paires de questions quasi identiques entre cours (similarité ≥ 0,5) | 22 |
 
 ## Par cours
@@ -55,6 +55,7 @@
 | `f-acces-sessions-ssrf` | F | 3 | 7 | 1903 | 1656 | 3 | 0 | 6 | 6 | 40 | U16 VF8 M8 O3 C5 | 100 % | 7 |
 | `f-xxe-rfi-clickjacking-race` | F | 3 | 7 | 1818 | 1594 | 3 | 0 | 5 | 5 | 40 | U17 M6 VF8 C6 O3 | 100 % | 6 |
 | `f-web-defense-avancee` | F | 4 | 6 | 1977 | 1771 | 3 | 0 | 7 | 7 | 40 | U20 VF7 M6 C5 O2 | 100 % | 6 |
+| `g-git-securite` | G | 1 | 6 | 1013 | 868 | 2 | 0 | 4 | 4 | 41 | U24 VF8 C4 M3 O2 | 100 % | 5 |
 | `g-code-securise-bases` | G | 1 | 8 | 1740 | 1518 | 3 | 2 | 5 | 5 | 43 | U22 VF7 C6 M6 O2 | 100 % | 6 |
 | `g-code-sur-langages` | G | 2 | 7 | 1746 | 1542 | 3 | 0 | 5 | 5 | 40 | VF7 U18 M6 C6 O3 | 100 % | 6 |
 | `g-vulnerabilites-memoire` | G | 3 | 7 | 1528 | 1377 | 3 | 1 | 4 | 4 | 40 | U18 VF7 C6 M6 O3 | 100 % | 6 |

@@ -130,6 +130,7 @@ export const VERIFICATION: Record<string, VerificationSheet> = {
   'c-linux-disques-sauvegardes': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["Pages de manuel cryptsetup, lvm et fstab (man7.org)","NIST SP 800-34 Rev. 1"], evolving: ["Valeurs par défaut de LUKS selon les versions de cryptsetup","Fonctions d’immuabilité selon les outils et fournisseurs"] },
   'b-analyse-paquets': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["RFC 9293 (TCP)","Manuels tcpdump et pcap-filter","Guide de l’utilisateur Wireshark"], evolving: ["Déploiement du chiffrement du SNI et du DNS chiffré"] },
   'e-certificats-exploitation': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["RFC 5280","RFC 8555 (ACME)","RFC 8659 (CAA)"], evolving: ["Durée maximale de validité des certificats publics","Recours à OCSP selon les autorités et les clients"] },
+  'g-git-securite': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["Documentation Git (git-scm.com)","Aide-mémoire OWASP sur les secrets"], evolving: ["Fonctions de protection de branche et d’analyse de secrets selon les plateformes"] },
 };
 
 /** Fiche dans la langue demandée : les textes anglais remplacent les français quand ils existent. */

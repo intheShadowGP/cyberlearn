@@ -114,4 +114,5 @@ export const VERIFICATION_EN: Record<string, { versions: string[]; evolving: str
   'c-linux-disques-sauvegardes': { versions: ["cryptsetup, lvm and fstab manual pages (man7.org)","NIST SP 800-34 Rev. 1"], evolving: ["LUKS defaults depending on cryptsetup versions","Immutability features depending on tools and providers"] },
   'b-analyse-paquets': { versions: ["RFC 9293 (TCP)","tcpdump and pcap-filter manuals","Wireshark User’s Guide"], evolving: ["Deployment of encrypted SNI and encrypted DNS"] },
   'e-certificats-exploitation': { versions: ["RFC 5280","RFC 8555 (ACME)","RFC 8659 (CAA)"], evolving: ["Maximum validity of public certificates","Use of OCSP depending on authorities and clients"] },
+  'g-git-securite': { versions: ["Git documentation (git-scm.com)","OWASP secrets cheat sheet"], evolving: ["Branch protection and secret scanning features depending on platforms"] },
 };
