@@ -198,7 +198,7 @@ const content: Omit<CourseBody, 'questions'> = {
           },
           {
             "t": "p",
-            "text": "La conservation se décide aussi à l’avance. Une intrusion est parfois découverte des mois après son début : des journaux gardés quelques jours ne permettent plus de la reconstituer, tandis qu’une conservation illimitée coûte cher et expose des données personnelles. On distingue souvent une période courte de recherche rapide et une archive plus longue."
+            "text": "La conservation se décide aussi à l’avance. Une intrusion est parfois découverte des mois après son début : des journaux gardés quelques jours ne permettent plus de la reconstituer, tandis qu’une conservation illimitée coûte cher et expose des données personnelles. On distingue souvent une période courte de recherche rapide et une archive plus longue, moins coûteuse à conserver."
           }
         ]
       }

@@ -198,7 +198,7 @@ const content: Omit<CourseBody, 'questions'> = {
           },
           {
             "t": "p",
-            "text": "Retention is also decided in advance. An intrusion is sometimes discovered months after it began: logs kept a few days can no longer reconstruct it, while unlimited retention is costly and exposes personal data. A short period of fast search and a longer archive are often distinguished."
+            "text": "Retention is also decided in advance. An intrusion is sometimes discovered months after it began: logs kept a few days can no longer reconstruct it, while unlimited retention is costly and exposes personal data. A short period of fast search and a longer, cheaper archive are often distinguished."
           }
         ]
       }

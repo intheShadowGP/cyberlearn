@@ -9,7 +9,7 @@
 | --- | --- |
 | Cours | 112 |
 | Mots de leçon, médiane (FR) | 1758 |
-| Mots de leçon, minimum / maximum (FR) | 997 / 2613 |
+| Mots de leçon, minimum / maximum (FR) | 1001 / 2613 |
 | Cours de moins de 1 500 mots (FR) | 6 |
 | Rapport mots EN / FR, minimum – maximum | 0.79 – 0.94 |
 | Cours avec au moins un exercice lié à un laboratoire | 36 |
@@ -65,7 +65,7 @@
 | `h-execution-outils-equipes` | H | 3 | 7 | 2005 | 1825 | 3 | 0 | 5 | 5 | 40 | U20 VF7 M6 O3 C4 | 100 % | 6 |
 | `h-pentest-avance` | H | 4 | 6 | 1868 | 1649 | 3 | 0 | 5 | 5 | 40 | U20 VF7 C5 M6 O2 | 100 % | 6 |
 | `i-soc-initiation` | I | 1 | 8 | 1694 | 1535 | 3 | 0 | 4 | 4 | 44 | U24 VF7 C6 M5 O2 | 100 % | 6 |
-| `i-siem-correlation` | I | 2 | 6 | 997 | 833 | 2 | 0 | 4 | 4 | 42 | U24 VF8 M5 C3 O2 | 100 % | 5 |
+| `i-siem-correlation` | I | 2 | 6 | 1001 | 834 | 2 | 0 | 4 | 4 | 42 | U24 VF8 M5 C3 O2 | 100 % | 5 |
 | `i-soc-detection` | I | 2 | 6 | 1766 | 1586 | 3 | 1 | 4 | 4 | 40 | U21 M6 C5 VF6 O2 | 100 % | 6 |
 | `i-threat-hunting` | I | 3 | 7 | 1817 | 1584 | 3 | 0 | 5 | 5 | 40 | U20 VF7 C5 M6 O2 | 100 % | 6 |
 | `i-detection-avancee` | I | 4 | 6 | 1682 | 1489 | 3 | 1 | 5 | 5 | 40 | U20 VF7 C5 M6 O2 | 100 % | 6 |
