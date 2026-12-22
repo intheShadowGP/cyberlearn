@@ -11,8 +11,8 @@
 | Disciplines avec au moins un cours | 19 |
 | Sujets cartographiés | 466 |
 | Sujets abordés dans au moins un cours (déclaratif) | 466 |
-| Cours complets | 106 |
-| Questions de cours (avec correction) | 4351 |
+| Cours complets | 107 |
+| Questions de cours (avec correction) | 4391 |
 | Laboratoires | 43 |
 | Parcours | 13 |
 | Évaluations transversales, examens blancs et finaux | 38 |
@@ -24,7 +24,7 @@
 | --- | --- | --- | --- |
 | A. Fondamentaux de l'informatique | 5 | 1, 2, 3, 4 | 16 / 16 |
 | B. Réseaux informatiques | 6 | 1, 2, 3, 4 | 36 / 36 |
-| C. Linux | 4 | 1, 2, 3, 4 | 22 / 22 |
+| C. Linux | 5 | 1, 2, 3, 4 | 22 / 22 |
 | D. Windows et Windows Server | 5 | 1, 2, 3, 4 | 25 / 25 |
 | E. Cryptographie | 5 | 1, 2, 3, 4 | 25 / 25 |
 | F. Sécurité Web | 5 | 1, 2, 3, 4 | 27 / 27 |
@@ -58,6 +58,7 @@
 | Périmètre réseau : pare-feu, détection, VPN, Wi-Fi et architecture sécurisée (`b-perimetre-vpn-wifi`) | B | 3 · Avancé | 120 min | 5 | 40 | 3 | 5 |
 | Défense réseau avancée : déni de service, plan de contrôle, visibilité et résilience (`b-defense-reseau-avancee`) | B | 4 · Expert | 150 min | 6 | 40 | 3 | 5 |
 | Linux au quotidien : architecture, shell Bash, paquets et automatisation (`c-shell-paquets-automatisation`) | C | 1 · Débutant | 110 min | 6 | 40 | 3 | 5 |
+| Linux : disques, chiffrement et sauvegardes restaurables (`c-linux-disques-sauvegardes`) | C | 2 · Intermédiaire | 80 min | 6 | 40 | 2 | 4 |
 | Linux : utilisateurs, permissions et durcissement d’un serveur (`c-linux-permissions`) | C | 2 · Intermédiaire | 95 min | 8 | 44 | 3 | 4 |
 | Linux : services, journaux, audit et confinement (`c-systemd-journaux-confinement`) | C | 3 · Avancé | 110 min | 8 | 43 | 3 | 5 |
 | Linux avancé : durcissement du noyau, intégrité, chaîne d’approvisionnement et investigation (`c-linux-securite-avancee`) | C | 4 · Expert | 150 min | 6 | 40 | 3 | 7 |

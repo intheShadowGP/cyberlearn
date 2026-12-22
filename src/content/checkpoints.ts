@@ -91,6 +91,14 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
     'nat': ['rdn-q34', 'rdn-q14'],
     'diagnostic': ['rdn-q35'],
   },
+  'c-linux-disques-sauvegardes': {
+    'pile': ['c-stor-q1', 'c-stor-q2'],
+    'montages': ['c-stor-q4', 'c-stor-q3'],
+    'luks': ['c-stor-q9', 'c-stor-q10'],
+    'lvm': ['c-stor-q14', 'c-stor-q16'],
+    'strategie': ['c-stor-q22', 'c-stor-q28'],
+    'restauration': ['c-stor-q30', 'c-stor-q35'],
+  },
   'c-linux-permissions': {
     'utilisateurs': ['lnx-q9'],
     'permissions': ['lnx-q41', 'lnx-q25'],

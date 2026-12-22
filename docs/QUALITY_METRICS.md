@@ -7,15 +7,15 @@
 
 | Mesure | Valeur |
 | --- | --- |
-| Cours | 106 |
-| Mots de leçon, médiane (FR) | 1769 |
-| Mots de leçon, minimum / maximum (FR) | 1517 / 2613 |
-| Cours de moins de 1 500 mots (FR) | 0 |
+| Cours | 107 |
+| Mots de leçon, médiane (FR) | 1766 |
+| Mots de leçon, minimum / maximum (FR) | 1106 / 2613 |
+| Cours de moins de 1 500 mots (FR) | 1 |
 | Rapport mots EN / FR, minimum – maximum | 0.79 – 0.94 |
 | Cours avec au moins un exercice lié à un laboratoire | 36 |
 | Cours sans aucune ressource externe HTTPS | 0 |
 | Questions à choix avec « pourquoi c’est faux » (moyenne des cours) | 100 % |
-| Explications de mauvaises réponses creuses (« Sans rapport. », « Ce n’est pas son rôle. »), sur le total (FR) | 0 sur 7323 |
+| Explications de mauvaises réponses creuses (« Sans rapport. », « Ce n’est pas son rôle. »), sur le total (FR) | 0 sur 7406 |
 | Paires de questions quasi identiques entre cours (similarité ≥ 0,5) | 22 |
 
 ## Par cours
@@ -34,6 +34,7 @@
 | `b-perimetre-vpn-wifi` | B | 3 | 5 | 2033 | 1826 | 3 | 1 | 5 | 5 | 40 | U17 VF9 M6 C5 O3 | 100 % | 5 |
 | `b-defense-reseau-avancee` | B | 4 | 6 | 2454 | 2152 | 3 | 0 | 5 | 5 | 40 | U18 VF7 C5 M6 O4 | 100 % | 6 |
 | `c-shell-paquets-automatisation` | C | 1 | 6 | 1997 | 1782 | 3 | 0 | 5 | 5 | 40 | U19 C6 VF7 O3 M5 | 100 % | 5 |
+| `c-linux-disques-sauvegardes` | C | 2 | 6 | 1106 | 1005 | 2 | 0 | 4 | 4 | 40 | U25 VF6 C3 M4 O2 | 100 % | 5 |
 | `c-linux-permissions` | C | 2 | 8 | 1643 | 1491 | 3 | 1 | 4 | 4 | 44 | C7 U21 VF7 M5 O4 | 100 % | 5 |
 | `c-systemd-journaux-confinement` | C | 3 | 8 | 1756 | 1591 | 3 | 0 | 5 | 5 | 43 | U21 VF7 M5 C6 O4 | 100 % | 5 |
 | `c-linux-securite-avancee` | C | 4 | 6 | 2503 | 2240 | 3 | 1 | 7 | 7 | 40 | U18 C5 VF7 M6 O4 | 100 % | 6 |
