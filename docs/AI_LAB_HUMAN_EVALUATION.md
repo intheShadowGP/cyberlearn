@@ -27,6 +27,7 @@ Le **contrôle d'intention d'auteur** compare le verdict du moteur à ce que le 
 | --- | ---: | ---: |
 | V1.6.5 (main, 742b81f) | 9 (négations ×4, erreurs réglementaires ×5) | 2 (annexes PCA et PRA) |
 | V1.6.6 (moteur 2.0.0) | 8 (erreurs réglementaires ×5, négations PRA, TPRM et ISO) | 0 |
+| Moteur 2.1.0 | 0 (le corpus a servi à la mise au point : ce chiffre ne mesure pas la précision) | 0 |
 
 Détail dans `docs/ai-lab-eval/baseline-v1.6.5-comparison.json` (moteur 1 exécuté sur les mêmes 87 documents, hors dépôt, avant la décision sur les bloquants ISO : le chiffre V1.6.6 du tableau inclut cette décision, `iso/negated` y est ajouté). Les 8 écarts restants sont figés par un test (`KNOWN_LIMITS`) : les erreurs réglementaires insérées (un texte qui prête au RGPD, à NIS 2 ou à DORA une obligation fausse) ne sont pas détectées, sauf la revendication de certification dans l'audit ISO ; trois documents niant une section non liée à un élément nommé du barème restent validés.
 

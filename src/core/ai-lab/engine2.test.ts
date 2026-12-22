@@ -143,7 +143,7 @@ describe('notation déterministe et rapport', () => {
   });
   it('le rapport porte versions, règles, confiance, limites et contexte', () => {
     const r = pca(BASE);
-    expect(r.engineVersion).toBe('2.0.0');
+    expect(r.engineVersion).toBe('2.1.0');
     expect(r.method).toBe('contextual');
     expect(r.referentialVersion).toMatch(/^\d{4}-\d{2}-\d{2}\.\d+$/);
     expect(r.rulesApplied?.length).toBeGreaterThan(5);

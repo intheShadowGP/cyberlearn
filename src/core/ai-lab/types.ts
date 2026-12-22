@@ -295,7 +295,7 @@ export interface Report {
   threshold: number;
   status: ValidationStatus;
   /** Raisons pour lesquelles le statut n'est pas « validé ». */
-  reasons: ('below-threshold' | 'blocker' | 'integrity')[];
+  reasons: ('below-threshold' | 'blocker' | 'integrity' | 'contradiction')[];
   criteria: CriterionResult[];
   violations: Violation[];
   blockers: string[];

@@ -244,5 +244,8 @@ export const ailab = {
   'ail.report.ver.not-applicable': 'non applicable',
   'ail.report.contradictions': 'Contradictions',
   'ail.report.locate': 'Passage retrouvable dans votre document',
+  'ail.report.reason.contradiction': 'Le document contient une contradiction majeure à corriger.',
+  'ail.report.rule.section-denial': 'Une section dédiée déclare que son propre sujet n’existe pas.',
+  'ail.report.rule.sweeping-legal-claim': 'Une phrase attribue à un texte une obligation ou une portée très générale : vérifiez-la à la source.',
   'ail.report.rule.negation-contradiction': 'Un élément est nié dans sa section dédiée (« aucun… », « pas de… ») alors qu’il est affirmé ailleurs dans le document.',
 } as const;

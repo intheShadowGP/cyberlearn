@@ -30,7 +30,9 @@
 
 **Effet mesuré des règles sur les bons documents** : les six documents « excellent » obtiennent de 79,25 à 96,48 points (plancher du test abaissé de 80 à 75 : le détail vérifiable retire jusqu'à 1 à 2 points aux documents ISO et EBIOS). Voir [AI_LAB_HUMAN_EVALUATION.md](AI_LAB_HUMAN_EVALUATION.md) pour ce qui est et n'est pas mesuré.
 
-**Limites connues du moteur 2** : il ne juge pas la justesse du contenu ; une erreur réglementaire (« le RGPD impose… » faux) n'est pas détectée hors règles ciblées (seule l'affirmation d'une certification par un audit interne l'est) ; une section qui nie son contenu sans nommer d'élément du barème (« Aucune évaluation préalable n'est réalisée ») ne perd que les points du critère, ce qui peut laisser le document validé s'il n'est pas bloquant ; un document sans titre est analysé avec moins de confiance et ne peut satisfaire un bloquant.
+**Moteur 2.1.0** : double négation (« aucun accès sans MFA ») ; « non applicable » justifié par un mot entier hors de la formule ; meilleure preuve retenue plutôt que la première ; règle `section-denial` (majeure) ; règle `sweeping-legal-claim` (mineure, signalement sans effet sur la note) ; toute contradiction majeure empêche la validation (motif `contradiction`).
+
+**Limites connues du moteur 2** : il ne juge pas la justesse du contenu ; `sweeping-legal-claim` ne repère que des tournures généralisantes et ne dit pas si elles sont fausses ; les autres erreurs réglementaires ne sont pas détectées ; `section-denial` ne couvre que des formulations explicites (« Aucun… n’est/n’a été… ») ; un document sans titre est analysé avec moins de confiance et ne peut satisfaire un bloquant.
 
 ---
 

@@ -25,17 +25,15 @@ import { checkConsistency } from './consistency';
 import { detectQuality } from './signals';
 import { fold, matchesAny, matchesTerm } from './normalize';
 import { expandTerms } from './synonyms';
-import { NUMERIC_CORE, NUMERIC_ELEMENTS, RULES_APPLIED, affirmedMatch, detailAround, detectContext, isDenial, markExcluded, onlyNegated } from './semantic';
+import { NUMERIC_CORE, NUMERIC_ELEMENTS, RULES_APPLIED, affirmedMatch, detailAround, deniesOwnSection, detectContext, isDenial, isNaJustified, isSweepingClaim, markExcluded, onlyNegated } from './semantic';
 import { isSatisfied, penaltyReasons, scoreCriterion } from './scoring';
 import { validateAssessment } from './semantic-contract';
 import { REFERENTIAL_VERSION, groundingOf } from './reference-engine';
 import { REFERENCES } from '../../data/ai-lab/references';
 
-export const ENGINE_VERSION = '2.0.0';
+export const ENGINE_VERSION = '2.1.0';
 
 const KNOWN_REFS: ReadonlySet<string> = new Set(REFERENCES.map((r) => r.id));
-const NA_RE = /non applicable|n est pas applicable|hors perimetre|hors du perimetre|ne s applique pas|not applicable|out of scope|does not apply|n a pas lieu d etre|no such/;
-const JUSTIF_RE = /car |parce que|puisque|en raison|du fait|because|since |due to|given that|aucun|sans |no |not |ne /;
 const ANNEX_RE = /\b(?:annexe|annex|appendi|tableau|table|synthese|summary|recapitulatif|fiche|schedule)/;
 
 function scopeSections(doc: ParsedDoc, hints: string[]): Set<number> {
@@ -68,6 +66,20 @@ interface Proposal { elementId: string; seg: Segment; providerId: string }
 /** Identifiant de la règle générique « un élément est nié dans sa section dédiée mais affirmé ailleurs ». */
 export const NEGATION_RULE = 'negation-contradiction';
 
+/** Règles communes à tous les barèmes, rattachées aux critères dont la section contient la phrase. */
+function genericViolations(doc: ParsedDoc, rubric: Rubric): Violation[] {
+  const scopes = rubric.criteria.map((c) => ({ id: c.id, scope: scopeSections(doc, c.headingHints) }));
+  const criteriaOf = (seg: Segment) => scopes.filter((x) => x.scope.has(seg.section)).map((x) => x.id);
+  /** `scored: false` : signalement seul, sans rattachement à un critère, donc sans effet sur la note. */
+  const collect = (ruleId: string, severity: Violation['severity'], segs: Segment[], scored = true): Violation[] =>
+    segs.length ? [{ ruleId, severity, excerpts: segs.slice(0, 3).map((s) => clip(s.text)), criteria: scored ? [...new Set(segs.flatMap(criteriaOf))] : [] }] : [];
+  const usable = doc.segments.filter((s) => s.kind !== 'header' && !s.excluded);
+  return [
+    ...collect('section-denial', 'major', usable.filter((s) => criteriaOf(s).length > 0 && deniesOwnSection(s, doc.sections[s.section]?.folded ?? ''))),
+    ...collect('sweeping-legal-claim', 'minor', usable.filter((s) => isSweepingClaim(s.folded)), false),
+  ];
+}
+
 function evaluateCriterion(
   doc: ParsedDoc, rubric: Rubric, c: Criterion, baseViolations: Violation[], proposals: Proposal[], generated: Violation[],
 ): CriterionResult {
@@ -88,10 +100,16 @@ function evaluateCriterion(
   const numericKey = NUMERIC_ELEMENTS[`${rubric.id}/${c.id}`] ?? [];
   let scopeDeep = 0, scopeShallow = 0, globalDeep = 0, globalShallow = 0, numericShallow = 0;
 
+  const needNumber = (id: string) => numericKey.includes(id);
+  /** Parmi les phrases qui affirment l'élément, la première détaillée ; à défaut la première. */
+  const best = (segs: Segment[], e: Criterion['elements'][number]): Segment | undefined => {
+    const hits = segs.filter((s) => affirmedMatch(s.folded, e.terms));
+    return hits.find((s) => { const i = detailAround(doc, s); return needNumber(e.id) ? i.numeric : i.detailed; }) ?? hits[0];
+  };
+
   for (const e of c.elements) {
-    const own = inScope.find((s) => affirmedMatch(s.folded, e.terms));
-    const hitSeg = own ?? substantive.find((s) => affirmedMatch(s.folded, e.terms));
-    let hit = hitSeg;
+    const own = best(inScope, e);
+    let hit = own ?? best(substantive, e);
     let origin: Evidence['origin'] = own ? 'scope' : 'global';
     if (!hit) {
       const p = proposals.find((x) => x.elementId === e.id);
@@ -103,7 +121,7 @@ function evaluateCriterion(
       continue;
     }
     const info = detailAround(doc, hit);
-    const needNum = numericKey.includes(e.id);
+    const needNum = needNumber(e.id);
     const isDeep = needNum ? info.numeric : info.detailed;
     const inSec = scope.has(hit.section);
     covered.push(e.id);
@@ -128,7 +146,7 @@ function evaluateCriterion(
   let na = false;
   if (c.naAllowed) {
     const hints = expandTerms([...c.headingHints, ...c.elements.flatMap((e) => e.terms)]);
-    na = substantive.some((s) => NA_RE.test(s.folded) && matchesAny(s.folded, hints) && s.words >= 10 && JUSTIF_RE.test(s.folded) && (!sectionFound || scope.has(s.section)));
+    na = substantive.some((s) => isNaJustified(s.folded) && matchesAny(s.folded, hints) && s.words >= 10 && (!sectionFound || scope.has(s.section)));
   }
 
   // Négation dans la section dédiée d'un élément affirmé ailleurs : contradiction interne (règle générique, majeure).
@@ -279,6 +297,8 @@ export function evaluateParsed(doc: ParsedDoc, rubric: Rubric, opts: EvaluateOpt
     }
   }
 
+  violations.push(...genericViolations(doc, rubric));
+
   const generated: Violation[] = [];
   const results = rubric.criteria.map((c) => evaluateCriterion(doc, rubric, c, violations, proposalsOf.get(c.id) ?? [], generated));
   // Une même règle générique déclenchée sur plusieurs critères est rapportée une fois.
@@ -303,6 +323,8 @@ export function evaluateParsed(doc: ParsedDoc, rubric: Rubric, opts: EvaluateOpt
   if (scoreCenti < threshold * 100) reasons.push('below-threshold');
   if (blockers.length) reasons.push('blocker');
   if (integrity.stuffing || integrity.repetition) reasons.push('integrity');
+  // Un livrable qui se contredit ne peut pas être validé, même au-dessus du seuil.
+  if (violations.some((v) => v.severity === 'major')) reasons.push('contradiction');
 
   const ORDER: CriterionState[] = ['absent', 'mentioned', 'partial', 'developed', 'justified'];
   const providerNotes: NonNullable<Report['providerNotes']> = [];

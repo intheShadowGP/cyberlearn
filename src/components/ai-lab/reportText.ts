@@ -6,11 +6,13 @@ type T = (key: MsgKey, params?: Params) => string;
 
 export const critOf = (rubric: Rubric, id?: string): Criterion | undefined => rubric.criteria.find((c) => c.id === id);
 
+const GENERIC_RULES = ['negation-contradiction', 'section-denial', 'sweeping-legal-claim'];
+
 /** Message d'une règle de cohérence : propre au barème, ou générique (« negation-contradiction »). */
 export function ruleMessage(rubric: Rubric, ruleId: string | undefined, lang: Lang, t: T): string {
   const own = rubric.consistency.find((x) => x.id === ruleId)?.message[lang];
   if (own) return own;
-  return ruleId === 'negation-contradiction' ? t('ail.report.rule.negation-contradiction') : (ruleId ?? '');
+  return GENERIC_RULES.includes(ruleId ?? '') ? t(`ail.report.rule.${ruleId}` as MsgKey) : (ruleId ?? '');
 }
 
 /** Phrase de recommandation : assemblée à partir d'identifiants et des libellés du barème, dans la langue active. */

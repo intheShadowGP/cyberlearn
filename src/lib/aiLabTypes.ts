@@ -152,7 +152,7 @@ export function validateReport(v: unknown): Report {
     percent: int(v.percent, 'percent', 0, 100),
     threshold: int(v.threshold, 'threshold', 0, 100),
     status: oneOf(v.status, 'status', ['validated', 'not-validated'] as const),
-    reasons: list(v.reasons, 'reasons', 5).map((x) => oneOf(x, 'reason', ['below-threshold', 'blocker', 'integrity'] as const)),
+    reasons: list(v.reasons, 'reasons', 5).map((x) => oneOf(x, 'reason', ['below-threshold', 'blocker', 'integrity', 'contradiction'] as const)),
     criteria: list(v.criteria, 'criteria', 30).map(vCriterion),
     violations: list(v.violations, 'violations', 30).map(vViolation),
     blockers: list(v.blockers, 'blockers', 30).map((x) => id(x, 'blocker')),

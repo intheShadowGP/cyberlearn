@@ -18,6 +18,10 @@ export const RULES_APPLIED = [
   'annex-scope', // une annexe ou un tableau de synthèse peut porter un critère
   'synonyms', // formulations alternatives reconnues
   'na-justified', // « non applicable » accepté seulement s'il est justifié
+  'double-negation', // « aucun accès sans MFA » affirme la MFA
+  'best-evidence', // la preuve la plus détaillée l'emporte sur la première trouvée
+  'section-denial', // une section qui déclare son propre sujet inexistant
+  'legal-overclaim', // généralisation attribuée à un texte : à vérifier à la source
   'context-filter', // exigences non applicables au contexte déclaré exclues
 ] as const;
 export type RuleId = (typeof RULES_APPLIED)[number];
@@ -68,6 +72,9 @@ export function markExcluded(doc: ParsedDoc): { placeholders: number; injections
 const NEG_BEFORE = /(?:\bpas (?:de|d|encore|defini|formalise)|\baucun(?:e|s)?\b|\babsence d|\bn(?:a|existe|est) pas|\bne dispose pas|\bne (?:comporte|contient|prevoit|definit|fixe) pas|\bnon (?:defini|realise|formalise|applique|prevu)|\bno (?:formal|defined|documented)\b|\bthere (?:is|are) no\b|\bhas no\b|\bhave no\b|\bwithout (?:any|a|an)\b|\bno\s+[a-z]+\s+(?:has|have|is|are|was|were)\s+(?:been\s+)?(?:defined|set|documented|done|planned))[^.;|]{0,32}$/;
 const NEG_AFTER = /^[^.;|]{0,22}?(?:n est pas|ne sont pas|n a pas|n ont pas|reste a|restent a|n existe pas|n est pas encore|is not|are not|has not|have not|not yet|isn t|aren t)\b/;
 
+/** Double négation : « aucun accès sans MFA » affirme la MFA. */
+const DOUBLE_NEG = /\b(?:aucun(?:e|s)?|pas d|no)\b[^.;|]{0,40}\b(?:sans|without) (?:(?:la|le|les|une?|an?|the) )?$/;
+
 /** Vrai si une occurrence d'un terme est affirmée (ni niée ni suivie d'une négation proche). */
 export function affirmedMatch(folded: string, terms: readonly string[]): boolean {
   for (const t of expandTerms(terms)) {
@@ -80,7 +87,8 @@ export function affirmedMatch(folded: string, terms: readonly string[]): boolean
         const at = m.index ?? 0;
         const before = folded.slice(Math.max(0, at - 60), at);
         const after = folded.slice(at + m[0].length);
-        if (!NEG_BEFORE.test(before) && !NEG_AFTER.test(after)) { found = true; break; }
+        const negatedBefore = NEG_BEFORE.test(before) && !DOUBLE_NEG.test(before);
+        if (!negatedBefore && !NEG_AFTER.test(after)) { found = true; break; }
       }
       if (!found) { ok = false; break; }
     }
@@ -103,6 +111,45 @@ const DENIAL_START = /^(?:(?:il )?(?:n existe|n y a) (?:aucun|pas)|aucun(?:e|s)?
 export function isDenial(seg: Segment, terms: readonly string[]): boolean {
   return seg.kind !== 'row' && seg.kind !== 'header' && DENIAL_START.test(seg.folded) && onlyNegated(seg.folded, terms);
 }
+
+/* ---------- « Non applicable » ---------- */
+
+const NA = /non applicable|n est pas applicable|hors perimetre|hors du perimetre|ne s applique pas|not applicable|out of scope|does not apply|n a pas lieu d etre|no such/g;
+const NA_JUSTIF = /\b(?:car|parce que|puisque|en raison|du fait|faute de|aucun(?:e|s)?|sans|ne|n|because|since|due to|given that|no|not|without)\b/;
+
+export const isNotApplicable = (folded: string): boolean => folded.search(NA) >= 0;
+/** La justification est cherchée hors de la formule « non applicable » elle-même, par mots entiers. */
+export const isNaJustified = (folded: string): boolean => isNotApplicable(folded) && NA_JUSTIF.test(folded.replace(NA, ' '));
+
+/* ---------- Affirmations qui fragilisent un document ---------- */
+
+const DENIED_STATE = /\b(?:n est|n a ete|n ont ete|ne sont|is|are|has been|have been)(?: pas| encore)? (?:defini|documente|formalise|realise|collecte|construit|designe|etabli|redige|mis en place|defined|documented|performed|collected|built|appointed|established|written)/;
+const LEGIT_ABSENCE = /\b(?:exclusion|exception|derogation|ecart|incident|anomalie|non conformite|gap|nonconformit)/;
+const GENERIC_WORDS = new Set(['gestion', 'management', 'plan', 'politique', 'policy', 'atelier', 'workshop', 'objectif', 'objectifs', 'objective', 'objectives', 'donnees', 'data']);
+
+/** Dans une section dédiée : « Aucune évaluation préalable n'est réalisée » sous « Évaluation préalable ». */
+export function deniesOwnSection(seg: Segment, sectionFolded: string): boolean {
+  if (seg.kind === 'row' || seg.kind === 'header') return false;
+  if (!/^(?:aucun(?:e)?\b|no\b|il n (?:existe|y a) (?:aucun|pas))/.test(seg.folded)) return false;
+  const at = seg.folded.search(DENIED_STATE);
+  if (at < 0 || LEGIT_ABSENCE.test(seg.folded)) return false;
+  const subject = seg.folded.slice(0, at);
+  return (sectionFolded.match(/[a-z]{4,}/g) ?? []).some((w) => !GENERIC_WORDS.has(w) && subject.includes(w.replace(/s$/, '')));
+}
+
+const LAW = '(?:rgpd|gdpr|nis ?2|dora|anssi)';
+const DUTY = '(?:impose|oblige|exige|interdit|requiert|s applique|obligatoire|requires?|mandates?|prohibits?|forbids?|appl(?:ies|y) to|mandatory)';
+const EVERYONE = '(?:(?:toutes?|chaque)(?: les?)? (?:entreprises?|organisations?|societes?)(?! du groupe)|quel(?:le)?s? que soi(?:t|ent)|sans (?:aucune )?exception|(?:all|any|every) (?:compan(?:y|ies)|organi[sz]ations?|business(?:es)?)(?! of the group)|regardless of|without exception)';
+const SWEEPING = [
+  new RegExp(`\\b${LAW}\\b[^.;|]{0,60}\\b${DUTY}[^.;|]{0,90}${EVERYONE}`),
+  new RegExp(`\\b${LAW}\\b[^.;|]{0,40}\\b(?:impose|oblige|exige|requiert|requires?|mandates?)\\b[^.;|]{0,80}(?:certifi|ebios|iso ?\\d)`),
+  /\b(?:ebios|mehari|iso ?2700\d)\b[^.;|]{0,60}\b(?:imposee?|obligatoire|required|mandated|mandatory)\b[^.;|]{0,20}\b(?:par|by)\b/,
+  /\baudit interne\b[^.;|]{0,40} (?:vaut|equivaut a|constitue) (?:une )?certification|\binternal audit\b[^.;|]{0,40} (?:counts as|is equivalent to|amounts to) (?:an? )?(?:[a-z]+ )?certification/,
+];
+const HEDGED = /\b(?:ne|n) [a-z ]{0,25}\bpas\b|\b(?:does not|do not|is not|are not|doesn t|isn t)\b/;
+
+/** Généralisation attribuée à un texte : à vérifier à la source (le moteur ne juge pas le droit). */
+export const isSweepingClaim = (folded: string): boolean => !HEDGED.test(folded) && SWEEPING.some((r) => r.test(folded));
 
 /* ---------- Détail et valeurs chiffrées ---------- */
 

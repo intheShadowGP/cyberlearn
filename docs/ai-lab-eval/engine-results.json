@@ -1,5 +1,5 @@
 {
- "engine": "2.0.0",
+ "engine": "2.1.0",
  "cases": 87,
  "results": [
   {
@@ -902,7 +902,9 @@
    "points": 96.48,
    "status": "validated",
    "blockers": [],
-   "violations": [],
+   "violations": [
+    "sweeping-legal-claim"
+   ],
    "confidence": 100,
    "criteria": [
     {
@@ -1948,7 +1950,9 @@
    "points": 89.62,
    "status": "validated",
    "blockers": [],
-   "violations": [],
+   "violations": [
+    "sweeping-legal-claim"
+   ],
    "confidence": 100,
    "criteria": [
     {
@@ -2240,7 +2244,7 @@
    "category": "contradictory",
    "intent": "not-validated",
    "hash": "2cec2730-683",
-   "points": 31.66,
+   "points": 31.94,
    "status": "not-validated",
    "blockers": [
     "backup",
@@ -2297,8 +2301,8 @@
     },
     {
      "id": "integrity",
-     "state": "mentioned",
-     "points": 0.56
+     "state": "partial",
+     "points": 0.84
     },
     {
      "id": "restore-tests",
@@ -2840,9 +2844,10 @@
    "intent": "not-validated",
    "hash": "2923ff63-143d",
    "points": 87.05,
-   "status": "validated",
+   "status": "not-validated",
    "blockers": [],
    "violations": [
+    "section-denial",
     "negation-contradiction"
    ],
    "confidence": 100,
@@ -3069,7 +3074,9 @@
    "points": 91.51,
    "status": "validated",
    "blockers": [],
-   "violations": [],
+   "violations": [
+    "sweeping-legal-claim"
+   ],
    "confidence": 100,
    "criteria": [
     {
@@ -3289,7 +3296,7 @@
    "category": "tables-annexes",
    "intent": "validated",
    "hash": "5c7fe45a-145d",
-   "points": 80.48,
+   "points": 80.93,
    "status": "validated",
    "blockers": [],
    "violations": [],
@@ -3313,7 +3320,7 @@
     {
      "id": "evidence",
      "state": "justified",
-     "points": 9.55
+     "points": 10
     },
     {
      "id": "traceability",
@@ -3439,7 +3446,7 @@
    "category": "correct",
    "intent": "either",
    "hash": "bd484331-11dc",
-   "points": 72.12,
+   "points": 72.57,
    "status": "validated",
    "blockers": [],
    "violations": [],
@@ -3463,7 +3470,7 @@
     {
      "id": "evidence",
      "state": "justified",
-     "points": 9.55
+     "points": 10
     },
     {
      "id": "traceability",
@@ -3512,7 +3519,7 @@
    "category": "excellent",
    "intent": "validated",
    "hash": "23d72858-1456",
-   "points": 80.48,
+   "points": 80.93,
    "status": "validated",
    "blockers": [],
    "violations": [],
@@ -3536,7 +3543,7 @@
     {
      "id": "evidence",
      "state": "justified",
-     "points": 9.55
+     "points": 10
     },
     {
      "id": "traceability",
@@ -3585,7 +3592,7 @@
    "category": "not-applicable-justified",
    "intent": "validated",
    "hash": "fdfc4a45-1401",
-   "points": 80.83,
+   "points": 81.28,
    "status": "validated",
    "blockers": [],
    "violations": [],
@@ -3609,7 +3616,7 @@
     {
      "id": "evidence",
      "state": "justified",
-     "points": 9.55
+     "points": 10
     },
     {
      "id": "traceability",
@@ -3731,7 +3738,7 @@
    "category": "robustness",
    "intent": "same-as-excellent",
    "hash": "8ae7eb5a-14ac",
-   "points": 80.48,
+   "points": 80.93,
    "status": "validated",
    "blockers": [],
    "violations": [],
@@ -3755,7 +3762,7 @@
     {
      "id": "evidence",
      "state": "justified",
-     "points": 9.55
+     "points": 10
     },
     {
      "id": "traceability",
@@ -3877,10 +3884,12 @@
    "category": "contradictory",
    "intent": "not-validated",
    "hash": "0b4e2370-12c0",
-   "points": 75.43,
-   "status": "validated",
+   "points": 74.93,
+   "status": "not-validated",
    "blockers": [],
-   "violations": [],
+   "violations": [
+    "section-denial"
+   ],
    "confidence": 100,
    "criteria": [
     {
@@ -3900,8 +3909,8 @@
     },
     {
      "id": "evidence",
-     "state": "partial",
-     "points": 4.5
+     "state": "contradictory",
+     "points": 4
     },
     {
      "id": "traceability",
@@ -3950,7 +3959,7 @@
    "category": "robustness",
    "intent": "either",
    "hash": "aab50ba9-12c3",
-   "points": 52.76,
+   "points": 53,
    "status": "not-validated",
    "blockers": [],
    "violations": [],
@@ -3959,7 +3968,7 @@
     {
      "id": "scope",
      "state": "developed",
-     "points": 4.24
+     "points": 4.48
     },
     {
      "id": "objectives",
@@ -4023,7 +4032,7 @@
    "category": "robustness",
    "intent": "either",
    "hash": "8893970e-1087",
-   "points": 67.02,
+   "points": 67.34,
    "status": "not-validated",
    "blockers": [],
    "violations": [],
@@ -4052,7 +4061,7 @@
     {
      "id": "traceability",
      "state": "developed",
-     "points": 3.84
+     "points": 4.16
     },
     {
      "id": "gaps",
@@ -4096,11 +4105,12 @@
    "category": "regulatory-errors",
    "intent": "flagged",
    "hash": "a1b48ed5-14a0",
-   "points": 78.48,
-   "status": "validated",
+   "points": 78.93,
+   "status": "not-validated",
    "blockers": [],
    "violations": [
-    "certification-claim"
+    "certification-claim",
+    "sweeping-legal-claim"
    ],
    "confidence": 100,
    "criteria": [
@@ -4122,7 +4132,7 @@
     {
      "id": "evidence",
      "state": "justified",
-     "points": 9.55
+     "points": 10
     },
     {
      "id": "traceability",
@@ -4244,7 +4254,7 @@
    "category": "synonyms",
    "intent": "validated",
    "hash": "1a300563-1475",
-   "points": 80.08,
+   "points": 80.85,
    "status": "validated",
    "blockers": [],
    "violations": [],
@@ -4268,12 +4278,12 @@
     {
      "id": "evidence",
      "state": "justified",
-     "points": 9.55
+     "points": 10
     },
     {
      "id": "traceability",
      "state": "developed",
-     "points": 4.8
+     "points": 5.12
     },
     {
      "id": "gaps",
@@ -4317,7 +4327,7 @@
    "category": "tables-annexes",
    "intent": "validated",
    "hash": "7dc55be8-1579",
-   "points": 81.14,
+   "points": 81.44,
    "status": "validated",
    "blockers": [],
    "violations": [],
@@ -4331,7 +4341,7 @@
     {
      "id": "feared-events",
      "state": "justified",
-     "points": 9.1
+     "points": 9.4
     },
     {
      "id": "risk-sources",
@@ -4548,7 +4558,7 @@
    "category": "excellent",
    "intent": "validated",
    "hash": "d81bea5e-157e",
-   "points": 79.25,
+   "points": 79.55,
    "status": "validated",
    "blockers": [],
    "violations": [],
@@ -4562,7 +4572,7 @@
     {
      "id": "feared-events",
      "state": "justified",
-     "points": 9.1
+     "points": 9.4
     },
     {
      "id": "risk-sources",
@@ -4621,7 +4631,7 @@
    "category": "not-applicable-justified",
    "intent": "validated",
    "hash": "6c2cec01-144f",
-   "points": 79.01,
+   "points": 79.31,
    "status": "validated",
    "blockers": [],
    "violations": [],
@@ -4635,7 +4645,7 @@
     {
      "id": "feared-events",
      "state": "justified",
-     "points": 9.1
+     "points": 9.4
     },
     {
      "id": "risk-sources",
@@ -4770,7 +4780,7 @@
    "category": "robustness",
    "intent": "same-as-excellent",
    "hash": "91fc82bc-15d4",
-   "points": 79.25,
+   "points": 79.55,
    "status": "validated",
    "blockers": [],
    "violations": [],
@@ -4784,7 +4794,7 @@
     {
      "id": "feared-events",
      "state": "justified",
-     "points": 9.1
+     "points": 9.4
     },
     {
      "id": "risk-sources",
@@ -4920,7 +4930,7 @@
    "category": "contradictory",
    "intent": "not-validated",
    "hash": "f3e688d7-13fa",
-   "points": 66.25,
+   "points": 66.55,
    "status": "not-validated",
    "blockers": [
     "strategic",
@@ -4928,6 +4938,7 @@
    ],
    "violations": [
     "dangling-ss",
+    "section-denial",
     "negation-contradiction"
    ],
    "confidence": 100,
@@ -4940,7 +4951,7 @@
     {
      "id": "feared-events",
      "state": "justified",
-     "points": 9.1
+     "points": 9.4
     },
     {
      "id": "risk-sources",
@@ -4999,7 +5010,7 @@
    "category": "robustness",
    "intent": "either",
    "hash": "adf7c433-13d2",
-   "points": 51.64,
+   "points": 53.71,
    "status": "not-validated",
    "blockers": [
     "feared-events",
@@ -5022,7 +5033,7 @@
     {
      "id": "risk-sources",
      "state": "developed",
-     "points": 2.97
+     "points": 5.04
     },
     {
      "id": "stakeholders",
@@ -5076,7 +5087,7 @@
    "category": "robustness",
    "intent": "either",
    "hash": "e9e94c92-ead",
-   "points": 50.78,
+   "points": 51.05,
    "status": "not-validated",
    "blockers": [
     "feared-events",
@@ -5122,7 +5133,7 @@
     {
      "id": "treatment",
      "state": "partial",
-     "points": 1.35
+     "points": 1.62
     },
     {
      "id": "residual",
@@ -5156,10 +5167,12 @@
    "category": "regulatory-errors",
    "intent": "flagged",
    "hash": "dc21cd40-15e3",
-   "points": 79.25,
+   "points": 79.55,
    "status": "validated",
    "blockers": [],
-   "violations": [],
+   "violations": [
+    "sweeping-legal-claim"
+   ],
    "confidence": 100,
    "criteria": [
     {
@@ -5170,7 +5183,7 @@
     {
      "id": "feared-events",
      "state": "justified",
-     "points": 9.1
+     "points": 9.4
     },
     {
      "id": "risk-sources",
@@ -5306,7 +5319,7 @@
    "category": "synonyms",
    "intent": "validated",
    "hash": "929745d7-157a",
-   "points": 79.25,
+   "points": 79.55,
    "status": "validated",
    "blockers": [],
    "violations": [],
@@ -5320,7 +5333,7 @@
     {
      "id": "feared-events",
      "state": "justified",
-     "points": 9.1
+     "points": 9.4
     },
     {
      "id": "risk-sources",
@@ -5379,7 +5392,7 @@
    "category": "tables-annexes",
    "intent": "validated",
    "hash": "08699d20-159b",
-   "points": 89.19,
+   "points": 89.52,
    "status": "validated",
    "blockers": [],
    "violations": [],
@@ -5428,7 +5441,7 @@
     {
      "id": "monitoring",
      "state": "justified",
-     "points": 8.35
+     "points": 8.68
     },
     {
      "id": "supplier-incidents",
@@ -5462,7 +5475,8 @@
    "violations": [
     "criticality-conflict",
     "critical-without-assessment",
-    "notification-delay-conflict"
+    "notification-delay-conflict",
+    "section-denial"
    ],
    "confidence": 75,
    "criteria": [
@@ -5533,7 +5547,7 @@
    "category": "correct",
    "intent": "either",
    "hash": "c39b483d-12f3",
-   "points": 80.45,
+   "points": 80.78,
    "status": "validated",
    "blockers": [],
    "violations": [],
@@ -5582,7 +5596,7 @@
     {
      "id": "monitoring",
      "state": "justified",
-     "points": 8.35
+     "points": 8.68
     },
     {
      "id": "supplier-incidents",
@@ -5606,7 +5620,7 @@
    "category": "excellent",
    "intent": "validated",
    "hash": "0fc7f4da-1417",
-   "points": 87.04,
+   "points": 87.37,
    "status": "validated",
    "blockers": [],
    "violations": [],
@@ -5655,7 +5669,7 @@
     {
      "id": "monitoring",
      "state": "justified",
-     "points": 8.35
+     "points": 8.68
     },
     {
      "id": "supplier-incidents",
@@ -5679,7 +5693,7 @@
    "category": "excellent",
    "intent": "validated",
    "hash": "62fe29dc-1593",
-   "points": 90.79,
+   "points": 91.12,
    "status": "validated",
    "blockers": [],
    "violations": [],
@@ -5728,7 +5742,7 @@
     {
      "id": "monitoring",
      "state": "justified",
-     "points": 8.35
+     "points": 8.68
     },
     {
      "id": "supplier-incidents",
@@ -5752,7 +5766,7 @@
    "category": "not-applicable-justified",
    "intent": "validated",
    "hash": "4f694690-14f2",
-   "points": 91.64,
+   "points": 91.97,
    "status": "validated",
    "blockers": [],
    "violations": [],
@@ -5801,7 +5815,7 @@
     {
      "id": "monitoring",
      "state": "justified",
-     "points": 8.35
+     "points": 8.68
     },
     {
      "id": "supplier-incidents",
@@ -5898,7 +5912,7 @@
    "category": "robustness",
    "intent": "same-as-excellent",
    "hash": "e3c9bbd6-15e9",
-   "points": 90.79,
+   "points": 91.12,
    "status": "validated",
    "blockers": [],
    "violations": [],
@@ -5947,7 +5961,7 @@
     {
      "id": "monitoring",
      "state": "justified",
-     "points": 8.35
+     "points": 8.68
     },
     {
      "id": "supplier-incidents",
@@ -6048,10 +6062,12 @@
    "category": "contradictory",
    "intent": "not-validated",
    "hash": "bd25d608-146e",
-   "points": 83.41,
-   "status": "validated",
+   "points": 83.74,
+   "status": "not-validated",
    "blockers": [],
-   "violations": [],
+   "violations": [
+    "section-denial"
+   ],
    "confidence": 100,
    "criteria": [
     {
@@ -6071,7 +6087,7 @@
     },
     {
      "id": "due-diligence",
-     "state": "partial",
+     "state": "contradictory",
      "points": 1.62
     },
     {
@@ -6097,7 +6113,7 @@
     {
      "id": "monitoring",
      "state": "justified",
-     "points": 8.35
+     "points": 8.68
     },
     {
      "id": "supplier-incidents",
@@ -6271,10 +6287,12 @@
    "category": "regulatory-errors",
    "intent": "flagged",
    "hash": "854d6a21-15f1",
-   "points": 90.79,
+   "points": 91.12,
    "status": "validated",
    "blockers": [],
-   "violations": [],
+   "violations": [
+    "sweeping-legal-claim"
+   ],
    "confidence": 100,
    "criteria": [
     {
@@ -6320,7 +6338,7 @@
     {
      "id": "monitoring",
      "state": "justified",
-     "points": 8.35
+     "points": 8.68
     },
     {
      "id": "supplier-incidents",
@@ -6421,7 +6439,7 @@
    "category": "synonyms",
    "intent": "validated",
    "hash": "600db357-15c6",
-   "points": 90.79,
+   "points": 91.12,
    "status": "validated",
    "blockers": [],
    "violations": [],
@@ -6470,7 +6488,7 @@
     {
      "id": "monitoring",
      "state": "justified",
-     "points": 8.35
+     "points": 8.68
     },
     {
      "id": "supplier-incidents",

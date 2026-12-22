@@ -23,7 +23,7 @@ src/i18n/{fr,en}/ailab.ts  messages de l’interface (clés ail.*)
 | `signals.ts` | Détecteurs d’indicateurs de qualité : valeur chiffrée, rôle, justification, référence, périodicité. |
 | `evidence.ts` | Segments « substantiels » (garde-fou contre le bourrage de mots-clés). |
 | `consistency.ts` | Règles de cohérence pilotées par les données du barème. |
-| `engine.ts` | Analyse (preuves, états proposés), cohérence, confiance, éléments non analysables, recommandations. Version 2.0.0. |
+| `engine.ts` | Analyse (preuves, états proposés), cohérence, confiance, éléments non analysables, recommandations. Version 2.1.0. |
 | `scoring.ts` | Notation déterministe séparée de l'analyse : plafonds par état, poids des éléments, pénalités, motifs de perte. |
 | `semantic.ts` | Règles contextuelles : négation, gabarits « à définir », instructions injectées, détail vérifiable, valeurs chiffrées exigées, contexte déclaré (entité financière, NIS 2). |
 | `synonyms.ts` | Groupes de formulations équivalentes (FR/EN) étendant les termes attendus. |
@@ -35,7 +35,7 @@ src/i18n/{fr,en}/ailab.ts  messages de l’interface (clés ail.*)
 
 Le moteur est déterministe : mêmes texte et barème, même rapport, octet pour octet (testé, y compris avec des fins de ligne CRLF). Le rapport est neutre vis-à-vis de la langue : il ne contient que des identifiants et des extraits du document. Les libellés viennent du barème et sont rendus en français ou en anglais par l’interface.
 
-### Pipeline (moteur 2.0.0)
+### Pipeline (moteur 2.1.0)
 
 ```
 Document → extraction (sections, phrases, tableaux, n° de ligne)

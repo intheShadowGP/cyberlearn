@@ -8,7 +8,7 @@
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { evaluateText } from './engine';
+import { ENGINE_VERSION, evaluateText } from './engine';
 import { EVAL_CASES } from './eval-cases';
 import { compareToHumans, intentMismatch, type HumanGrade } from './human-eval';
 import { LAB_IDS } from './fixtures-index';
@@ -19,10 +19,11 @@ import { groundingOf, requirementsFor, REFERENTIAL_VERSION } from './reference-e
 
 const reports = new Map<string, Report>(EVAL_CASES.map((c) => [c.id, evaluateText(c.text, RUBRICS[c.lab])]));
 
-/** Écarts connus à l'intention d'auteur : limites du moteur, documentées (faux négatifs). */
-const KNOWN_LIMITS = [
-  'ebios/regulatory-error', 'iso/negated', 'pra/negated', 'pra/regulatory-error', 'pca/regulatory-error', 'pssi/regulatory-error', 'tprm/negated', 'tprm/regulatory-error',
-].sort();
+/**
+ * Écarts connus à l'intention d'auteur. Vide depuis le moteur 2.1.0 (négations et généralisations
+ * réglementaires du corpus désormais signalées) ; cela ne mesure PAS la précision sur de vrais documents.
+ */
+const KNOWN_LIMITS: string[] = [];
 
 describe('corpus de cas AI Lab', () => {
   it('au moins 10 cas par laboratoire, 60 au total, huit catégories couvertes', () => {
@@ -68,7 +69,7 @@ describe.skipIf(!process.env.AILAB_EVAL)('production des résultats (npm run ail
       const r = reports.get(c.id)!;
       return { id: c.id, category: c.category, intent: c.intent, hash: r.documentHash, points: r.scoreCenti / 100, status: r.status, blockers: r.blockers, violations: r.violations.map((v) => v.ruleId), confidence: r.confidence?.score ?? null, criteria: r.criteria.map((x) => ({ id: x.criterionId, state: x.state, points: x.pointsCenti / 100 })) };
     });
-    writeFileSync(`${dir}/engine-results.json`, `${JSON.stringify({ engine: '2.0.0', cases: results.length, results }, null, 1)}\n`);
+    writeFileSync(`${dir}/engine-results.json`, `${JSON.stringify({ engine: ENGINE_VERSION, cases: results.length, results }, null, 1)}\n`);
     // Grille vierge pour des évaluateurs humains : aucune sortie du moteur (évaluation en aveugle), aucune valeur pré-remplie.
     const rows = ['caseId;fichier;critere;poids;bloquant;satisfait(oui/non);points;contradiction(oui/non);commentaire;evaluateur'];
     for (const c of EVAL_CASES) for (const cr of RUBRICS[c.lab].criteria) rows.push([c.id, `src/core/ai-lab/__fixtures__/${c.lab === 'iso' ? 'iso-audit' : c.lab === 'ebios' ? 'ebios-rm' : c.lab}/${c.kind}.md`, cr.id, cr.weight, cr.blocking ? 'oui' : 'non', '', '', '', '', ''].join(';'));
