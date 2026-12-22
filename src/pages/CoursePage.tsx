@@ -121,6 +121,7 @@ function CourseView({ meta }: { meta: CourseMeta }) {
   const totalSections = body?.lesson.sections.length ?? 0;
   const readCount = body ? body.lesson.sections.filter((s) => sectionsRead.has(s.id)).length : 0;
   const verification = getVerification(meta.id, lang);
+  const nextSection = body?.lesson.sections.find((s) => !sectionsRead.has(s.id));
 
   return (
     <article className="course">
@@ -139,6 +140,13 @@ function CourseView({ meta }: { meta: CourseMeta }) {
           <li>{t('course.bank', { count: meta.questionCount, size: meta.quizSize })}</li>
           {p?.status === 'validated' && <li className="badge badge-ok">{t('course.validatedBest', { pct: p.bestPercent ?? 0 })}</li>}
         </ul>
+        {body && (
+          <div className="button-row">
+            <a className="btn btn-primary" href={nextSection ? `#s-${nextSection.id}` : '#evaluation'} onClick={jump}>
+              {nextSection ? t(readCount ? 'ux.lesson.resume' : 'ux.lesson.start') : t('ux.lesson.toQuiz')}
+            </a>
+          </div>
+        )}
         <div className="presentation-grid">
           <section>
             <h2 className="h3">{t('course.objectives')}</h2>

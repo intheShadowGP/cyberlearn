@@ -131,6 +131,28 @@ export function ProgressRecoPanels({ variant = 'training', idPrefix = 'pr' }: { 
   );
 }
 
+/** Accueil : une seule action évidente, reprendre le cours en cours ou commencer le prochain conseillé. */
+export function NextStepPanel() {
+  const { t, lang } = useI18n();
+  const { data, ready } = useSnapshot();
+  const prefs = usePrefs();
+  if (!ready) return null;
+  const started = [...data.progress].sort((a, b) => b.lastVisit - a.lastVisit).find((p) => p.status !== 'validated' && COURSES.some((c) => c.id === p.courseId));
+  const reco = recommendations(data, effectiveFreeMode(data.profile[0]?.onboarding, prefs.freeMode), 1)[0];
+  const course = started ? getCourse(started.courseId, lang) : reco?.course;
+  if (!course) return null;
+  return (
+    <section className="panel next-step" aria-labelledby="next-h">
+      <div>
+        <p className="eyebrow">{t('ux.next.title')}</p>
+        <h2 id="next-h" className="h3">{course.title}</h2>
+        <p className="muted">{course.summary}</p>
+      </div>
+      <Link className="btn btn-primary" to={`/cours/${course.id}`}>{t(started ? 'ux.next.resume' : 'ux.next.start')}</Link>
+    </section>
+  );
+}
+
 /** Accueil : colonne de gauche = progression globale, puis formation et CTF ; colonne de droite = recommandations. */
 export function HomeProgressSection() {
   return (

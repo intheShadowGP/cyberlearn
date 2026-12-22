@@ -4,6 +4,7 @@ import { LABS, getLabs } from '../content/registry';
 import { type LabCategory, type Level } from '../content/types';
 import { CATEGORY_KEYS } from '../labs';
 import { LevelBadge } from '../components/Badges';
+import { normalizeShort } from '../lib/quiz';
 import { useSnapshot } from '../lib/useSnapshot';
 import { usePageTitle } from '../lib/usePageTitle';
 import { useI18n, type MsgKey } from '../i18n';
@@ -14,8 +15,9 @@ export default function LabsPage() {
   const [params, setParams] = useSearchParams();
   const cat = (params.get('categorie') ?? '') as LabCategory | '';
   const lvl = Number(params.get('niveau') ?? 0) as 0 | Level;
+  const q = params.get('q') ?? '';
   const { data } = useSnapshot();
-  const ids = { c: useId(), l: useId() };
+  const ids = { c: useId(), l: useId(), q: useId() };
   const labs = getLabs(lang);
   const update = (k: string, v: string) => {
     const n = new URLSearchParams(params);
@@ -23,7 +25,12 @@ export default function LabsPage() {
     else n.delete(k);
     setParams(n, { replace: true });
   };
-  const list = labs.filter((l) => (!cat || l.category === cat) && (!lvl || l.level === lvl));
+  const words = normalizeShort(q).split(' ');
+  const list = labs.filter((l) => {
+    if ((cat && l.category !== cat) || (lvl && l.level !== lvl)) return false;
+    const hay = normalizeShort(`${l.title} ${l.objective}`);
+    return words.every((w) => hay.includes(w));
+  });
   const history = [...data.attempts].filter((a) => a.kind === 'lab').sort((a, b) => b.date - a.date).slice(0, 10);
   const categoriesWithLabs = new Set(LABS.map((l) => l.category));
   const catLabel = (k: LabCategory) => t(CATEGORY_KEYS[k]);
@@ -33,6 +40,10 @@ export default function LabsPage() {
       <h1>{t('labs.title')}</h1>
       <p className="lead">{t('labs.lead')}</p>
       <form className="filters panel" onSubmit={(e) => e.preventDefault()}>
+        <div>
+          <label htmlFor={ids.q}>{t('ux.labSearch')}</label>
+          <input id={ids.q} className="input" type="search" value={q} maxLength={80} placeholder={t('ux.labSearch.placeholder')} onChange={(e) => update('q', e.target.value)} />
+        </div>
         <div>
           <label htmlFor={ids.c}>{t('labs.category')}</label>
           <select id={ids.c} className="input" value={cat} onChange={(e) => update('categorie', e.target.value)}>

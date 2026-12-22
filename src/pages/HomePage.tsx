@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import { getModules } from '../content/catalog';
 import { COURSES, LABS, coursesOfModule } from '../content/registry';
 import { useSnapshot } from '../lib/useSnapshot';
-import { HomeProgressSection } from '../components/ProgressRecoPanels';
+import { HomeProgressSection, NextStepPanel } from '../components/ProgressRecoPanels';
 import { OnboardingWelcome } from '../components/Onboarding';
 import { Logo } from '../components/Logo';
 import { usePageTitle } from '../lib/usePageTitle';
@@ -45,6 +45,7 @@ export function HomePage() {
         </div>
       </section>
 
+      <NextStepPanel />
       <HomeProgressSection />
 
       <section aria-labelledby="disc-title">

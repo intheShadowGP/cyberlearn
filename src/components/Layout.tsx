@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import { NavLink, Link, useLocation } from 'react-router-dom';
+import { NavLink, Link, useLocation, useNavigate } from 'react-router-dom';
 import { onUpdateAvailable } from '../sw/register';
 import { Logo } from './Logo';
 import { NavMenu } from './NavMenu';
@@ -33,6 +33,38 @@ function useOnline(): boolean {
   return online;
 }
 
+/** Touche « / » : ouvre la recherche (sauf pendant la saisie). */
+function useSearchShortcut() {
+  const navigate = useNavigate();
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      const el = e.target as HTMLElement | null;
+      if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey || el?.closest('input, textarea, select, [contenteditable]')) return;
+      e.preventDefault();
+      navigate('/recherche');
+    };
+    document.addEventListener('keydown', onKey);
+    return () => document.removeEventListener('keydown', onKey);
+  }, [navigate]);
+}
+
+/** Bouton de retour en haut, affiché seulement sur les pages longues déjà défilées. */
+function BackToTop({ onClick }: { onClick: () => void }) {
+  const { t } = useI18n();
+  const [shown, setShown] = useState(false);
+  useEffect(() => {
+    const onScroll = () => setShown(window.scrollY > window.innerHeight * 1.5);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+  if (!shown) return null;
+  return (
+    <button type="button" className="btn back-to-top" aria-label={t('ux.backToTop')} title={t('ux.backToTop')} onClick={onClick}>
+      <span aria-hidden="true">↑</span>
+    </button>
+  );
+}
+
 export function Layout({ children }: { children: ReactNode }) {
   const { t } = useI18n();
   const location = useLocation();
@@ -41,6 +73,7 @@ export function Layout({ children }: { children: ReactNode }) {
   const [applyUpdate, setApplyUpdate] = useState<(() => void) | null>(null);
   const online = useOnline();
   const first = useRef(true);
+  useSearchShortcut();
 
   // La description du site (balise meta) suit la langue.
   useEffect(() => {
@@ -101,7 +134,7 @@ export function Layout({ children }: { children: ReactNode }) {
                 <NavLink to="/parametres" className="nav-settings" onClick={() => setMenuOpen(false)}>{t('nav.settings')}</NavLink>
               </li>
               <li className="nav-search-item">
-                <NavLink to="/recherche" className="nav-search" aria-label={t('nav.search')} title={t('nav.search')} onClick={() => setMenuOpen(false)}>
+                <NavLink to="/recherche" className="nav-search" aria-label={t('nav.search')} title={t('ux.searchHint')} onClick={() => setMenuOpen(false)}>
                   <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
                     <circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" />
                   </svg>
@@ -135,6 +168,7 @@ export function Layout({ children }: { children: ReactNode }) {
       </main>
 
       <XpPopup />
+      <BackToTop onClick={() => { window.scrollTo(0, 0); mainRef.current?.focus({ preventScroll: true }); }} />
 
       <footer className="site-footer">
         <div className="footer-inner">

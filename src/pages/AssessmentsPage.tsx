@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { getExams } from '../content/exams';
 import { getScenarios } from '../content/scenarios';
 import { COURSE_BY_ID } from '../content/registry';
@@ -14,14 +14,26 @@ export default function AssessmentsPage() {
   const examAttempts = data.attempts.filter((a) => a.kind === 'exam');
   const exams = getExams(lang);
   const scenarios = getScenarios(lang);
+  const [params, setParams] = useSearchParams();
+  const only = params.get('type') ?? '';
+  const kinds = (['module', 'transversal', 'mock', 'path'] as const).filter((k) => exams.some((e) => e.kind === k));
+  const chips = [
+    { id: '', label: t('ux.assess.all') },
+    ...kinds.map((k) => ({ id: k as string, label: t(`assess.kind.${k}` as const) })),
+    ...(scenarios.length ? [{ id: 'scenario', label: t('assess.scenarios') }] : []),
+  ];
 
   return (
     <div>
       <h1>{t('assess.title')}</h1>
       <p className="lead">{t('assess.lead')}</p>
-      {(['module', 'transversal', 'mock', 'path'] as const).map((kind) => {
+      <div className="chips" role="group" aria-label={t('ux.assess.filter')}>
+        {chips.map((c) => (
+          <button key={c.id} type="button" className="btn btn-small" aria-pressed={only === c.id} onClick={() => setParams(c.id ? { type: c.id } : {}, { replace: true })}>{c.label}</button>
+        ))}
+      </div>
+      {kinds.filter((k) => !only || only === k).map((kind) => {
         const list = exams.filter((e) => e.kind === kind);
-        if (!list.length) return null;
         return (
           <section key={kind} aria-labelledby={`k-${kind}`}>
             <h2 id={`k-${kind}`}>{t(`assess.kind.${kind}` as const)}</h2>
@@ -51,7 +63,7 @@ export default function AssessmentsPage() {
         );
       })}
 
-      {scenarios.length > 0 && (
+      {scenarios.length > 0 && (!only || only === 'scenario') && (
         <section aria-labelledby="k-scenario">
           <h2 id="k-scenario">{t('assess.scenarios')}</h2>
           <p className="muted">{t('assess.scenarios.help')}</p>

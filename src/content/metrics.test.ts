@@ -208,7 +208,8 @@ function render(): string {
   return L.join('\n');
 }
 
-describe('métriques de contenu', () => {
+// Ces contrôles relisent toutes les leçons et banques : lents quand la suite tourne en parallèle.
+describe('métriques de contenu', { timeout: 30_000 }, () => {
   it('chaque paire quasi identique a été examinée', () => {
     const pending = nearDuplicates(0.5).filter((d) => !REVIEWED[`${d.a} | ${d.b}`]).map((d) => `${d.a} | ${d.b}`);
     expect(pending, pending.join('\n')).toEqual([]);

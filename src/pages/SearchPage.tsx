@@ -1,4 +1,4 @@
-import { useEffect, useId, useMemo, useState } from 'react';
+import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { loadSearchIndex, searchDocs, type SearchDoc, type SearchKind } from '../lib/contentIndex';
 import { usePageTitle } from '../lib/usePageTitle';
@@ -14,6 +14,12 @@ export default function SearchPage() {
   const [loaded, setLoaded] = useState<{ lang: string; docs: SearchDoc[] } | null>(null);
   const [error, setError] = useState(false);
   const inputId = useId();
+  const inputRef = useRef<HTMLInputElement>(null);
+  // Le curseur est prêt à la saisie (après la mise au point du contenu principal par la mise en page).
+  useEffect(() => {
+    const f = requestAnimationFrame(() => inputRef.current?.focus({ preventScroll: true }));
+    return () => cancelAnimationFrame(f);
+  }, []);
   const docs = loaded?.lang === lang ? loaded.docs : null;
 
   useEffect(() => {
@@ -34,6 +40,7 @@ export default function SearchPage() {
         <label htmlFor={inputId}>{t('search.label')}</label>
         <input
           id={inputId}
+          ref={inputRef}
           className="input"
           type="search"
           value={q}

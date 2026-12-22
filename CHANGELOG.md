@@ -2,6 +2,11 @@
 
 Historique synthétique des versions et des évolutions importantes. Le détail se lit dans l’historique Git de `main` ; l’état actuel est dans [PROJECT_STATUS.md](PROJECT_STATUS.md). Les dates sont celles des commits ; les numéros de version sont ceux de `package.json` (V1.0.0, V1.4.3, V1.6.2, V1.6.3, V1.6.4 : aucun autre numéro n’a été publié).
 
+## Non publié — ergonomie et moteur AI Lab 2.1.0
+
+- **Ergonomie** : menu complet à partir de 1001 px (au lieu du bouton « Menu » jusqu’à 1280 px) ; accueil avec « Votre prochaine étape » ; pages de cours avec un bouton « Commencer / Reprendre la leçon » ; catalogue trié par discipline puis niveau, 24 cours à la fois, réinitialisation des filtres, cartographie repliée par défaut ; recherche de laboratoires ; filtre par type d’évaluation ; touche « / » pour la recherche ; bouton de retour en haut.
+- **AI Lab, moteur 2.1.0** : « aucun… sans X » n’est plus lu comme une absence de X ; un « non applicable » sans justification n’est plus accepté ; la phrase la plus détaillée est retenue comme preuve ; une section qui déclare son propre sujet inexistant est signalée ; un document portant une contradiction majeure n’est plus validé ; les généralisations attribuées à un texte réglementaire sont signalées « à vérifier à la source », sans effet sur la note. Les rapports déjà enregistrés restent lisibles ; une note obtenue avec le moteur 2.0.0 peut différer avec le 2.1.0.
+
 ## V1.6.7 — navigation, Formation et CTF
 
 > Décision du propriétaire : cette mise à jour est la V1.6.7 officielle. La consolidation documentaire fusionnée auparavant sous le même numéro est conservée ci-dessous comme première étape de la V1.6.7 (aucun autre changement de numéro).

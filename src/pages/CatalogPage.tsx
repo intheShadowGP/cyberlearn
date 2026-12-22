@@ -12,6 +12,8 @@ import { normalizeShort } from '../lib/quiz';
 import { usePageTitle } from '../lib/usePageTitle';
 import { useI18n, type MsgKey } from '../i18n';
 
+const PAGE = 24;
+
 type StatusFilter = 'all' | 'todo' | 'started' | 'validated';
 
 export default function CatalogPage() {
@@ -27,7 +29,11 @@ export default function CatalogPage() {
   const freeMode = effectiveFreeMode(data.profile[0]?.onboarding, prefs.freeMode);
   const progress = useMemo(() => progressMap(data.progress), [data.progress]);
   const ids = { q: useId(), m: useId(), l: useId(), s: useId() };
-  const [showMap, setShowMap] = useState(true);
+  const [mapOpen, setMapOpen] = useState<boolean | null>(null);
+  const [limit, setLimit] = useState(PAGE);
+  const filtering = !!(q || moduleF || levelF || statusF !== 'all');
+  // Repliée par défaut ; ouverte quand une discipline est choisie (elle ne montre alors que celle-ci).
+  const showMap = mapOpen ?? !!moduleF;
   const modules = getModules(lang);
   const courses = getCourses(lang);
 
@@ -36,6 +42,7 @@ export default function CatalogPage() {
     if (value) next.set(key, value);
     else next.delete(key);
     setParams(next, { replace: true });
+    setLimit(PAGE);
   };
 
   const filtered = courses.filter((c) => {
@@ -50,7 +57,9 @@ export default function CatalogPage() {
       return normalizeShort(q).split(' ').every((w) => hay.includes(w));
     }
     return true;
-  });
+  })
+    // Ordre d’apprentissage : par discipline, puis niveau, les cours d’entrée avant ceux qui en dépendent.
+    .sort((a, b) => a.module.localeCompare(b.module) || a.level - b.level || a.prerequisites.length - b.prerequisites.length);
 
   const covered = useMemo(() => {
     const m = new Map<string, string>();
@@ -102,18 +111,26 @@ export default function CatalogPage() {
       </form>
 
       <p role="status" className="muted">{tp('catalog.results', filtered.length)}</p>
+      {filtering && (
+        <button type="button" className="btn btn-small" onClick={() => { setParams({}, { replace: true }); setLimit(PAGE); }}>{t('ux.resetFilters')}</button>
+      )}
       <ul className="card-grid">
-        {filtered.map((c) => (
+        {filtered.slice(0, limit).map((c) => (
           <li key={c.id}>
             <CourseCard course={c} progress={progress.get(c.id)} locked={!isUnlocked(c, progress, freeMode)} headingLevel="h2" />
           </li>
         ))}
       </ul>
+      {filtered.length > limit && (
+        <div className="more-row">
+          <button type="button" className="btn" onClick={() => setLimit((v) => v + PAGE)}>{t('ux.showMore', { n: filtered.length - limit })}</button>
+        </div>
+      )}
 
       <section aria-labelledby="map-title" className="topic-map">
         <div className="section-head">
           <h2 id="map-title">{t('catalog.map.title')}</h2>
-          <button type="button" className="btn btn-small" aria-expanded={showMap} onClick={() => setShowMap((v) => !v)}>
+          <button type="button" className="btn btn-small" aria-expanded={showMap} onClick={() => setMapOpen(!showMap)}>
             {showMap ? t('catalog.map.hide') : t('catalog.map.show')}
           </button>
         </div>

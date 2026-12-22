@@ -2,7 +2,7 @@
 
 État réel et actuel, vérifiable dans le dépôt. Historique : [CHANGELOG.md](CHANGELOG.md). Règles et décisions de conception : [PROJECT_RULES.md](PROJECT_RULES.md). Chiffres détaillés et générés : [docs/CURRICULUM.md](docs/CURRICULUM.md) et [docs/QUALITY_METRICS.md](docs/QUALITY_METRICS.md).
 
-**Version affichée : V1.6.7** (site : https://intheshadowgp.github.io/cyberlearn/, publié depuis `main` par GitHub Actions). Contenu et évolutions : [CHANGELOG.md](CHANGELOG.md).
+**Version affichée : V1.6.7** (site : https://xn--cyber-acadmie-khb.fr/, soit cyber-académie.fr, vers lequel redirige https://intheshadowgp.github.io/cyberlearn/ ; publié depuis `main` par GitHub Actions). Contenu et évolutions : [CHANGELOG.md](CHANGELOG.md).
 
 ## Navigation, Formation et CTF (branche `feature/v1.6.7-navigation-formation-ctf`, non fusionnée)
 
@@ -28,11 +28,11 @@ Cours, évaluations et examens, parcours, progression persistante (IndexedDB), c
 
 ## AI Lab (intégré à `main`, V1.6.6)
 
-AI Lab est une fonctionnalité de CyberAcadémie présente sur `main` (développement initial le 2026-12-15, puis fiabilisation V1.6.6 fusionnée dans `main`). Aucune branche de fonctionnalité AI Lab n'est en attente de fusion. Six laboratoires documentaires GRC (PSSI, PCA, PRA, audit interne ISO 27001, EBIOS RM, TPRM) : l'apprenant rédige un livrable, un **moteur déterministe local** (version 2.0.0, sans modèle d'IA ni API) l'évalue sur un barème de 100 points (12 critères par laboratoire, 72 au total, seuil de 70), avec preuves localisées, indicateur de confiance, matrice de traçabilité critères ↔ exigences, historique et comparaison de deux tentatives. Magasin IndexedDB `aiLab` (schéma v3), sauvegarde au format 3. Ces six laboratoires **n'entrent pas** dans le décompte des **43 laboratoires techniques** ni dans l'XP.
+AI Lab est une fonctionnalité de CyberAcadémie présente sur `main` (développement initial le 2026-12-15, puis fiabilisation V1.6.6 fusionnée dans `main`). Aucune branche de fonctionnalité AI Lab n'est en attente de fusion. Six laboratoires documentaires GRC (PSSI, PCA, PRA, audit interne ISO 27001, EBIOS RM, TPRM) : l'apprenant rédige un livrable, un **moteur déterministe local** (version 2.1.0, sans modèle d'IA ni API) l'évalue sur un barème de 100 points (12 critères par laboratoire, 72 au total, seuil de 70), avec preuves localisées, indicateur de confiance, matrice de traçabilité critères ↔ exigences, historique et comparaison de deux tentatives. Magasin IndexedDB `aiLab` (schéma v3), sauvegarde au format 3. Ces six laboratoires **n'entrent pas** dans le décompte des **43 laboratoires techniques** ni dans l'XP.
 
 | Donnée | Valeur | Source de vérité |
 | --- | --- | --- |
-| Version du moteur | 2.0.0 | `src/core/ai-lab/engine.ts` (`ENGINE_VERSION`) |
+| Version du moteur | 2.1.0 | `src/core/ai-lab/engine.ts` (`ENGINE_VERSION`) |
 | Corpus de test | 87 documents fictifs (27 d'origine + 60 dérivés) | `src/core/ai-lab/__fixtures__/`, `docs/ai-lab-eval/engine-results.json` |
 | Références recensées | 20 : 10 vérifiées, 9 partielles, 1 remplacée | `src/data/ai-lab/references/`, `docs/AI_LAB_REFERENCE_CATALOG.md` |
 
