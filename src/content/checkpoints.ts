@@ -44,6 +44,13 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
     'orchestration': ['virt-q34', 'virt-q35'],
     'choix': ['virt-q36', 'virt-q38'],
   },
+  'b-analyse-paquets': {
+    'point': ['b-pkt-q2', 'b-pkt-q3'],
+    'filtres': ['b-pkt-q7', 'b-pkt-q8'],
+    'tcp': ['b-pkt-q19', 'b-pkt-q15'],
+    'dnstls': ['b-pkt-q21', 'b-pkt-q22'],
+    'cadre': ['b-pkt-q38', 'b-pkt-q27'],
+  },
   'b-commutation-vlan-ipv6': {
     'commutation': ['cvi-q1', 'cvi-q22'],
     'vlan': ['cvi-q5', 'cvi-q23'],
@@ -171,6 +178,14 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
     'certificats': ['wsp-q8', 'wsp-q28'],
     'hardening': ['wsp-q31', 'wsp-q12'],
     'supervision': ['wsp-q14', 'wsp-q37'],
+  },
+  'e-certificats-exploitation': {
+    'champs': ['e-cert-q2', 'e-cert-q1'],
+    'cle': ['e-cert-q10', 'e-cert-q9'],
+    'acme': ['e-cert-q15', 'e-cert-q14'],
+    'expiration': ['e-cert-q22', 'e-cert-q24'],
+    'revocation': ['e-cert-q26', 'e-cert-q28'],
+    'interne': ['e-cert-q39', 'e-cert-q35'],
   },
   'e-chiffrement-tls-pki': {
     'symetrique': ['crypt-q3', 'crypt-q1'],

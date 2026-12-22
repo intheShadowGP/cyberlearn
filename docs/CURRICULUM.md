@@ -11,8 +11,8 @@
 | Disciplines avec au moins un cours | 19 |
 | Sujets cartographiés | 466 |
 | Sujets abordés dans au moins un cours (déclaratif) | 466 |
-| Cours complets | 107 |
-| Questions de cours (avec correction) | 4391 |
+| Cours complets | 109 |
+| Questions de cours (avec correction) | 4473 |
 | Laboratoires | 43 |
 | Parcours | 13 |
 | Évaluations transversales, examens blancs et finaux | 38 |
@@ -23,10 +23,10 @@
 | Discipline | Cours | Niveaux | Sujets abordés / cartographiés |
 | --- | --- | --- | --- |
 | A. Fondamentaux de l'informatique | 5 | 1, 2, 3, 4 | 16 / 16 |
-| B. Réseaux informatiques | 6 | 1, 2, 3, 4 | 36 / 36 |
+| B. Réseaux informatiques | 7 | 1, 2, 3, 4 | 36 / 36 |
 | C. Linux | 5 | 1, 2, 3, 4 | 22 / 22 |
 | D. Windows et Windows Server | 5 | 1, 2, 3, 4 | 25 / 25 |
-| E. Cryptographie | 5 | 1, 2, 3, 4 | 25 / 25 |
+| E. Cryptographie | 6 | 1, 2, 3, 4 | 25 / 25 |
 | F. Sécurité Web | 5 | 1, 2, 3, 4 | 27 / 27 |
 | G. Programmation et sécurité du code | 4 | 1, 2, 3, 4 | 23 / 23 |
 | H. Sécurité offensive et pentest | 4 | 1, 2, 3, 4 | 34 / 34 |
@@ -53,6 +53,7 @@
 | Base de confiance, isolation et architecture de sécurité d’une plateforme (`a-isolation-confiance-plateforme`) | A | 4 · Expert | 120 min | 6 | 40 | 2 | 4 |
 | Modèles OSI et TCP/IP : comment circulent les données (`b-osi-tcpip`) | B | 1 · Débutant | 80 min | 7 | 44 | 2 | 4 |
 | Adressage IPv4 et découpage en sous-réseaux (`b-ipv4-subnetting`) | B | 2 · Intermédiaire | 95 min | 8 | 44 | 3 | 4 |
+| Analyse de paquets : lire une capture avec tcpdump et Wireshark (`b-analyse-paquets`) | B | 2 · Intermédiaire | 75 min | 5 | 41 | 2 | 4 |
 | Commutation, VLAN et IPv6 : la couche 2 et le nouvel adressage (`b-commutation-vlan-ipv6`) | B | 2 · Intermédiaire | 105 min | 5 | 40 | 2 | 5 |
 | Routage, DNS, DHCP et NAT : acheminer les paquets entre réseaux (`b-routage-dns-dhcp-nat`) | B | 2 · Intermédiaire | 120 min | 6 | 40 | 3 | 5 |
 | Périmètre réseau : pare-feu, détection, VPN, Wi-Fi et architecture sécurisée (`b-perimetre-vpn-wifi`) | B | 3 · Avancé | 120 min | 5 | 40 | 3 | 5 |
@@ -68,6 +69,7 @@
 | Windows Server : services d’infrastructure, PKI et durcissement (`d-windows-server-pki-durcissement`) | D | 3 · Avancé | 130 min | 6 | 40 | 3 | 6 |
 | Windows et Active Directory : durcissement avancé, détection et réponse (`d-windows-defense-avancee`) | D | 4 · Expert | 150 min | 6 | 40 | 3 | 6 |
 | Cryptographie : comprendre chiffrer, hacher, signer et authentifier (`e-crypto-fondamentaux`) | E | 1 · Débutant | 100 min | 6 | 40 | 3 | 4 |
+| Certificats au quotidien : émettre, renouveler, révoquer (`e-certificats-exploitation`) | E | 2 · Intermédiaire | 70 min | 6 | 41 | 2 | 4 |
 | Hachage, HMAC et stockage sécurisé des mots de passe (`e-hachage-mots-de-passe`) | E | 2 · Intermédiaire | 115 min | 6 | 40 | 3 | 7 |
 | Chiffrement, TLS et PKI : protéger les données en transit et au repos (`e-chiffrement-tls-pki`) | E | 3 · Avancé | 140 min | 6 | 40 | 3 | 7 |
 | Cryptographie appliquée avancée : protocoles, implémentation, clés et transition post-quantique (`e-crypto-appliquee-avancee`) | E | 4 · Expert | 150 min | 6 | 40 | 3 | 6 |

@@ -7,15 +7,15 @@
 
 | Mesure | Valeur |
 | --- | --- |
-| Cours | 107 |
-| Mots de leçon, médiane (FR) | 1766 |
-| Mots de leçon, minimum / maximum (FR) | 1106 / 2613 |
-| Cours de moins de 1 500 mots (FR) | 1 |
+| Cours | 109 |
+| Mots de leçon, médiane (FR) | 1759 |
+| Mots de leçon, minimum / maximum (FR) | 1063 / 2613 |
+| Cours de moins de 1 500 mots (FR) | 3 |
 | Rapport mots EN / FR, minimum – maximum | 0.79 – 0.94 |
 | Cours avec au moins un exercice lié à un laboratoire | 36 |
 | Cours sans aucune ressource externe HTTPS | 0 |
 | Questions à choix avec « pourquoi c’est faux » (moyenne des cours) | 100 % |
-| Explications de mauvaises réponses creuses (« Sans rapport. », « Ce n’est pas son rôle. »), sur le total (FR) | 0 sur 7406 |
+| Explications de mauvaises réponses creuses (« Sans rapport. », « Ce n’est pas son rôle. »), sur le total (FR) | 0 sur 7578 |
 | Paires de questions quasi identiques entre cours (similarité ≥ 0,5) | 22 |
 
 ## Par cours
@@ -29,6 +29,7 @@
 | `a-isolation-confiance-plateforme` | A | 4 | 6 | 1734 | 1527 | 2 | 0 | 4 | 4 | 40 | U23 M5 VF6 C3 O3 | 100 % | 5 |
 | `b-osi-tcpip` | B | 1 | 7 | 1644 | 1540 | 2 | 0 | 4 | 4 | 44 | U24 C6 VF7 M5 O2 | 100 % | 5 |
 | `b-ipv4-subnetting` | B | 2 | 8 | 1891 | 1740 | 3 | 1 | 4 | 3 | 44 | U24 C7 M4 VF6 O3 | 100 % | 5 |
+| `b-analyse-paquets` | B | 2 | 5 | 1081 | 954 | 2 | 0 | 4 | 4 | 41 | U27 VF6 M3 C3 O2 | 100 % | 5 |
 | `b-commutation-vlan-ipv6` | B | 2 | 5 | 1722 | 1525 | 2 | 0 | 5 | 5 | 40 | U23 VF7 C4 M4 O2 | 100 % | 5 |
 | `b-routage-dns-dhcp-nat` | B | 2 | 6 | 2331 | 2112 | 3 | 1 | 5 | 5 | 40 | U17 C6 VF8 M6 O3 | 100 % | 5 |
 | `b-perimetre-vpn-wifi` | B | 3 | 5 | 2033 | 1826 | 3 | 1 | 5 | 5 | 40 | U17 VF9 M6 C5 O3 | 100 % | 5 |
@@ -44,6 +45,7 @@
 | `d-windows-server-pki-durcissement` | D | 3 | 6 | 2189 | 1880 | 3 | 0 | 6 | 6 | 40 | U16 VF9 M7 C5 O3 | 100 % | 5 |
 | `d-windows-defense-avancee` | D | 4 | 6 | 2490 | 2219 | 3 | 0 | 6 | 6 | 40 | U18 VF7 C6 M6 O3 | 100 % | 6 |
 | `e-crypto-fondamentaux` | E | 1 | 6 | 1839 | 1646 | 3 | 1 | 4 | 4 | 40 | U20 VF9 C6 M3 O2 | 100 % | 6 |
+| `e-certificats-exploitation` | E | 2 | 6 | 1063 | 961 | 2 | 0 | 4 | 4 | 41 | U27 VF7 C3 M2 O2 | 100 % | 5 |
 | `e-hachage-mots-de-passe` | E | 2 | 6 | 1985 | 1725 | 3 | 1 | 7 | 7 | 40 | U17 VF8 M6 C6 O3 | 100 % | 6 |
 | `e-chiffrement-tls-pki` | E | 3 | 6 | 2375 | 2138 | 3 | 1 | 7 | 7 | 40 | U16 VF8 M6 C7 O3 | 100 % | 6 |
 | `e-crypto-appliquee-avancee` | E | 4 | 6 | 2613 | 2344 | 3 | 0 | 6 | 6 | 40 | U19 VF7 M5 C6 O3 | 100 % | 6 |
