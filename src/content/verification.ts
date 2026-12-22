@@ -131,6 +131,8 @@ export const VERIFICATION: Record<string, VerificationSheet> = {
   'b-analyse-paquets': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["RFC 9293 (TCP)","Manuels tcpdump et pcap-filter","Guide de l’utilisateur Wireshark"], evolving: ["Déploiement du chiffrement du SNI et du DNS chiffré"] },
   'e-certificats-exploitation': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["RFC 5280","RFC 8555 (ACME)","RFC 8659 (CAA)"], evolving: ["Durée maximale de validité des certificats publics","Recours à OCSP selon les autorités et les clients"] },
   'g-git-securite': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["Documentation Git (git-scm.com)","Aide-mémoire OWASP sur les secrets"], evolving: ["Fonctions de protection de branche et d’analyse de secrets selon les plateformes"] },
+  'o-cycle-vie-acces': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["NIST SP 800-53 Rev. 5","Aide-mémoire OWASP sur l’autorisation"], evolving: ["Fonctions d’automatisation des outils de gestion des identités"] },
+  'i-siem-correlation': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["NIST SP 800-92","MITRE ATT&CK (T1110.003)","Format Sigma (SigmaHQ)"], evolving: ["Fonctions et schémas de normalisation propres à chaque produit"] },
 };
 
 /** Fiche dans la langue demandée : les textes anglais remplacent les français quand ils existent. */

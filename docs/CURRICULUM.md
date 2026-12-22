@@ -11,8 +11,8 @@
 | Disciplines avec au moins un cours | 19 |
 | Sujets cartographiés | 466 |
 | Sujets abordés dans au moins un cours (déclaratif) | 466 |
-| Cours complets | 110 |
-| Questions de cours (avec correction) | 4514 |
+| Cours complets | 112 |
+| Questions de cours (avec correction) | 4598 |
 | Laboratoires | 43 |
 | Parcours | 13 |
 | Évaluations transversales, examens blancs et finaux | 38 |
@@ -30,13 +30,13 @@
 | F. Sécurité Web | 5 | 1, 2, 3, 4 | 27 / 27 |
 | G. Programmation et sécurité du code | 5 | 1, 2, 3, 4 | 23 / 23 |
 | H. Sécurité offensive et pentest | 4 | 1, 2, 3, 4 | 34 / 34 |
-| I. Défense et SOC | 4 | 1, 2, 3, 4 | 26 / 26 |
+| I. Défense et SOC | 5 | 1, 2, 3, 4 | 26 / 26 |
 | J. Forensique numérique | 5 | 1, 2, 3, 4 | 17 / 17 |
 | K. Malware et reverse engineering | 4 | 1, 2, 3, 4 | 22 / 22 |
 | L. Sécurité Cloud | 9 | 1, 2, 3, 4 | 31 / 31 |
 | M. Gouvernance et conformité | 8 | 1, 2, 3, 4 | 28 / 28 |
 | N. Sécurité industrielle et IoT | 5 | 1, 2, 3, 4 | 21 / 21 |
-| O. Identité et contrôle d’accès | 5 | 1, 2, 3, 4 | 16 / 16 |
+| O. Identité et contrôle d’accès | 6 | 1, 2, 3, 4 | 16 / 16 |
 | P. Sécurité avancée et recherche | 5 | 1, 2, 3, 4 | 18 / 18 |
 | Q. Intelligence artificielle et cybersécurité | 9 | 1, 2, 3, 4 | 27 / 27 |
 | R. Méthodologies et certifications | 4 | 1, 2, 3, 4 | 15 / 15 |
@@ -89,6 +89,7 @@
 | Pentest : exécution en laboratoire, outillage et travail en équipe (`h-execution-outils-equipes`) | H | 3 · Avancé | 135 min | 7 | 40 | 3 | 5 |
 | Exercices adverses avancés : cadrage, émulation d’adversaire, chemins d’attaque et gouvernance (`h-pentest-avance`) | H | 4 · Expert | 150 min | 6 | 40 | 3 | 5 |
 | Défense et SOC : initiation aux journaux, aux alertes et aux premiers réflexes (`i-soc-initiation`) | I | 1 · Débutant | 90 min | 8 | 44 | 3 | 4 |
+| SIEM : collecter, normaliser et corréler les journaux (`i-siem-correlation`) | I | 2 · Intermédiaire | 75 min | 6 | 42 | 2 | 4 |
 | SOC : détection, triage d’alertes et réponse à incident (`i-soc-detection`) | I | 2 · Intermédiaire | 120 min | 6 | 40 | 3 | 4 |
 | Threat hunting et renseignement : chasser ce que les alertes ne voient pas (`i-threat-hunting`) | I | 3 · Avancé | 135 min | 7 | 40 | 3 | 5 |
 | Ingénierie de détection avancée et pilotage d’un SOC (`i-detection-avancee`) | I | 4 · Expert | 150 min | 6 | 40 | 3 | 5 |
@@ -124,6 +125,7 @@
 | Sécurité automobile et Profinet : véhicules connectés et bus industriels temps réel (`n-automobile-profinet`) | N | 3 · Avancé | 130 min | 7 | 40 | 3 | 5 |
 | Sécurité OT avancée : IEC 62443, architecture, analyse de risques, détection et résilience (`n-ot-securite-avancee`) | N | 4 · Expert | 140 min | 6 | 40 | 3 | 4 |
 | L’identité numérique pour débutants : mots de passe, MFA et droits d’accès (`o-identite-initiation`) | O | 1 · Débutant | 90 min | 8 | 44 | 3 | 3 |
+| Cycle de vie des accès : arrivées, mutations, départs et revues (`o-cycle-vie-acces`) | O | 2 · Intermédiaire | 70 min | 7 | 42 | 2 | 3 |
 | Gérer les accès au quotidien : annuaire, authentification, SSO et autorisations (`o-acces-pratique`) | O | 2 · Intermédiaire | 120 min | 8 | 43 | 3 | 3 |
 | Comptes à privilèges : PAM, administration sécurisée et gestion des secrets (`o-comptes-privileges-pam`) | O | 3 · Avancé | 125 min | 7 | 40 | 3 | 4 |
 | Identité : MFA, passkeys, OAuth 2.0, OpenID Connect et Zero Trust (`o-identite-mfa-oauth`) | O | 3 · Avancé | 135 min | 8 | 43 | 3 | 4 |

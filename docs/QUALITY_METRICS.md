@@ -7,15 +7,15 @@
 
 | Mesure | Valeur |
 | --- | --- |
-| Cours | 110 |
-| Mots de leçon, médiane (FR) | 1759 |
-| Mots de leçon, minimum / maximum (FR) | 1013 / 2613 |
-| Cours de moins de 1 500 mots (FR) | 4 |
+| Cours | 112 |
+| Mots de leçon, médiane (FR) | 1758 |
+| Mots de leçon, minimum / maximum (FR) | 997 / 2613 |
+| Cours de moins de 1 500 mots (FR) | 6 |
 | Rapport mots EN / FR, minimum – maximum | 0.79 – 0.94 |
 | Cours avec au moins un exercice lié à un laboratoire | 36 |
 | Cours sans aucune ressource externe HTTPS | 0 |
 | Questions à choix avec « pourquoi c’est faux » (moyenne des cours) | 100 % |
-| Explications de mauvaises réponses creuses (« Sans rapport. », « Ce n’est pas son rôle. »), sur le total (FR) | 0 sur 7656 |
+| Explications de mauvaises réponses creuses (« Sans rapport. », « Ce n’est pas son rôle. »), sur le total (FR) | 0 sur 7818 |
 | Paires de questions quasi identiques entre cours (similarité ≥ 0,5) | 22 |
 
 ## Par cours
@@ -65,6 +65,7 @@
 | `h-execution-outils-equipes` | H | 3 | 7 | 2005 | 1825 | 3 | 0 | 5 | 5 | 40 | U20 VF7 M6 O3 C4 | 100 % | 6 |
 | `h-pentest-avance` | H | 4 | 6 | 1868 | 1649 | 3 | 0 | 5 | 5 | 40 | U20 VF7 C5 M6 O2 | 100 % | 6 |
 | `i-soc-initiation` | I | 1 | 8 | 1694 | 1535 | 3 | 0 | 4 | 4 | 44 | U24 VF7 C6 M5 O2 | 100 % | 6 |
+| `i-siem-correlation` | I | 2 | 6 | 997 | 833 | 2 | 0 | 4 | 4 | 42 | U24 VF8 M5 C3 O2 | 100 % | 5 |
 | `i-soc-detection` | I | 2 | 6 | 1766 | 1586 | 3 | 1 | 4 | 4 | 40 | U21 M6 C5 VF6 O2 | 100 % | 6 |
 | `i-threat-hunting` | I | 3 | 7 | 1817 | 1584 | 3 | 0 | 5 | 5 | 40 | U20 VF7 C5 M6 O2 | 100 % | 6 |
 | `i-detection-avancee` | I | 4 | 6 | 1682 | 1489 | 3 | 1 | 5 | 5 | 40 | U20 VF7 C5 M6 O2 | 100 % | 6 |
@@ -100,6 +101,7 @@
 | `n-automobile-profinet` | N | 3 | 7 | 1747 | 1498 | 3 | 0 | 5 | 5 | 40 | U20 VF7 M6 O2 C5 | 100 % | 6 |
 | `n-ot-securite-avancee` | N | 4 | 6 | 1517 | 1325 | 3 | 0 | 4 | 4 | 40 | U20 VF7 M6 C5 O2 | 100 % | 6 |
 | `o-identite-initiation` | O | 1 | 8 | 1654 | 1414 | 3 | 1 | 3 | 3 | 44 | U23 VF7 C6 M6 O2 | 100 % | 6 |
+| `o-cycle-vie-acces` | O | 2 | 7 | 1129 | 967 | 2 | 0 | 3 | 3 | 42 | U24 VF9 M4 C3 O2 | 100 % | 5 |
 | `o-acces-pratique` | O | 2 | 8 | 1769 | 1536 | 3 | 0 | 3 | 3 | 43 | U22 VF7 C6 M6 O2 | 100 % | 6 |
 | `o-comptes-privileges-pam` | O | 3 | 7 | 1678 | 1434 | 3 | 0 | 4 | 4 | 40 | M6 U20 VF7 C5 O2 | 100 % | 6 |
 | `o-identite-mfa-oauth` | O | 3 | 8 | 1812 | 1575 | 3 | 1 | 4 | 4 | 43 | U22 M6 VF7 C6 O2 | 100 % | 5 |

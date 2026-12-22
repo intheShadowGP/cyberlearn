@@ -115,4 +115,6 @@ export const VERIFICATION_EN: Record<string, { versions: string[]; evolving: str
   'b-analyse-paquets': { versions: ["RFC 9293 (TCP)","tcpdump and pcap-filter manuals","Wireshark User’s Guide"], evolving: ["Deployment of encrypted SNI and encrypted DNS"] },
   'e-certificats-exploitation': { versions: ["RFC 5280","RFC 8555 (ACME)","RFC 8659 (CAA)"], evolving: ["Maximum validity of public certificates","Use of OCSP depending on authorities and clients"] },
   'g-git-securite': { versions: ["Git documentation (git-scm.com)","OWASP secrets cheat sheet"], evolving: ["Branch protection and secret scanning features depending on platforms"] },
+  'o-cycle-vie-acces': { versions: ["NIST SP 800-53 Rev. 5","OWASP authorization cheat sheet"], evolving: ["Automation features of identity management tools"] },
+  'i-siem-correlation': { versions: ["NIST SP 800-92","MITRE ATT&CK (T1110.003)","Sigma format (SigmaHQ)"], evolving: ["Features and normalisation schemas specific to each product"] },
 };

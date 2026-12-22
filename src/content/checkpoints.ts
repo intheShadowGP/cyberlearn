@@ -358,6 +358,14 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
     'reponse': ['ida-q31', 'ida-q29'],
     'pilotage': ['ida-q35', 'ida-q39'],
   },
+  'i-siem-correlation': {
+    'sources': ['i-siem-q1', 'i-siem-q5'],
+    'chaine': ['i-siem-q8', 'i-siem-q10'],
+    'temps': ['i-siem-q15', 'i-siem-q17'],
+    'regles': ['i-siem-q20', 'i-siem-q24'],
+    'qualite': ['i-siem-q26', 'i-siem-q30'],
+    'exploiter': ['i-siem-q36', 'i-siem-q38'],
+  },
   'i-soc-detection': {
     'soc': ['soc-q32', 'soc-q2'],
     'triage': ['soc-q35', 'soc-q17'],
@@ -675,6 +683,15 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
     'gouvernance': ['pam-q37', 'pam-q14'],
     'detection': ['pam-q17', 'pam-q19'],
     'escalade': ['pam-q25', 'pam-q24'],
+  },
+  'o-cycle-vie-acces': {
+    'cycle': ['o-life-q2', 'o-life-q1'],
+    'depart': ['o-life-q4', 'o-life-q3'],
+    'roles': ['o-life-q9', 'o-life-q10'],
+    'demandes': ['o-life-q18', 'o-life-q22'],
+    'comptes': ['o-life-q26', 'o-life-q24'],
+    'revues': ['o-life-q33', 'o-life-q31'],
+    'journal': ['o-life-q38', 'o-life-q41'],
   },
   'o-identite-avancee': {
     'architecture': ['oia-q1', 'oia-q5'],
