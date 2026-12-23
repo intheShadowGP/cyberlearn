@@ -220,15 +220,15 @@
 
 | Parcours | Cours | Laboratoires |
 | --- | --- | --- |
-| Parcours débutant | 15 | 3 |
-| Administrateur systèmes et réseaux sécurité | 21 | 5 |
-| Analyste SOC | 17 | 4 |
-| Pentesteur | 20 | 5 |
-| Ingénieur cybersécurité | 31 | 3 |
-| Investigation numérique (forensic) | 16 | 4 |
+| Parcours débutant | 16 | 3 |
+| Administrateur systèmes et réseaux sécurité | 27 | 5 |
+| Analyste SOC | 22 | 4 |
+| Pentesteur | 23 | 5 |
+| Ingénieur cybersécurité | 33 | 3 |
+| Investigation numérique (forensic) | 18 | 4 |
 | Sécurité cloud | 20 | 1 |
-| Gouvernance, risques et conformité (GRC) | 35 | 2 |
-| DevSecOps | 30 | 3 |
+| Gouvernance, risques et conformité (GRC) | 37 | 2 |
+| DevSecOps | 33 | 3 |
 | Sécurité industrielle et IoT | 14 | 3 |
 | Responsable conformité et DPO numérique | 19 | 2 |
 | Sécurité et gouvernance de l’IA | 20 | 2 |
