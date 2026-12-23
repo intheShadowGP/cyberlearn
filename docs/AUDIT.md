@@ -90,7 +90,7 @@ Audit indépendant réalisé par Fable 5.2 via `/advisor` (une première tentati
 
 - Couverture : 15 disciplines sur 18 avec un seul cours ; un seul cours de niveau expert ; 194 sujets « à venir ».
 - Fichiers de corrections téléchargeables ; CSP en balise meta (pas de `frame-ancestors`).
-- Aucune relecture du contenu par un expert tiers ; quelques faits encore non revérifiés (FACT-CHECK.md).
+- Relecture du contenu par des professionnels en cours ; quelques faits encore non revérifiés (FACT-CHECK.md).
 
 ### Non vérifié par l’auditeur
 

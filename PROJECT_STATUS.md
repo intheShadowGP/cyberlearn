@@ -44,10 +44,10 @@ Limites propres à AI Lab : analyse lexicale, structurelle et contextuelle déte
 
 ## Limites connues et risques résiduels
 
-- **VP1.6.9** : les ajouts aux cours et les 17 nouveaux laboratoires n’ont pas été confrontés aux sources primaires (sauf les RFC listées dans FACT-CHECK) ni relus par un tiers.
-- **Aucune relecture du contenu par un expert tiers.** Les fiches de vérification ne revendiquent qu’une confrontation du rédacteur à des sources.
+- **VP1.6.9** : les ajouts aux cours et les 17 nouveaux laboratoires n’ont pas été confrontés aux sources primaires (sauf les RFC listées dans FACT-CHECK) ; leur relecture par des professionnels est en cours.
+- **Relecture du contenu par des professionnels en cours.** Les fiches de vérification ne revendiquent qu’une confrontation du rédacteur à des sources.
 - **Faits non vérifiés à la source primaire** : ISO/IEC 27001 annexe A et versions des normes ISO (sites inaccessibles), événement Windows 7045 (partiel), plugins Volatility et commandes The Sleuth Kit (en partie), HDS, SecNumCloud, MITRE ATLAS, et les points listés pour les 12 cours d’extension (FIPS 206, NIST IR 8547 finale, textes EUR-Lex de NIS2, DORA et RGPD non relus ce jour-là). Détail et dates : [docs/FACT-CHECK.md](docs/FACT-CHECK.md).
-- **Laboratoires** : simulations et analyses de données préenregistrées, pas d’exécution d’outils réels. Quatre laboratoires évaluables (Kubernetes, chaîne d’approvisionnement, audit ISO 27001, crise cyber) couvrent quatre des 12 cours d’extension ; les barèmes d’audit et de crise n’ont pas été relus par un praticien.
+- **Laboratoires** : simulations et analyses de données préenregistrées, pas d’exécution d’outils réels. Quatre laboratoires évaluables (Kubernetes, chaîne d’approvisionnement, audit ISO 27001, crise cyber) couvrent quatre des 12 cours d’extension ; la relecture des barèmes d’audit et de crise par un praticien est en cours.
 - **Firefox** non exécutable sur le poste de développement (erreur Windows de configuration côte-à-côte) : exécuté en CI.
 - **Liens externes** : `scripts/linkcheck.mjs` laisse environ 7 à 9 liens non confirmés (protections anti-robot 403 ou 525 sur iso.org, unece.org, uefi.org, modbus.org, etsi.org ; EUR-Lex renvoie HTTP 202 sans corps). Ce ne sont pas des liens prouvés morts.
 - **Test e2e** « cours : leçon avant questions » : instable lors d’un audit (échec en suite complète, succès seul ; séquence `page.reload()` puis `page.goto`), durci depuis, cause non confirmée.
@@ -71,7 +71,7 @@ Chaque domaine est noté de 0 à 10 ; la note globale est la moyenne pondérée.
 | Laboratoires pratiques | 12 | 6,0 | 6,0 | 9,0 |
 | Fiabilité pédagogique | 8 | 6,5 | 7,5 | 9,0 |
 
-Note initiale : **7,40 / 10**. Avec le tableau ci-dessus, la note du 2026-11-27 se calcule à **7,54 / 10**. L’ancienne feuille de route annonçait **7,92 / 10** en ajoutant des relèvements (qualité des cours +0,5, laboratoires +2,5) jamais reportés dans son propre tableau : cet écart n’a pas été tranché, le chiffre de 7,92 n’est donc pas confirmé. Dans tous les cas, l’objectif de 9,2 n’est pas atteint : il manque la profondeur des leçons, la fiabilité (faits à la source primaire, relecture tierce) et une organisation pédagogique mesurée.
+Note initiale : **7,40 / 10**. Avec le tableau ci-dessus, la note du 2026-11-27 se calcule à **7,54 / 10**. L’ancienne feuille de route annonçait **7,92 / 10** en ajoutant des relèvements (qualité des cours +0,5, laboratoires +2,5) jamais reportés dans son propre tableau : cet écart n’a pas été tranché, le chiffre de 7,92 n’est donc pas confirmé. Dans tous les cas, l’objectif de 9,2 n’est pas atteint : il manque la profondeur des leçons, la fiabilité (faits à la source primaire, relecture tierce en cours) et une organisation pédagogique mesurée.
 
 Ancrages mesurables (mêmes seuils pour toute nouvelle notation) :
 
@@ -92,18 +92,18 @@ Ancrages mesurables (mêmes seuils pour toute nouvelle notation) :
 | Organisation pédagogique | 12 | 8,0 | 8,0 | Liaisons testées, mais progression et parcours non mesurés |
 | Accessibilité fonctionnelle | 8 | 8,0 | 8,0 | Contrôles automatisés seulement, aucun essai avec un lecteur d’écran |
 | Prise en main et onboarding | 7 | 7,5 | 7,5 | Inchangé |
-| Qualité des cours | 16 | 7,0 | 8,0 | 124 cours sur 124 à 1 800 mots ou plus ; sans relecture tierce, 9 est exclu |
+| Qualité des cours | 16 | 7,0 | 8,0 | 124 cours sur 124 à 1 800 mots ou plus ; relecture tierce en cours, pas encore consignée : 9 non atteint |
 | Profondeur des programmes | 12 | 7,5 | 8,0 | Médiane 1 811, minimum 1 800 ; 9 exige une médiane de 2 200 |
-| Laboratoires pratiques | 12 | 6,0 | 8,5 | 60 laboratoires, 19 disciplines sur 19, 100 cours sur 124 reliés ; simulations non relues, d’où moins de 9 |
+| Laboratoires pratiques | 12 | 6,0 | 8,5 | 60 laboratoires, 19 disciplines sur 19, 100 cours sur 124 reliés ; relecture des simulations en cours, d’où moins de 9 |
 | Fiabilité pédagogique | 8 | 7,5 | 8,0 | 0 doublon avéré, 100 % de « pourquoi c’est faux » ; faits ajoutés non tous vérifiés |
 
-Note calculée : **8,10 / 10** (7,54 auparavant). L’objectif de 9,2 n’est pas atteint. Il faut en priorité : une relecture tierce consignée, la vérification à la source des faits, une médiane de 2 200 mots, au moins trois exercices par cours (114 cours sur 124 les ont) et des essais avec des utilisateurs et un lecteur d’écran.
+Note calculée : **8,10 / 10** (7,54 auparavant). L’objectif de 9,2 n’est pas atteint. Il faut en priorité : consigner la relecture en cours, la vérification à la source des faits, une médiane de 2 200 mots, au moins trois exercices par cours (114 cours sur 124 les ont) et des essais avec des utilisateurs et un lecteur d’écran.
 
 Dernières mesures consignées (2026-11-27 et 2026-12-06, sur 85 cours, donc antérieures à l’extension) : médiane des leçons 1 747 mots, 33 cours sur 85 à 1 800 mots ou plus, 36 cours sur 85 avec un exercice lié à un laboratoire, 68 sur 85 reliés par la liste des cours liés. Les valeurs actuelles sont dans [docs/QUALITY_METRICS.md](docs/QUALITY_METRICS.md).
 
 ## Prochaines étapes
 
-1. Faire relire les cours par des praticiens et consigner la relecture dans les fiches de vérification.
+1. Terminer la relecture des cours par des praticiens (en cours) et la consigner dans les fiches de vérification.
 2. Confronter à leur source primaire les faits « non vérifiés » de [docs/FACT-CHECK.md](docs/FACT-CHECK.md).
 3. Ajouter des laboratoires pour les autres cours d’extension et approfondir les sujets seulement effleurés.
 4. Les 31 paires de questions quasi identiques ont été examinées en V1.6.5 (7 doublons réels remplacés, 22 paires classées dans [docs/QUALITY_METRICS.md](docs/QUALITY_METRICS.md)) ; un test refuse toute nouvelle paire non examinée.

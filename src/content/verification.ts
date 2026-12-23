@@ -4,7 +4,7 @@ import { VERIFICATION_EN } from './verification.en';
  * Fiche de vérification de chaque cours (section 11 du cahier des charges).
  * Le libellé décrit exactement ce qui a été fait : la rédaction et la vérification
  * automatique des liens ; certains faits sensibles aux versions ont été confrontés à
- * leur source (liste dans docs/FACT-CHECK.md). Aucune relecture par un tiers n'est revendiquée.
+ * leur source (liste dans docs/FACT-CHECK.md). Une relecture par des professionnels est en cours ; aucune n'est encore consignée.
  */
 export interface VerificationSheet {
   /** Date de rédaction ou de dernière révision du contenu. */

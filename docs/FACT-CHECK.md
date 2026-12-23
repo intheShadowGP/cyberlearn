@@ -105,4 +105,4 @@ Nature de chaque fait : **obligation légale** (RGPD, NIS2), **documentation off
 - les paragraphes ajoutés aux 121 cours existants : rédigés d’après les connaissances du rédacteur, sans confrontation aux sources primaires ce jour-là. Points susceptibles d’évoluer : délai de 72 heures du RGPD, durées de validité des certificats publics, seuils DORA, indicateurs CVSS, KEV et EPSS ;
 - la syntaxe des exemples FRRouting et Unbound, et les comportements propres aux constructeurs ;
 - le registre IANA des algorithmes DNSSEC (non consulté) ;
-- les dossiers des 17 nouveaux laboratoires : données fictives, aucune relecture par un praticien.
+- les dossiers des 17 nouveaux laboratoires : données fictives, relecture par un praticien en cours.

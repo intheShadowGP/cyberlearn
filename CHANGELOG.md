@@ -10,7 +10,7 @@ Historique synthétique des versions et des évolutions importantes. Le détail 
 - **Liaisons** : les pages de cours affichent les laboratoires associés ; un test vérifie que les liens existent et sont réciproques.
 - **Références** : DMARC est désormais cité d’après la RFC 9989, qui remplace la RFC 7489.
 - Version affichée : VP1.6.9.
-- Le contenu ajouté n’a été relu par aucun tiers ; voir [docs/FACT-CHECK.md](docs/FACT-CHECK.md).
+- La relecture du contenu ajouté par des professionnels est en cours ; voir [docs/FACT-CHECK.md](docs/FACT-CHECK.md).
 
 ## V1.6.8 — cours interactifs, ergonomie et AI Lab 2.1.0
 
@@ -20,7 +20,7 @@ Historique synthétique des versions et des évolutions importantes. Le détail 
 - Ces questions sont **écartées du tirage noté** du cours ; il reste toujours au moins deux fois la taille du tirage.
 - **Auto-test des définitions** : un bouton les masque, chacune se révèle à la demande.
 - La correspondance est proposée par `npm run checkpoints` (rapprochement lexical) dans `src/content/checkpoints.ts`. Elle n'a été relue que sur un échantillon de cours.
-- **15 nouveaux cours** (FR et EN), rattachés aux parcours : 121 cours, 5 182 questions. Leur contenu n’a pas été relu par un tiers.
+- **15 nouveaux cours** (FR et EN), rattachés aux parcours : 121 cours, 5 182 questions. Leur relecture par des professionnels est en cours.
 - **212 mises en situation** ajoutées aux 106 cours existants (deux par cours) : un extrait de journal, de configuration ou de commande à interpréter.
 - **Réponses moins devinables** : des mauvaises réponses ont été allongées ou remplacées dans 238 questions dont la bonne réponse se reconnaissait à sa longueur.
 - **Audit** : cinq liens ANSSI réparés, identifiant en double corrigé, extraits lisibles sur téléphone, balises de partage et robots.txt.
