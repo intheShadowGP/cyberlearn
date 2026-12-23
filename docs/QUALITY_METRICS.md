@@ -7,15 +7,15 @@
 
 | Mesure | Valeur |
 | --- | --- |
-| Cours | 114 |
-| Mots de leçon, médiane (FR) | 1756 |
+| Cours | 115 |
+| Mots de leçon, médiane (FR) | 1749 |
 | Mots de leçon, minimum / maximum (FR) | 1001 / 2613 |
-| Cours de moins de 1 500 mots (FR) | 8 |
+| Cours de moins de 1 500 mots (FR) | 9 |
 | Rapport mots EN / FR, minimum – maximum | 0.79 – 0.94 |
 | Cours avec au moins un exercice lié à un laboratoire | 36 |
 | Cours sans aucune ressource externe HTTPS | 0 |
 | Questions à choix avec « pourquoi c’est faux » (moyenne des cours) | 100 % |
-| Explications de mauvaises réponses creuses (« Sans rapport. », « Ce n’est pas son rôle. »), sur le total (FR) | 0 sur 7983 |
+| Explications de mauvaises réponses creuses (« Sans rapport. », « Ce n’est pas son rôle. »), sur le total (FR) | 0 sur 8065 |
 | Paires de questions quasi identiques entre cours (similarité ≥ 0,5) | 22 |
 
 ## Par cours
@@ -62,6 +62,7 @@
 | `g-vulnerabilites-memoire` | G | 3 | 7 | 1528 | 1377 | 3 | 1 | 4 | 4 | 40 | U18 VF7 C6 M6 O3 | 100 % | 6 |
 | `g-code-securise-avance` | G | 4 | 6 | 1862 | 1627 | 3 | 0 | 7 | 7 | 40 | U21 VF6 C5 M5 O3 | 100 % | 6 |
 | `h-pentest-initiation` | H | 1 | 6 | 1563 | 1379 | 3 | 0 | 6 | 6 | 40 | U21 VF7 C5 M5 O2 | 100 % | 6 |
+| `h-reconnaissance-osint` | H | 2 | 6 | 1013 | 851 | 2 | 0 | 4 | 4 | 42 | U24 M5 VF9 C2 O2 | 100 % | 5 |
 | `h-rapport-remediation` | H | 2 | 6 | 1003 | 871 | 2 | 0 | 3 | 3 | 42 | U25 VF9 M3 C3 O2 | 100 % | 5 |
 | `h-pentest-methodologie` | H | 2 | 9 | 1904 | 1773 | 3 | 1 | 4 | 4 | 43 | U21 VF7 M5 C7 O3 | 100 % | 6 |
 | `h-execution-outils-equipes` | H | 3 | 7 | 2005 | 1825 | 3 | 0 | 5 | 5 | 40 | U20 VF7 M6 O3 C4 | 100 % | 6 |

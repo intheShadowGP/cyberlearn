@@ -135,6 +135,7 @@ export const VERIFICATION: Record<string, VerificationSheet> = {
   'i-siem-correlation': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["NIST SP 800-92","MITRE ATT&CK (T1110.003)","Format Sigma (SigmaHQ)"], evolving: ["Fonctions et schémas de normalisation propres à chaque produit"] },
   'c-linux-reseau-nftables': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["NIST SP 800-41 Rev. 1","nft(8)"], evolving: ["Emplacement du fichier persistant et outil de pare-feu par défaut selon la distribution"] },
   'h-rapport-remediation': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["CVSS 4.0","NIST SP 800-115"], evolving: ["Versions de CVSS employées par les outils"] },
+  'h-reconnaissance-osint': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["RFC 9162","NIST SP 800-115","MITRE ATT&CK (TA0043)"], evolving: ["Services et bases publiques interrogeables, et leurs conditions d’utilisation"] },
 };
 
 /** Fiche dans la langue demandée : les textes anglais remplacent les français quand ils existent. */

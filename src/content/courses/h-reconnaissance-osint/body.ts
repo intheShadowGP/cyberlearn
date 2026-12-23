@@ -1,0 +1,272 @@
+import type { CourseBody } from '../../types';
+import { questions } from './questions';
+
+const content: Omit<CourseBody, 'questions'> = {
+  "courseId": "h-reconnaissance-osint",
+  "lesson": {
+    "intro": "Avant d’attaquer, un adversaire observe. Une défense qui ignore ce qu’elle expose ne peut pas le protéger. Ce cours montre comment recenser cette exposition à partir de sources ouvertes, pour une organisation qui vous l’a demandé par écrit, ou pour la vôtre avec l’accord de ses responsables. La technique est la même dans les deux camps ; le droit et le mandat font la différence.",
+    "sections": [
+      {
+        "id": "cadre",
+        "title": "D’abord le mandat",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Une recherche, même sur des données publiques, se prépare. On écrit qui l’autorise, quels noms de domaine, adresses et filiales sont inclus, ce qui est exclu, les dates et la personne à prévenir. Sans cet accord, l’exercice n’est pas un test."
+          },
+          {
+            "t": "def",
+            "term": "Règles d’engagement",
+            "text": "Document fixant le périmètre, les techniques permises, les horaires, les contacts et les conditions d’arrêt."
+          },
+          {
+            "t": "callout",
+            "kind": "warn",
+            "title": "Public ne veut pas dire libre",
+            "text": "Les informations sur des personnes restent protégées par la loi sur les données personnelles, même trouvées librement. Ne collectez que ce que la mission justifie, protégez-le et supprimez-le à l’échéance."
+          },
+          {
+            "t": "p",
+            "text": "Un actif découvert hors périmètre, par exemple un hébergeur partagé avec un tiers, se signale au commanditaire et ne se touche pas. La découverte n’élargit jamais l’autorisation toute seule."
+          }
+        ]
+      },
+      {
+        "id": "passif",
+        "title": "Passif et actif",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "La reconnaissance **passive** consulte des sources tierces sans envoyer de trafic vers la cible : moteurs de recherche, registres, journaux de certificats. La reconnaissance **active** interroge directement ses systèmes, par exemple en balayant des ports."
+          },
+          {
+            "t": "def",
+            "term": "OSINT",
+            "text": "Renseignement tiré de sources ouvertes, c’est-à-dire accessibles sans contourner de protection."
+          },
+          {
+            "t": "p",
+            "text": "La frontière est parfois fine : visiter le site public est banal, mais parcourir des milliers d’adresses devinées est actif. La règle simple : si la cible peut le voir dans ses journaux comme une exploration, c’est actif et cela demande l’accord correspondant."
+          },
+          {
+            "t": "p",
+            "text": "Notez pour chaque résultat la source et la date. Les informations vieillissent : une adresse relevée il y a deux ans peut aujourd’hui appartenir à quelqu’un d’autre."
+          }
+        ]
+      },
+      {
+        "id": "technique",
+        "title": "Noms, adresses et certificats",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Le **DNS** dit quels services un domaine annonce : adresses, serveurs de messagerie, serveurs de noms, enregistrements texte. Les enregistrements `SPF`, `DKIM` et `DMARC` renseignent aussi sur la protection de la messagerie."
+          },
+          {
+            "t": "code",
+            "lang": "bash",
+            "code": "dig +short A example.org\ndig +short MX example.org\ndig +short TXT _dmarc.example.org\nwhois example.org     # titulaire et dates, souvent masqués",
+            "caption": "Consultations courantes (domaine réservé aux exemples)"
+          },
+          {
+            "t": "p",
+            "text": "Les autorités de certification publient les certificats émis dans des journaux publics de **transparence des certificats**. On y découvre des noms que personne n’a annoncés : environnements de test, anciens services, outils internes."
+          },
+          {
+            "t": "def",
+            "term": "Transparence des certificats",
+            "text": "Journaux publics et vérifiables des certificats émis, qui permettent de détecter une émission inattendue."
+          },
+          {
+            "t": "p",
+            "text": "Un sous-domaine qui pointe vers un service abandonné chez un hébergeur peut parfois être repris par un tiers. Ce type de constat mérite une correction rapide : supprimer l’enregistrement devenu inutile."
+          }
+        ]
+      },
+      {
+        "id": "fuites",
+        "title": "Documents, personnes et dépôts",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Les documents publiés transportent des **métadonnées** : nom d’utilisateur, logiciel et version, chemins internes. Les offres d’emploi décrivent les produits employés. Les photos de bureaux montrent parfois un badge ou un mot de passe au mur."
+          },
+          {
+            "t": "def",
+            "term": "Métadonnées",
+            "text": "Informations décrivant un fichier : auteur, dates, logiciel, parfois position géographique."
+          },
+          {
+            "t": "p",
+            "text": "Les dépôts de code publics peuvent contenir des clés ou des adresses internes. Si vous trouvez un secret, **ne l’essayez pas** sans autorisation explicite : signalez-le, et la réponse correcte est de le révoquer."
+          },
+          {
+            "t": "p",
+            "text": "Les noms et les formats d’adresses électroniques aident à comprendre le risque d’hameçonnage. Restez au niveau nécessaire : inutile de dresser le profil familial d’un employé pour dire que le format des adresses est prévisible."
+          }
+        ]
+      },
+      {
+        "id": "reduire",
+        "title": "Vérifier puis réduire l’exposition",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Un résultat n’est pas un fait tant qu’il n’est pas **recoupé**. On croise deux sources indépendantes, on indique le degré de confiance et on distingue ce qui est observé de ce qui est déduit."
+          },
+          {
+            "t": "table",
+            "caption": "Du constat à l’action",
+            "head": [
+              "Constat",
+              "Action"
+            ],
+            "rows": [
+              [
+                "Sous-domaine oublié",
+                "Retirer le service et l’enregistrement"
+              ],
+              [
+                "Secret dans un dépôt",
+                "Révoquer, puis nettoyer"
+              ],
+              [
+                "Métadonnées dans les documents",
+                "Nettoyer avant publication"
+              ]
+            ]
+          },
+          {
+            "t": "example",
+            "title": "Une découverte bien traitée",
+            "blocks": [
+              {
+                "t": "p",
+                "text": "Les journaux de certificats révèlent un nom de type « recette » encore en ligne, avec une page de connexion. L’analyste vérifie qu’il appartient au périmètre, note la date et la source, prévient le responsable, sans tenter de se connecter. L’équipe coupe le service le jour même."
+              }
+            ]
+          },
+          {
+            "t": "p",
+            "text": "Répétez la recherche régulièrement : l’exposition change à chaque mise en ligne. Une surveillance des nouveaux certificats sur vos domaines signale vite ce qui apparaît sans prévenir."
+          }
+        ]
+      },
+      {
+        "id": "organiser",
+        "title": "Organiser la collecte et se protéger",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Une recherche sans méthode produit une pile de captures inexploitable. Partez de **questions** précises, par exemple « quels services sont joignables sous notre nom ? », puis tenez un carnet : pour chaque réponse, la source consultée, la date, ce qui a été observé et ce qui reste à vérifier."
+          },
+          {
+            "t": "def",
+            "term": "Surface d’exposition",
+            "text": "Ensemble des éléments d’une organisation qu’une personne extérieure peut voir ou atteindre."
+          },
+          {
+            "t": "p",
+            "text": "Les données collectées sont elles-mêmes sensibles : réunies, des informations banales dessinent le chemin d’une attaque. Gardez-les dans un espace protégé, à accès limité, chiffrez-les si elles circulent et fixez la date de leur suppression avec le commanditaire."
+          },
+          {
+            "t": "p",
+            "text": "Méfiez-vous aussi de ce que vous ouvrez. Un document ou un lien trouvé pendant la recherche peut être piégé, parfois exprès pour les curieux. Consultez les fichiers inconnus dans une machine virtuelle isolée et ne téléchargez que ce qui est utile."
+          },
+          {
+            "t": "p",
+            "text": "Les services tiers d’indexation donnent une vue rapide des ports et des bannières observés sur Internet. Ils sont pratiques et passifs, mais leurs données peuvent être anciennes ou fausses : elles ouvrent une piste, jamais une conclusion. Vérifiez aussi leurs conditions d’utilisation avant d’y saisir des noms de clients."
+          },
+          {
+            "t": "callout",
+            "kind": "tip",
+            "title": "S’arrêter à temps",
+            "text": "Quand les nouvelles recherches ne changent plus les décisions à prendre, l’inventaire est suffisant : rédigez et proposez les actions."
+          }
+        ]
+      }
+    ],
+    "useCases": [
+      "Dresser l’inventaire des noms et services exposés d’une organisation.",
+      "Évaluer le risque d’hameçonnage à partir d’informations publiques.",
+      "Repérer des secrets publiés par erreur dans un dépôt."
+    ],
+    "commonMistakes": [
+      "Commencer sans autorisation écrite ni périmètre.",
+      "Essayer un identifiant trouvé pour voir s’il fonctionne.",
+      "Collecter des données personnelles sans utilité pour la mission.",
+      "Présenter une déduction comme un fait vérifié."
+    ],
+    "bestPractices": [
+      "Faire signer le périmètre avant de chercher.",
+      "Commencer par le passif et consigner les sources.",
+      "Recouper avant de conclure.",
+      "Associer une action à chaque constat."
+    ],
+    "keyPoints": [
+      "Le mandat fixe ce qui est permis.",
+      "Passif : aucun trafic vers la cible.",
+      "Les certificats publics révèlent des noms oubliés.",
+      "Un secret trouvé se révoque, il ne s’essaie pas.",
+      "Réduire l’exposition est le but."
+    ]
+  },
+  "practice": [
+    {
+      "id": "classer",
+      "kind": "guided",
+      "title": "Classer des actions",
+      "context": [
+        {
+          "t": "p",
+          "text": "Actions envisagées : consulter un journal de certificats ; balayer les ports ; lire une offre d’emploi ; essayer un mot de passe trouvé."
+        }
+      ],
+      "steps": [
+        "Classez chaque action en passive, active ou interdite sans mandat.",
+        "Justifiez.",
+        "Dites quelle autorisation demander."
+      ]
+    },
+    {
+      "id": "recouper",
+      "kind": "analysis",
+      "title": "Recouper un constat",
+      "context": [
+        {
+          "t": "p",
+          "text": "Une base publique indique que l’adresse 203.0.113.20 héberge un serveur de l’organisation, sur des données vieilles de dix-huit mois."
+        }
+      ],
+      "steps": [
+        "Évaluez la confiance.",
+        "Proposez deux vérifications.",
+        "Rédigez la phrase du rapport."
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "title": "NIST SP 800-115 — guide des tests de sécurité",
+      "source": "NIST",
+      "url": "https://csrc.nist.gov/pubs/sp/800/115/final"
+    },
+    {
+      "title": "RFC 9162 — transparence des certificats",
+      "source": "IETF",
+      "url": "https://www.rfc-editor.org/rfc/rfc9162"
+    },
+    {
+      "title": "MITRE ATT&CK — reconnaissance (TA0043)",
+      "source": "MITRE",
+      "url": "https://attack.mitre.org/tactics/TA0043/"
+    },
+    {
+      "title": "CNIL — données personnelles",
+      "source": "CNIL",
+      "url": "https://www.cnil.fr/fr/rgpd-de-quoi-parle-t-on"
+    }
+  ]
+};
+
+export const body: CourseBody = { ...content, questions };

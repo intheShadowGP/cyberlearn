@@ -366,6 +366,14 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
     'suivre': ['h-rep-q23', 'h-rep-q28'],
     'restituer': ['h-rep-q36', 'h-rep-q38'],
   },
+  'h-reconnaissance-osint': {
+    'cadre': ['h-osint-q3', 'h-osint-q4'],
+    'passif': ['h-osint-q7', 'h-osint-q6'],
+    'technique': ['h-osint-q11', 'h-osint-q14'],
+    'fuites': ['h-osint-q22', 'h-osint-q18'],
+    'reduire': ['h-osint-q24', 'h-osint-q27'],
+    'organiser': ['h-osint-q39', 'h-osint-q37'],
+  },
   'i-detection-avancee': {
     'archi': ['ida-q2', 'ida-q1'],
     'code': ['ida-q9', 'ida-q8'],

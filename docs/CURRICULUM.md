@@ -11,8 +11,8 @@
 | Disciplines avec au moins un cours | 19 |
 | Sujets cartographiés | 466 |
 | Sujets abordés dans au moins un cours (déclaratif) | 466 |
-| Cours complets | 114 |
-| Questions de cours (avec correction) | 4682 |
+| Cours complets | 115 |
+| Questions de cours (avec correction) | 4724 |
 | Laboratoires | 43 |
 | Parcours | 13 |
 | Évaluations transversales, examens blancs et finaux | 38 |
@@ -29,7 +29,7 @@
 | E. Cryptographie | 6 | 1, 2, 3, 4 | 25 / 25 |
 | F. Sécurité Web | 5 | 1, 2, 3, 4 | 27 / 27 |
 | G. Programmation et sécurité du code | 5 | 1, 2, 3, 4 | 23 / 23 |
-| H. Sécurité offensive et pentest | 5 | 1, 2, 3, 4 | 34 / 34 |
+| H. Sécurité offensive et pentest | 6 | 1, 2, 3, 4 | 34 / 34 |
 | I. Défense et SOC | 5 | 1, 2, 3, 4 | 26 / 26 |
 | J. Forensique numérique | 5 | 1, 2, 3, 4 | 17 / 17 |
 | K. Malware et reverse engineering | 4 | 1, 2, 3, 4 | 22 / 22 |
@@ -86,6 +86,7 @@
 | Vulnérabilités mémoire : débordements, use-after-free et protections (`g-vulnerabilites-memoire`) | G | 3 · Avancé | 125 min | 7 | 40 | 3 | 4 |
 | Sécurité du code avancée : analyse, fuzzing, revue, chaîne de construction et programme de sécurité (`g-code-securise-avance`) | G | 4 · Expert | 150 min | 6 | 40 | 3 | 7 |
 | Test d’intrusion : initiation, cadre légal et première démarche (`h-pentest-initiation`) | H | 1 · Débutant | 100 min | 6 | 40 | 3 | 6 |
+| Reconnaissance et OSINT dans un cadre autorisé (`h-reconnaissance-osint`) | H | 2 · Intermédiaire | 70 min | 6 | 42 | 2 | 4 |
 | Rédiger un rapport de test et piloter la remédiation (`h-rapport-remediation`) | H | 2 · Intermédiaire | 70 min | 6 | 42 | 2 | 3 |
 | Test d’intrusion : cadre légal, méthodologie et rapport (`h-pentest-methodologie`) | H | 2 · Intermédiaire | 120 min | 9 | 43 | 3 | 4 |
 | Pentest : exécution en laboratoire, outillage et travail en équipe (`h-execution-outils-equipes`) | H | 3 · Avancé | 135 min | 7 | 40 | 3 | 5 |

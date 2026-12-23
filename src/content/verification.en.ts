@@ -119,4 +119,5 @@ export const VERIFICATION_EN: Record<string, { versions: string[]; evolving: str
   'i-siem-correlation': { versions: ["NIST SP 800-92","MITRE ATT&CK (T1110.003)","Sigma format (SigmaHQ)"], evolving: ["Features and normalisation schemas specific to each product"] },
   'c-linux-reseau-nftables': { versions: ["NIST SP 800-41 Rev. 1","nft(8)"], evolving: ["Location of the persistent file and default firewall tool per distribution"] },
   'h-rapport-remediation': { versions: ["CVSS 4.0","NIST SP 800-115"], evolving: ["CVSS versions used by tools"] },
+  'h-reconnaissance-osint': { versions: ["RFC 9162","NIST SP 800-115","MITRE ATT&CK (TA0043)"], evolving: ["Searchable public services and databases and their terms of use"] },
 };
