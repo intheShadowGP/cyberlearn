@@ -219,7 +219,7 @@ export const body: CourseBody = {
   questions,
   resources: [
     { title: 'Configuration recommendations for a GNU/Linux system (in French)', source: 'ANSSI', url: 'https://cyber.gouv.fr/publications/recommandations-de-securite-relatives-un-systeme-gnulinux' },
-    { title: 'Recommendations for secure use of (Open)SSH', source: 'ANSSI', url: 'https://cyber.gouv.fr/publications/openssh-secure-use-recommendations' },
+    { title: 'Recommendations for secure use of (Open)SSH', source: 'ANSSI', url: 'https://messervices.cyber.gouv.fr/guides/usage-securise-dopenssh' },
     { title: 'GTFOBins — Unix binaries that can be hijacked', source: 'Community project', url: 'https://gtfobins.github.io/' },
     { title: 'CIS Benchmarks for Linux', source: 'Center for Internet Security', url: 'https://www.cisecurity.org/cis-benchmarks' },
   ],

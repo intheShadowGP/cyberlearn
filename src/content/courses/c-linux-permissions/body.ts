@@ -219,7 +219,7 @@ export const body: CourseBody = {
   questions,
   resources: [
     { title: 'Recommandations de configuration d’un système GNU/Linux', source: 'ANSSI', url: 'https://cyber.gouv.fr/publications/recommandations-de-securite-relatives-un-systeme-gnulinux' },
-    { title: 'Recommandations pour un usage sécurisé d’(Open)SSH', source: 'ANSSI', url: 'https://cyber.gouv.fr/publications/openssh-secure-use-recommendations' },
+    { title: 'Usage sécurisé d’(Open)SSH', source: 'ANSSI', url: 'https://messervices.cyber.gouv.fr/guides/usage-securise-dopenssh' },
     { title: 'GTFOBins — binaires Unix détournables', source: 'Projet communautaire', url: 'https://gtfobins.github.io/' },
     { title: 'CIS Benchmarks for Linux', source: 'Center for Internet Security', url: 'https://www.cisecurity.org/cis-benchmarks' },
   ],

@@ -36,7 +36,7 @@ export const bank: BankItem[] = [
 
   // --- OAuth / OIDC ---
   { id: 'id-q5', t: 'single', d: 2, s: ['o-oauth'], p: 'Which protocol adds an authentication layer (id_token) on top of OAuth 2.0?',
-    o: ['OpenID Connect', 'SAML 2.0', 'Kerberos V5', 'LDAP v3'],
+    o: ['OpenID Connect', 'SAML 2.0 Web SSO', 'Kerberos V5', 'LDAP v3'],
     e: 'OpenID Connect adds the id_token (signed JWT) and the userinfo endpoint to OAuth 2.0 to authenticate the user.',
     w: { 1: 'SAML is another federation protocol.', 2: 'Kerberos is an internal authentication protocol.', 3: 'LDAP is a directory.' } },
   { id: 'id-q6', t: 'truefalse', d: 2, s: ['o-oauth'], p: 'A valid OAuth 2.0 access token proves the user’s identity to the client application.', v: false,

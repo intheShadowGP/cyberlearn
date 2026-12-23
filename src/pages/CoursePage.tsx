@@ -259,8 +259,8 @@ function CourseView({ meta }: { meta: CourseMeta }) {
                 </section>
               ))}
 
-              <section className="lesson-section" aria-labelledby="h-cas">
-                <h3 id="h-cas">{t('course.useCases')}</h3>
+              <section className="lesson-section" aria-labelledby="h-usecases">
+                <h3 id="h-usecases">{t('course.useCases')}</h3>
                 <ul>{body.lesson.useCases.map((u) => <li key={u}><Inline text={u} /></li>)}</ul>
               </section>
               <div className="two-col">

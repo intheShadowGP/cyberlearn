@@ -342,6 +342,7 @@ test('PWA installable (Chromium)', async ({ page }) => {
 });
 
 test('accessibilité : questionnaire corrigé et tous les laboratoires', async ({ page }) => {
+  test.setTimeout(300_000); // axe sur chaque laboratoire, dans les deux thèmes : plusieurs minutes
   // Liste dérivée du catalogue : les 18 laboratoires (et les futurs) sont couverts par axe, dans les deux thèmes.
   await page.goto('./#/laboratoires');
   await expect(page.locator('a[href*="#/laboratoires/"]').first()).toBeVisible();

@@ -857,7 +857,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Because models always produce wrong commands"
+        "text": "Because language models always produce wrong commands, whatever the request"
       },
       {
         "id": "c",
@@ -865,7 +865,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Because it uses too much memory on the server"
+        "text": "Because running it uses too much memory on the server that hosts the model"
       }
     ]
   },

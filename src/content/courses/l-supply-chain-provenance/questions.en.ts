@@ -404,7 +404,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "SARIF and CVSS"
+        "text": "SARIF and CVSS v3.1"
       }
     ]
   },

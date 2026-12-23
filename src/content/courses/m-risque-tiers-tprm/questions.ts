@@ -554,7 +554,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Cacher l’écart à la direction"
+        "text": "Cacher discrètement à la direction l’écart constaté dans le contrat"
       },
       {
         "id": "b",

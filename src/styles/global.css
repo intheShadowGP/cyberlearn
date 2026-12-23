@@ -605,7 +605,7 @@ td .progress-bar { max-width: 140px; }
 .open-review { margin-top: 0.8rem; background: var(--alt-soft); border-radius: var(--radius-sm); padding: 0.6rem 1rem; }
 .quiz-actions { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; margin: 1rem 0; }
 .quiz-actions:focus, .evaluation:focus { outline: none; }
-.q-context { margin: 0.4rem 0 0.8rem; }
+.q-context { margin: 0.4rem 0 0.8rem; white-space: pre-wrap; overflow-wrap: anywhere; }
 .evaluation h4 { margin-top: 0.6rem; }
 .eval-score { display: flex; gap: 1.2rem; align-items: center; flex-wrap: wrap; }
 .score-ring { width: 5.5rem; height: 5.5rem; border-radius: 50%; display: grid; place-items: center; font-family: var(--font-mono); font-weight: 700; font-size: 1.2rem; border: 4px solid; }

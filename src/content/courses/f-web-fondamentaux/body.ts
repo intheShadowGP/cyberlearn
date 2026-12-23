@@ -212,6 +212,6 @@ export const body: CourseBody = {
     { title: 'OWASP Top 10', source: 'OWASP', url: 'https://owasp.org/www-project-top-ten/' },
     { title: 'Web Security Academy', source: 'PortSwigger', url: 'https://portswigger.net/web-security' },
     { title: 'OWASP Juice Shop', source: 'OWASP', url: 'https://owasp.org/www-project-juice-shop/' },
-    { title: 'Recommandations pour la sécurisation des sites web', source: 'ANSSI', url: 'https://cyber.gouv.fr/publications/recommandations-pour-la-securisation-des-sites-web' },
+    { title: 'Sécuriser un site web', source: 'ANSSI', url: 'https://messervices.cyber.gouv.fr/guides/securiser-un-site-web' },
   ],
 };

@@ -223,7 +223,7 @@ export const body: CourseBody = {
   resources: [
     { title: 'Technical Guide to Information Security Testing and Assessment (SP 800-115)', source: 'NIST', url: 'https://csrc.nist.gov/pubs/sp/800/115/final' },
     { title: 'Web Security Testing Guide (WSTG)', source: 'OWASP', url: 'https://owasp.org/www-project-web-security-testing-guide/' },
-    { title: 'Référentiel PASSI (prestataires d’audit)', source: 'ANSSI', url: 'https://cyber.gouv.fr/le-referentiel-dexigences-passi' },
+    { title: 'Référentiel PASSI (prestataires d’audit)', source: 'ANSSI', url: 'https://cyber.gouv.fr/offre-de-service/solutions-certifiees-et-qualifiees/comprendre-levaluation-de-securite/qualification-de-produit-et-services/referentiels-qualification/' },
     { title: 'MITRE ATT&CK (techniques et détections)', source: 'MITRE', url: 'https://attack.mitre.org/' },
     { title: 'Password Storage Cheat Sheet', source: 'OWASP', url: 'https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html' },
   ],

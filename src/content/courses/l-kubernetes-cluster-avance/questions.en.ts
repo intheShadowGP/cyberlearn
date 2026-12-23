@@ -261,7 +261,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "The ingress controller exposing the services"
+        "text": "The ingress controller that exposes the services of the cluster to users"
       },
       {
         "id": "c",

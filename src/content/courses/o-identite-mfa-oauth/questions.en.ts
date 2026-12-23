@@ -160,7 +160,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "SAML 2.0"
+        "text": "SAML 2.0 Web SSO"
       },
       {
         "id": "b",

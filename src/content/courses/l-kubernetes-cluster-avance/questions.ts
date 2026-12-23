@@ -265,7 +265,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "De la version de kubectl utilisée par l’administrateur"
+        "text": "De la version de l’outil kubectl employée par l’administrateur du cluster"
       },
       {
         "id": "d",

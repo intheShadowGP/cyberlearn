@@ -68,7 +68,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "The number of languages offered"
+        "text": "The number of languages that the assistant offers to its users"
       },
       {
         "id": "b",
@@ -80,7 +80,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "How fast responses are displayed"
+        "text": "How fast the responses of the assistant are displayed to its users"
       }
     ]
   },
