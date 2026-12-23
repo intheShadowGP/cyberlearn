@@ -25,7 +25,7 @@ export const meta: CourseMeta = {
     { id: 'a-prog', label: 'Notions de programmation et entrées non fiables', level: 1 },
     { id: 'a-cli', label: 'Ligne de commande et shell', level: 1 },
   ],
-  sectionCount: 5,
+  sectionCount: 6,
   questionCount: 42,
   quizSize: 10,
 };

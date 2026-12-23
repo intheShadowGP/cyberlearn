@@ -160,6 +160,24 @@ export const body: CourseBody = {
           { t: 'list', items: ['**Do not touch**: do not use, “clean” or restart the suspicious machine.', '**Isolate** from the network if necessary, without powering off.', '**Note** what is seen: time, message displayed, who did what.', '**Warn** the person in charge of security and wait for their instructions.'] },
         ],
       },
+      {
+        "id": "exercice-conclusion",
+        "title": "Check yourself: fact, hypothesis or unknown?",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "“The file report.zip was created at 14:02” is a fact if the artefact shows it. “The user sent it outside” is a hypothesis as long as no sending trace is found. “Who was at the keyboard” often remains unknown: an account is not a person."
+          },
+          {
+            "t": "p",
+            "text": "In a report, separate these three categories into distinct paragraphs. For each fact give its source, and for each hypothesis what would confirm or rule it out. A reader, manager or judge must be able to tell what you saw from what you think."
+          },
+          {"t":"p","text":"Reread your report, underlining every “therefore”, and check that each rests on cited evidence."},
+          {"t":"p","text":"Have the conclusions reread by someone who did not run the analysis: they spot logical leaps the author no longer sees."},
+          {"t":"p","text":"Date the reviewed version."},
+          {"t":"p","text":"Sign that version."}
+        ]
+      }
     ],
     useCases: [
       'Understand how a workstation was compromised before putting it back into service.',

@@ -150,6 +150,29 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'tip', text: "A “privileged” container (`privileged: true`) or one mounted with the container engine socket is equivalent to administrator access on the host machine. These cases must be documented, approved exceptions." },
         ],
       },
+      {
+        "id": "reseau-pods",
+        "title": "Closing pod-to-pod communication",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "By default, pods in a cluster can generally reach each other. A **NetworkPolicy** restricts these flows, provided the network plugin enforces it: creating the object without a compatible plugin blocks nothing, and only a test proves it."
+          },
+          {
+            "t": "code",
+            "lang": "yaml",
+            "code": "apiVersion: networking.k8s.io/v1\nkind: NetworkPolicy\nmetadata: { name: refus-par-defaut, namespace: boutique }\nspec:\n  podSelector: {}\n  policyTypes: [Ingress, Egress]"
+          },
+          {
+            "t": "p",
+            "text": "This policy denies everything in the namespace, including DNS queries: name resolution and the required flows must then be explicitly opened. Proceed application by application, observing real communications first."
+          },
+          {"t":"p","text":"Verify each opening with a successful test from the allowed pod and a refused test from another. Keep these tests with the manifests, to detect that a cluster network update stopped enforcing the policies."},
+          {"t":"p","text":"Start with a low-criticality namespace, then extend the method. Document allowed flows with their reason, as for a classic firewall, and review them when the application changes."},
+          {"t":"p","text":"Pair this restriction with a service account without needless rights: network filtering does not limit what a pod can ask the cluster API if it reaches it with an overly powerful token."},
+          {"t":"p","text":"Verify the refusal with a test."}
+        ]
+      }
     ],
     useCases: [
       'Review of an application’s Kubernetes manifests before it goes into production.',

@@ -28,7 +28,7 @@ export const meta: CourseMeta = {
     { id: 'i-sources', label: 'Sources de journaux et couverture de détection', level: 2 },
     { id: 'i-ingenierie', label: 'Ingénierie de détection et indicateurs du SOC', level: 3 },
   ],
-  sectionCount: 6,
+  sectionCount: 7,
   questionCount: 42,
   quizSize: 10,
 };

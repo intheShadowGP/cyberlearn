@@ -239,7 +239,9 @@ const content: Omit<CourseBody, 'questions'> = {
           {
             "t": "p",
             "text": "Ces commandes s’exécutent sur une machine de test ou dans le cadre d’une collecte décidée : toute action sur le système examiné modifie des traces et doit être consignée."
-          }
+          },
+          {"t":"p","text":"Consignez aussi les emplacements vérifiés sans résultat : ils font partie de la conclusion et évitent de laisser croire que tout a été examiné alors que seuls quelques endroits l’ont été."},
+          {"t":"p","text":"Une persistance trouvée en appelle souvent une seconde : ne vous arrêtez pas à la première."}
         ]
       },
       {
@@ -260,6 +262,33 @@ const content: Omit<CourseBody, 'questions'> = {
             "title": "Méthode",
             "text": "convertir toutes les heures en UTC, noter la dérive de l’horloge de la machine, et conserver pour chaque ligne de la chronologie l’artefact qui la justifie."
           }
+        ]
+      },
+      {
+        "id": "triage-rapide",
+        "title": "Trier avant d’analyser en profondeur",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Lorsque plusieurs postes sont suspects, copier tous les disques n’est pas toujours possible à temps. Un **triage** collecte un sous-ensemble ciblé : journaux d’événements, ruches du registre, Prefetch, table de fichiers, historiques de navigation, tâches planifiées, et si possible la mémoire vive avant tout arrêt."
+          },
+          {
+            "t": "def",
+            "term": "Ordre de volatilité",
+            "text": "collecte en commençant par les données qui disparaissent le plus vite, mémoire et connexions avant disque."
+          },
+          {
+            "t": "p",
+            "text": "Le triage répond à des questions précises : ce poste a-t-il exécuté le même fichier, contacté le même serveur, utilisé le même compte ? Les indicateurs trouvés sur la première machine servent de grille de lecture pour les autres. Un poste sans indicateur n’est pas déclaré sain : il est déclaré sans trace des indicateurs recherchés, ce qui est différent."
+          },
+          {
+            "t": "p",
+            "text": "Chaque collecte est consignée avec l’outil, sa version, l’heure, l’opérateur et l’empreinte des fichiers produits, pour rester exploitable si l’affaire prend une suite disciplinaire ou judiciaire."
+          },
+          {"t":"p","text":"Automatisez la collecte avec un script éprouvé, testé à l’avance sur une machine de référence : improviser pendant l’incident conduit à oublier des sources ou à écrire sur le disque examiné. Prévoyez un support de destination chiffré, assez grand, et une fiche de remise signée à chaque transfert de garde. Les journaux centraux doivent être exportés en parallèle."},
+          {"t":"p","text":"Prévoyez dès le départ qui décide d’arrêter ou d’isoler un poste, car un arrêt détruit la mémoire et une isolation trop tardive laisse l’activité continuer. La décision dépend du risque en cours et doit être notée avec son auteur et son heure."},
+          {"t":"p","text":"Protégez la collecte elle-même : elle contient des mots de passe, des messages et des données personnelles. Limitez les accès aux personnes chargées de l’enquête, chiffrez les supports et fixez une date de suppression compatible avec les obligations de conservation applicables à l’affaire."},
+          {"t":"p","text":"Calculez une empreinte de chaque fichier collecté et notez-la immédiatement, afin de démontrer plus tard que rien n’a été modifié."}
         ]
       }
     ],

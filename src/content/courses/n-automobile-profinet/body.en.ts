@@ -143,6 +143,17 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'warn', text: 'A response that degrades safety is unacceptable: a security measure (disabling a function) must never endanger the occupants.' },
         ],
       },
+      {
+        "id": "exercice-surface",
+        "title": "Check yourself: how could a vehicle be reached?",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "List the interfaces: diagnostic port, cellular modem, Bluetooth, Wi-Fi, keyless entry, charging point, over-the-air update. For each, state what it reaches behind the gateway: that path, more than the interface alone, sets the risk."
+          },
+          {"t":"p","text":"Then rank them by reach: physical contact, proximity or remote."}
+        ]
+      }
     ],
     useCases: [
       'Security architect at a supplier: integrate cybersecurity into the development cycle of an ECU according to ISO/SAE 21434.',

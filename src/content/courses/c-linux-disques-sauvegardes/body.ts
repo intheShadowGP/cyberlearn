@@ -306,7 +306,9 @@ const content: Omit<CourseBody, 'questions'> = {
             "kind": "warn",
             "title": "Ne pas oublier la configuration",
             "text": "sans les fichiers de `/etc`, la liste des paquets, les tâches planifiées et les clés nécessaires, des données intactes peuvent rester inexploitables pendant des heures."
-          }
+          },
+          {"t":"p","text":"Pour les fichiers ordinaires, un outil de synchronisation avec versions conserve les états successifs, ce qui protège aussi contre une suppression découverte tardivement."},
+          {"t":"p","text":"Après la copie, comparez la taille et l’empreinte, puis ouvrez réellement quelques fichiers restaurés."}
         ]
       },
       {
@@ -329,7 +331,10 @@ const content: Omit<CourseBody, 'questions'> = {
               "Une copie que personne ne peut modifier pendant la durée de rétention.",
               "Une alerte quand une sauvegarde échoue, mais aussi quand sa taille chute brutalement."
             ]
-          }
+          },
+          {"t":"p","text":"Un essai annuel doit enfin simuler la perte complète du serveur : reconstruire à partir des seules copies et de la documentation, sans rien récupérer sur la machine d’origine. Cet exercice révèle ce qui manquait, souvent une clé, un mot de passe connu d’une seule personne ou un paquet installé à la main. Mesurez le temps total et comparez-le au RTO promis au métier. Corrigez la procédure dans la foulée, tant que les difficultés sont fraîches."},
+          {"t":"p","text":"Notez la durée réellement observée à chaque essai et son évolution : le volume de données augmente, et une restauration qui tenait dans le délai il y a un an peut ne plus y tenir. Ajustez alors la méthode, par exemple avec une copie locale pour les volumes importants. Partagez ce résultat avec les responsables métiers, qui décideront s’il faut investir ou revoir l’objectif."},
+          {"t":"p","text":"Désignez un responsable de ces essais et une date fixe dans le calendrier, sans quoi ils sont repoussés indéfiniment. Conservez chaque compte rendu : il prouve que la restauration fonctionne et montre ce qui a été corrigé depuis l’essai précédent. Signalez tout échec comme un incident, et non comme une simple tâche en attente."}
         ]
       }
     ],

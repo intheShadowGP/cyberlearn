@@ -148,6 +148,19 @@ export const body: CourseBody = {
           },
         ],
       },
+      {
+        "id": "exercice-politique",
+        "title": "Check yourself: narrowing an overly broad permission",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "An application reads images from a single bucket but receives every action on all storage. List the required action, the exact resource and the useful condition, test, then check in the logs that nothing else was used. Write access only returns if a need justifies it."
+          },
+          {"t":"p","text":"Then schedule a review: permissions unused for several months are the first candidates for removal."},
+          {"t":"p","text":"Measure again after the change."},
+          {"t":"p","text":"Record the result."}
+        ]
+      }
     ],
     useCases: [
       'Review of an IAM policy before it goes into production.',

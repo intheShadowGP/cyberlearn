@@ -279,7 +279,38 @@ const content: Omit<CourseBody, 'questions'> = {
                 "text": "Un commit attribué à une collègue en congé apparaît sur une branche de travail. Sans signature, l’auteur affiché ne permet pas de conclure. On consulte le journal d’audit de la plateforme, qui indique quel compte a réellement envoyé le commit, depuis où et avec quel jeton, puis on révoque ce jeton si l’envoi n’est pas expliqué."
               }
             ]
-          }
+          },
+          {"t":"p","text":"Protégez la clé de signature par une phrase secrète ou un module matériel, et publiez la clé publique par un canal que les vérificateurs connaissent. Une signature vérifiée avec une clé dont on ignore le propriétaire n’apporte aucune assurance réelle."},
+          {"t":"p","text":"La plateforme peut aussi afficher un statut « vérifié » ; assurez-vous de comprendre ce qu’il atteste exactement et avec quelle clé."}
+        ]
+      },
+      {
+        "id": "depot-compromis",
+        "title": "Mise en situation : un compte contributeur est compromis",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Une notification signale une connexion inhabituelle sur le compte d’un développeur, suivie d’une modification du fichier de construction. La priorité est de couper l’accès avant de comprendre : suspendre le compte, révoquer ses jetons, ses clés SSH et ses sessions, puis geler les publications automatiques."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "Lister dans le journal d’audit tous les envois, fusions et changements de réglage de ce compte.",
+              "Comparer chaque modification avec la demande qui la justifie.",
+              "Vérifier les fichiers de chaîne d’intégration, les dépendances ajoutées et les règles de protection.",
+              "Renouveler les secrets auxquels les exécutions concernées avaient accès.",
+              "Reconstruire et republier à partir d’une version vérifiée."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "Le cas montre pourquoi la revue obligatoire et la protection de la branche comptent : si un seul compte pouvait modifier la chaîne et publier sans second regard, il faudrait douter de tout ce qui a été produit depuis la compromission."
+          },
+          {"t":"p","text":"Le retour d’expérience porte sur la cause : mot de passe réutilisé, jeton sans expiration, poste infecté ? Les mesures qui suivent visent cette cause, par exemple une authentification résistante à l’hameçonnage, des jetons de courte durée limités à un seul dépôt, et une publication qui exige l’approbation d’une seconde personne."},
+          {"t":"p","text":"Informez enfin les utilisateurs de vos publications si une version a pu être altérée, avec les versions concernées, l’empreinte de la version saine et la marche à suivre. Un silence prolongé aggrave la perte de confiance et expose ceux qui ont installé la version douteuse."},
+          {"t":"p","text":"Datez chaque action prise et conservez les journaux de la plateforme avant leur expiration, car leur durée de conservation est limitée et ils fondent toute l’analyse ultérieure. Désignez une personne pour les exporter dès les premières minutes."},
+          {"t":"p","text":"Vérifiez ensuite que personne n’a recréé une branche contenant l’ancien secret depuis une copie locale."}
         ]
       }
     ],

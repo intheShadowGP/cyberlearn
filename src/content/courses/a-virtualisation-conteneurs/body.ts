@@ -133,6 +133,31 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'key', text: "Aucune isolation n'est absolue. On combine les couches (conteneur durci, VM, segmentation réseau, supervision) pour qu'une défaillance unique ne donne pas accès à tout." },
         ],
       },
+      {
+        "id": "scenario-isolation",
+        "title": "Mise en situation : exécuter un programme dont on se méfie",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Un collègue veut essayer un utilitaire téléchargé. Un conteneur partage le noyau de l’hôte : une faille du noyau, un volume monté trop largement ou un conteneur privilégié peuvent suffire à en sortir. Une machine virtuelle jetable, sans dossier partagé et avec un réseau coupé, offre une séparation plus forte, sans être absolue."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "Vérifier la provenance et l’empreinte du fichier.",
+              "Préparer une machine virtuelle à jour et prendre un instantané.",
+              "Désactiver le presse-papiers et les dossiers partagés.",
+              "Exécuter, observer, puis revenir à l’instantané."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "Le choix dépend donc de la confiance accordée au code : des conteneurs pour séparer des applications maîtrisées, des machines virtuelles ou du matériel dédié pour du code hostile ou des locataires qui ne se font pas confiance."
+          },
+          {"t":"p","text":"Notez enfin ce que l’essai ne prouve pas : un programme peut attendre avant d’agir, ou détecter la machine virtuelle et rester inactif. Une observation sans anomalie ne vaut pas certificat d’innocuité, et le fichier ne doit pas pour autant rejoindre un poste de travail."}
+        ]
+      }
     ],
     useCases: [
       "Construire un laboratoire d'analyse de malware dans des machines virtuelles jetables, sans accès au réseau de production.",

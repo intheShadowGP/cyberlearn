@@ -119,6 +119,33 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'warn', text: 'A divergence is not always a vulnerability: it may reflect a choice allowed by the specification. It must be analyzed before any report.' },
         ],
       },
+      {
+        "id": "mesurer-campagne",
+        "title": "Knowing whether a fuzzing campaign makes progress",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Three indicators are read together: executions per second, new coverage over time and the number of **distinct** crashes after grouping by call stack. Coverage stalling early often signals an obstacle: a checksum, a magic value or a state the harness never reaches."
+          },
+          {
+            "t": "list",
+            "items": [
+              "Provide a dictionary of the format keywords.",
+              "Add varied valid samples to the corpus.",
+              "Neutralise the checksum check in the test build only.",
+              "Split the harness to target each parser separately."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "A campaign with no crash does not prove there is no defect: it shows the time spent and coverage reached, to be recorded with the tested version. The resulting corpus becomes a regression set replayed on each change."
+          },
+          {"t":"p","text":"Set a stopping criterion in advance, such as several days without new coverage, then decide to improve the harness or change target. Running a stuck campaign indefinitely consumes resources while teaching nothing."},
+          {"t":"p","text":"Finally, record the full campaign configuration: tool version, compiler options, initial corpus and duration. Without this, a result can neither be reproduced nor compared, and a fix cannot be verified under the same conditions. Share crashes through a restricted channel, as they may reveal an unfixed flaw."},
+          {"t":"p","text":"Group crashes before reporting them, to avoid sending the same defect a hundred times to project maintainers."},
+          {"t":"p","text":"Always attach the minimal input reproducing the crash."}
+        ]
+      }
     ],
     useCases: [
       'Integrate continuous fuzzing into the pipeline of a file format parser.',

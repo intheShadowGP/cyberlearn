@@ -393,6 +393,23 @@ export const body: CourseBody = {
             "text": "Le risque tiers n’appartient ni aux seuls achats ni à la seule sécurité : métiers, achats, sécurité, juridique et protection des données doivent partager un processus et un registre."
           }
         ]
+      },
+      {
+        "id": "scenario-incident-fournisseur",
+        "title": "Mise en situation : un fournisseur annonce un incident",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Un prestataire de paie signale une intrusion sans préciser les données touchées. N’attendez pas son rapport final : identifiez les échanges et les accès que vous lui avez ouverts, suspendez ceux qui ne sont pas indispensables, changez les secrets partagés et surveillez leur utilisation."
+          },
+          {
+            "t": "p",
+            "text": "Demandez par écrit la chronologie, les données concernées, les mesures prises et un calendrier d’information, en vous appuyant sur les clauses du contrat. Évaluez en parallèle vos propres obligations de notification : les délais courent pour vous indépendamment des réponses du fournisseur. Puis mettez à jour la fiche de criticité et le plan de sortie."
+          },
+          {"t":"p","text":"Consignez chaque échange avec le fournisseur, daté, pour documenter votre diligence."},
+          {"t":"p","text":"Après la crise, demandez la preuve que la cause est corrigée avant de rétablir les accès suspendus, et rétablissez-les un par un."},
+          {"t":"p","text":"Notez les enseignements dans la fiche du tiers."}
+        ]
       }
     ],
     "useCases": [

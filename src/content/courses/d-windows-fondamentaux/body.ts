@@ -151,6 +151,17 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'key', text: 'Des journaux conservés uniquement sur le poste peuvent être effacés par un attaquant (événement 1102). Pour qu’ils servent à enquêter, il faut les collecter ailleurs en continu : c’est l’objet du cours sur le durcissement du poste.' },
         ],
       },
+      {
+        "id": "verifier-poste",
+        "title": "Se vérifier : cinq contrôles sur un poste",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Le compte utilisé au quotidien est-il un compte standard ? Les mises à jour sont-elles installées ? La protection antivirus et le pare-feu sont-ils actifs ? Le disque est-il chiffré et la clé de récupération conservée ailleurs ? Une sauvegarde récente a-t-elle été restaurée pour essai ? Chaque « non » désigne une action concrète."
+          },
+          {"t":"p","text":"Refaites ce contrôle après une réinstallation ou un changement d’appareil."}
+        ]
+      }
     ],
     useCases: [
       'Préparer un poste neuf : compte standard, mises à jour, Defender et pare-feu vérifiés, disque chiffré, sauvegarde en place.',

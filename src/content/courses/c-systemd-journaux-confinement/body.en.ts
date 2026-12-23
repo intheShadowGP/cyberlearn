@@ -159,6 +159,17 @@ export const body: CourseBody = {
           },
         ],
       },
+      {
+        "id": "verifier-confinement",
+        "title": "Measuring a service’s confinement",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The command `systemd-analyze security name.service` assesses the protections declared in the unit and points out missing ones. Its score is a help, not a verdict: it does not know what the service really needs. Add restrictions one at a time, testing the application’s features and reading the logs after each."
+          },
+          {"t":"p","text":"Keep track of each directive added and of why you reject others, so the next person does not have to rediscover everything."}
+        ]
+      }
     ],
     useCases: [
       'Investigation: identify an unknown process, its binary and its outbound connection before isolating the machine.',

@@ -123,6 +123,24 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'warn', text: "Avant de payer, comparez le programme au **plan d’examen publié par l’organisme certificateur** : c’est la seule référence qui fait foi." },
         ],
       },
+      {
+        "id": "decision-certification",
+        "title": "Se vérifier : avant de s’inscrire",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Quel poste visez-vous, et les offres réelles demandent-elles cette certification ? Quels prérequis officiels, quel coût total avec renouvellement, quel temps disponible chaque semaine ? Consultez le site de l’organisme : les programmes et les tarifs changent, et un résumé trouvé ailleurs peut être périmé."
+          },
+          {
+            "t": "p",
+            "text": "Si la réponse à la première question est floue, commencez par des exercices pratiques et un projet personnel montrable : ils aident à choisir et ont une valeur propre en entretien."
+          },
+          {"t":"p","text":"Fixez aussi une date d’examen réaliste : elle structure la préparation sans l’écraser."},
+          {"t":"p","text":"Parlez enfin à une personne qui exerce le métier visé : elle indiquera ce qui compte réellement au recrutement."},
+          {"t":"p","text":"Notez vos réponses par écrit."},
+          {"t":"p","text":"Relisez-les plus tard."}
+        ]
+      }
     ],
     useCases: [
       'Construire un plan de reconversion vers un poste d’analyste SOC.',

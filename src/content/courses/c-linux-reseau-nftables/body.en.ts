@@ -235,7 +235,9 @@ const content: Omit<CourseBody, 'questions'> = {
             "kind": "tip",
             "title": "Persistence",
             "text": "a ruleset loaded by hand disappears at reboot. Keep it in the file your distribution reads at startup, version it, and check after a reboot that the rules are present."
-          }
+          },
+          {"t":"p","text":"Sets can also receive elements with a lifetime, which allows temporarily blocking a source without having to remember to remove it. This automation must stay careful: an address shared by many users, or spoofed, can end up blocking legitimate people. Log each addition and keep an exception list."},
+          {"t":"p","text":"Counters are read with `nft list ruleset` and compared between two dates to spot a never-used rule."}
         ]
       },
       {
@@ -259,7 +261,10 @@ const content: Omit<CourseBody, 'questions'> = {
           {
             "t": "p",
             "text": "The difficulty comes from destinations designated by name: the kernel filters addresses, and those of a hosted service change. An outbound proxy allowing domain names is then more suitable, the local firewall allowing only that proxy. On a workstation this model is usually too constraining: the choice depends on the machine’s role."
-          }
+          },
+          {"t":"p","text":"A logged outbound refusal is also a valuable detection signal: a server suddenly trying to reach an unknown destination deserves investigation. Before enabling the policy, check that name resolution, time synchronisation and security updates still work, because their silent blocking may go unnoticed for weeks. Plan a periodic test confirming that an update can still be downloaded."},
+          {"t":"p","text":"Document each allowed destination with its reason and owner: a list without justification ends up accepting everything, because nobody dares remove a line whose use they do not know. Obsolete destinations are removed during the periodic ruleset review."},
+          {"t":"p","text":"Test the policy after each major system update, since a new component may need an extra destination. Then add it explicitly, with its justification, rather than widening all outbound traffic."}
         ]
       }
     ],

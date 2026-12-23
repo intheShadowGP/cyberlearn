@@ -172,6 +172,27 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'tip', text: "Modern UI libraries (such as React) encode by default. The danger returns as soon as that protection is bypassed, for example with `dangerouslySetInnerHTML`: any data going through it must first be sanitized by a dedicated library." },
         ],
       },
+      {
+        "id": "tester-correction",
+        "title": "Verifying that a fix holds",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "After a fix, write a test that sends characters meaningful to the interpreter, such as a quote or angle bracket, and checks they come out as plain data. For SQL, the parameterised query must return zero rows, without error. For HTML, the page must display the typed text without creating an element."
+          },
+          {
+            "t": "code",
+            "lang": "python",
+            "code": "def test_nom_avec_apostrophe(client):\n    r = client.get(\"/clients\", params={\"nom\": \"O'Neil <b>\"})\n    assert r.status_code == 200\n    assert \"<b>\" not in r.text\n    assert \"&lt;b&gt;\" in r.text"
+          },
+          {
+            "t": "p",
+            "text": "A legitimate name such as “O’Neil” is a good test case: a fix based on rejecting quotes breaks the application without treating the cause. Then look for other places building queries or HTML by concatenation, and flag them with a static analysis rule in the pipeline. A network filtering rule can reduce attack noise, but it is not the fix."
+          },
+          {"t":"p","text":"Keep these tests with the code: they document the flaw and immediately flag a regression during a rewrite or library change, the moment when protection most often disappears unnoticed."},
+          {"t":"p","text":"Add a case with accented characters and emojis to check that encoding does not damage them, since a fix that degrades normal use often ends up being removed."}
+        ]
+      }
     ],
     useCases: [
       'Code review: spot any SQL query built by concatenation and any use of innerHTML with data.',

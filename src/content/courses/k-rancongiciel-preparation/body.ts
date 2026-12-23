@@ -210,7 +210,8 @@ const content: Omit<CourseBody, 'questions'> = {
           {
             "t": "p",
             "text": "Lorsque des données personnelles sont concernées, une violation peut devoir être notifiée à l’autorité de contrôle, en principe dans les soixante-douze heures suivant sa connaissance au titre du RGPD, et les personnes informées si le risque est élevé. Le juriste et le délégué à la protection des données font partie de la cellule dès le début."
-          }
+          },
+          {"t":"p","text":"Préparez à l’avance les messages destinés aux clients et aux partenaires, sans promettre ce que vous ne pourrez pas vérifier."}
         ]
       },
       {
@@ -265,6 +266,48 @@ const content: Omit<CourseBody, 'questions'> = {
             "t": "p",
             "text": "Chaque exercice produit une courte liste d’actions avec responsable et date. La question du paiement y est abordée calmement : il ne garantit ni le déchiffrement ni la non-publication, les autorités le déconseillent, et il peut soulever des questions juridiques."
           }
+        ]
+      },
+      {
+        "id": "detecter-precurseurs",
+        "title": "Surveiller les signes qui précèdent le chiffrement",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Le chiffrement est la dernière étape. Avant lui, l’intrus explore le réseau, élève ses privilèges, se déplace et neutralise ce qui le gênerait. Chacune de ces actions laisse des traces qu’une petite équipe peut surveiller sans outil sophistiqué, à condition de savoir lesquelles."
+          },
+          {
+            "t": "list",
+            "items": [
+              "Ajout d’un compte à un groupe d’administration.",
+              "Suppression des clichés instantanés ou des journaux.",
+              "Arrêt de l’antivirus, des sauvegardes ou de bases de données sur plusieurs machines.",
+              "Apparition d’outils d’accès à distance non prévus.",
+              "Connexions d’administration à des heures ou depuis des postes inhabituels."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "Pour chaque signe, on décide à l’avance qui est prévenu et ce qu’il a le droit de faire sans autre autorisation, par exemple isoler un poste. Une alerte reçue un samedi à laquelle personne n’est chargé de répondre équivaut à une absence d’alerte. Les petites structures peuvent confier cette veille à un prestataire, en vérifiant contractuellement les horaires couverts et le délai de réaction."
+          }
+        ]
+      },
+      {
+        "id": "mesurer-preparation",
+        "title": "Vérifier sa préparation en dix questions concrètes",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Une préparation se démontre par des preuves récentes, pas par des intentions. Quand la dernière restauration complète a-t-elle été chronométrée ? Qui peut supprimer les sauvegardes ? Quels accès distants existent, et tous exigent-ils un second facteur ? Combien de comptes sont administrateurs ? La liste des contacts est-elle imprimée ?"
+          },
+          {
+            "t": "p",
+            "text": "Toute réponse « je ne sais pas » devient une action avec un responsable. On refait le point chaque trimestre et après tout changement important du système d’information, car une règle de pare-feu temporaire ou un compte de prestataire oublié suffit à rouvrir une porte que l’on croyait fermée."
+          },
+          {"t":"p","text":"Conservez les preuves de ces contrôles : captures datées, comptes rendus de restauration, liste des comptes. Elles servent aussi à répondre aux questions d’un client ou d’un assureur sans improviser, et montrent les progrès d’un trimestre à l’autre."},
+          {"t":"p","text":"Nommez enfin la personne qui suit ces actions et en rend compte à la direction."},
+          {"t":"p","text":"Commencez par les réponses qui concernent les sauvegardes et les accès distants : ce sont elles qui pèsent le plus."},
+          {"t":"p","text":"Revoyez-les chaque trimestre."}
         ]
       }
     ],

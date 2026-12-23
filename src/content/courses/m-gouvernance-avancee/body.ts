@@ -137,6 +137,24 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'tip', text: 'Les tests d’intrusion et les exercices de red team se mènent toujours dans un cadre écrit, avec autorisation, périmètre et règles d’engagement.' },
         ],
       },
+      {
+        "id": "scenario-arbitrage",
+        "title": "Mise en situation : présenter un arbitrage à la direction",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Deux investissements sont possibles : une authentification résistante à l’hameçonnage pour les administrateurs, ou un nouvel outil de surveillance. Présentez pour chacun le scénario de perte qu’il réduit, l’hypothèse de fréquence, l’ordre de grandeur de l’impact, le coût complet et l’incertitude."
+          },
+          {
+            "t": "p",
+            "text": "Une fourchette honnête vaut mieux qu’un chiffre précis sans base. Indiquez ce qui ferait changer la recommandation et la date à laquelle on vérifiera l’effet obtenu. La décision appartient à la direction ; la sécurité fournit les éléments, et consigne le risque accepté si une option est écartée."
+          },
+          {"t":"p","text":"Présentez enfin l’option de ne rien faire avec la même rigueur que les autres : son coût attendu et ses incertitudes permettent à la direction de comparer réellement. Évitez les tableaux de couleurs sans légende, qui donnent une impression de précision sans expliquer les hypothèses."},
+          {"t":"p","text":"Consignez la décision, les hypothèses et la date de revue dans le registre des risques. À la date prévue, comparez l’effet observé avec l’effet annoncé : ce retour d’information améliore les estimations suivantes et renforce la crédibilité de l’équipe auprès de la direction."},
+          {"t":"p","text":"Restez disponible pour les questions."},
+          {"t":"p","text":"Consignez la décision prise."}
+        ]
+      }
     ],
     useCases: [
       'Construire l’argumentaire financier d’un programme de sécurité devant un comité de direction.',

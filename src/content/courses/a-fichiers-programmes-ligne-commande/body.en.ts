@@ -144,6 +144,22 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'tip', text: 'The command line is scary at first, but it makes actions explicit and reproducible: you see exactly what is requested, which is valuable when analyzing or documenting an operation.' },
         ],
       },
+      {
+        "id": "chemins-redirections",
+        "title": "Practice: paths and redirections",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "An **absolute** path starts at the root and designates the same place whatever the current directory; a **relative** path depends on where you are. The symbol `>` writes a command’s output into a file, overwriting it, `>>` appends, and `|` passes the output to the next command."
+          },
+          {
+            "t": "callout",
+            "kind": "warn",
+            "title": "Before overwriting",
+            "text": "check the current directory and file name before using `>`: no confirmation is asked."
+          }
+        ]
+      }
     ],
     useCases: [
       'Getting started in security: reading a file listing, following a small script, understanding an application diagram.',

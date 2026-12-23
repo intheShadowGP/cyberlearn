@@ -175,6 +175,28 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'key', text: "An emergency account **without a usage alert** is a dormant administrator access offered to whoever finds it. Monitoring is an integral part of the measure." },
         ],
       },
+      {
+        "id": "decision-contexte",
+        "title": "Example of a contextual access decision",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The same person requests the same file from their managed workstation, then from an unknown computer. The policy may allow the first request, require phishing-resistant authentication for the second, or restrict it to read-only. The decision and the signals used are logged so they can be explained."
+          },
+          {"t":"p","text":"There must be a recourse path for a legitimate user wrongly blocked."}
+        ]
+      },
+      {
+        "id": "exercice-final",
+        "title": "Check yourself: what is left if the identity provider fails?",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "List unreachable services, independent emergency accounts, where their credentials are kept and the date of the last test. An answer without a recent test is a hypothesis."
+          },
+          {"t":"p","text":"Schedule this test at least once a year."}
+        ]
+      }
     ],
     useCases: [
       'Design a conditional access policy for critical applications.',

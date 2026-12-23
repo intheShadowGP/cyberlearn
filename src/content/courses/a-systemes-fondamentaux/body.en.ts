@@ -161,6 +161,17 @@ export const body: CourseBody = {
           },
         ],
       },
+      {
+        "id": "synthese-scenario",
+        "title": "Connecting the ideas: what happens when you open a program?",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The kernel reads the executable file from storage, creates a process with its own address space, places code and data there, then the scheduler gives it processor time. The program inherits the rights of the account that launched it: that is why opening a booby-trapped file with an administrator account has far wider consequences than with an ordinary one."
+          },
+          {"t":"p","text":"Try telling the same sequence for opening a document: which program is launched, with which rights, and which files can it reach? This question leads straight to the courses on permissions and malware."}
+        ]
+      }
     ],
     useCases: [
       'Investigation: analyze the process tree to spot an abnormal chain (Word → cmd → PowerShell).',

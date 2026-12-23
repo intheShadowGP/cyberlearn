@@ -146,6 +146,24 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'warn', text: "Méfiez-vous des formulations absolues (« prouvé sûr ») : demandez **quelle propriété**, **sous quelles hypothèses** et **sur quelle version**." },
         ],
       },
+      {
+        "id": "exemple-invariant",
+        "title": "Exemple : énoncer une propriété avant de la vérifier",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Pour un transfert entre deux comptes, deux propriétés : la somme des soldes ne change pas, et aucun solde ne devient négatif. Un model checker explore les entrelacements de deux transferts simultanés et peut montrer une séquence où les deux lisent le même solde avant d’écrire."
+          },
+          {
+            "t": "p",
+            "text": "Le contre-exemple est concret : il donne l’ordre exact des étapes, que l’on transforme en test. La correction rend la lecture et l’écriture atomiques. La preuve porte sur le modèle : si le code s’en écarte, par exemple en ignorant une erreur de la base, la propriété n’est plus garantie. On note donc les hypothèses et ce qui n’est pas modélisé."
+          },
+          {"t":"p","text":"Le contre-exemple se partage aussi avec l’équipe de développement, qui comprend ainsi la cause sans avoir à lire le modèle."},
+          {"t":"p","text":"Rejouez le modèle après chaque évolution du protocole, comme un test."},
+          {"t":"p","text":"Versionnez le modèle avec le code qu’il décrit."},
+          {"t":"p","text":"Relisez-les ensemble."}
+        ]
+      }
     ],
     useCases: [
       'Choisir la méthode d’analyse adaptée à un composant critique (protocole, chargeur, consensus).',

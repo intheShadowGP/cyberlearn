@@ -27,7 +27,7 @@ export const meta: CourseMeta = {
     { id: 'j-ini-chrono', label: 'Horodatages et chronologie simple', level: 1 },
     { id: 'j-ini-cadre', label: 'Cadre légal, éthique et premiers réflexes', level: 1 },
   ],
-  sectionCount: 8,
+  sectionCount: 9,
   questionCount: 46,
   quizSize: 10,
 };

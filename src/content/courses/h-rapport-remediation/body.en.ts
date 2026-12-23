@@ -237,7 +237,8 @@ const content: Omit<CourseBody, 'questions'> = {
             "kind": "warn",
             "title": "A score alone cannot be discussed",
             "text": "keep the full vector and explain any gap between technical severity and chosen priority, so a reader can challenge the reasoning."
-          }
+          },
+          {"t":"p","text":"Record the assessment date: the appearance of public exploit code can change priority within days."}
         ]
       },
       {
@@ -260,7 +261,41 @@ const content: Omit<CourseBody, 'questions'> = {
           {
             "t": "p",
             "text": "The retest replays the original demonstration and a few variants. Blocking only the request quoted in the report is not a fix. The status then becomes “fixed and verified”, “partially fixed” or “open”, with matching evidence."
-          }
+          },
+          {"t":"p","text":"Track the plan in the tool teams already use rather than in a separate document: a finding missing from their backlog is rarely addressed. A short regular checkpoint reviews overdue items and blockers, and escalates to management those no team can remove alone."},
+          {"t":"p","text":"Close the plan with a review: fixed, accepted and remaining findings, and common causes to address in future development."}
+        ]
+      },
+      {
+        "id": "restitution-orale",
+        "title": "The debrief meeting",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A report is presented as much as read. The debrief meeting gathers those who decide and those who fix. Start with consequences, then the three priority actions, before going into technical detail with the teams concerned."
+          },
+          {
+            "t": "p",
+            "text": "The tester answers objections with facts: the evidence, the required conditions, what was attempted. They accept revising a severity if something new appears, such as filtering the test did not see, and record the change. The meeting is not turned into a hunt for culprits: most defects come from deadlines, legacy or unclear ownership."
+          },
+          {
+            "t": "example",
+            "title": "A frequent objection",
+            "blocks": [
+              {
+                "t": "p",
+                "text": "“You already have to be logged in to exploit the flaw.” Useful answer: point out that any customer can open an account, which reduces the condition to a mere sign-up."
+              }
+            ]
+          },
+          {
+            "t": "p",
+            "text": "The meeting ends with written commitments: who fixes what, by when, and on which date the retest takes place."
+          },
+          {"t":"p","text":"Provide a one-page handout distinct from the full report, which participants can take away without spreading exploitation details. The detailed version stays reserved for those in charge of fixing, with a protected transmission channel."},
+          {"t":"p","text":"Send the decision record within a few days, while commitments are fresh, and name the contact for questions about a finding. The tester stays available during fixing to clarify evidence or confirm that a proposed solution addresses the cause."},
+          {"t":"p","text":"Finally keep a factual tone, even faced with a glaring flaw: the aim is for teams to want to fix it and to call you back. Also point out what was well protected, so those measures are maintained."},
+          {"t":"p","text":"Finally propose a date to verify fixes, with the method to be used, so closing each finding rests on evidence."}
         ]
       }
     ],

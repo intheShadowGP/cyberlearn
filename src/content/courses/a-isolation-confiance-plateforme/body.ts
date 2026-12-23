@@ -145,6 +145,17 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'key', text: "Raisonnement type : quel actif ? quel adversaire ? quelle frontière l'arrête ? qu'est-ce qui fait partie de la TCB ? que se passe-t-il si cette frontière tombe ? La réponse à la dernière question dit s'il faut une seconde barrière." },
         ],
       },
+      {
+        "id": "cas-decision",
+        "title": "Exemple de décision : où placer un secret sensible",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Une application doit signer des documents. La clé peut résider dans un fichier, dans un module matériel ou dans un service de gestion de clés. Le module empêche l’extraction de la clé, mais une application compromise peut encore lui demander de signer : il faut aussi limiter et journaliser les usages."
+          },
+          {"t":"p","text":"La décision s’écrit avec la menace visée : vol du fichier, administrateur malveillant ou application détournée n’appellent pas la même réponse."}
+        ]
+      }
     ],
     useCases: [
       "Concevoir l'hébergement de charges de clients différents : choisir les frontières d'isolation, la protection des clés et la chaîne de confiance.",

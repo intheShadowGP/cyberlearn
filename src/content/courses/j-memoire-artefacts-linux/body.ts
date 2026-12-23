@@ -120,6 +120,29 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'warn', text: 'Un écart d’intégrité n’est pas toujours malveillant (fichier de configuration modifié par l’administrateur, mise à jour). Il se qualifie par le contexte et la date, jamais par la seule différence d’empreinte.' },
         ],
       },
+      {
+        "id": "cas-processus",
+        "title": "Mise en situation : un processus sans fichier sur le disque",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Sur un serveur suspect, un processus consomme du processeur et son exécutable apparaît comme supprimé. Ne l’arrêtez pas avant d’avoir collecté : son contenu reste accessible tant qu’il tourne."
+          },
+          {
+            "t": "code",
+            "lang": "bash",
+            "code": "ls -l /proc/1234/exe /proc/1234/cwd\ntr '\\0' ' ' < /proc/1234/cmdline; echo\nss -tpn | grep 'pid=1234'\ncp /proc/1234/exe /mnt/collecte/pid1234.bin && sha256sum /mnt/collecte/pid1234.bin"
+          },
+          {
+            "t": "p",
+            "text": "Le lien `exe` suivi de « (deleted) » signifie que le fichier a été retiré après le lancement, ce qui arrive aussi lors d’une simple mise à jour de paquet : on croise avec la date de la mise à jour et l’empreinte. La copie se fait vers un support de collecte, jamais sur le disque examiné, et chaque commande est notée, car elle laisse elle-même des traces."
+          },
+          {"t":"p","text":"Recherchez ensuite comment il a été lancé : service, tâche planifiée, clé SSH ajoutée ou application web vulnérable, car arrêter le processus sans fermer cette porte ne suffit pas."},
+          {"t":"p","text":"Sur un conteneur, identifiez aussi l’image et l’hôte concernés avant que l’orchestrateur ne remplace l’instance et n’efface les traces."},
+          {"t":"p","text":"Notez l’heure de chaque constat."},
+          {"t":"p","text":"Précisez le fuseau."}
+        ]
+      }
     ],
     useCases: [
       'Investigation d’un serveur web Linux compromis : point d’entrée, commandes exécutées, persistance, données touchées.',

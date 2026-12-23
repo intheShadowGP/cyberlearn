@@ -160,6 +160,24 @@ export const body: CourseBody = {
           { t: 'list', items: ['**Ne pas toucher** : ne pas utiliser, ne pas « nettoyer », ne pas redémarrer la machine suspecte.', '**Isoler** du réseau si nécessaire, sans éteindre.', '**Noter** ce qui est vu : heure, message affiché, qui a fait quoi.', '**Prévenir** la personne responsable de la sécurité et attendre ses consignes.'] },
         ],
       },
+      {
+        "id": "exercice-conclusion",
+        "title": "Se vérifier : fait, hypothèse ou inconnue ?",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "« Le fichier rapport.zip a été créé à 14 h 02 » est un fait si l’artefact le montre. « L’utilisateur l’a envoyé à l’extérieur » est une hypothèse tant qu’aucune trace d’envoi n’est trouvée. « Qui était devant le clavier » reste souvent inconnu : un compte n’est pas une personne."
+          },
+          {
+            "t": "p",
+            "text": "Dans un rapport, séparez ces trois catégories dans des paragraphes distincts. Indiquez pour chaque fait sa source, et pour chaque hypothèse ce qui permettrait de la confirmer ou de l’écarter. Un lecteur, un responsable ou un juge doit pouvoir distinguer ce que vous avez vu de ce que vous pensez."
+          },
+          {"t":"p","text":"Relisez votre rapport en soulignant chaque « donc » et vérifiez qu’il s’appuie sur une preuve citée."},
+          {"t":"p","text":"Faites relire les conclusions par une personne qui n’a pas mené l’analyse : elle repère les sauts logiques devenus invisibles pour l’auteur."},
+          {"t":"p","text":"Datez la version relue."},
+          {"t":"p","text":"Signez cette version."}
+        ]
+      }
     ],
     useCases: [
       'Comprendre comment un poste a été compromis avant de le remettre en service.',

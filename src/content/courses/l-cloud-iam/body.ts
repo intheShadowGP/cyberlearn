@@ -148,6 +148,19 @@ export const body: CourseBody = {
           },
         ],
       },
+      {
+        "id": "exercice-politique",
+        "title": "Se vérifier : réduire une autorisation trop large",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Une application lit des images dans un seul compartiment mais reçoit toutes les actions sur tout le stockage. Énumérez l’action nécessaire, la ressource exacte et la condition utile, testez, puis vérifiez dans les journaux que rien d’autre n’était utilisé. L’accès en écriture ne revient que si un besoin le justifie."
+          },
+          {"t":"p","text":"Programmez ensuite une revue : les autorisations inutilisées depuis plusieurs mois sont les premières candidates au retrait."},
+          {"t":"p","text":"Refaites la mesure après le changement."},
+          {"t":"p","text":"Notez le résultat."}
+        ]
+      }
     ],
     useCases: [
       'Revue d’une politique IAM avant sa mise en production.',

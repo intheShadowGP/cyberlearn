@@ -154,6 +154,18 @@ export const body: CourseBody = {
           { t: 'p', text: "The starting point of an audit is to **read what the pipeline can do**: which secrets it holds, which environments it deploys to, who can change it. A pipeline that deploys to production with administrator rights is more dangerous than the application it builds." },
         ],
       },
+      {
+        "id": "exercice-porte",
+        "title": "Check yourself: block or warn?",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A detected secret always blocks. A reachable critical vulnerability blocks with a dated exception path. A style alert or unreachable component warns and joins the backlog. A gate that blocks everything gets bypassed; one that blocks nothing gets ignored."
+          },
+          {"t":"p","text":"Each exception carries a name, a reason and an expiry date that the pipeline itself checks."},
+          {"t":"p","text":"Track the number of open exceptions."}
+        ]
+      }
     ],
     useCases: [
       'Set up a pipeline that blocks the merge when a secret is detected or an exploited critical vulnerability is found.',

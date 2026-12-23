@@ -152,6 +152,23 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'warn', text: "If an account shows up in a data breach, change its password **and** that of any other account that shared the same one. Reuse turns a leak into a domino effect." },
         ],
       },
+      {
+        "id": "exercice-comptes",
+        "title": "Scenario: a message announces an unknown sign-in",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Do not click the received link. Open the usual app or site yourself and review recent activity. If a sign-in is not yours: change the password from a healthy device, close all sessions, check the recovery address, phone number and authorised apps, then enable or redo the second factor."
+          },
+          {
+            "t": "p",
+            "text": "If the same password was used elsewhere, change it there too, starting with email, which can reset the other accounts. A password manager prevents this from happening again. And an approval request you did not trigger is always refused, then reported."
+          },
+          {"t":"p","text":"Finally, warn your contacts if messages were sent in your name."},
+          {"t":"p","text":"Keep the received messages as evidence before deleting them."},
+          {"t":"p","text":"Then check again after a week."}
+        ]
+      }
     ],
     useCases: [
       'Choose and memorize solid passwords with a manager, and enable MFA on your mailbox.',

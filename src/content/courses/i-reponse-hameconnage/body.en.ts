@@ -257,6 +257,24 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "Training campaigns are announced in principle, respect people and avoid hurtful themes. Their aim is to learn and to test the response chain, not to single out culprits: someone fearing punishment reports late, and that delay costs far more than the click. Technical protections, filtering and phishing-resistant authentication, remain necessary whatever the level of vigilance."
           }
         ]
+      },
+      {
+        "id": "autres-canaux",
+        "title": "The same reflex for SMS, phone and QR codes",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Phishing does not only travel by email. A text announcing a parcel, a call from a fake support desk, a QR code stuck on a poster or a message in a chat tool follow the same logic: urgency, authority, an action to take right now. The common defence is to **verify through another channel** that you choose yourself."
+          },
+          {
+            "t": "p",
+            "text": "Reporting must cover these channels: where to send a screenshot of a text, whom to tell after a suspicious call. For payment requests or bank detail changes, a written rule requires calling back a number already known and a double approval, however insistent the requester, even if they claim to be an executive and imitate their voice."
+          },
+          {"t":"p","text":"Include these situations in exercises and quick reference cards. After a suspicious call, record the displayed number, which may be spoofed, the time, what was asked and what was disclosed. If remote access was granted to the fake technician, treat the workstation as compromised: disconnect, analyse, then change passwords from another device."},
+          {"t":"p","text":"Also remind people that no legitimate service asks by phone for a validation code received on the user’s phone. This single cue defeats many attempts. Post the internal number to call near workstations, and check that someone actually answers outside office hours, because attackers choose those moments."},
+          {"t":"p","text":"Revise these instructions every year, as techniques evolve fast, notably with voice imitation and automatically written messages without the mistakes that once served as clues."},
+          {"t":"p","text":"Post the reporting contact somewhere visible."}
+        ]
       }
     ],
     "useCases": [

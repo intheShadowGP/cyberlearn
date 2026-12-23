@@ -172,6 +172,27 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'tip', text: "Les bibliothèques d’interface modernes (comme React) encodent par défaut. Le danger revient dès qu’on contourne cette protection, par exemple avec `dangerouslySetInnerHTML` : toute donnée passant par là doit d’abord être assainie par une bibliothèque dédiée." },
         ],
       },
+      {
+        "id": "tester-correction",
+        "title": "Vérifier qu’une correction tient",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Après correction, on écrit un test qui envoie des caractères ayant un sens pour l’interpréteur, comme une apostrophe ou un chevron, et vérifie qu’ils ressortent comme de simples données. Pour SQL, la requête paramétrée doit renvoyer zéro résultat, sans erreur. Pour le HTML, la page doit afficher le texte saisi sans créer d’élément."
+          },
+          {
+            "t": "code",
+            "lang": "python",
+            "code": "def test_nom_avec_apostrophe(client):\n    r = client.get(\"/clients\", params={\"nom\": \"O'Neil <b>\"})\n    assert r.status_code == 200\n    assert \"<b>\" not in r.text\n    assert \"&lt;b&gt;\" in r.text"
+          },
+          {
+            "t": "p",
+            "text": "Un nom légitime comme « O’Neil » est un bon cas de test : une correction fondée sur le rejet des apostrophes casse l’application sans traiter la cause. On recherche ensuite les autres endroits qui construisent des requêtes ou du HTML par concaténation, et on les signale par une règle d’analyse statique dans la chaîne d’intégration. Une règle de filtrage réseau peut réduire le bruit des attaques, mais elle ne constitue pas la correction."
+          },
+          {"t":"p","text":"Conservez ces tests avec le code : ils documentent la faille et signalent immédiatement une régression lors d’une réécriture ou d’un changement de bibliothèque, moment où la protection disparaît le plus souvent sans que personne ne le remarque."},
+          {"t":"p","text":"Ajoutez un cas avec des caractères accentués et des emojis, pour vérifier que l’encodage ne les abîme pas, car une correction qui dégrade l’usage normal finit souvent par être retirée."}
+        ]
+      }
     ],
     useCases: [
       'Revue de code : repérer toute requête SQL construite par concaténation et tout usage d’innerHTML avec des données.',

@@ -152,6 +152,23 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'warn', text: "Si un compte apparaît dans une fuite de données, changez son mot de passe **et** celui de tout autre compte qui en partageait un identique. La réutilisation transforme une fuite en effet domino." },
         ],
       },
+      {
+        "id": "exercice-comptes",
+        "title": "Mise en situation : un message annonce une connexion inconnue",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Ne cliquez pas sur le lien reçu. Ouvrez vous-même l’application ou le site habituel et consultez l’activité récente. Si une connexion n’est pas la vôtre : changez le mot de passe depuis un appareil sain, fermez toutes les sessions, vérifiez l’adresse de récupération, le numéro de téléphone et les applications autorisées, puis activez ou refaites le second facteur."
+          },
+          {
+            "t": "p",
+            "text": "Si le même mot de passe servait ailleurs, changez-le aussi sur ces services, en commençant par la messagerie, qui permet de réinitialiser les autres comptes. Un gestionnaire de mots de passe évite que cette situation se reproduise. Et une demande de validation que vous n’avez pas provoquée se refuse toujours, puis se signale."
+          },
+          {"t":"p","text":"Prévenez enfin vos contacts si des messages ont été envoyés en votre nom."},
+          {"t":"p","text":"Conservez les messages reçus comme preuve avant de les supprimer."},
+          {"t":"p","text":"Refaites ensuite le point après une semaine."}
+        ]
+      }
     ],
     useCases: [
       'Choisir et mémoriser des mots de passe solides avec un gestionnaire, et activer la MFA sur sa messagerie.',

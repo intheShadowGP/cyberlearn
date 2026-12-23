@@ -25,7 +25,7 @@ export const meta: CourseMeta = {
     { id: 'b-ipv6', label: 'Adressage IPv6 et autoconfiguration', level: 2 },
     { id: 'b-ipv6-secu', label: 'Sécurité d’IPv6', level: 3 },
   ],
-  sectionCount: 5,
+  sectionCount: 6,
   questionCount: 42,
   quizSize: 10,
 };

@@ -25,7 +25,7 @@ export const meta: CourseMeta = {
     { id: 'q-pra-controles', label: 'Contrôles : moindre privilège, confirmation, journalisation', level: 2 },
     { id: 'q-pra-politique', label: 'Politique d’usage, RGPD et AI Act', level: 2 },
   ],
-  sectionCount: 7,
+  sectionCount: 8,
   questionCount: 45,
   quizSize: 10,
 };

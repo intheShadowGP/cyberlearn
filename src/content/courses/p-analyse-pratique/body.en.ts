@@ -151,6 +151,29 @@ export const body: CourseBody = {
           { t: 'list', items: ["**Write the test before the fix** and see that it fails for the right reason.", "**Fix the cause**, not just the symptom: rejecting the exact input does not solve the class of flaw.", "**Look for neighboring cases**: the same pattern often exists elsewhere in the code.", "**Rerun fuzzing** on the fixed version to check that no new crash appears.", "**Record** the fix and the test in the report."] },
         ],
       },
+      {
+        "id": "cas-longueur",
+        "title": "Case study: a declared length left unchecked",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A program reads a message whose first two bytes declare the data length, then copies that many bytes into a fixed-size buffer. It trusts a value chosen by the sender."
+          },
+          {
+            "t": "code",
+            "lang": "c",
+            "code": "if (recu < 2) return ERREUR;\nsize_t n = ((size_t)msg[0] << 8) | msg[1];\nif (n > recu - 2 || n > sizeof tampon) return ERREUR;\nmemcpy(tampon, msg + 2, n);"
+          },
+          {
+            "t": "p",
+            "text": "The fix checks both bounds: what was actually received and the room available. Forgetting the first causes an out-of-bounds read, the second an out-of-bounds write. Test cases to keep are zero length, maximum length, maximum plus one and a truncated message. An address sanitizer makes them loud if a bound is removed by mistake."
+          },
+          {"t":"p","text":"Then look for the same pattern elsewhere: every length field read from the network deserves the same check. Grouping the reading into one tested function avoids repeating the mistake with each new message type."},
+          {"t":"p","text":"Then add this reading harness to fuzzing: it will explore inconsistent lengths nobody thought of, and each distinct crash becomes a new test."},
+          {"t":"p","text":"Document the fix in the commit message, with the cause and the case demonstrating it."},
+          {"t":"p","text":"Add this case to the automated tests."}
+        ]
+      }
     ],
     useCases: [
       'Analyze a crash reported by a customer and find its root cause.',

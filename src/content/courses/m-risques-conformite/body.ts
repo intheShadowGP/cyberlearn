@@ -163,6 +163,17 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'tip', text: "Une organisation peut être **conforme sans être sécurisée** (exigences remplies sur le papier) ou sécurisée sans pouvoir le prouver. La bonne démarche part des risques réels, puis produit les preuves qui montrent leur traitement." },
         ],
       },
+      {
+        "id": "exercice-distinction",
+        "title": "Se vérifier : obligation, norme ou bonne pratique ?",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Un règlement ou une loi s’impose à ceux qu’il vise. Une norme comme ISO/IEC 27001 devient exigible par un contrat ou un choix de certification. Un guide recommande. Devant toute exigence, citez sa source et son champ d’application avant de la présenter comme obligatoire."
+          },
+          {"t":"p","text":"En cas de doute, demandez l’avis du service juridique."}
+        ]
+      }
     ],
     useCases: [
       'RSSI : présenter à la direction une cartographie des risques et obtenir l’arbitrage budgétaire.',

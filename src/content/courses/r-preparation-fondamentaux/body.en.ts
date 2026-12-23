@@ -152,6 +152,33 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'tip', text: "Test the sheet: hide it and restate it aloud. What you cannot say again is what you need to review." },
         ],
       },
+      {
+        "id": "seance-type",
+        "title": "A typical forty-five-minute study session",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "An effective session alternates recall and practice. It starts without notes, to measure what remains from last time, which teaches more than rereading."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "Ten minutes: write from memory the ideas of the previous session.",
+              "Fifteen minutes: study a new idea and reword it with an example.",
+              "Fifteen minutes: practise it with a command, calculation or corrected question.",
+              "Five minutes: record mistakes and schedule their review."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "Spaced review, a few days then a few weeks later, fixes knowledge better than one long session the night before. On this platform, the reviews and the labs linked to courses serve these two times of recall and practice."
+          },
+          {"t":"p","text":"Adapt the duration to your pace but keep the order: recall, input, practice, review."},
+          {"t":"p","text":"If a session is skipped, do not try to catch up all at once: resume at the next recall, then lighten the load if the planned pace cannot be sustained."},
+          {"t":"p","text":"Track your progress."}
+        ]
+      }
     ],
     useCases: [
       'Turn an exam outline into a personal study plan with priorities.',

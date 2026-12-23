@@ -27,7 +27,7 @@ export const meta: CourseMeta = {
     { id: 'l-adv-detection', label: 'Ingénierie de détection cloud', level: 4 },
     { id: 'l-adv-resilience', label: 'Résilience et réponse à la compromission d’un compte', level: 4 },
   ],
-  sectionCount: 6,
+  sectionCount: 7,
   questionCount: 42,
   quizSize: 12,
 };

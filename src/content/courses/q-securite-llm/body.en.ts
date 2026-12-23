@@ -144,6 +144,17 @@ export const body: CourseBody = {
           { t: 'list', items: ["**Closed list**: the application decides what is possible, the model only chooses.", "**Format validation**: the output must follow a schema, otherwise it is rejected.", "**Human confirmation** for sensitive actions.", "**Logging** of the request, the model’s choice and the final decision."] },
         ],
       },
+      {
+        "id": "revue-rapide",
+        "title": "Reviewing a feature before release",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Before opening a model-based feature, ask three questions: what untrusted text enters the context, what actions are possible on output, and what data is accessible in between. When all three combine, an injection can cause a leak: remove at least one of them, or require human approval."
+          },
+          {"t":"p","text":"Then test with documents containing fake instructions and check in the logs that no action was triggered."}
+        ]
+      }
     ],
     useCases: [
       'Design an internal document search assistant that respects existing access rights.',

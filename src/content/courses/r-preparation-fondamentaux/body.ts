@@ -152,6 +152,33 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'tip', text: "Testez la fiche : cachez-la et reformulez-la à voix haute. Ce que vous ne savez pas redire est ce qu’il faut revoir." },
         ],
       },
+      {
+        "id": "seance-type",
+        "title": "Une séance d’étude type de quarante-cinq minutes",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Une séance efficace alterne rappel et pratique. Elle commence sans notes, pour mesurer ce qui reste de la fois précédente, ce qui est plus instructif que la relecture."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "Dix minutes : écrire de mémoire les notions de la séance précédente.",
+              "Quinze minutes : étudier une notion nouvelle et la reformuler avec un exemple.",
+              "Quinze minutes : la pratiquer, commande, calcul ou question corrigée.",
+              "Cinq minutes : noter les erreurs et programmer leur reprise."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "La reprise espacée, quelques jours puis quelques semaines après, fixe mieux les connaissances qu’une longue révision unique la veille. Sur cette plateforme, les révisions et les laboratoires liés aux cours servent à ces deux temps de rappel et de pratique."
+          },
+          {"t":"p","text":"Adaptez la durée à votre rythme, mais gardez l’ordre : rappel, apport, pratique, bilan."},
+          {"t":"p","text":"Si une séance saute, ne cherchez pas à tout rattraper d’un coup : reprenez au rappel suivant, puis réduisez la charge si le rythme prévu n’est pas tenable durablement."},
+          {"t":"p","text":"Notez vos progrès."}
+        ]
+      }
     ],
     useCases: [
       'Transformer un plan d’examen en plan d’étude personnel avec priorités.',

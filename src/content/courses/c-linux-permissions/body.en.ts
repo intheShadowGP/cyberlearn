@@ -151,6 +151,28 @@ export const body: CourseBody = {
           { t: 'p', text: "The result is not a list of faults: `passwd` and `sudo` are legitimately SUID. What matters is the **difference from a reference list** for the distribution. An interpreter, an editor or a copy of `find` that is SUID root is an anomaly to handle immediately." },
         ],
       },
+      {
+        "id": "cas-partage",
+        "title": "Scenario: a shared project folder",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Three developers must edit the same files, without other users reading them. Create a group, give it the folder, remove all rights for others and set the **setgid** bit on the directory so new files inherit the group."
+          },
+          {
+            "t": "code",
+            "lang": "bash",
+            "code": "sudo groupadd projet\nsudo mkdir -p /srv/projet && sudo chgrp projet /srv/projet\nsudo chmod 2770 /srv/projet\nsudo setfacl -d -m g:projet:rwX /srv/projet"
+          },
+          {
+            "t": "p",
+            "text": "The default ACL guarantees group write even if a user’s umask is stricter. Check with an account outside the group that access is indeed refused: a failure test is worth as much as a success test. Finally, a developer leaving is handled by removing them from the group, without touching the files."
+          },
+          {"t":"p","text":"This approach starts from the need, turns it into a group and rights, then proves it with tests."},
+          {"t":"p","text":"Then review the member list at each project end, and delete or archive the folder when no longer used."},
+          {"t":"p","text":"Record the resulting configuration with `getfacl` so it can be compared later."}
+        ]
+      }
     ],
     useCases: [
       "Server audit: look for unexpected SUID binaries, world-writable files and overly broad sudo rules.",

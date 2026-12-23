@@ -296,6 +296,29 @@ export const body: CourseBody = {
             "text": "For an incident or a contract, list the applicable texts, recipient authorities, deadlines and evidence: a single table avoids omissions during a crisis."
           }
         ]
+      },
+      {
+        "id": "scenario-dora",
+        "title": "Scenario: an outage at an ICT service provider",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A financial entity’s payment service is interrupted by a provider outage. The approach follows the pillars studied: acknowledge the incident and open the register, assess whether it is major against the applicable classification criteria, inform the competent authorities within the deadlines set by the implementing texts, and inform clients when their financial interests are affected."
+          },
+          {
+            "t": "p",
+            "text": "In parallel, activate continuity: degraded mode, alternative solution, communication. After the crisis, lessons learned question the provider register, contract clauses, concentration and the exit plan."
+          },
+          {
+            "t": "callout",
+            "kind": "warn",
+            "title": "Check the texts",
+            "text": "classification thresholds and exact deadlines are in the technical standards adopted under the regulation; consult the version in force before any real decision."
+          },
+          {"t":"p","text":"Rehearse this sequence before it is needed, with the provider if the contract allows: emergency numbers, information deadlines and the real ability to switch over are hard to discover mid-outage. Record observed gaps and assign each action to an owner."},
+          {"t":"p","text":"Finally check that the register of provider agreements is up to date: it shows immediately which functions depend on the failing provider, which are critical or important, and which subcontractors are in the chain. Without it, impact assessment rests on the teams’ memory."},
+          {"t":"p","text":"Record the test date."}
+        ]
       }
     ],
     "useCases": [

@@ -151,6 +151,28 @@ export const body: CourseBody = {
           { t: 'p', text: "Le résultat n’est pas une liste de fautes : `passwd` et `sudo` sont légitimement SUID. Ce qui compte, c’est l’**écart avec une liste de référence** de la distribution. Un interpréteur, un éditeur ou une copie de `find` en SUID root est une anomalie à traiter immédiatement." },
         ],
       },
+      {
+        "id": "cas-partage",
+        "title": "Mise en situation : un dossier de projet partagé",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Trois développeurs doivent modifier les mêmes fichiers, sans que les autres utilisateurs les lisent. On crée un groupe, on lui attribue le dossier, on retire tout droit aux autres et l’on active le bit **setgid** sur le répertoire, pour que les nouveaux fichiers héritent du groupe."
+          },
+          {
+            "t": "code",
+            "lang": "bash",
+            "code": "sudo groupadd projet\nsudo mkdir -p /srv/projet && sudo chgrp projet /srv/projet\nsudo chmod 2770 /srv/projet\nsudo setfacl -d -m g:projet:rwX /srv/projet"
+          },
+          {
+            "t": "p",
+            "text": "L’ACL par défaut garantit l’écriture au groupe même si l’umask d’un utilisateur est plus strict. On vérifie avec un compte hors du groupe que l’accès est bien refusé : un test d’échec vaut autant qu’un test de réussite. Enfin, un départ de développeur se traite en le retirant du groupe, sans toucher aux fichiers."
+          },
+          {"t":"p","text":"Cette démarche part du besoin, le traduit en groupe et en droits, puis le prouve par des essais."},
+          {"t":"p","text":"Revoyez ensuite la liste des membres à chaque fin de projet, et supprimez le dossier ou archivez-le lorsqu’il ne sert plus."},
+          {"t":"p","text":"Notez la configuration obtenue avec `getfacl` pour pouvoir la comparer plus tard."}
+        ]
+      }
     ],
     useCases: [
       "Audit de serveur : rechercher les binaires SUID inattendus, les fichiers modifiables par tous et les règles sudo trop larges.",

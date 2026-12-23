@@ -266,7 +266,9 @@ const content: Omit<CourseBody, 'questions'> = {
           {
             "t": "p",
             "text": "Permanent deletion comes later: first keep the disabled account as long as needed for data handover and traceability obligations, then delete it. An identifier must not be reassigned to another person, or logs become confused."
-          }
+          },
+          {"t":"p","text":"Periodically test the result with a fictitious account: create it, make it leave, then check application by application that no sign-in remains possible. This simple test finds more holes than a document audit."},
+          {"t":"p","text":"Note the applications failing the test and fix them before the next sensitive departure, starting with those giving access to the most critical data."}
         ]
       },
       {
@@ -290,7 +292,11 @@ const content: Omit<CourseBody, 'questions'> = {
                 "text": "A buyer joins accounting and receives new rights without losing the old ones. She can now create a supplier and pay its invoice. A transfer should be treated as a departure followed by an arrival, with a short, explicitly dated overlap if the handover requires it."
               }
             ]
-          }
+          },
+          {"t":"p","text":"Share these measures with business managers, who alone can judge whether an access is still needed. A degrading indicator, such as ever later deactivations, often signals a process change in HR or a provisioning flow that failed without alert. Set a numeric target and review it yearly."},
+          {"t":"p","text":"Compare these measures across departments to spot failing local processes, without turning it into a punitive ranking. Help struggling departments understand where delay arises, often between the departure decision and its entry into the reference system."},
+          {"t":"p","text":"Review each measure’s definition with teams, so figures are computed the same way everywhere and stay comparable year to year, with no dispute over their origin."},
+          {"t":"p","text":"Also publish that definition."}
         ]
       }
     ],

@@ -210,7 +210,8 @@ const content: Omit<CourseBody, 'questions'> = {
           {
             "t": "p",
             "text": "When personal data is involved, a breach may have to be notified to the supervisory authority, in principle within seventy-two hours of becoming aware of it under the GDPR, and individuals informed if the risk is high. Legal counsel and the data protection officer are part of the response team from the start."
-          }
+          },
+          {"t":"p","text":"Prepare messages to customers and partners in advance, without promising what you cannot verify."}
         ]
       },
       {
@@ -265,6 +266,48 @@ const content: Omit<CourseBody, 'questions'> = {
             "t": "p",
             "text": "Each exercise produces a short list of actions with owner and date. The payment question is addressed calmly there: paying guarantees neither decryption nor non-publication, authorities advise against it, and it may raise legal issues."
           }
+        ]
+      },
+      {
+        "id": "detecter-precurseurs",
+        "title": "Watching the signs that precede encryption",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Encryption is the last step. Before it, the intruder explores the network, raises privileges, moves around and disables whatever would get in the way. Each of these actions leaves traces a small team can watch without sophisticated tools, provided they know which."
+          },
+          {
+            "t": "list",
+            "items": [
+              "An account added to an administration group.",
+              "Deletion of shadow copies or logs.",
+              "Antivirus, backups or databases stopped on several machines.",
+              "Unexpected remote access tools appearing.",
+              "Administrative logons at unusual times or from unusual workstations."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "For each sign, decide in advance who is told and what they may do without further approval, for instance isolating a workstation. An alert received on a Saturday that nobody is tasked to answer is the same as no alert. Small organisations can entrust this watch to a provider, checking contractually the hours covered and the response time."
+          }
+        ]
+      },
+      {
+        "id": "mesurer-preparation",
+        "title": "Checking readiness with concrete questions",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Readiness is shown by recent evidence, not intentions. When was the last full restore timed? Who can delete the backups? Which remote accesses exist, and do all require a second factor? How many accounts are administrators? Is the contact list printed?"
+          },
+          {
+            "t": "p",
+            "text": "Every “I don’t know” becomes an action with an owner. Review every quarter and after any major change to the information system, since a temporary firewall rule or a forgotten contractor account is enough to reopen a door thought closed."
+          },
+          {"t":"p","text":"Keep evidence of these checks: dated screenshots, restore reports, account lists. They also help answer a customer’s or insurer’s questions without improvising, and show progress from one quarter to the next."},
+          {"t":"p","text":"Finally, name the person who tracks these actions and reports them to management."},
+          {"t":"p","text":"Start with the answers about backups and remote access: they weigh the most."},
+          {"t":"p","text":"Review them every quarter."}
         ]
       }
     ],

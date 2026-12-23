@@ -28,7 +28,7 @@ export const meta: CourseMeta = {
     { id: 'o-priv-detection', label: 'Détection des abus et réponse', level: 3 },
     { id: 'o-priv-chemins', label: 'Chemins d’escalade et durcissement de l’annuaire', level: 3 },
   ],
-  sectionCount: 7,
+  sectionCount: 8,
   questionCount: 42,
   quizSize: 10,
 };

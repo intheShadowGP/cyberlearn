@@ -315,6 +315,24 @@ export const body: CourseBody = {
             "text": "A standard is a means, not an obligation. When a legal text is at stake, you show the **article**, the **control** that answers it and the **evidence**."
           }
         ]
+      },
+      {
+        "id": "exercice-choix",
+        "title": "Scenario: which standard for which question?",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A customer asks for proof that security is managed: ISO/IEC 27001 certification answers, over a scope that must be read. A team wants to implement a control: ISO/IEC 27002 guides. A manager wants to structure risk analysis: ISO/IEC 27005, or a method such as EBIOS RM. Management worries about business stoppage: ISO 22301."
+          },
+          {
+            "t": "p",
+            "text": "Always check the edition in force and the certificate’s scope: a certification limited to one service says nothing about the others."
+          },
+          {"t":"p","text":"Finally ask who certified and whether the body is accredited."},
+          {"t":"p","text":"Also read the statement of applicability when the customer shares it: it shows the controls retained and the justified exclusions."},
+          {"t":"p","text":"Note the certificate’s expiry date."},
+          {"t":"p","text":"Check the scope too."}
+        ]
       }
     ],
     "useCases": [

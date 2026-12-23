@@ -296,6 +296,29 @@ export const body: CourseBody = {
             "text": "Pour un incident ou un contrat, listez les textes applicables, les autorités destinataires, les délais et les preuves : un tableau unique évite les oublis lors d’une crise."
           }
         ]
+      },
+      {
+        "id": "scenario-dora",
+        "title": "Mise en situation : une panne chez un prestataire de services TIC",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Une entité financière voit son service de paiement interrompu par la panne d’un prestataire. La démarche suit les piliers étudiés : reconnaître l’incident et ouvrir le registre, évaluer son caractère majeur selon les critères de classification applicables, informer les autorités compétentes dans les délais prévus par les textes d’application, et informer les clients lorsque leurs intérêts financiers sont touchés."
+          },
+          {
+            "t": "p",
+            "text": "En parallèle, on active la continuité : mode dégradé, solution de remplacement, communication. Après la crise, le retour d’expérience interroge le registre des prestataires, les clauses contractuelles, la concentration et le plan de sortie."
+          },
+          {
+            "t": "callout",
+            "kind": "warn",
+            "title": "À vérifier dans les textes",
+            "text": "les seuils de classification et les délais exacts figurent dans les normes techniques adoptées en application du règlement ; consultez la version en vigueur avant toute décision réelle."
+          },
+          {"t":"p","text":"Exercez ce déroulé avant d’en avoir besoin, avec le prestataire si le contrat le prévoit : les numéros d’urgence, les délais d’information et la capacité réelle de bascule se découvrent mal en pleine panne. Consignez les écarts constatés et attribuez chaque action à un responsable."},
+          {"t":"p","text":"Vérifiez enfin que le registre des accords avec les prestataires est à jour : il permet de savoir immédiatement quelles fonctions dépendent du prestataire en panne, lesquelles sont critiques ou importantes, et quels sous-traitants interviennent dans la chaîne. Sans ce registre, l’évaluation de l’impact repose sur la mémoire des équipes."},
+          {"t":"p","text":"Notez la date du test."}
+        ]
       }
     ],
     "useCases": [

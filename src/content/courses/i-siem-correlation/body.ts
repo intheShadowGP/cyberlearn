@@ -263,6 +263,46 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "listez les quelques scénarios qui comptent, déduisez les journaux nécessaires, puis seulement choisissez ce qui est collecté. L’inverse remplit le stockage sans améliorer la détection."
           }
         ]
+      },
+      {
+        "id": "investiguer-alerte",
+        "title": "Mener l’enquête à partir d’une alerte",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Une alerte est une question, pas une conclusion. L’analyste commence par élargir autour d’elle : même compte, même source, même machine, sur les heures précédentes et suivantes. Il cherche ce qui explique l’événement avant de chercher ce qui l’aggrave : changement planifié, nouveau script, mot de passe récemment modifié."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "Reformuler l’hypothèse : « ce compte est utilisé par un tiers ».",
+              "Lister les traces qui la confirmeraient et celles qui l’infirmeraient.",
+              "Interroger les sources correspondantes et noter les requêtes exécutées.",
+              "Conclure avec un niveau de confiance et les éléments manquants."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "Noter les requêtes permet à un collègue de reproduire le raisonnement et de reprendre le dossier à la relève. La clôture indique un motif précis, « faux positif : sauvegarde planifiée », plutôt que « rien à signaler ». Ces motifs, comptés chaque mois, désignent les règles à corriger en premier : une règle dont neuf clôtures sur dix citent la même cause appelle une exception ciblée et datée, ou une nouvelle condition."
+          },
+          {"t":"p","text":"Si l’enquête confirme un incident, le dossier d’alerte devient le point de départ de la réponse : il doit contenir assez d’éléments pour qu’on n’ait pas à tout rechercher à nouveau, avec les extraits de journaux préservés avant leur expiration."},
+          {"t":"p","text":"Communiquez tôt l’existence d’un incident confirmé, même incomplet : attendre la certitude totale retarde le confinement et laisse l’intrus progresser. Indiquez clairement ce qui reste à vérifier."}
+        ]
+      },
+      {
+        "id": "vie-regle",
+        "title": "La vie d’une règle, de l’essai au retrait",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Une règle nouvelle est d’abord évaluée sans alerter : on compte ce qu’elle aurait signalé sur les journaux passés. Elle passe ensuite en production avec un propriétaire. Elle est retirée ou réécrite lorsque la source disparaît, que la menace change ou qu’elle ne produit que du bruit, et ce retrait est consigné avec sa raison."
+          },
+          {"t":"p","text":"Une revue trimestrielle des règles les moins utiles et des scénarios non couverts maintient l’ensemble lisible. Mieux vaut vingt règles comprises, testées et suivies que deux cents héritées que personne n’ose toucher. Chaque retrait libère du temps d’analyste, qui est la ressource la plus rare d’une petite équipe de surveillance."},
+          {"t":"p","text":"Documentez aussi les scénarios que vous savez ne pas couvrir, afin que la direction ne prenne pas un tableau de bord calme pour une preuve d’absence d’attaque. Ces lacunes alimentent les priorités de collecte de l’année suivante."},
+          {"t":"p","text":"Associez à chaque règle retirée ce qui la remplace, ou la raison pour laquelle le risque est désormais accepté."},
+          {"t":"p","text":"Gardez l’historique des versions de la règle, afin d’expliquer un changement dans le volume des alertes."}
+        ]
       }
     ],
     "useCases": [

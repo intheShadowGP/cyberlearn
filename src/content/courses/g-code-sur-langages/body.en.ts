@@ -140,6 +140,17 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'tip', text: 'File flaws are almost always mistakes of trust in a name: treat any name, path or archive entry coming from outside as hostile.' },
         ],
       },
+      {
+        "id": "exercice-frontiere",
+        "title": "Check yourself: spotting a program’s boundaries",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "List everything that comes in: arguments, environment variables, files, network requests, responses from another service, queue messages. Each of these inputs must be validated where it arrives, with a schema and size limits, before reaching the rest of the code."
+          },
+          {"t":"p","text":"Mark those nobody validates."}
+        ]
+      }
     ],
     useCases: [
       'Code review of a Python microservice that converts uploaded files by calling an external tool.',

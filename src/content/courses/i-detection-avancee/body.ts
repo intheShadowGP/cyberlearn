@@ -136,6 +136,21 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'tip', text: 'Un indicateur qui n’entraîne aucune décision est inutile. Pour chacun, nommez la décision qu’il éclaire.' },
         ],
       },
+      {
+        "id": "cas-regle",
+        "title": "Exemple : une règle accompagnée de ses tests",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Une détection de création de tâche planifiée par un processus bureautique se livre avec au moins deux événements d’essai : un positif, reproduisant la chaîne surveillée, et un négatif, reproduisant un outil d’administration légitime. La chaîne d’intégration rejoue les deux à chaque modification."
+          },
+          {
+            "t": "p",
+            "text": "Un changement de format de journal fait alors échouer le test au lieu de produire un silence en production. La fiche de la règle indique la technique ATT&CK visée, les sources nécessaires et les limites connues : une autre méthode de persistance ne sera pas vue, et il faut l’écrire. Ce document évite de déduire d’une case cochée dans une matrice que la technique est entièrement couverte."
+          },
+          {"t":"p","text":"Versionnez la règle et ses tests ensemble."}
+        ]
+      }
     ],
     useCases: [
       'Responsable de l’ingénierie de détection : mettre en place un dépôt de règles avec revue et tests automatiques.',

@@ -132,6 +132,17 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'warn', text: 'Une exclusion trop large crée un **angle mort** qu’un attaquant peut exploiter. Plus une exception est vaste, plus elle doit être justifiée et surveillée.' },
         ],
       },
+      {
+        "id": "passation",
+        "title": "Transmettre un incident sans perdre d’information",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Au changement d’équipe, un dossier incomplet fait recommencer l’enquête. La passation indique ce qui est établi, les hypothèses en cours, les actions déjà menées et leur heure, les actions en attente avec leur responsable, et les décisions à prendre."
+          },
+          {"t":"p","text":"Le collègue qui reprend reformule la situation à voix haute avant de poursuivre : les malentendus apparaissent alors immédiatement. "}
+        ]
+      }
     ],
     useCases: [
       'Analyste N1 : qualifier en quelques minutes une alerte de connexion anormale grâce à l’enrichissement.',

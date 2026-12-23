@@ -141,6 +141,24 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'tip', text: "Keep the **failures** too: knowing a lead goes nowhere avoids redoing it, and feeds the discussion with the vendor." },
         ],
       },
+      {
+        "id": "lire-avis",
+        "title": "Scenario: reading a security advisory",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "An advisory announces a flaw in a library. Before worrying, note affected versions, the fixed version, exploitation conditions, stated severity and whether exploitation has been observed. Then check what you actually use, including indirect dependencies."
+          },
+          {
+            "t": "p",
+            "text": "A CVE identifier names a vulnerability, it does not say whether your configuration is affected. The answer may be “not affected”, with written justification, “affected, update scheduled” or “affected and exposed, act now”. This approach is the basis of research as of defence: check a claim before repeating it."
+          },
+          {"t":"p","text":"Keep a record of the answer: the same question will come back, and the written justification avoids redoing the analysis."},
+          {"t":"p","text":"State who checked, on which date and against which versions, and revisit the conclusion if the advisory is updated."},
+          {"t":"p","text":"Share this note with colleagues using the library."},
+          {"t":"p","text":"State the date you read the advisory."}
+        ]
+      }
     ],
     useCases: [
       'Read a security advisory published by a vendor and decide what to fix first.',

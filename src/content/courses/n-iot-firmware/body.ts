@@ -145,6 +145,23 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'key', text: "Un objet dont le fabricant ne publie plus de correctifs doit être **isolé** (réseau séparé, flux strictement limités) en attendant son remplacement, car sa dette de sécurité ne fera que croître." },
         ],
       },
+      {
+        "id": "mise-a-jour-sure",
+        "title": "Exemple : une mise à jour qui ne brique pas l’objet",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Un objet à deux emplacements écrit la nouvelle version dans l’emplacement inactif, vérifie sa signature, redémarre dessus et ne la confirme qu’après un autotest réussi. En cas d’échec, le chargeur revient à l’ancienne version."
+          },
+          {
+            "t": "p",
+            "text": "La signature est vérifiée avec une clé publique ancrée dans l’appareil, et la clé privée reste dans un système protégé chez l’éditeur. Un compteur interdit de réinstaller une ancienne version vulnérable, tout en laissant une possibilité de retour contrôlée. Le déploiement commence par un petit groupe et s’arrête automatiquement si le taux d’échec augmente."
+          },
+          {"t":"p","text":"Testez la coupure d’alimentation pendant l’écriture : l’objet doit redémarrer sur une version valide. Prévoyez aussi la fin du support, annoncée aux utilisateurs avec une date et les conséquences."},
+          {"t":"p","text":"Publiez pour chaque version les corrections apportées, afin que les exploitants puissent décider de la priorité de déploiement."},
+          {"t":"p","text":"Conservez les images publiées afin de pouvoir reproduire un défaut signalé sur le terrain."}
+        ]
+      }
     ],
     useCases: [
       'Évaluer la sécurité d’une gamme de caméras IP avant son achat pour un site sensible.',

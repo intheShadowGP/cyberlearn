@@ -239,7 +239,9 @@ const content: Omit<CourseBody, 'questions'> = {
           {
             "t": "p",
             "text": "Run these commands on a test machine or as part of a decided collection: any action on the examined system changes traces and must be recorded."
-          }
+          },
+          {"t":"p","text":"Also record the locations checked with no result: they are part of the conclusion and avoid suggesting everything was examined when only a few places were."},
+          {"t":"p","text":"One persistence found often calls for a second: do not stop at the first."}
         ]
       },
       {
@@ -260,6 +262,33 @@ const content: Omit<CourseBody, 'questions'> = {
             "title": "Method",
             "text": "convert all times to UTC, note the machine’s clock drift, and keep for every timeline line the artefact that justifies it."
           }
+        ]
+      },
+      {
+        "id": "triage-rapide",
+        "title": "Triaging before deep analysis",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "When several workstations are suspect, imaging every disk is not always possible in time. A **triage** collects a targeted subset: event logs, registry hives, Prefetch, file table, browser histories, scheduled tasks, and if possible RAM before any shutdown."
+          },
+          {
+            "t": "def",
+            "term": "Order of volatility",
+            "text": "collection starting with the data that vanishes fastest, memory and connections before disk."
+          },
+          {
+            "t": "p",
+            "text": "Triage answers precise questions: did this workstation run the same file, contact the same server, use the same account? Indicators found on the first machine serve as the reading grid for the others. A workstation without indicators is not declared clean: it is declared free of the indicators searched for, which is different."
+          },
+          {
+            "t": "p",
+            "text": "Each collection is recorded with the tool, its version, the time, the operator and the hash of the files produced, so it remains usable if the matter leads to disciplinary or legal action."
+          },
+          {"t":"p","text":"Automate collection with a proven script, tested beforehand on a reference machine: improvising during the incident leads to forgotten sources or writes on the examined disk. Provide an encrypted destination medium, large enough, and a signed handover sheet at each custody transfer. Central logs must be exported in parallel."},
+          {"t":"p","text":"Decide from the outset who may shut down or isolate a workstation, since shutting down destroys memory and isolating too late lets activity continue. The decision depends on the current risk and must be recorded with its author and time."},
+          {"t":"p","text":"Protect the collection itself: it holds passwords, messages and personal data. Limit access to the investigators, encrypt the media and set a deletion date compatible with the retention duties applying to the case."},
+          {"t":"p","text":"Hash each collected file and record it immediately, to show later that nothing changed."}
         ]
       }
     ],

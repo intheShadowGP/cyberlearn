@@ -315,6 +315,24 @@ export const body: CourseBody = {
             "text": "Une norme est un moyen, pas une obligation. Quand un texte légal est en jeu, on montre **l’article**, la **mesure** qui y répond et la **preuve**."
           }
         ]
+      },
+      {
+        "id": "exercice-choix",
+        "title": "Mise en situation : quelle norme pour quelle question ?",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Un client demande une preuve que la sécurité est gérée : la certification ISO/IEC 27001 répond, sur un périmètre qu’il faut lire. Une équipe cherche comment mettre en œuvre une mesure : ISO/IEC 27002 guide. Un responsable veut structurer son analyse de risques : ISO/IEC 27005, ou une méthode comme EBIOS RM. La direction s’inquiète de l’arrêt d’activité : ISO 22301."
+          },
+          {
+            "t": "p",
+            "text": "Vérifiez toujours l’édition en vigueur et le périmètre du certificat : une certification limitée à un service ne dit rien des autres."
+          },
+          {"t":"p","text":"Demandez enfin qui a certifié et si l’organisme est accrédité."},
+          {"t":"p","text":"Lisez aussi la déclaration d’applicabilité lorsque le client la communique : elle indique les mesures retenues et les exclusions justifiées."},
+          {"t":"p","text":"Notez la date de fin de validité du certificat."},
+          {"t":"p","text":"Vérifiez aussi le périmètre."}
+        ]
       }
     ],
     "useCases": [

@@ -27,7 +27,7 @@ export const meta: CourseMeta = {
     { id: 'n-adv-supply', label: 'Fournisseurs et intégrateurs OT', level: 4 },
     { id: 'n-adv-resilience', label: 'Résilience et exercices OT', level: 4 },
   ],
-  sectionCount: 6,
+  sectionCount: 7,
   questionCount: 42,
   quizSize: 12,
 };

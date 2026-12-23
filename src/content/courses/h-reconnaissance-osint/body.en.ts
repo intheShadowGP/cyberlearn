@@ -201,7 +201,9 @@ const content: Omit<CourseBody, 'questions'> = {
             "t": "def",
             "term": "External attack surface",
             "text": "the set of an organisation’s elements reachable or exploitable from outside: services, domains, accounts, published information."
-          }
+          },
+          {"t":"p","text":"A simple scale suffices: confirmed by direct observation, likely because two independent sources agree, or to be checked. Apply it to each line before writing."},
+          {"t":"p","text":"Keep a dated copy of useful pages, as their content may vanish before the debrief."}
         ]
       },
       {
@@ -250,6 +252,34 @@ const content: Omit<CourseBody, 'questions'> = {
             "t": "p",
             "text": "The report itself is sensitive, since it gathers in one document what an attacker would take time to assemble. Send it through a protected channel to a limited number of people, and destroy the collected data at the date set in the mandate."
           }
+        ]
+      },
+      {
+        "id": "livrable",
+        "title": "Turning collection into decisions",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The sponsor does not need a hundred screenshots. They expect a short list of findings, each with what is exposed, the evidence and its date, the concrete risk, the proposed action and a likely owner. Uncertain items are presented as such, with the check to perform."
+          },
+          {
+            "t": "example",
+            "title": "A written finding",
+            "blocks": [
+              {
+                "t": "p",
+                "text": "“The subdomain boutique-test.exemple.org answers publicly and appears in a certificate issued last month. No connection was attempted. To be checked by the host: is it a test environment holding real data? If so, take it off the Internet.”"
+              }
+            ]
+          },
+          {
+            "t": "p",
+            "text": "Exposure reduction is tracked over time: repeat the same collection a few months later, with the same method, to measure what disappeared and what appeared. Continuous monitoring of new certificates and DNS changes avoids waiting for the next engagement to discover a forgotten service."
+          },
+          {"t":"p","text":"End with the limits: sources consulted, period, unverified items and what was deliberately not searched. A sponsor believing the inventory is exhaustive lowers their guard. Finally propose a simple method for the team to repeat the most useful checks themselves."},
+          {"t":"p","text":"Deliver the document through an encrypted channel, to named recipients, and agree on its destruction date. An exposure inventory forgotten in a mailbox becomes itself an intelligence source for an attacker. Plan a short oral debrief so priorities are understood and assigned."},
+          {"t":"p","text":"For each finding name who can act, internal or at a provider, and the desired deadline. A finding addressed to “IT” in general often goes nowhere. Agree with the sponsor on a date to review the actions taken."},
+          {"t":"p","text":"Destroy collected personal data once no longer needed, on the date agreed with the sponsor."}
         ]
       }
     ],

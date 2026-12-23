@@ -257,6 +257,24 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "Les campagnes d’entraînement s’annoncent dans leur principe, respectent les personnes et n’exploitent pas de thèmes blessants. Leur but est d’apprendre et de tester la chaîne de réponse, pas de désigner des fautifs : une personne qui craint la sanction tarde à signaler, et ce retard coûte bien plus que le clic. Les protections techniques, filtrage et authentification résistante à l’hameçonnage, restent nécessaires quel que soit le niveau de vigilance."
           }
         ]
+      },
+      {
+        "id": "autres-canaux",
+        "title": "Le même réflexe par SMS, téléphone et QR code",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "L’hameçonnage ne passe pas que par la messagerie. Un SMS annonçant un colis, un appel d’un faux support, un code QR collé sur une affiche ou un message dans un outil de discussion suivent la même logique : une urgence, une autorité, une action à faire tout de suite. La défense commune est de **vérifier par un autre canal** que l’on choisit soi-même."
+          },
+          {
+            "t": "p",
+            "text": "Le signalement doit couvrir ces canaux : où envoyer une capture d’écran d’un SMS, qui prévenir après un appel suspect. Pour les demandes de paiement ou de changement de coordonnées bancaires, une règle écrite impose un rappel à un numéro déjà connu et une double validation, quelle que soit l’insistance du demandeur, y compris s’il se présente comme un dirigeant et imite sa voix."
+          },
+          {"t":"p","text":"Intégrez ces situations aux exercices et aux fiches de réflexes. Après un appel suspect, on note le numéro affiché, qui peut être falsifié, l’heure, ce qui a été demandé et ce qui a été communiqué. Si un accès à distance a été accordé au faux technicien, le poste doit être traité comme compromis : déconnexion, analyse, puis changement des mots de passe depuis un autre appareil."},
+          {"t":"p","text":"Rappelez aussi qu’aucun service légitime ne demande par téléphone un code de validation reçu sur le téléphone de l’utilisateur. Ce seul repère déjoue de nombreuses tentatives. Affichez le numéro interne à appeler près des postes, et vérifiez que quelqu’un répond réellement en dehors des heures de bureau, car les attaquants choisissent ces moments."},
+          {"t":"p","text":"Révisez ces consignes chaque année, car les procédés évoluent vite, notamment avec l’imitation de voix et les messages rédigés automatiquement, sans les fautes qui servaient autrefois d’indice."},
+          {"t":"p","text":"Affichez le contact de signalement à un endroit visible."}
+        ]
       }
     ],
     "useCases": [

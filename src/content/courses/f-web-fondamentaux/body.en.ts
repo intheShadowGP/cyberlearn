@@ -146,6 +146,29 @@ export const body: CourseBody = {
           { t: 'list', items: ['**A developer’s checklist**: server-side validation, parameterized queries, output encoding, HTTPS everywhere, `Secure` `HttpOnly` `SameSite` cookies, rights checked on the server, hashed passwords, up-to-date dependencies, generic errors, logs.'] },
         ],
       },
+      {
+        "id": "lire-echange",
+        "title": "Scenario: reading a sign-in exchange",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Open the browser developer tools on a test application you own and watch a sign-in. The request sends credentials with the POST method, protected by HTTPS; the response sets a session cookie; later requests send it back automatically."
+          },
+          {
+            "t": "code",
+            "lang": "text",
+            "code": "HTTP/1.1 303 See Other\nLocation: /tableau-de-bord\nSet-Cookie: session=9f1c...; Path=/; HttpOnly; Secure; SameSite=Lax"
+          },
+          {
+            "t": "p",
+            "text": "`HttpOnly` prevents page scripts from reading the cookie, `Secure` forbids sending it in clear and `SameSite` limits sending it from another site. None of these attributes replaces rights checking: the server must check on every request that the signed-in person is allowed to get the requested resource."
+          },
+          {"t":"p","text":"Then try replaying a request after signing out: it must be refused, because the session was invalidated on the server."},
+          {"t":"p","text":"Also observe the response security headers and note the missing ones, without concluding that an absence alone is an exploitable vulnerability. Only make these observations on applications you are authorised to examine."},
+          {"t":"p","text":"Note your findings."},
+          {"t":"p","text":"Compare with a second visit."}
+        ]
+      }
     ],
     useCases: [
       'Reading a site’s requests with the developer tools to understand what is sent to the server.',

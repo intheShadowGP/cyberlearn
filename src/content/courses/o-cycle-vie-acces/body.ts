@@ -266,7 +266,9 @@ const content: Omit<CourseBody, 'questions'> = {
           {
             "t": "p",
             "text": "La suppression définitive vient plus tard : on conserve d’abord le compte désactivé le temps nécessaire au transfert des données et aux obligations de traçabilité, puis on le supprime. Un identifiant ne doit pas être réattribué à une autre personne, sous peine de brouiller les journaux."
-          }
+          },
+          {"t":"p","text":"Testez périodiquement le résultat avec un compte fictif : créez-le, faites-le partir, puis vérifiez application par application qu’aucune connexion ne reste possible. Ce test simple trouve plus de trous qu’un audit documentaire."},
+          {"t":"p","text":"Notez les applications qui échouent au test et corrigez-les avant le prochain départ sensible, en commençant par celles qui donnent accès aux données les plus critiques."}
         ]
       },
       {
@@ -290,7 +292,11 @@ const content: Omit<CourseBody, 'questions'> = {
                 "text": "Une acheteuse rejoint la comptabilité et reçoit ses nouveaux droits sans perdre les anciens. Elle peut désormais créer un fournisseur et payer sa facture. La mutation doit être traitée comme un départ suivi d’une arrivée, avec une courte période de recouvrement explicitement datée si le passage de relais l’exige."
               }
             ]
-          }
+          },
+          {"t":"p","text":"Publiez ces mesures aux responsables métiers, qui sont les seuls à pouvoir juger si un accès reste nécessaire. Un indicateur qui se dégrade, par exemple des désactivations de plus en plus tardives, signale souvent un changement de processus aux ressources humaines ou un flux de provisionnement tombé en panne sans alerte. Fixez un objectif chiffré et revoyez-le une fois par an."},
+          {"t":"p","text":"Comparez ces mesures d’un service à l’autre pour repérer les processus locaux défaillants, sans en faire un classement punitif. Aidez les services en difficulté à comprendre où le délai se crée, souvent entre la décision de départ et sa saisie dans le système de référence."},
+          {"t":"p","text":"Revoyez la définition de chaque mesure avec les équipes, afin que les chiffres soient calculés de la même façon partout et restent comparables d’une année à l’autre, sans discussion sur leur origine."},
+          {"t":"p","text":"Publiez aussi cette définition."}
         ]
       }
     ],

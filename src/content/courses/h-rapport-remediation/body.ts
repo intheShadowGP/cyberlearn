@@ -237,7 +237,8 @@ const content: Omit<CourseBody, 'questions'> = {
             "kind": "warn",
             "title": "Un score seul ne se négocie pas",
             "text": "conservez le vecteur complet et expliquez tout écart entre la gravité technique et la priorité retenue, afin qu’un lecteur puisse contester le raisonnement."
-          }
+          },
+          {"t":"p","text":"Documentez la date de l’évaluation : l’apparition d’un code d’exploitation public peut changer la priorité en quelques jours."}
         ]
       },
       {
@@ -260,7 +261,41 @@ const content: Omit<CourseBody, 'questions'> = {
           {
             "t": "p",
             "text": "Le retest rejoue la démonstration d’origine et quelques variantes. Un blocage de la seule requête citée dans le rapport n’est pas une correction. Le statut passe alors à « corrigé et vérifié », « partiellement corrigé » ou « ouvert », avec la preuve correspondante."
-          }
+          },
+          {"t":"p","text":"Suivez le plan dans l’outil déjà utilisé par les équipes plutôt que dans un document à part : un constat absent de leur file de travail est rarement traité. Un point régulier, court, examine les échéances dépassées et les blocages, et remonte à la direction ceux qu’aucune équipe ne peut lever seule."},
+          {"t":"p","text":"Clôturez le plan par un bilan : constats corrigés, acceptés et restants, et causes communes à traiter dans les prochains développements."}
+        ]
+      },
+      {
+        "id": "restitution-orale",
+        "title": "La réunion de restitution",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Le rapport se présente autant qu’il se lit. La réunion de restitution réunit ceux qui décident et ceux qui corrigent. On y commence par les conséquences, puis les trois actions prioritaires, avant d’entrer dans le détail technique avec les équipes concernées."
+          },
+          {
+            "t": "p",
+            "text": "Le testeur répond aux objections avec des faits : la preuve, les conditions nécessaires, ce qui a été tenté. Il accepte de revoir une gravité si un élément nouveau apparaît, comme un filtrage que le test n’avait pas vu, et consigne ce changement. Il ne transforme pas la réunion en recherche de coupables : la plupart des défauts viennent de délais, d’héritages ou d’une responsabilité mal définie."
+          },
+          {
+            "t": "example",
+            "title": "Objection fréquente",
+            "blocks": [
+              {
+                "t": "p",
+                "text": "« Il faut déjà être connecté pour exploiter la faille. » Réponse utile : préciser que n’importe quel client peut ouvrir un compte, ce qui ramène la condition à une simple inscription."
+              }
+            ]
+          },
+          {
+            "t": "p",
+            "text": "La réunion se termine par des engagements écrits : qui corrige quoi, pour quand, et à quelle date a lieu le retest."
+          },
+          {"t":"p","text":"Prévoyez un support d’une page distinct du rapport complet, que les participants peuvent emporter sans diffuser les détails d’exploitation. La version détaillée reste réservée aux personnes chargées de corriger, avec un canal de transmission protégé."},
+          {"t":"p","text":"Envoyez le relevé des décisions dans les jours qui suivent, pendant que les engagements sont encore frais, et indiquez la personne à contacter en cas de question sur un constat. Le testeur reste disponible pendant la correction pour préciser une preuve ou confirmer qu’une solution envisagée traite bien la cause."},
+          {"t":"p","text":"Gardez enfin un ton factuel, y compris devant une faille grossière : l’objectif est que les équipes aient envie de corriger et de vous rappeler. Soulignez aussi ce qui était bien protégé, pour que ces mesures soient maintenues."},
+          {"t":"p","text":"Proposez enfin une date de vérification des corrections, avec la méthode qui sera employée, pour que la clôture de chaque constat repose sur une preuve."}
         ]
       }
     ],

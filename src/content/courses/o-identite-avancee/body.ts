@@ -175,6 +175,28 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'key', text: "Un compte d’urgence **sans alerte d’usage** est un accès administrateur dormant offert à qui le découvre. La surveillance fait partie intégrante de la mesure." },
         ],
       },
+      {
+        "id": "decision-contexte",
+        "title": "Exemple de décision d’accès contextuelle",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Une même personne demande le même dossier depuis son poste géré puis depuis un ordinateur inconnu. La politique peut autoriser la première demande, exiger une authentification résistante à l’hameçonnage pour la seconde, ou la limiter à la lecture. La décision et les signaux utilisés sont journalisés pour pouvoir être expliqués."
+          },
+          {"t":"p","text":"Une voie de recours doit exister pour l’utilisateur légitime bloqué à tort."}
+        ]
+      },
+      {
+        "id": "exercice-final",
+        "title": "Se vérifier : que reste-t-il si le fournisseur d’identité tombe ?",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Listez les services inaccessibles, les comptes de secours indépendants, l’endroit où sont conservés leurs identifiants et la date du dernier essai. Une réponse sans essai récent est une hypothèse."
+          },
+          {"t":"p","text":"Programmez ce test au moins une fois par an."}
+        ]
+      }
     ],
     useCases: [
       'Concevoir une politique d’accès conditionnel pour les applications critiques.',

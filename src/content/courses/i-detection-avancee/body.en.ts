@@ -136,6 +136,21 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'tip', text: 'An indicator that triggers no decision is useless. For each one, name the decision it informs.' },
         ],
       },
+      {
+        "id": "cas-regle",
+        "title": "Example: a rule shipped with its tests",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A detection for scheduled task creation by an office process ships with at least two test events: a positive one reproducing the monitored chain, and a negative one reproducing a legitimate administration tool. The pipeline replays both on every change."
+          },
+          {
+            "t": "p",
+            "text": "A log format change then makes the test fail instead of producing silence in production. The rule sheet states the targeted ATT&CK technique, required sources and known limits: another persistence method will not be seen, and that must be written. This avoids inferring from a ticked box in a matrix that the technique is fully covered."
+          },
+          {"t":"p","text":"Version the rule and its tests together."}
+        ]
+      }
     ],
     useCases: [
       'Head of detection engineering: set up a rules repository with review and automated tests.',

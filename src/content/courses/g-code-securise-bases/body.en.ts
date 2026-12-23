@@ -159,6 +159,17 @@ export const body: CourseBody = {
           { t: 'list', ordered: true, items: ["**Revoke** the secret immediately at the relevant service and generate a new one.", "**Check** the service logs to see whether the old secret was used.", "**Clean** the history if needed, without treating that step as protection.", "**Prevent recurrence**: repository ignore file, automatic secret detection before each commit."] },
         ],
       },
+      {
+        "id": "exercice-revue",
+        "title": "Check yourself: three questions to review a function",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Where does the data come from? What happens if it is empty, huge or unexpected? What happens if an operation fails halfway? Ask these aloud about ten lines of your own code: they often reveal a forgotten case that normal-path tests do not show."
+          },
+          {"t":"p","text":"Write a test for each case you find."}
+        ]
+      }
     ],
     useCases: [
       'Reviewing a small personal script before sharing it: inputs, secrets, errors, dependencies.',

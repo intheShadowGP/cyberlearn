@@ -27,7 +27,7 @@ export const meta: CourseMeta = {
     { id: 'i-dav-reponse', label: 'Réponse automatisée gouvernée', level: 4 },
     { id: 'i-dav-pilotage', label: 'Pilotage, maturité et conformité du SOC', level: 4 },
   ],
-  sectionCount: 6,
+  sectionCount: 7,
   questionCount: 42,
   quizSize: 12,
 };

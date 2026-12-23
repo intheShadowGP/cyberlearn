@@ -145,6 +145,23 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'key', text: "A device whose manufacturer no longer publishes fixes must be **isolated** (separate network, strictly limited flows) until it is replaced, because its security debt will only grow." },
         ],
       },
+      {
+        "id": "mise-a-jour-sure",
+        "title": "Example: an update that does not brick the device",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A device with two slots writes the new version to the inactive slot, verifies its signature, reboots into it and confirms only after a successful self-test. On failure, the loader returns to the old version."
+          },
+          {
+            "t": "p",
+            "text": "The signature is verified with a public key anchored in the device, and the private key stays in a protected system at the vendor. A counter forbids reinstalling an old vulnerable version while leaving a controlled rollback path. Rollout starts with a small group and stops automatically if the failure rate rises."
+          },
+          {"t":"p","text":"Test power loss during writing: the device must reboot into a valid version. Also plan the end of support, announced to users with a date and its consequences."},
+          {"t":"p","text":"Publish the fixes in each release, so operators can decide deployment priority."},
+          {"t":"p","text":"Keep released images so a field-reported defect can be reproduced."}
+        ]
+      }
     ],
     useCases: [
       'Assess the security of a range of IP cameras before buying them for a sensitive site.',

@@ -144,6 +144,20 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'tip', text: "Définissez à l’avance **qui** reçoit l’alerte et **quelle décision** elle déclenche : une alerte sans responsable reste lettre morte." },
         ],
       },
+      {
+        "id": "exercice-composants",
+        "title": "Se vérifier : l’inventaire d’un système d’IA",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Nommez le modèle et sa version, les données d’entraînement ou de recherche, les outils qu’il peut appeler, les identités utilisées, les journaux conservés et la personne qui peut le désactiver. Un composant inconnu ne peut pas être protégé."
+          },
+          {"t":"p","text":"Vérifiez que la désactivation a été essayée."},
+          {"t":"p","text":"Attribuez chaque composant à un responsable."},
+          {"t":"p","text":"Datez cet inventaire."},
+          {"t":"p","text":"Nommez un responsable."}
+        ]
+      }
     ],
     useCases: [
       'Auditer la chaîne d’approvisionnement d’un système d’IA avant sa mise en production.',

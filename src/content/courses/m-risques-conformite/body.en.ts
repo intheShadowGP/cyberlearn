@@ -163,6 +163,17 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'tip', text: "An organization can be **compliant without being secure** (requirements met on paper) or secure without being able to prove it. The right approach starts from real risks, then produces the evidence that shows how they are treated." },
         ],
       },
+      {
+        "id": "exercice-distinction",
+        "title": "Check yourself: obligation, standard or good practice?",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A regulation or law binds those it targets. A standard such as ISO/IEC 27001 becomes required through a contract or a certification choice. A guide recommends. For any requirement, quote its source and scope before presenting it as mandatory."
+          },
+          {"t":"p","text":"When in doubt, ask the legal team."}
+        ]
+      }
     ],
     useCases: [
       'CISO: present a risk map to management and obtain the budget decision.',

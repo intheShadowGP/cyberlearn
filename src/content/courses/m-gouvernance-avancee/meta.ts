@@ -27,7 +27,7 @@ export const meta: CourseMeta = {
     { id: 'm-adv-direction', label: 'Compte rendu et décision de direction', level: 4 },
     { id: 'm-adv-resilience', label: 'Tests de résilience et exercices', level: 4 },
   ],
-  sectionCount: 6,
+  sectionCount: 7,
   questionCount: 42,
   quizSize: 12,
 };

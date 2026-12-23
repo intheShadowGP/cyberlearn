@@ -137,6 +137,35 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'warn', text: 'Never delete the logs or the account before preserving the evidence: you would lose the ability to understand and to prove.' },
         ],
       },
+      {
+        "id": "scenario-cle",
+        "title": "Scenario: an access key in a public repository",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "An alert reports a published service key. Disable it immediately, then search audit logs for what it did since publication: created identities, new keys, resources in unusual regions, mass reads. Disabling the key does not undo what it created."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "Disable the key and revoke derived sessions.",
+              "Inventory and remove unjustified identities and resources, after copying evidence.",
+              "Check that logging was not altered.",
+              "Replace the mechanism with temporary identities.",
+              "Add secret detection and an organisation guardrail."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "Cost monitoring is a complementary signal: a sudden increase may reveal hijacked computing resources."
+          },
+          {"t":"p","text":"Also warn the application owner, whose service may stop along with the key."},
+          {"t":"p","text":"Preserve the relevant logs before they expire, they are essential to the investigation."},
+          {"t":"p","text":"End with a dated report."},
+          {"t":"p","text":"Add the closing date."}
+        ]
+      }
     ],
     useCases: [
       'Design the account structure and guardrails of an organization of several dozen teams.',

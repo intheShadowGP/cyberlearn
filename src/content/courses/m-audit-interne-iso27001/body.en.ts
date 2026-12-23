@@ -358,6 +358,17 @@ export const body: CourseBody = {
             "text": "The reference version cited in the management standards course is the 2022 edition; it could not be reread on ISO’s official site and must be reconfirmed before basing an audit on a precise requirement."
           }
         ]
+      },
+      {
+        "id": "exercice-constat",
+        "title": "Check yourself: rewording a finding",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "“Backups are poorly managed” is not a finding. “The procedure requires a quarterly restore test; no record exists for the last two quarters” links criterion, evidence and gap."
+          },
+          {"t":"p","text":"The finding does not prescribe the solution: that belongs to the auditee."}
+        ]
       }
     ],
     "useCases": [

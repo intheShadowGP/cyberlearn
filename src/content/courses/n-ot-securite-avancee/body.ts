@@ -139,6 +139,45 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'tip', text: 'Les exercices de crise se préparent avec l’exploitation et se mènent hors production ou en simulation.' },
         ],
       },
+      {
+        "id": "changement-ot",
+        "title": "Gérer les changements et les correctifs en OT",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Un automate ou un poste de supervision ne se met pas à jour comme un ordinateur de bureau : l’arrêt coûte de la production, un correctif peut invalider une qualification, et certains équipements n’en reçoivent plus. La décision se prend au cas par cas, avec l’exploitant et le fabricant."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "Qualifier l’exposition réelle : la fonction vulnérable est-elle utilisée et atteignable ?",
+              "Tester sur un banc ou un équipement de rechange.",
+              "Planifier dans une fenêtre d’arrêt, avec sauvegarde du programme et de la configuration, et procédure de retour.",
+              "À défaut de correctif, réduire l’accès : segmentation, filtrage des commandes, désactivation de services.",
+              "Consigner le risque résiduel et sa date de revue."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "La sauvegarde des programmes d’automates est souvent le point faible : sans une version de référence, on ne peut ni restaurer ni détecter une modification. Comparer périodiquement le programme en service à cette référence est une détection simple et très efficace."
+          },
+          {
+            "t": "example",
+            "title": "Arbitrage typique",
+            "blocks": [
+              {
+                "t": "p",
+                "text": "Une faille permet d’arrêter un automate par le réseau, et la prochaine fenêtre d’arrêt est dans quatre mois. La réponse raisonnable est de restreindre dès maintenant l’accès au seul poste d’ingénierie, de surveiller les autres tentatives et de planifier le correctif."
+              }
+            ]
+          },
+          {"t":"p","text":"Tenez un registre des changements avec la version avant et après, l’auteur, la validation de l’exploitant et le résultat des essais de fonctionnement. Ce registre explique les écarts détectés ensuite sur le réseau ou dans les programmes, et évite de traiter en intrusion une intervention planifiée, ou l’inverse."},
+          {"t":"p","text":"Aucune modification ne se fait sans que l’exploitant sache comment revenir à l’état précédent et qui peut l’ordonner."},
+          {"t":"p","text":"Vérifiez aussi la sauvegarde restaurée sur un équipement de rechange."},
+          {"t":"p","text":"Notez la durée nécessaire."}
+        ]
+      }
     ],
     useCases: [
       'Construire la démarche IEC 62443 d’un site de production : zones, niveaux cibles, plan d’action.',

@@ -145,6 +145,17 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'key', text: 'Typical reasoning: which asset? which adversary? which boundary stops them? what is part of the TCB? what happens if this boundary falls? The answer to the last question tells whether a second barrier is needed.' },
         ],
       },
+      {
+        "id": "cas-decision",
+        "title": "Decision example: where to put a sensitive secret",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "An application must sign documents. The key can live in a file, in a hardware module or in a key management service. The module prevents key extraction, but a compromised application can still ask it to sign: usage must also be limited and logged."
+          },
+          {"t":"p","text":"The decision is written with the targeted threat: file theft, a malicious administrator or a hijacked application do not call for the same answer."}
+        ]
+      }
     ],
     useCases: [
       'Designing the hosting of workloads from different customers: choosing isolation boundaries, key protection and the chain of trust.',

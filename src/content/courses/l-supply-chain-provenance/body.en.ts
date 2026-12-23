@@ -340,6 +340,17 @@ export const body: CourseBody = {
             ]
           }
         ]
+      },
+      {
+        "id": "verifier-avant",
+        "title": "Refusing what cannot be verified",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Producing provenance only protects if someone checks it. Verification applies at deployment time: valid signature, expected build identity, expected source repository. A failure blocks and alerts; an exception stays named and dated."
+          },
+          {"t":"p","text":"Regularly test that an unsigned artefact is indeed refused."}
+        ]
       }
     ],
     "useCases": [

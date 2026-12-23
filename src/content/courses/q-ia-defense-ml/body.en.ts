@@ -130,6 +130,24 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'tip', text: 'Sign model files and prefer formats that only contain weights: a model is a production artifact like any other.' },
         ],
       },
+      {
+        "id": "cas-seuil",
+        "title": "Worked example: the accuracy trap",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Out of 100,000 events of which 100 are malicious, a detector that never flags anything has 99.9% accuracy and is useless. Another detects 90 attacks with 900 false alerts: its recall is 90%, its precision about 9%."
+          },
+          {
+            "t": "p",
+            "text": "Is that acceptable? It depends on analyst time and the cost of a missed attack. The threshold is chosen from these costs, on recent data kept apart from training, then monitored because normal behaviour drifts."
+          },
+          {"t":"p","text":"Always show the confusion matrix next to the percentages: absolute numbers speak to those who will handle the alerts."},
+          {"t":"p","text":"Always compare with a simple rule: if it does as well, the model adds nothing."},
+          {"t":"p","text":"Record the period of the data used."},
+          {"t":"p","text":"State their source."}
+        ]
+      }
     ],
     useCases: [
       'Choosing an AI-based detection tool: require precision, recall and false positive rate measured on data comparable to your own.',

@@ -358,6 +358,17 @@ export const body: CourseBody = {
             "text": "La version de référence citée dans le cours de normes de management est l’édition 2022 ; elle n’a pas pu être relue sur le site officiel de l’ISO et doit être reconfirmée avant de fonder un audit sur une exigence précise."
           }
         ]
+      },
+      {
+        "id": "exercice-constat",
+        "title": "Se vérifier : reformuler un constat",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "« Les sauvegardes sont mal gérées » n’est pas un constat. « La procédure exige un essai trimestriel de restauration ; aucun enregistrement n’existe pour les deux derniers trimestres » associe critère, preuve et écart."
+          },
+          {"t":"p","text":"Le constat ne propose pas la solution : elle appartient au responsable audité."}
+        ]
       }
     ],
     "useCases": [

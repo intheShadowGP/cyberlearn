@@ -393,6 +393,23 @@ export const body: CourseBody = {
             "text": "Third-party risk belongs neither to purchasing alone nor to security alone: business, purchasing, security, legal and data protection must share a process and a register."
           }
         ]
+      },
+      {
+        "id": "scenario-incident-fournisseur",
+        "title": "Scenario: a supplier announces an incident",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A payroll provider reports an intrusion without saying which data was affected. Do not wait for the final report: identify the exchanges and access you granted, suspend non-essential ones, change shared secrets and watch for their use."
+          },
+          {
+            "t": "p",
+            "text": "Request in writing the timeline, data concerned, measures taken and an information schedule, relying on contract clauses. In parallel assess your own notification duties: deadlines run for you regardless of the supplier’s answers. Then update the criticality sheet and the exit plan."
+          },
+          {"t":"p","text":"Record every dated exchange with the supplier to document your diligence."},
+          {"t":"p","text":"After the crisis, ask for evidence that the cause is fixed before restoring suspended access, and restore it one item at a time."},
+          {"t":"p","text":"Record lessons in the third-party sheet."}
+        ]
       }
     ],
     "useCases": [

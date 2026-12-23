@@ -373,6 +373,29 @@ export const body: CourseBody = {
             "text": "Un exercice qui n’implique pas ceux qui décideront en vrai ne teste pas la gouvernance. Prévoyez des séances courtes mais régulières."
           }
         ]
+      },
+      {
+        "id": "journal-decisions",
+        "title": "Tenir le journal des décisions",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Sous pression, la mémoire reconstruit les événements. Une personne désignée note chaque information reçue, sa source, chaque décision, son auteur, l’heure et les hypothèses du moment."
+          },
+          {
+            "t": "code",
+            "lang": "text",
+            "code": "07:40  info   supervision : partages chiffrés sur SRV-FIC (source : astreinte)\n07:55  decision  isoler le VLAN serveurs — décideur : DSI — hypothèse : propagation en cours\n08:10  action  isolement effectif, vérifié par test de connectivité"
+          },
+          {
+            "t": "p",
+            "text": "Ce journal sert pendant la crise, pour relayer les équipes, puis après, pour le retour d’expérience, l’assurance et d’éventuelles procédures. Il est conservé hors des systèmes touchés. On y juge les décisions avec l’information disponible à l’heure où elles ont été prises, pas avec ce que l’on sait ensuite."
+          },
+          {"t":"p","text":"Désignez aussi un suppléant : la personne qui tient le journal ne peut pas rester éveillée plusieurs jours, et la relève doit reprendre la même forme sans rupture."},
+          {"t":"p","text":"Testez ce format pendant les exercices : un journal que personne n’a jamais tenu sera mal tenu le jour venu. Prévoyez une version papier prête à remplir."},
+          {"t":"p","text":"Numérotez les entrées pour éviter les doublons."},
+          {"t":"p","text":"Horodatez chacune d’elles."}
+        ]
       }
     ],
     "useCases": [

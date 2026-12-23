@@ -356,6 +356,18 @@ export const body: CourseBody = {
             "text": "Do not invent your own algorithm and do not implement a post-quantum mechanism yourself. Use proven libraries, follow the recommendations of reference bodies and test."
           }
         ]
+      },
+      {
+        "id": "exemple-inventaire",
+        "title": "Example: a useful inventory line",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A line is not just “RSA 2048”. It states where the algorithm is used, to protect what, how long the data must stay secret, who maintains the component and how it can be changed. A flow of medical archives kept for decades comes before a session token valid for one hour."
+          },
+          {"t":"p","text":"Add the planned review date: an inventory left unchanged quickly becomes wrong."},
+          {"t":"p","text":"An incomplete line is better than a missing one, provided what is missing is flagged."}
+        ]
       }
     ],
     "useCases": [

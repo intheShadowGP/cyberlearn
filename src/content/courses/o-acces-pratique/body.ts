@@ -172,6 +172,17 @@ export const body: CourseBody = {
           { t: 'list', items: ["Une série de **4625** sur un compte suivie d’un **4624** de type 3 ou 10 depuis la même adresse évoque une **force brute réussie**.", "Un **4624** de type 10 à 3 heures du matin pour un compte qui ne travaille jamais à distance est atypique.", "Un compte de service avec un **4624** de type 2 (interactif) devrait toujours être examiné : ces comptes ne sont pas censés ouvrir de session à la main."] },
         ],
       },
+      {
+        "id": "exercice-autorisation",
+        "title": "Se vérifier : rôle ou exception ?",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Si une seule personne a besoin d’un droit pendant deux semaines, accordez une exception datée plutôt que de modifier le rôle de tout un service. Si tous les membres d’une fonction la demandent, le rôle est incomplet."
+          },
+          {"t":"p","text":"Dans les deux cas, la décision est tracée avec son demandeur et son approbateur."}
+        ]
+      }
     ],
     useCases: [
       'Mettre en place la désactivation automatique des comptes au départ à partir du système RH.',

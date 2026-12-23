@@ -133,6 +133,31 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'key', text: 'No isolation is absolute. Layers are combined (hardened container, VM, network segmentation, monitoring) so that a single failure does not give access to everything.' },
         ],
       },
+      {
+        "id": "scenario-isolation",
+        "title": "Scenario: running a program you distrust",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A colleague wants to try a downloaded utility. A container shares the host kernel: a kernel flaw, an overly broad mounted volume or a privileged container may be enough to escape. A disposable virtual machine, with no shared folder and no network, gives stronger separation, though not absolute."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "Check the file’s origin and hash.",
+              "Prepare an up-to-date virtual machine and take a snapshot.",
+              "Disable clipboard and shared folders.",
+              "Run, observe, then revert to the snapshot."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "The choice therefore depends on how much the code is trusted: containers to separate controlled applications, virtual machines or dedicated hardware for hostile code or tenants who do not trust each other."
+          },
+          {"t":"p","text":"Finally, note what the trial does not prove: a program may wait before acting, or detect the virtual machine and stay idle. An observation without anomaly is no certificate of harmlessness, and the file should still not reach a workstation."}
+        ]
+      }
     ],
     useCases: [
       'Building a malware analysis lab in disposable virtual machines, with no access to the production network.',

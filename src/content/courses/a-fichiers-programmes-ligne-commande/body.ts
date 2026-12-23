@@ -144,6 +144,22 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'tip', text: 'La ligne de commande fait peur au début, mais elle rend les actions explicites et reproductibles : on voit exactement ce qui est demandé, ce qui est précieux quand on analyse ou quand on documente une opération.' },
         ],
       },
+      {
+        "id": "chemins-redirections",
+        "title": "S’exercer : chemins et redirections",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Un chemin **absolu** part de la racine et désigne le même endroit quel que soit le répertoire courant ; un chemin **relatif** dépend de l’endroit où l’on se trouve. Le symbole `>` écrit la sortie d’une commande dans un fichier en l’écrasant, `>>` ajoute à la fin, et `|` transmet la sortie à la commande suivante."
+          },
+          {
+            "t": "callout",
+            "kind": "warn",
+            "title": "Avant d’écraser",
+            "text": "vérifiez le répertoire courant et le nom du fichier avant d’utiliser `>` : aucune confirmation n’est demandée."
+          }
+        ]
+      }
     ],
     useCases: [
       'Débuter en sécurité : lire une sortie de liste de fichiers, suivre un petit script, comprendre un schéma d’application.',

@@ -140,6 +140,17 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'tip', text: 'Les failles de fichiers sont presque toujours des erreurs de confiance dans un nom : traitez tout nom, chemin ou entrée d’archive venant de l’extérieur comme hostile.' },
         ],
       },
+      {
+        "id": "exercice-frontiere",
+        "title": "Se vérifier : repérer les frontières d’un programme",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Listez tout ce qui entre : arguments, variables d’environnement, fichiers, requêtes réseau, réponses d’un autre service, messages d’une file. Chacune de ces entrées doit être validée là où elle arrive, avec un schéma et des limites de taille, avant d’être transmise au reste du code."
+          },
+          {"t":"p","text":"Marquez celles que personne ne valide."}
+        ]
+      }
     ],
     useCases: [
       'Revue de code d’un microservice Python qui convertit des fichiers téléversés en appelant un outil externe.',

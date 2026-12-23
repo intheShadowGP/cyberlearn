@@ -161,6 +161,17 @@ export const body: CourseBody = {
           },
         ],
       },
+      {
+        "id": "synthese-scenario",
+        "title": "Relier les notions : que se passe-t-il quand on ouvre un programme ?",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Le noyau lit le fichier exécutable sur le stockage, crée un processus avec son propre espace d’adressage, y place le code et les données, puis l’ordonnanceur lui attribue du temps de processeur. Le programme hérite des droits du compte qui l’a lancé : c’est pourquoi ouvrir un fichier piégé avec un compte d’administrateur a des conséquences bien plus larges qu’avec un compte ordinaire."
+          },
+          {"t":"p","text":"Essayez de raconter la même séquence pour l’ouverture d’un document : quel programme est lancé, avec quels droits, et quels fichiers peut-il atteindre ? Cette question prépare directement les cours sur les permissions et sur les logiciels malveillants."}
+        ]
+      }
     ],
     useCases: [
       "Investigation : analyser l'arbre des processus pour repérer un enchaînement anormal (Word → cmd → PowerShell).",

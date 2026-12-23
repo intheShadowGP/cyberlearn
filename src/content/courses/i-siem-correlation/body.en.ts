@@ -263,6 +263,46 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "list the few scenarios that matter, derive the logs needed, and only then choose what is collected. The reverse fills storage without improving detection."
           }
         ]
+      },
+      {
+        "id": "investiguer-alerte",
+        "title": "Investigating from an alert",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "An alert is a question, not a conclusion. The analyst starts by widening around it: same account, same source, same machine, over the preceding and following hours. Look for what explains the event before what aggravates it: a planned change, a new script, a recently changed password."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "Restate the hypothesis: “this account is being used by a third party”.",
+              "List the traces that would confirm it and those that would refute it.",
+              "Query the matching sources and record the queries run.",
+              "Conclude with a confidence level and the missing elements."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "Recording queries lets a colleague reproduce the reasoning and take over at shift change. Closure states a precise reason, “false positive: scheduled backup”, rather than “nothing to report”. Counted monthly, these reasons point to the rules to fix first: a rule where nine closures in ten cite the same cause calls for a targeted, dated exception, or a new condition."
+          },
+          {"t":"p","text":"If the investigation confirms an incident, the alert case becomes the starting point of the response: it must hold enough to avoid searching everything again, with log extracts preserved before they expire."},
+          {"t":"p","text":"Report a confirmed incident early, even incomplete: waiting for full certainty delays containment and lets the intruder progress. State clearly what remains to be checked."}
+        ]
+      },
+      {
+        "id": "vie-regle",
+        "title": "The life of a rule, from trial to retirement",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A new rule is first evaluated without alerting: count what it would have flagged on past logs. It then goes to production with an owner. It is retired or rewritten when the source disappears, the threat changes or it only produces noise, and the retirement is recorded with its reason."
+          },
+          {"t":"p","text":"A quarterly review of the least useful rules and of uncovered scenarios keeps the whole set readable. Better twenty understood, tested and followed rules than two hundred inherited ones nobody dares touch. Each retirement frees analyst time, the scarcest resource of a small monitoring team."},
+          {"t":"p","text":"Also document the scenarios you know you do not cover, so management does not mistake a quiet dashboard for proof of no attack. These gaps feed next year’s collection priorities."},
+          {"t":"p","text":"For each retired rule, record what replaces it, or why the risk is now accepted."},
+          {"t":"p","text":"Keep the rule’s version history, to explain a change in alert volume."}
+        ]
       }
     ],
     "useCases": [

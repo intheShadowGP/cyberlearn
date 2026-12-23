@@ -139,6 +139,27 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'tip', text: 'This method is that of malware analysis (module K): you go from the simple to the invasive, and stop as soon as you have enough to decide.' },
         ],
       },
+      {
+        "id": "lire-symptome",
+        "title": "Reading a crash: what the message says",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A “segmentation fault” means the process accessed memory it was not allowed to. It tells where the error showed up, not always where it was born: an overflow may corrupt a pointer used much later."
+          },
+          {
+            "t": "code",
+            "lang": "bash",
+            "code": "cc -g -O0 programme.c -o programme\ngdb --batch -ex run -ex bt ./programme"
+          },
+          {
+            "t": "p",
+            "text": "The call stack shown by `bt` reads from the faulty function towards its caller. The `-g` option adds the information linking addresses to source lines. On a program without it you only see addresses. With address space layout randomisation these addresses change from one run to another; that is intended, as an attacker can no longer predict them as easily. Finally, distinguish a programming error, to be fixed, from a protection that did its job by stopping the program."
+          },
+          {"t":"p","text":"To go further, reproduce the crash with the smallest possible input and note the compiler version and options. A defect that vanishes in debug builds but returns in optimised ones often reveals undefined behaviour, which optimisations exploit differently. Keep the faulty input: it becomes a test preventing the problem from returning after the fix."},
+          {"t":"p","text":"Do not publish a memory dump without examining it: it may contain secrets."}
+        ]
+      }
     ],
     useCases: [
       'Reading a file’s header to determine its real format (ELF, PE) before deciding whether to open it.',

@@ -307,6 +307,18 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "measure before interpreting, compare with a baseline, and share as little data as possible."
           }
         ]
+      },
+      {
+        "id": "exercice-lecture",
+        "title": "Check yourself: three questions on a capture",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Faced with an unknown capture, ask who initiated the conversation (the first SYN), who ended it (the first FIN or RST) and how much travelled each way. These three answers often suffice to tell a download, a bulk upload and an aborted connection apart, before even reading content."
+          },
+          {"t":"p","text":"Then check your reading with the analyser’s conversation summary, which totals bytes per direction."},
+          {"t":"p","text":"Finally, note what the capture cannot tell."}
+        ]
       }
     ],
     "useCases": [

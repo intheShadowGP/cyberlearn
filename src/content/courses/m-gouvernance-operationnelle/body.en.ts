@@ -154,6 +154,24 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'tip', text: 'Evidence is preserved: logs, disk copies, messages. Erasing traces “to clean up” prevents understanding and proving.' },
         ],
       },
+      {
+        "id": "exercice-priorite",
+        "title": "Scenario: three vulnerabilities, one team",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A critical flaw on an isolated test server, a high flaw actively exploited on the remote access gateway, and a medium flaw on a showcase website arrive on the same day. The gateway goes first: it is exposed, exploited and gives access to the network."
+          },
+          {
+            "t": "p",
+            "text": "Record the decision, the deadline chosen for each and the temporary measure. This trace shows an auditor that priority comes from reasoning, not just a table colour, and lets the decision be revisited if new information arrives."
+          },
+          {"t":"p","text":"Also set the date the fix will be verified."},
+          {"t":"p","text":"Inform the owners of the three systems, including what will wait and why."},
+          {"t":"p","text":"Review the list weekly."},
+          {"t":"p","text":"Note the trade-offs."}
+        ]
+      }
     ],
     useCases: [
       'Launching a security program in an SME: automated inventory, simple classification, monthly patch cycle, then CIS Controls IG1.',

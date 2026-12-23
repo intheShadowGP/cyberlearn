@@ -151,6 +151,17 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'key', text: 'Logs kept only on the workstation can be erased by an attacker (event 1102). For them to serve in an investigation, they must be collected elsewhere continuously: this is the subject of the workstation hardening course.' },
         ],
       },
+      {
+        "id": "verifier-poste",
+        "title": "Check yourself: five checks on a workstation",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Is the everyday account a standard account? Are updates installed? Are antivirus protection and firewall active? Is the disk encrypted and the recovery key kept elsewhere? Has a recent backup been test-restored? Every “no” points to a concrete action."
+          },
+          {"t":"p","text":"Repeat this check after a reinstall or a change of device."}
+        ]
+      }
     ],
     useCases: [
       'Preparing a new workstation: standard account, updates, Defender and firewall checked, disk encrypted, backup in place.',

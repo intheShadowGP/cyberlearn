@@ -144,6 +144,17 @@ export const body: CourseBody = {
           { t: 'list', items: ["**Liste fermée** : l’application décide de ce qui est possible, le modèle ne fait que choisir.", "**Validation du format** : la sortie doit respecter un schéma, sinon elle est rejetée.", "**Confirmation humaine** pour les actions sensibles.", "**Journalisation** de la demande, du choix du modèle et de la décision finale."] },
         ],
       },
+      {
+        "id": "revue-rapide",
+        "title": "Revue d’une fonctionnalité avant mise en ligne",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Avant d’ouvrir une fonctionnalité fondée sur un modèle, posez trois questions : quel texte non fiable entre dans le contexte, quelles actions sont possibles en sortie, et quelles données sont accessibles entre les deux. Lorsque les trois se cumulent, une injection peut provoquer une fuite : il faut supprimer au moins l’un des trois, ou imposer une validation humaine."
+          },
+          {"t":"p","text":"Testez ensuite avec des documents contenant de fausses instructions et vérifiez dans les journaux qu’aucune action n’a été déclenchée."}
+        ]
+      }
     ],
     useCases: [
       'Concevoir un assistant interne de recherche documentaire qui respecte les droits d’accès existants.',

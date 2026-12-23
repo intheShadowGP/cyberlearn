@@ -155,6 +155,17 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'warn', text: "Check in the rules what is **allowed** (tools, notes, documentation). A forbidden tool used out of habit can get the exam invalidated." },
         ],
       },
+      {
+        "id": "exercice-preuve",
+        "title": "Check yourself: can your evidence be replayed?",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Reread your notes an hour later: can you find the target, command, result and time without relying on memory? If not, complete them before moving on."
+          },
+          {"t":"p","text":"This habit also makes the final report much faster to write."}
+        ]
+      }
     ],
     useCases: [
       'Plan the preparation of a hands-on test lasting several hours.',

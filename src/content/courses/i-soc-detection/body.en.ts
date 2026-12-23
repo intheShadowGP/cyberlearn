@@ -132,6 +132,17 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'warn', text: 'An overly broad exclusion creates a **blind spot** an attacker can exploit. The broader an exception, the more it must be justified and monitored.' },
         ],
       },
+      {
+        "id": "passation",
+        "title": "Handing over an incident without losing information",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "At shift change, an incomplete case restarts the investigation. The handover states what is established, the current hypotheses, the actions already taken and when, pending actions with their owner, and the decisions to be made."
+          },
+          {"t":"p","text":"The colleague taking over restates the situation aloud before continuing: misunderstandings then surface immediately."}
+        ]
+      }
     ],
     useCases: [
       'L1 analyst: qualify an abnormal sign-in alert in a few minutes thanks to enrichment.',

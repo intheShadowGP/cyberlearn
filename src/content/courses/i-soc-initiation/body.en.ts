@@ -160,6 +160,23 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'key', text: "A clear ticket is written for **someone else at three in the morning**: it must let them understand what was done without calling you." },
         ],
       },
+      {
+        "id": "exercice-alerte",
+        "title": "Check yourself: triaging three reports",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A user forgot their password and fails three times; an account signs in from two distant countries ten minutes apart; an antivirus blocks a downloaded file. The first is ordinary, the second needs checking (a VPN is possible), the third is blocked but calls for understanding how the file arrived."
+          },
+          {
+            "t": "p",
+            "text": "For each, note what you observed, what you checked, the conclusion and the next action. This habit makes your work reviewable and transferable."
+          },
+          {"t":"p","text":"Compare your notes with a colleague’s: the differences show which checks were missed."},
+          {"t":"p","text":"Redo the exercise with your own alerts."},
+          {"t":"p","text":"Keep them dated."}
+        ]
+      }
     ],
     useCases: [
       'L1 analyst: triage abnormal sign-in alerts every day.',

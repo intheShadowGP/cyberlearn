@@ -153,6 +153,24 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'tip', text: "En cas de doute sur une donnée, la règle la plus sûre est simple : **si vous ne la publieriez pas sur un site public, ne la saisissez pas dans un outil d’IA non approuvé**." },
         ],
       },
+      {
+        "id": "scenario-verification",
+        "title": "Mise en situation : une réponse sûre d’elle et fausse",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Vous demandez à un assistant comment bloquer une adresse sur un pare-feu et il propose une commande avec une option qui n’existe pas. Le ton assuré n’est pas un indice de justesse. Vérifiez la commande dans la documentation officielle de la version utilisée, puis essayez-la sur un système de test."
+          },
+          {
+            "t": "p",
+            "text": "Demandez-vous aussi ce que la commande peut casser : une règle trop large peut vous couper de la machine. Enfin, n’avez-vous pas collé dans la question des adresses internes, des noms de clients ou des extraits de journaux contenant des données personnelles ? Si oui, c’est un incident à signaler selon les règles de l’organisation, et la prochaine fois on remplace ces valeurs par des exemples."
+          },
+          {"t":"p","text":"Retenez la règle pratique : plus l’action proposée est irréversible ou étendue, plus la vérification doit être indépendante de l’assistant. Demander à l’assistant de confirmer sa propre réponse ne constitue pas une vérification, car il peut reformuler la même erreur avec la même assurance. Consultez la documentation, un collègue ou un essai contrôlé."},
+          {"t":"p","text":"Gardez l’habitude de demander les sources, puis de les ouvrir : une référence peut être inventée, avec un titre plausible et une adresse qui n’existe pas ou qui dit autre chose."},
+          {"t":"p","text":"Signalez les erreurs constatées aux personnes qui administrent l’outil, pour qu’elles ajustent son cadre d’usage."},
+          {"t":"p","text":"Notez aussi la date."}
+        ]
+      }
     ],
     useCases: [
       'Utiliser un assistant autorisé pour résumer un texte public, puis relire le résultat.',

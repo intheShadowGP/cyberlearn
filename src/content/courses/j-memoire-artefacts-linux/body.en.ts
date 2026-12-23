@@ -120,6 +120,29 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'warn', text: 'An integrity difference is not always malicious (configuration file modified by the administrator, update). It is qualified by context and date, never by the hash difference alone.' },
         ],
       },
+      {
+        "id": "cas-processus",
+        "title": "Scenario: a process with no file on disk",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "On a suspect server a process uses CPU and its executable shows as deleted. Do not kill it before collecting: its content stays accessible while it runs."
+          },
+          {
+            "t": "code",
+            "lang": "bash",
+            "code": "ls -l /proc/1234/exe /proc/1234/cwd\ntr '\\0' ' ' < /proc/1234/cmdline; echo\nss -tpn | grep 'pid=1234'\ncp /proc/1234/exe /mnt/collecte/pid1234.bin && sha256sum /mnt/collecte/pid1234.bin"
+          },
+          {
+            "t": "p",
+            "text": "The `exe` link followed by “(deleted)” means the file was removed after launch, which also happens during a simple package update: cross-check with the update date and the hash. Copy to a collection medium, never to the examined disk, and record every command, since it leaves traces itself."
+          },
+          {"t":"p","text":"Then find how it was started: service, scheduled task, added SSH key or vulnerable web application, because stopping the process without closing that door is not enough."},
+          {"t":"p","text":"In a container, also identify the image and host concerned before the orchestrator replaces the instance and erases the traces."},
+          {"t":"p","text":"Note the time of each observation."},
+          {"t":"p","text":"State the time zone."}
+        ]
+      }
     ],
     useCases: [
       'Investigation of a compromised Linux web server: entry point, commands executed, persistence, data touched.',

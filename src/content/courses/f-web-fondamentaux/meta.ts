@@ -27,7 +27,7 @@ export const meta: CourseMeta = {
     { id: 'f-base-owasp', label: 'Top 10 de l’OWASP et mesures de base', level: 1 },
     { id: 'f-base-pratiques', label: 'Apprentissage responsable et signalement', level: 1 },
   ],
-  sectionCount: 6,
+  sectionCount: 7,
   questionCount: 42,
   quizSize: 10,
 };

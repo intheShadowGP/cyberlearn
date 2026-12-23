@@ -164,6 +164,35 @@ export const body: CourseBody = {
           { t: 'list', items: ["**Inventorier** l’équipement : qui en est responsable, où il se trouve, quelle version il exécute.", "**Isoler** : un réseau dédié aux objets connectés, sans accès aux automates.", "**Durcir** : identifiants changés, services inutiles désactivés.", "**Surveiller** : alerte si l’objet contacte une destination inhabituelle."] },
         ],
       },
+      {
+        "id": "scenario-acces-distant",
+        "title": "Mise en situation : l’accès distant du fournisseur",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Le fabricant d’une machine demande un accès permanent pour la maintenance, par un boîtier qu’il fournit. Branché sur le réseau de l’atelier sans contrôle, ce boîtier crée une porte que personne ne surveille."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "Lister ce que le fournisseur doit atteindre : une machine, pas tout l’atelier.",
+              "Ouvrir l’accès à la demande, pour une durée définie, avec une personne du site prévenue.",
+              "Exiger des comptes nominatifs et un second facteur.",
+              "Enregistrer les connexions et les revoir.",
+              "Fermer et vérifier après l’intervention."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "La sécurité des personnes reste prioritaire : une intervention à distance sur une machine en mouvement se fait avec un opérateur présent, capable de l’arrêter."
+          },
+          {"t":"p","text":"Inscrivez cet accès dans l’inventaire avec son responsable et retirez-le quand le contrat se termine. Un boîtier oublié après la fin de la maintenance reste une porte ouverte."},
+          {"t":"p","text":"Prévoyez la conduite à tenir si l’accès est utilisé hors de la fenêtre convenue : couper, puis contacter le fournisseur par un numéro déjà connu. Ne réactivez l’accès qu’une fois l’explication vérifiée et consignée."},
+          {"t":"p","text":"Revoyez chaque année avec le fournisseur la nécessité de cet accès, ses comptes et les personnes autorisées."},
+          {"t":"p","text":"Gardez-en la trace."}
+        ]
+      }
     ],
     useCases: [
       'Comprendre pourquoi les équipes d’exploitation refusent un scan de sécurité en pleine production.',

@@ -154,6 +154,18 @@ export const body: CourseBody = {
           { t: 'p', text: "Le point de départ d’un audit est de **lire ce que le pipeline peut faire** : quels secrets il détient, vers quels environnements il déploie, qui peut le modifier. Un pipeline qui déploie en production avec des droits d’administration est plus dangereux que l’application qu’il construit." },
         ],
       },
+      {
+        "id": "exercice-porte",
+        "title": "Se vérifier : bloquer ou avertir ?",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Un secret détecté bloque toujours. Une vulnérabilité critique atteignable bloque avec une voie d’exception datée. Une alerte de style ou un composant non atteignable avertit et entre dans la file de travail. Une porte qui bloque tout est contournée ; une porte qui ne bloque rien est ignorée."
+          },
+          {"t":"p","text":"Chaque exception porte un nom, un motif et une date d’expiration que le pipeline vérifie lui-même."},
+          {"t":"p","text":"Mesurez le nombre d’exceptions ouvertes."}
+        ]
+      }
     ],
     useCases: [
       'Mettre en place un pipeline qui bloque la fusion en cas de secret détecté ou de vulnérabilité critique exploitée.',

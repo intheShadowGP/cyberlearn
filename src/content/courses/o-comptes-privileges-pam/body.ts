@@ -128,6 +128,32 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'tip', text: 'Corriger un chemin d’escalade supprime souvent plusieurs scénarios d’attaque à la fois : c’est l’une des actions les plus rentables.' },
         ],
       },
+      {
+        "id": "scenario-secret",
+        "title": "Mise en situation : le mot de passe de service dans un script",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Un script de sauvegarde contient le mot de passe d’un compte administrateur du domaine, lisible par tous les membres du service informatique. Il faut réduire avant de remplacer : de quels droits la sauvegarde a-t-elle besoin ? Souvent bien moins."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "Créer un compte dédié, limité à la sauvegarde.",
+              "Stocker son secret dans un coffre ou utiliser un compte de service géré, dont le mot de passe est renouvelé automatiquement.",
+              "Changer le mot de passe exposé et rechercher ses usages passés.",
+              "Interdire l’ouverture de session interactive à ce compte.",
+              "Alerter si le compte est utilisé hors du serveur prévu."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "La correction n’est complète que lorsque l’ancien secret ne fonctionne plus nulle part, y compris dans les copies du script conservées dans les sauvegardes."
+          },
+          {"t":"p","text":"Informez le responsable de la sauvegarde et vérifiez une restauration après le changement."}
+        ]
+      }
     ],
     useCases: [
       'Projet de réduction des privilèges dans Active Directory : inventaire des groupes, comptes d’administration séparés, postes dédiés.',

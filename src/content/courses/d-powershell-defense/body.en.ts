@@ -287,7 +287,35 @@ const content: Omit<CourseBody, 'questions'> = {
             "kind": "key",
             "title": "Logging is useless if nobody reads",
             "text": "centralise these events, size the log so it is not overwritten within hours, and test collection with a marker command."
-          }
+          },
+          {"t":"p","text":"Keep the query used and its date with the result: someone else must be able to replay it and get the same list."}
+        ]
+      },
+      {
+        "id": "durcir-poste",
+        "title": "Limiting what PowerShell can do",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Logging observes; other measures restrict. **Constrained Language Mode** limits access to arbitrary .NET types and system calls; it applies reliably when an application control policy such as App Control for Business or AppLocker enforces it. Set by hand through a variable, it is not a protection."
+          },
+          {
+            "t": "code",
+            "lang": "powershell",
+            "code": "$ExecutionContext.SessionState.LanguageMode   # FullLanguage ou ConstrainedLanguage\n$PSVersionTable.PSVersion                     # version de l'hôte courant\nGet-WindowsOptionalFeature -Online -FeatureName MicrosoftWindowsPowerShellV2Root"
+          },
+          {
+            "t": "p",
+            "text": "The old Windows PowerShell 2.0 engine, when still installed, does not benefit from these modern logs: check that it is disabled or absent. The last command, run with administrator rights, queries that feature on Windows versions that still offer it."
+          },
+          {
+            "t": "p",
+            "text": "Test these restrictions on a pilot group first, since administration scripts may depend on blocked features. Sign and inventory those scripts, then extend."
+          },
+          {"t":"p","text":"Script signing requires a file to be signed by a trusted publisher before execution under the chosen policy; combined with application control, it allows administration scripts while blocking those of unknown origin. The signing key must be protected as a sensitive secret, and an expired or compromised signing certificate needs a replacement procedure planned before it is needed."},
+          {"t":"p","text":"Finally, do not let exceptions pile up: every user-writable folder allowed by the application control policy is an open door. Check path-based rules, prefer publisher or hash based ones, and observe the policy in audit mode before enforcing it. Audit mode events show precisely what would be blocked."},
+          {"t":"p","text":"Provide a quick, traced exception procedure, so an administrator blocked in an emergency is not tempted to disable the whole protection on the machine."},
+          {"t":"p","text":"Finally, log every policy change with its date and author, to understand quickly why a script stops working."}
         ]
       }
     ],

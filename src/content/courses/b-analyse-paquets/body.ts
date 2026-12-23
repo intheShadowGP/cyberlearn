@@ -307,6 +307,18 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "mesurer avant d’interpréter, comparer à une référence, et diffuser le moins de données possible."
           }
         ]
+      },
+      {
+        "id": "exercice-lecture",
+        "title": "Se vérifier : trois questions sur une capture",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Devant une capture inconnue, demandez-vous qui a initié la conversation (le premier SYN), qui l’a terminée (le premier FIN ou RST) et quelle quantité a circulé dans chaque sens. Ces trois réponses suffisent souvent à distinguer un téléchargement, un envoi massif et une connexion avortée, avant même de lire le contenu."
+          },
+          {"t":"p","text":"Vérifiez ensuite votre lecture avec le résumé des conversations de l’outil d’analyse, qui totalise les octets par sens."},
+          {"t":"p","text":"Notez enfin ce que la capture ne permet pas de dire."}
+        ]
       }
     ],
     "useCases": [

@@ -141,6 +141,24 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'tip', text: "Conservez aussi les **échecs** : savoir qu’une piste ne mène nulle part évite de la refaire, et nourrit la discussion avec l’éditeur." },
         ],
       },
+      {
+        "id": "lire-avis",
+        "title": "Mise en situation : lire un avis de sécurité",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Un avis annonce une faille dans une bibliothèque. Avant de s’alarmer, relevez les versions concernées, la version corrigée, les conditions d’exploitation, la gravité annoncée et l’existence d’une exploitation observée. Puis vérifiez ce que vous utilisez réellement, y compris les dépendances indirectes."
+          },
+          {
+            "t": "p",
+            "text": "Un identifiant CVE désigne une vulnérabilité, il ne dit pas si votre configuration est touchée. La réponse peut être « non concerné », avec la justification écrite, « concerné, mise à jour planifiée » ou « concerné et exposé, action immédiate ». Cette démarche est la base de la recherche comme de la défense : vérifier une affirmation avant de la répéter."
+          },
+          {"t":"p","text":"Gardez une trace de la réponse : la même question reviendra, et la justification écrite évitera de recommencer l’analyse."},
+          {"t":"p","text":"Indiquez qui a vérifié, à quelle date et sur quelles versions, et revoyez la conclusion si l’avis est mis à jour."},
+          {"t":"p","text":"Partagez cette fiche avec les collègues concernés par la bibliothèque."},
+          {"t":"p","text":"Indiquez la date de votre lecture de l’avis."}
+        ]
+      }
     ],
     useCases: [
       'Lire une alerte de sécurité publiée par un éditeur et décider quoi corriger en premier.',

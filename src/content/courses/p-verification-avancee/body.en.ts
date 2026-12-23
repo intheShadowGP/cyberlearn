@@ -146,6 +146,24 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'warn', text: "Beware of absolute wording (“proven secure”): ask **which property**, **under which assumptions** and **on which version**." },
         ],
       },
+      {
+        "id": "exemple-invariant",
+        "title": "Example: stating a property before verifying it",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "For a transfer between two accounts, two properties: the sum of balances does not change, and no balance becomes negative. A model checker explores the interleavings of two concurrent transfers and can show a sequence where both read the same balance before writing."
+          },
+          {
+            "t": "p",
+            "text": "The counterexample is concrete: it gives the exact order of steps, which is turned into a test. The fix makes read and write atomic. The proof is about the model: if the code departs from it, for example by ignoring a database error, the property is no longer guaranteed. So record assumptions and what is not modelled."
+          },
+          {"t":"p","text":"The counterexample is also shared with developers, who then understand the cause without reading the model."},
+          {"t":"p","text":"Re-run the model after each protocol change, like a test."},
+          {"t":"p","text":"Version the model with the code it describes."},
+          {"t":"p","text":"Review them together."}
+        ]
+      }
     ],
     useCases: [
       'Choose the analysis method suited to a critical component (protocol, loader, consensus).',

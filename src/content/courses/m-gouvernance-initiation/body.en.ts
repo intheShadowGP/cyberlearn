@@ -162,6 +162,20 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'warn', text: "Do not delay reporting in the hope of “fixing the problem first”: the clock starts as soon as the organization becomes aware of the breach, and the decision to notify belongs to the designated manager, not to the person who discovers the incident." },
         ],
       },
+      {
+        "id": "exercice-mesure",
+        "title": "Check yourself: which response to this risk?",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A laptop holding customer files may be stolen. Reduce: encrypt the disk and lock the session. Avoid: stop copying these files to laptops. Transfer: insurance, which does not cover everything. Accept: a written decision by an accountable person. The choice belongs to whoever answers for the data."
+          },
+          {"t":"p","text":"Record the date the decision will be reviewed."},
+          {"t":"p","text":"Check that the chosen measure is actually applied."},
+          {"t":"p","text":"Keep a written record."},
+          {"t":"p","text":"Date it."}
+        ]
+      }
     ],
     useCases: [
       'Understand why your organization requires a personal password, a personal badge and locking workstations.',

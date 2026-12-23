@@ -28,7 +28,7 @@ export const meta: CourseMeta = {
     { id: 'g-erreurs-logs', label: 'Erreurs, journalisation et secrets dans le code', level: 2 },
     { id: 'g-fichiers', label: 'Fichiers, chemins, archives et concurrence', level: 3 },
   ],
-  sectionCount: 7,
+  sectionCount: 8,
   questionCount: 42,
   quizSize: 10,
 };

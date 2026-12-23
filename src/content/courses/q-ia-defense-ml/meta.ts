@@ -28,7 +28,7 @@ export const meta: CourseMeta = {
     { id: 'q-ml-donnees', label: 'Qualité des données, biais et explicabilité', level: 3 },
     { id: 'q-ml-exploitation', label: 'Exploitation des modèles : surveillance, dérive et incidents', level: 3 },
   ],
-  sectionCount: 7,
+  sectionCount: 8,
   questionCount: 42,
   quizSize: 10,
 };

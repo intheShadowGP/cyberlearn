@@ -139,6 +139,27 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'tip', text: "Cette méthode est celle de l'analyse de maliciels (module K) : on va du simple vers l'invasif, et l'on s'arrête dès que l'on a de quoi décider." },
         ],
       },
+      {
+        "id": "lire-symptome",
+        "title": "Lire un plantage : ce que dit le message",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Un « défaut de segmentation » signifie que le processus a accédé à une zone mémoire qui ne lui était pas permise. Il indique où l’erreur s’est manifestée, pas toujours où elle est née : un débordement peut corrompre un pointeur utilisé bien plus tard."
+          },
+          {
+            "t": "code",
+            "lang": "bash",
+            "code": "cc -g -O0 programme.c -o programme\ngdb --batch -ex run -ex bt ./programme"
+          },
+          {
+            "t": "p",
+            "text": "La pile d’appels affichée par `bt` se lit de la fonction fautive vers son appelant. L’option `-g` ajoute les informations qui relient les adresses aux lignes du code source. Sur un programme sans ces informations, on ne voit que des adresses. Avec les protections d’aléa de l’espace d’adressage, ces adresses changent d’une exécution à l’autre ; c’est voulu, car un attaquant ne peut plus les prévoir aussi facilement. On distingue enfin une erreur de programmation, à corriger, d’une protection qui a fait son travail en arrêtant le programme."
+          },
+          {"t":"p","text":"Pour aller plus loin, reproduisez le plantage avec la plus petite entrée possible et notez la version du compilateur et les options. Un défaut qui disparaît en mode débogage mais revient en version optimisée révèle souvent un comportement indéfini, que les optimisations exploitent différemment. Conservez l’entrée fautive : elle deviendra un test qui empêchera le retour du problème après correction."},
+          {"t":"p","text":"Ne publiez pas un fichier de vidage mémoire sans l’examiner : il peut contenir des secrets."}
+        ]
+      }
     ],
     useCases: [
       "Lire l'en-tête d'un fichier pour déterminer son vrai format (ELF, PE) avant de décider de l'ouvrir.",

@@ -131,6 +131,43 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'key', text: 'Cybersecurity agencies (CISA, the NSA, the FBI and partners) recommend publishing a roadmap toward memory-safe languages: migration is an organizational decision as much as a technical one.' },
         ],
       },
+      {
+        "id": "detecter-corriger",
+        "title": "From crash detection to a durable fix",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A memory error does not always crash: it can silently corrupt a value used much later. Compiler **sanitizers** make the error visible at the exact moment it happens, with the call stack and the place of the allocation concerned."
+          },
+          {
+            "t": "code",
+            "lang": "bash",
+            "code": "cc -g -O1 -fsanitize=address,undefined -fno-omit-frame-pointer programme.c -o programme_test\n./programme_test < cas_limite.txt"
+          },
+          {
+            "t": "p",
+            "text": "AddressSanitizer notably detects out-of-bounds accesses and use after free; UndefinedBehaviorSanitizer reports operations with undefined behaviour. They slow the program and are for testing, not production. They only see executed paths: a fuzzer, generating many inputs, greatly increases coverage."
+          },
+          {
+            "t": "p",
+            "text": "The fix addresses the cause, for instance by carrying the length along with the buffer, not just the observed case. Add the faulty input to the tests, search for the same pattern elsewhere in the code, then check that build protections are still active in the shipped version."
+          }
+        ]
+      },
+      {
+        "id": "priorite-memoire",
+        "title": "Prioritising in existing code",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A large program is not rewritten in one go. Start with the components handling outside data and running with high privileges: format parsers, network services. These are the ones to fuzz, sandbox and, eventually, port to a safe language."
+          },
+          {"t":"p","text":"Measure progress by the share of exposed code covered by fuzzing or rewritten, not only by the number of defects fixed. Keep a list of areas deliberately left untreated, with the reason and the compensating protection chosen."},
+          {"t":"p","text":"A component nobody can build with protections enabled comes first."},
+          {"t":"p","text":"Review this list at each major release, since an internal component may become exposed when a new feature is added."},
+          {"t":"p","text":"Date each revision."}
+        ]
+      }
     ],
     useCases: [
       'Code review of a network-exposed C component (protocol parser, firmware).',

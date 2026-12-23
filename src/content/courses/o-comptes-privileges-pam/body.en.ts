@@ -128,6 +128,32 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'tip', text: 'Fixing an escalation path often removes several attack scenarios at once: it is one of the most profitable actions.' },
         ],
       },
+      {
+        "id": "scenario-secret",
+        "title": "Scenario: the service password in a script",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A backup script contains a domain administrator password readable by every member of IT. Reduce before replacing: which rights does the backup need? Often far fewer."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "Create a dedicated account limited to backup.",
+              "Store its secret in a vault or use a managed service account whose password rotates automatically.",
+              "Change the exposed password and search for its past uses.",
+              "Forbid interactive sign-in for this account.",
+              "Alert if the account is used outside the expected server."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "The fix is only complete when the old secret works nowhere, including in copies of the script kept in backups."
+          },
+          {"t":"p","text":"Inform the backup owner and verify a restore after the change."}
+        ]
+      }
     ],
     useCases: [
       'Privilege reduction project in Active Directory: inventory of groups, separate administration accounts, dedicated workstations.',

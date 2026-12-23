@@ -121,6 +121,17 @@ export const body: CourseBody = {
           { t: 'p', text: 'IPv6 apporte aussi des atouts : l’espace d’adressage énorme rend le balayage exhaustif d’un sous-réseau impraticable, et les adresses temporaires (extensions de confidentialité) changent régulièrement l’adresse utilisée pour les connexions sortantes, limitant le pistage.' },
         ],
       },
+      {
+        "id": "verifier-commandes",
+        "title": "Vérifier ce que le commutateur applique réellement",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Une configuration écrite n’est pas une preuve de fonctionnement. Sur un équipement de type Cisco, `show vlan brief`, `show interfaces trunk` et `show mac address-table` montrent les VLAN existants, les liens étiquetés et les adresses apprises. On compare avec le plan d’adressage, et l’on teste qu’un poste d’un VLAN ne joint pas ce qu’il ne doit pas joindre."
+          },
+          {"t":"p","text":"Conservez la sortie avant et après la modification : la comparaison montre ce qui a réellement changé."}
+        ]
+      }
     ],
     useCases: [
       'Conception du réseau d’un site : séparer postes, téléphonie, serveurs, administration et invités par VLAN, avec filtrage inter-VLAN.',

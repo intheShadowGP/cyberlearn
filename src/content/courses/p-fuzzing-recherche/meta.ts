@@ -28,7 +28,7 @@ export const meta: CourseMeta = {
     { id: 'p-ci', label: 'Fuzzing continu et non-régression', level: 3 },
     { id: 'p-structure', label: 'Fuzzing structuré, différentiel et à état', level: 4 },
   ],
-  sectionCount: 7,
+  sectionCount: 8,
   questionCount: 42,
   quizSize: 10,
 };

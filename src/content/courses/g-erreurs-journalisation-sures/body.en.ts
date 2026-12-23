@@ -232,7 +232,9 @@ const content: Omit<CourseBody, 'questions'> = {
           {
             "t": "p",
             "text": "Exclude passwords, tokens, keys, session cookies and card numbers, including when they hide in an address or in a request body copied whole. The best protection is a list of allowed fields rather than a list of fields to mask. Logs often contain personal data: their retention period and access are decided in advance."
-          }
+          },
+          {"t":"p","text":"Also protect logs against their own success: an error loop can fill the disk and stop the service. Bound the size, rotate, limit repetition of the same message while keeping a counter, and watch free space. Log loss must itself be reported."},
+          {"t":"p","text":"Check the time: unsynchronised servers make timelines misleading, and synchronisation must be monitored."}
         ]
       },
       {
@@ -258,6 +260,38 @@ const content: Omit<CourseBody, 'questions'> = {
             "title": "Rule",
             "text": "an unexpected error must never grant more rights than normal operation."
           }
+        ]
+      },
+      {
+        "id": "alerter",
+        "title": "From log to alert: who reacts, and to what",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A log nobody reads protects nothing. For a few events, define an alert with a threshold, a recipient and an expected action: a burst of authorisation refusals for one account, a sudden rise in internal errors, logging being turned off, an attempted administrative action from an unusual origin."
+          },
+          {
+            "t": "p",
+            "text": "Set the threshold from normal activity measured over a few weeks. Too low, it exhausts on-call staff who end up ignoring messages; too high, it never fires. Each alert points to a short sheet: what it means, what to check first, and whom to escalate to if doubt remains."
+          },
+          {
+            "t": "example",
+            "title": "Case to analyse",
+            "blocks": [
+              {
+                "t": "p",
+                "text": "Overnight a service returns a thousand “reference not found” errors to a single address, with consecutive identifiers. No error is serious in isolation, but the series looks like enumeration. The useful alert is on volume per origin, not on each error."
+              }
+            ]
+          },
+          {
+            "t": "p",
+            "text": "Finally, check that the chain works end to end: a marker event, emitted on purpose, must reach the collection platform and trigger the expected notification. Without this test, a transport failure stays invisible until the day you look for a trace that does not exist."
+          },
+          {"t":"p","text":"Review these thresholds after any major application change: a new feature can make a previously abnormal refusal volume normal, or hide abuse in higher traffic."},
+          {"t":"p","text":"Give each alert a named owner and test notification after any on-call change: an alert sent to an abandoned mailbox is worse than no alert, because everyone believes monitoring is in place. Record firings and their outcome to adjust the rules."},
+          {"t":"p","text":"Avoid sensitive data in the alert text itself: it travels by messaging and phones, outside the log platform’s protections. An identifier and a link to the case are enough."},
+          {"t":"p","text":"Test each alert by triggering the event in a test environment, then confirm it reaches the right person."}
         ]
       }
     ],

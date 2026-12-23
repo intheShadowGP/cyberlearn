@@ -131,6 +131,43 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'key', text: 'Les agences de cybersécurité (CISA, NSA, FBI et partenaires) recommandent de publier une feuille de route vers des langages sûrs pour la mémoire : la migration est une décision d’organisation autant que technique.' },
         ],
       },
+      {
+        "id": "detecter-corriger",
+        "title": "De la détection du plantage à la correction durable",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Une erreur mémoire ne plante pas toujours : elle peut corrompre silencieusement une valeur utilisée bien plus tard. Les **sanitizers** du compilateur rendent l’erreur visible au moment exact où elle se produit, avec la pile d’appels et l’endroit de l’allocation concernée."
+          },
+          {
+            "t": "code",
+            "lang": "bash",
+            "code": "cc -g -O1 -fsanitize=address,undefined -fno-omit-frame-pointer programme.c -o programme_test\n./programme_test < cas_limite.txt"
+          },
+          {
+            "t": "p",
+            "text": "AddressSanitizer détecte notamment les accès hors limites et l’usage après libération ; UndefinedBehaviorSanitizer signale des opérations au comportement indéfini. Ils ralentissent le programme et servent aux essais, pas à la production. Ils ne voient que les chemins exécutés : un fuzzer, qui génère de nombreuses entrées, en augmente fortement la couverture."
+          },
+          {
+            "t": "p",
+            "text": "La correction traite la cause, par exemple en transportant la longueur avec le tampon, et non le seul cas observé. On ajoute l’entrée fautive aux tests, on recherche le même motif ailleurs dans le code, puis on vérifie que les protections de compilation sont toujours actives dans la version livrée."
+          }
+        ]
+      },
+      {
+        "id": "priorite-memoire",
+        "title": "Prioriser dans un code existant",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "On ne réécrit pas un grand programme d’un bloc. On commence par les composants qui traitent des données venues de l’extérieur et s’exécutent avec des privilèges élevés : analyseurs de formats, services réseau. Ce sont eux qu’il faut fuzzer, cloisonner et, à terme, porter vers un langage sûr."
+          },
+          {"t":"p","text":"Mesurez l’avancement par la part du code exposé couverte par le fuzzing ou réécrite, pas seulement par le nombre de défauts corrigés. Gardez une liste des zones volontairement non traitées, avec la raison et la protection compensatoire retenue."},
+          {"t":"p","text":"Un composant que personne ne sait compiler avec les protections actives est à traiter en premier."},
+          {"t":"p","text":"Revoyez cette liste à chaque version majeure, car un composant interne peut devenir exposé quand une nouvelle fonction est ajoutée."},
+          {"t":"p","text":"Datez chaque révision."}
+        ]
+      }
     ],
     useCases: [
       'Revue de code d’un composant C exposé au réseau (analyseur de protocole, firmware).',

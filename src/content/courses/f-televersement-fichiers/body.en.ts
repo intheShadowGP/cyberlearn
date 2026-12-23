@@ -261,6 +261,35 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "Each test expects a precise refusal and a log entry, without revealing technical details to the user. Keep these tests in the automated suite: a library or configuration change can reopen a flaw already fixed."
           }
         ]
+      },
+      {
+        "id": "scenario-revue",
+        "title": "Scenario: reviewing a CV submission form",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A company publishes a form accepting CVs. Files land in a shared folder that the recruitment team opens from their workstations. The main risk is not only the server: a booby-trapped document targets the person opening it."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "Accept only PDF, with a maximum size and a per-address submission limit.",
+              "Scan each file and convert it to a version without active content before viewing.",
+              "Store outside the web root, under a generated name, keeping the original name as mere data.",
+              "View in a viewer built into the application rather than from a share.",
+              "Set a retention period, CVs being personal data."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "The review ends with the failure scenario: what happens if scanning is unavailable? The file must stay in quarantine, with a clear message to the recruiter, not be released unchecked."
+          },
+          {"t":"p","text":"Also check permissions: only the recruiters concerned view an opening’s files, and every view is logged. A candidate must never be able to guess the address of another’s document. Finally, plan actual deletion at the deadline, including copies and backups per the defined policy, and an answer to access or erasure requests from candidates. These requirements are tested like the others."},
+          {"t":"p","text":"Record review decisions with their author, and accepted risks with a review date. A form change, such as adding a new format, triggers a new full review before release."},
+          {"t":"p","text":"Finally, watch upload volumes and refusals: a sudden rise may signal automated abuse of the form."},
+          {"t":"p","text":"Redo the review whenever a new file format is accepted."}
+        ]
       }
     ],
     "useCases": [

@@ -235,7 +235,9 @@ const content: Omit<CourseBody, 'questions'> = {
             "kind": "tip",
             "title": "Persistance",
             "text": "un jeu chargé à la main disparaît au redémarrage. Conservez-le dans le fichier lu au démarrage par votre distribution, versionnez-le, et vérifiez après un redémarrage que les règles sont bien présentes."
-          }
+          },
+          {"t":"p","text":"Les ensembles peuvent aussi recevoir des éléments avec une durée de vie, ce qui permet de bloquer temporairement une source sans devoir penser à la retirer. Cet automatisme doit rester prudent : une adresse partagée par de nombreux utilisateurs, ou usurpée, peut conduire à bloquer des personnes légitimes. On journalise chaque ajout et l’on garde une liste d’exceptions."},
+          {"t":"p","text":"Les compteurs se lisent avec `nft list ruleset` et se comparent entre deux dates pour repérer une règle jamais utilisée."}
         ]
       },
       {
@@ -259,7 +261,10 @@ const content: Omit<CourseBody, 'questions'> = {
           {
             "t": "p",
             "text": "La difficulté vient des destinations désignées par un nom : le noyau filtre des adresses, et celles d’un service hébergé changent. Un mandataire sortant autorisant des noms de domaine est alors plus adapté, le pare-feu local n’autorisant que ce mandataire. Sur un poste de travail, ce modèle est généralement trop contraignant : le choix dépend du rôle de la machine."
-          }
+          },
+          {"t":"p","text":"Un refus sortant journalisé est aussi un signal de détection précieux : un serveur qui tente soudain de joindre une destination inconnue mérite une enquête. Avant d’activer la politique, vérifiez que la résolution de noms, la synchronisation de l’heure et les mises à jour de sécurité fonctionnent encore, car leur blocage silencieux peut passer inaperçu pendant des semaines. Prévoyez un test périodique qui confirme qu’une mise à jour peut toujours être téléchargée."},
+          {"t":"p","text":"Documentez chaque destination autorisée avec sa raison et son propriétaire : une liste sans justification finit par tout accepter, car personne n’ose retirer une ligne dont il ignore l’usage. Les destinations obsolètes sont supprimées lors de la revue périodique du jeu de règles."},
+          {"t":"p","text":"Testez la politique après chaque mise à jour importante du système, car un nouveau composant peut avoir besoin d’une destination supplémentaire. Ajoutez-la alors explicitement, avec sa justification, plutôt que d’élargir toute la sortie."}
         ]
       }
     ],

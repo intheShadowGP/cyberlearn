@@ -26,7 +26,7 @@ export const meta: CourseMeta = {
     { id: 'q-adv-risque', label: 'Analyse de risque d’un système d’IA', level: 4 },
     { id: 'q-adv-confidentialite', label: 'Confidentialité des modèles et des données', level: 4 },
   ],
-  sectionCount: 7,
+  sectionCount: 8,
   questionCount: 42,
   quizSize: 12,
 };

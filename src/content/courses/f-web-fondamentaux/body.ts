@@ -146,6 +146,29 @@ export const body: CourseBody = {
           { t: 'list', items: ['**Liste de vérifications d’un développeur** : validation côté serveur, requêtes paramétrées, encodage des sorties, HTTPS partout, cookies `Secure` `HttpOnly` `SameSite`, droits vérifiés côté serveur, mots de passe hachés, dépendances à jour, erreurs génériques, journaux.'] },
         ],
       },
+      {
+        "id": "lire-echange",
+        "title": "Mise en situation : lire un échange de connexion",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Ouvrez les outils de développement du navigateur sur une application de test que vous possédez et observez une connexion. La requête envoie les identifiants par la méthode POST, protégée par HTTPS ; la réponse pose un cookie de session ; les requêtes suivantes le renvoient automatiquement."
+          },
+          {
+            "t": "code",
+            "lang": "text",
+            "code": "HTTP/1.1 303 See Other\nLocation: /tableau-de-bord\nSet-Cookie: session=9f1c...; Path=/; HttpOnly; Secure; SameSite=Lax"
+          },
+          {
+            "t": "p",
+            "text": "`HttpOnly` empêche les scripts de la page de lire le cookie, `Secure` interdit son envoi en clair et `SameSite` limite son envoi depuis un autre site. Aucun de ces attributs ne remplace la vérification des droits : le serveur doit contrôler à chaque requête que la personne connectée a le droit d’obtenir la ressource demandée."
+          },
+          {"t":"p","text":"Essayez ensuite de rejouer une requête après déconnexion : elle doit être refusée, car la session a été invalidée côté serveur."},
+          {"t":"p","text":"Observez aussi les en-têtes de sécurité de la réponse et notez ceux qui manquent, sans conclure qu’une absence constitue à elle seule une vulnérabilité exploitable. Ne réalisez ces observations que sur des applications que vous êtes autorisé à examiner."},
+          {"t":"p","text":"Notez vos constats."},
+          {"t":"p","text":"Comparez avec une seconde visite."}
+        ]
+      }
     ],
     useCases: [
       'Lire les requêtes d’un site avec les outils de développement pour comprendre ce qui est envoyé au serveur.',

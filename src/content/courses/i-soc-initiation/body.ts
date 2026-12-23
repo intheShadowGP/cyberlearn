@@ -160,6 +160,23 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'key', text: "Un ticket clair est écrit pour **quelqu’un d’autre à trois heures du matin** : il doit permettre de comprendre ce qui a été fait sans vous appeler." },
         ],
       },
+      {
+        "id": "exercice-alerte",
+        "title": "Se vérifier : classer trois signalements",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Un utilisateur a oublié son mot de passe et échoue trois fois ; un compte se connecte depuis deux pays éloignés à dix minutes d’écart ; un antivirus bloque un fichier téléchargé. Le premier est courant, le deuxième demande vérification (réseau privé virtuel possible), le troisième est bloqué mais appelle à comprendre comment le fichier est arrivé."
+          },
+          {
+            "t": "p",
+            "text": "Pour chacun, notez ce que vous avez observé, ce que vous avez vérifié, la conclusion et la prochaine action. Cette habitude rend votre travail relisible et transmissible."
+          },
+          {"t":"p","text":"Comparez vos notes avec celles d’un collègue : les écarts montrent les vérifications oubliées."},
+          {"t":"p","text":"Refaites l’exercice avec vos propres alertes."},
+          {"t":"p","text":"Gardez-les datées."}
+        ]
+      }
     ],
     useCases: [
       'Analyste N1 : trier chaque jour les alertes de connexion anormale.',

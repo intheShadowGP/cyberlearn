@@ -144,6 +144,20 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'tip', text: "Define in advance **who** receives the alert and **what decision** it triggers: an alert without an owner stays a dead letter." },
         ],
       },
+      {
+        "id": "exercice-composants",
+        "title": "Check yourself: the inventory of an AI system",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Name the model and its version, training or retrieval data, tools it can call, identities used, logs kept and the person able to disable it. An unknown component cannot be protected."
+          },
+          {"t":"p","text":"Check that disabling it has actually been tried."},
+          {"t":"p","text":"Assign an owner to each component."},
+          {"t":"p","text":"Date this inventory."},
+          {"t":"p","text":"Name an owner."}
+        ]
+      }
     ],
     useCases: [
       'Audit the supply chain of an AI system before it goes into production.',

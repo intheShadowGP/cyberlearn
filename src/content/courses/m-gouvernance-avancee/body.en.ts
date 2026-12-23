@@ -137,6 +137,24 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'tip', text: 'Penetration tests and red team exercises are always conducted within a written framework, with authorization, scope and rules of engagement.' },
         ],
       },
+      {
+        "id": "scenario-arbitrage",
+        "title": "Scenario: presenting a trade-off to management",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Two investments are possible: phishing-resistant authentication for administrators, or a new monitoring tool. For each, present the loss scenario it reduces, the assumed frequency, the order of magnitude of impact, the full cost and the uncertainty."
+          },
+          {
+            "t": "p",
+            "text": "An honest range is better than a precise unsupported figure. State what would change the recommendation and when the effect will be checked. The decision belongs to management; security provides the elements, and records the accepted risk if an option is dropped."
+          },
+          {"t":"p","text":"Finally, present the do-nothing option as rigorously as the others: its expected cost and uncertainties let management truly compare. Avoid colour tables without legends, which give an impression of precision without explaining assumptions."},
+          {"t":"p","text":"Record the decision, assumptions and review date in the risk register. On that date, compare the observed effect with the announced one: this feedback improves later estimates and strengthens the team’s credibility with management."},
+          {"t":"p","text":"Stay available for questions."},
+          {"t":"p","text":"Record the decision taken."}
+        ]
+      }
     ],
     useCases: [
       'Build the financial case of a security program before an executive committee.',

@@ -201,7 +201,9 @@ const content: Omit<CourseBody, 'questions'> = {
             "t": "def",
             "term": "Surface d’attaque externe",
             "text": "ensemble des éléments d’une organisation atteignables ou exploitables depuis l’extérieur : services, domaines, comptes, informations publiées."
-          }
+          },
+          {"t":"p","text":"Une échelle simple suffit : confirmé par observation directe, probable car deux sources indépendantes concordent, ou à vérifier. Appliquez-la à chaque ligne avant de rédiger."},
+          {"t":"p","text":"Conservez une copie datée des pages utiles, car leur contenu peut disparaître avant la restitution."}
         ]
       },
       {
@@ -250,6 +252,34 @@ const content: Omit<CourseBody, 'questions'> = {
             "t": "p",
             "text": "Le rapport lui-même est sensible, puisqu’il rassemble en un seul document ce qu’un attaquant mettrait du temps à réunir. On le transmet par un canal protégé, à un nombre limité de personnes, et l’on détruit les données de collecte à l’échéance prévue au mandat."
           }
+        ]
+      },
+      {
+        "id": "livrable",
+        "title": "Transformer la collecte en décisions",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Le commanditaire n’a pas besoin de cent captures d’écran. Il attend une courte liste de constats, chacun avec ce qui est exposé, la preuve et sa date, le risque concret, l’action proposée et un responsable probable. Les éléments incertains sont présentés comme tels, avec la vérification à mener."
+          },
+          {
+            "t": "example",
+            "title": "Un constat rédigé",
+            "blocks": [
+              {
+                "t": "p",
+                "text": "« Le sous-domaine boutique-test.exemple.org répond publiquement et figure dans un certificat émis le mois dernier. Aucune connexion n’a été tentée. À vérifier par l’hébergeur : s’agit-il d’un environnement de test contenant des données réelles ? Si oui, le retirer d’Internet. »"
+              }
+            ]
+          },
+          {
+            "t": "p",
+            "text": "La réduction de l’exposition se suit dans le temps : on refait la même collecte quelques mois plus tard, avec la même méthode, pour mesurer ce qui a disparu et ce qui est apparu. Une surveillance continue des nouveaux certificats et des changements DNS évite d’attendre la prochaine mission pour découvrir un service oublié."
+          },
+          {"t":"p","text":"Terminez par les limites : sources consultées, période, éléments non vérifiés et ce qui n’a volontairement pas été recherché. Un commanditaire qui croit l’inventaire exhaustif baisse sa garde. Proposez enfin une méthode simple pour que l’équipe refasse elle-même les contrôles les plus utiles."},
+          {"t":"p","text":"Remettez le document par un canal chiffré, à des destinataires nommés, et convenez de sa date de destruction. Un inventaire d’exposition oublié dans une messagerie devient lui-même une source de renseignement pour un attaquant. Prévoyez une courte restitution orale pour que les priorités soient comprises et attribuées."},
+          {"t":"p","text":"Indiquez pour chaque constat la personne qui peut agir, qu’elle soit interne ou chez un prestataire, et l’échéance souhaitée. Un constat adressé à « l’informatique » en général reste souvent sans suite. Fixez avec le commanditaire la date à laquelle vous ferez le point sur les actions engagées."},
+          {"t":"p","text":"Détruisez les données personnelles collectées dès qu’elles ne sont plus nécessaires, à la date convenue avec le commanditaire du travail."}
         ]
       }
     ],

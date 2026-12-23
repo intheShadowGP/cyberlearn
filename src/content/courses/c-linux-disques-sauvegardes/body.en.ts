@@ -306,7 +306,9 @@ const content: Omit<CourseBody, 'questions'> = {
             "kind": "warn",
             "title": "Do not forget configuration",
             "text": "without the `/etc` files, the package list, scheduled tasks and required keys, intact data may stay unusable for hours."
-          }
+          },
+          {"t":"p","text":"For ordinary files, a synchronisation tool with versions keeps successive states, which also protects against a deletion discovered late."},
+          {"t":"p","text":"After copying, compare size and hash, then actually open a few restored files."}
         ]
       },
       {
@@ -329,7 +331,10 @@ const content: Omit<CourseBody, 'questions'> = {
               "One copy nobody can modify during the retention period.",
               "An alert when a backup fails, and also when its size drops sharply."
             ]
-          }
+          },
+          {"t":"p","text":"A yearly test should finally simulate the complete loss of the server: rebuild from the copies and documentation alone, recovering nothing from the original machine. This exercise reveals what was missing, often a key, a password known to a single person or a manually installed package. Measure the total time and compare it with the RTO promised to the business. Fix the procedure right away, while the difficulties are fresh."},
+          {"t":"p","text":"Record the duration actually observed at each test and its trend: data volume grows, and a restore that fit the deadline a year ago may no longer fit. Then adjust the method, for instance with a local copy for large volumes. Share this result with business owners, who will decide whether to invest or revise the objective."},
+          {"t":"p","text":"Name someone responsible for these tests and a fixed calendar date, otherwise they are postponed forever. Keep every report: it proves restoring works and shows what was fixed since the previous test. Report any failure as an incident, not as a mere pending task."}
         ]
       }
     ],

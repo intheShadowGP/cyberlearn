@@ -119,6 +119,33 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'warn', text: 'Une divergence n’est pas toujours une vulnérabilité : elle peut refléter un choix permis par la spécification. Elle doit être analysée avant tout signalement.' },
         ],
       },
+      {
+        "id": "mesurer-campagne",
+        "title": "Savoir si une campagne de fuzzing progresse",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Trois indicateurs se lisent ensemble : les exécutions par seconde, la couverture nouvelle au fil du temps et le nombre de plantages **distincts** après regroupement par pile d’appels. Une couverture qui stagne tôt signale souvent un obstacle : une somme de contrôle, une valeur magique ou un état que le harnais n’atteint jamais."
+          },
+          {
+            "t": "list",
+            "items": [
+              "Fournir un dictionnaire des mots-clés du format.",
+              "Ajouter au corpus des exemples valides et variés.",
+              "Neutraliser la vérification de somme de contrôle dans la seule version de test.",
+              "Découper le harnais pour cibler séparément chaque analyseur."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "Une campagne sans plantage ne prouve pas l’absence de défaut : elle indique le temps consacré et la couverture atteinte, à consigner avec la version testée. Le corpus obtenu devient un jeu de non-régression rejoué à chaque changement."
+          },
+          {"t":"p","text":"Fixez à l’avance un critère d’arrêt, par exemple plusieurs jours sans couverture nouvelle, et décidez alors d’améliorer le harnais ou de changer de cible. Poursuivre indéfiniment une campagne bloquée consomme des ressources sans rien apprendre."},
+          {"t":"p","text":"Consignez enfin la configuration complète de la campagne : version de l’outil, options du compilateur, corpus initial et durée. Sans ces informations, un résultat ne peut ni être reproduit ni comparé, et un correctif ne peut pas être vérifié dans les mêmes conditions. Partagez les plantages par un canal restreint, car ils peuvent révéler une faille non corrigée."},
+          {"t":"p","text":"Regroupez les plantages avant de les signaler, pour éviter d’envoyer cent fois le même défaut aux mainteneurs du projet."},
+          {"t":"p","text":"Joignez toujours l’entrée minimale qui reproduit le plantage."}
+        ]
+      }
     ],
     useCases: [
       'Intégrer un fuzzing continu au pipeline d’un analyseur de format de fichier.',

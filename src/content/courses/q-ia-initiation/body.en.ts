@@ -153,6 +153,24 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'tip', text: "When in doubt about a piece of data, the safest rule is simple: **if you would not post it on a public website, do not type it into an unapproved AI tool**." },
         ],
       },
+      {
+        "id": "scenario-verification",
+        "title": "Scenario: a confident and wrong answer",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "You ask an assistant how to block an address on a firewall and it proposes a command with an option that does not exist. A confident tone is no sign of correctness. Check the command in the official documentation of the version used, then try it on a test system."
+          },
+          {
+            "t": "p",
+            "text": "Also ask what the command might break: an overly broad rule can lock you out. Finally, did you paste internal addresses, customer names or log extracts holding personal data into the question? If so, report it according to the organisation’s rules, and next time replace those values with examples."
+          },
+          {"t":"p","text":"Keep the practical rule: the more irreversible or wide the proposed action, the more independent from the assistant the check must be. Asking the assistant to confirm its own answer is not a check, as it may rephrase the same error with the same confidence. Consult documentation, a colleague or a controlled test."},
+          {"t":"p","text":"Make a habit of asking for sources, then opening them: a reference may be invented, with a plausible title and an address that does not exist or says something else."},
+          {"t":"p","text":"Report observed errors to those administering the tool, so they can adjust its usage rules."},
+          {"t":"p","text":"Note the date too."}
+        ]
+      }
     ],
     useCases: [
       'Use an authorized assistant to summarize a public text, then review the result.',

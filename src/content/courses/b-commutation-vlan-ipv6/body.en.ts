@@ -121,6 +121,17 @@ export const body: CourseBody = {
           { t: 'p', text: 'IPv6 also brings advantages: the huge address space makes exhaustive scanning of a subnet impractical, and temporary addresses (privacy extensions) regularly change the address used for outgoing connections, limiting tracking.' },
         ],
       },
+      {
+        "id": "verifier-commandes",
+        "title": "Checking what the switch actually applies",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A written configuration is no proof of operation. On Cisco-like equipment, `show vlan brief`, `show interfaces trunk` and `show mac address-table` show existing VLANs, tagged links and learned addresses. Compare with the addressing plan, and test that a workstation in one VLAN cannot reach what it must not."
+          },
+          {"t":"p","text":"Keep the output before and after the change: the comparison shows what really changed."}
+        ]
+      }
     ],
     useCases: [
       'Designing a site network: separating workstations, telephony, servers, administration and guests by VLAN, with inter-VLAN filtering.',

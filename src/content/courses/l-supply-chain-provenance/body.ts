@@ -340,6 +340,17 @@ export const body: CourseBody = {
             ]
           }
         ]
+      },
+      {
+        "id": "verifier-avant",
+        "title": "Refuser ce qui ne se vérifie pas",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Produire une provenance ne protège que si quelqu’un la contrôle. La vérification s’applique au moment du déploiement : signature valide, identité de construction attendue, dépôt source attendu. Un échec bloque et alerte ; une exception reste nominative et datée."
+          },
+          {"t":"p","text":"Testez régulièrement qu’un artefact non signé est bien refusé."}
+        ]
       }
     ],
     "useCases": [

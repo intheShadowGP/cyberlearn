@@ -174,6 +174,22 @@ export const body: CourseBody = {
           { t: 'p', text: "In the example, the client (ephemeral port 51514) contacts port 443 of the server: `[S]`, then `[S.]` in reply, then `[.]`: the connection is established. If the answer to the `[S]` were an `[R.]`, the port would be **closed**; if no answer came back, a firewall would probably be **filtering** the traffic. Many `[S]` packets to many different ports from one source is the signature of a **port scan**." },
         ],
       },
+      {
+        "id": "depannage-exemple",
+        "title": "Scenario: “I have no Internet”",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Test from the bottom up and stop at the first failing layer. Is the cable or Wi-Fi connected? Does the workstation have a sensible address? Can it reach its gateway? An external address? Can it resolve a name? Does the service answer on its port?"
+          },
+          {
+            "t": "p",
+            "text": "An address in 169.254 indicates for example that no DHCP answer arrived. If the external address answers but not the name, the lead is DNS. This method avoids changing settings at random and lets you describe the fault precisely to whoever takes over."
+          },
+          {"t":"p","text":"Note each result as you go, with the time: the series of passing tests is as informative as the failing one, because it spares the next person from redoing them."},
+          {"t":"p","text":"Conclude that the provider is down only after checking your own network with a second device."}
+        ]
+      }
     ],
     useCases: [
       'Analyzing an IDS alert: knowing that a “SYN flood” belongs to layer 4 immediately points to the right logs (firewall, load balancer).',

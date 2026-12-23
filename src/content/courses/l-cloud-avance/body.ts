@@ -137,6 +137,35 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'warn', text: 'Ne supprimez jamais les journaux ni le compte avant d’avoir préservé les preuves : on perdrait la possibilité de comprendre et de prouver.' },
         ],
       },
+      {
+        "id": "scenario-cle",
+        "title": "Mise en situation : une clé d’accès dans un dépôt public",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Une alerte signale une clé de service publiée. On la désactive immédiatement, puis on recherche dans les journaux d’audit ce qu’elle a fait depuis sa publication : créations d’identités, nouvelles clés, ressources dans des régions inhabituelles, lectures massives. Désactiver la clé n’annule pas ce qu’elle a créé."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "Désactiver la clé et révoquer les sessions dérivées.",
+              "Inventorier et supprimer les identités et ressources non justifiées, après copie des preuves.",
+              "Vérifier que la journalisation n’a pas été modifiée.",
+              "Remplacer le mécanisme par des identités temporaires.",
+              "Ajouter la détection de secrets et un garde-fou d’organisation."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "La surveillance des coûts constitue un signal complémentaire : une hausse soudaine peut révéler des ressources de calcul détournées."
+          },
+          {"t":"p","text":"Prévenez aussi le propriétaire de l’application, dont le service s’arrêtera peut-être avec la clé."},
+          {"t":"p","text":"Conservez les journaux concernés avant leur expiration, ils sont indispensables à l’enquête."},
+          {"t":"p","text":"Terminez par un compte rendu daté."},
+          {"t":"p","text":"Ajoutez la date de clôture."}
+        ]
+      }
     ],
     useCases: [
       'Concevoir la structure de comptes et les garde-fous d’une organisation de plusieurs dizaines d’équipes.',

@@ -139,6 +139,45 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'tip', text: 'Crisis exercises are prepared with operations and run off-production or in simulation.' },
         ],
       },
+      {
+        "id": "changement-ot",
+        "title": "Managing changes and patches in OT",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A PLC or supervision station is not updated like an office computer: stopping costs production, a patch may invalidate a qualification, and some equipment no longer receives any. The decision is made case by case, with the operator and the manufacturer."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "Qualify the real exposure: is the vulnerable function used and reachable?",
+              "Test on a bench or spare equipment.",
+              "Schedule within a shutdown window, with a backup of program and configuration and a rollback procedure.",
+              "Without a patch, reduce access: segmentation, command filtering, disabling services.",
+              "Record the residual risk and its review date."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "Backup of PLC programs is often the weak point: without a reference version you can neither restore nor detect a change. Periodically comparing the running program with that reference is a simple and very effective detection."
+          },
+          {
+            "t": "example",
+            "title": "A typical trade-off",
+            "blocks": [
+              {
+                "t": "p",
+                "text": "A flaw lets a PLC be stopped over the network, and the next shutdown window is in four months. The reasonable answer is to restrict access now to the engineering station only, monitor other attempts and schedule the patch."
+              }
+            ]
+          },
+          {"t":"p","text":"Keep a change register with the version before and after, the author, the operator’s approval and functional test results. This register explains deviations later detected on the network or in programs, and avoids treating a planned intervention as an intrusion, or the reverse."},
+          {"t":"p","text":"No change is made unless the operator knows how to return to the previous state and who can order it."},
+          {"t":"p","text":"Also verify the backup by restoring it on spare equipment."},
+          {"t":"p","text":"Note the time it took."}
+        ]
+      }
     ],
     useCases: [
       'Build the IEC 62443 approach of a production site: zones, target levels, action plan.',

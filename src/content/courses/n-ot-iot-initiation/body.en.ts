@@ -164,6 +164,35 @@ export const body: CourseBody = {
           { t: 'list', items: ["**Inventory** the device: who owns it, where it is, which version it runs.", "**Isolate**: a network dedicated to connected objects, with no access to PLCs.", "**Harden**: credentials changed, unneeded services disabled.", "**Monitor**: alert if the object contacts an unusual destination."] },
         ],
       },
+      {
+        "id": "scenario-acces-distant",
+        "title": "Scenario: the supplier’s remote access",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A machine manufacturer asks for permanent access for maintenance, through a box it supplies. Plugged into the workshop network unchecked, this box creates a door nobody watches."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "List what the supplier must reach: one machine, not the whole workshop.",
+              "Open access on request, for a set duration, with a site person informed.",
+              "Require named accounts and a second factor.",
+              "Record connections and review them.",
+              "Close and verify after the job."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "Personal safety stays first: remote work on a moving machine is done with an operator present who can stop it."
+          },
+          {"t":"p","text":"Record this access in the inventory with its owner and remove it when the contract ends. A box forgotten after maintenance ends remains an open door."},
+          {"t":"p","text":"Define what to do if access is used outside the agreed window: cut it, then contact the supplier through an already known number. Only re-enable access once the explanation is verified and recorded."},
+          {"t":"p","text":"Each year, review with the supplier whether this access is needed, its accounts and authorised people."},
+          {"t":"p","text":"Keep a record."}
+        ]
+      }
     ],
     useCases: [
       'Understand why operations teams refuse a security scan in the middle of production.',

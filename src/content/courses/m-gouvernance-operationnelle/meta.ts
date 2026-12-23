@@ -28,7 +28,7 @@ export const meta: CourseMeta = {
     { id: 'm-acces', label: 'Gestion des accès et des mouvements du personnel', level: 2 },
     { id: 'm-incident', label: 'Gestion des incidents et retour d’expérience', level: 2 },
   ],
-  sectionCount: 7,
+  sectionCount: 8,
   questionCount: 42,
   quizSize: 10,
 };

@@ -279,7 +279,38 @@ const content: Omit<CourseBody, 'questions'> = {
                 "text": "A commit attributed to a colleague on leave appears on a working branch. Without a signature, the displayed author settles nothing. Check the platform audit log, which shows which account actually pushed the commit, from where and with which token, then revoke that token if the push is unexplained."
               }
             ]
-          }
+          },
+          {"t":"p","text":"Protect the signing key with a passphrase or hardware token, and publish the public key through a channel verifiers know. A signature checked with a key whose owner is unknown brings no real assurance."},
+          {"t":"p","text":"The platform may also display a “verified” status; make sure you understand exactly what it attests and with which key."}
+        ]
+      },
+      {
+        "id": "depot-compromis",
+        "title": "Scenario: a contributor account is compromised",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A notification reports an unusual sign-in on a developer’s account, followed by a change to the build file. The priority is to cut access before understanding: suspend the account, revoke its tokens, SSH keys and sessions, then freeze automatic releases."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "List in the audit log every push, merge and setting change by that account.",
+              "Compare each change with the request that justifies it.",
+              "Check pipeline files, added dependencies and protection rules.",
+              "Rotate the secrets the affected runs could access.",
+              "Rebuild and republish from a verified version."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "The case shows why mandatory review and branch protection matter: if a single account could change the pipeline and release without a second pair of eyes, everything produced since the compromise would be in doubt."
+          },
+          {"t":"p","text":"Lessons learned focus on the cause: reused password, token without expiry, infected workstation? The measures that follow target that cause, for instance phishing-resistant authentication, short-lived tokens limited to one repository, and releases requiring a second person’s approval."},
+          {"t":"p","text":"Finally, inform users of your releases if a version may have been altered, with affected versions, the hash of the healthy version and what to do. A long silence worsens the loss of trust and exposes those who installed the doubtful version."},
+          {"t":"p","text":"Date each action taken and preserve platform logs before they expire, since their retention is limited and they underpin all later analysis. Assign someone to export them within the first minutes."},
+          {"t":"p","text":"Then check that nobody recreated a branch holding the old secret from a local copy."}
         ]
       }
     ],

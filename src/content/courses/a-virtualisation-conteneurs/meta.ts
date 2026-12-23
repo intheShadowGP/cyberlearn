@@ -26,7 +26,7 @@ export const meta: CourseMeta = {
     { id: 'a-img', label: 'Images, secrets et chaîne d’approvisionnement', level: 2 },
     { id: 'a-orch', label: 'Orchestration, réseau et choix de l’isolation', level: 2 },
   ],
-  sectionCount: 6,
+  sectionCount: 7,
   questionCount: 42,
   quizSize: 10,
 };

@@ -25,7 +25,7 @@ export const meta: CourseMeta = {
     { id: 'c-hardening', label: 'Durcissement SSH et serveur', level: 2 },
     { id: 'c-acces-diag', label: 'Diagnostic d’un refus d’accès', level: 2 },
   ],
-  sectionCount: 8,
+  sectionCount: 9,
   questionCount: 46,
   quizSize: 10,
 };

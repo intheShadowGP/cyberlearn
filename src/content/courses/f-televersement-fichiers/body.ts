@@ -261,6 +261,35 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "Chaque essai attend un refus précis et une trace dans le journal, sans révéler de détail technique à l’utilisateur. Conservez ces essais dans la suite automatisée : une évolution de bibliothèque ou de configuration peut réouvrir une faille déjà corrigée."
           }
         ]
+      },
+      {
+        "id": "scenario-revue",
+        "title": "Mise en situation : revue d’un dépôt de CV",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Une entreprise publie un formulaire qui accepte des CV. Les fichiers arrivent dans un dossier partagé que le service du recrutement ouvre depuis ses postes. Le risque principal n’est pas seulement le serveur : un document piégé vise la personne qui l’ouvre."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "N’accepter que le PDF, avec une taille maximale et une limite d’envois par adresse.",
+              "Analyser chaque fichier et le convertir en une version sans contenu actif avant consultation.",
+              "Stocker hors de la racine web, avec un nom généré, et noter le nom d’origine comme simple donnée.",
+              "Consulter dans une visionneuse intégrée à l’application plutôt que depuis un partage.",
+              "Fixer une durée de conservation, les CV étant des données personnelles."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "La revue se termine par le scénario d’échec : que se passe-t-il si l’analyse est indisponible ? Le fichier doit rester en quarantaine, avec un message clair au recruteur, et non être publié sans contrôle."
+          },
+          {"t":"p","text":"Vérifiez aussi les droits : seuls les recruteurs concernés consultent les fichiers d’une offre, et chaque consultation est journalisée. Un candidat ne doit jamais pouvoir deviner l’adresse du document d’un autre. Enfin, prévoyez la suppression effective à l’échéance, y compris dans les copies et les sauvegardes selon la politique définie, et une réponse aux demandes d’accès ou d’effacement formulées par les candidats. Ces exigences se testent comme les autres."},
+          {"t":"p","text":"Consignez les décisions de la revue avec leur auteur, et la liste des risques acceptés avec une date de réexamen. Une évolution du formulaire, par exemple l’ajout d’un nouveau format, déclenche une nouvelle revue complète avant mise en ligne."},
+          {"t":"p","text":"Surveillez enfin les volumes déposés et les refus : une hausse soudaine peut signaler un abus automatisé du formulaire."},
+          {"t":"p","text":"Refaites la revue dès qu’un nouveau format de fichier est accepté."}
+        ]
       }
     ],
     "useCases": [

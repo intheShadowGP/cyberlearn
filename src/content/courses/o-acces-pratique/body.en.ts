@@ -172,6 +172,17 @@ export const body: CourseBody = {
           { t: 'list', items: ["A series of **4625** on an account followed by a type 3 or 10 **4624** from the same address suggests a **successful brute force**.", "A type 10 **4624** at 3 a.m. for an account that never works remotely is atypical.", "A service account with a type 2 (interactive) **4624** should always be examined: these accounts are not meant to sign in by hand."] },
         ],
       },
+      {
+        "id": "exercice-autorisation",
+        "title": "Check yourself: role or exception?",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "If a single person needs a right for two weeks, grant a dated exception rather than changing a whole department’s role. If every member of a function asks for it, the role is incomplete."
+          },
+          {"t":"p","text":"In both cases the decision is recorded with its requester and approver."}
+        ]
+      }
     ],
     useCases: [
       'Set up automatic disabling of accounts at departure from the HR system.',

@@ -287,7 +287,35 @@ const content: Omit<CourseBody, 'questions'> = {
             "kind": "key",
             "title": "Journaliser est inutile si personne ne lit",
             "text": "centralisez ces événements, dimensionnez le journal pour qu’il ne s’écrase pas en quelques heures, et testez la collecte avec une commande témoin."
-          }
+          },
+          {"t":"p","text":"Conservez la requête utilisée et sa date avec le résultat : une autre personne doit pouvoir la rejouer et obtenir la même liste."}
+        ]
+      },
+      {
+        "id": "durcir-poste",
+        "title": "Limiter ce que PowerShell peut faire",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "La journalisation observe ; d’autres mesures restreignent. Le **mode de langage contraint** limite l’accès aux types .NET arbitraires et aux appels système ; il s’applique de manière fiable lorsqu’une politique de contrôle d’application, comme App Control for Business ou AppLocker, l’impose. Réglé à la main par une variable, il ne constitue pas une protection."
+          },
+          {
+            "t": "code",
+            "lang": "powershell",
+            "code": "$ExecutionContext.SessionState.LanguageMode   # FullLanguage ou ConstrainedLanguage\n$PSVersionTable.PSVersion                     # version de l'hôte courant\nGet-WindowsOptionalFeature -Online -FeatureName MicrosoftWindowsPowerShellV2Root"
+          },
+          {
+            "t": "p",
+            "text": "L’ancien moteur Windows PowerShell 2.0, lorsqu’il est encore installé, ne bénéficie pas de ces journaux modernes : on vérifie qu’il est désactivé ou absent. La dernière commande, à exécuter avec des droits d’administrateur, interroge cette fonctionnalité sur les versions de Windows qui la proposent encore."
+          },
+          {
+            "t": "p",
+            "text": "Ces restrictions se testent d’abord sur un groupe pilote, car des scripts d’administration peuvent dépendre de fonctions bloquées. On les signe, on les inventorie, puis on élargit."
+          },
+          {"t":"p","text":"La signature de script impose qu’un fichier soit signé par un éditeur de confiance avant exécution selon la stratégie choisie ; combinée au contrôle d’application, elle permet d’autoriser les scripts d’administration tout en bloquant ceux d’origine inconnue. La clé de signature doit être protégée comme un secret sensible, et un certificat de signature expiré ou compromis doit avoir une procédure de remplacement prévue avant d’en avoir besoin."},
+          {"t":"p","text":"Enfin, ne laissez pas les exceptions s’accumuler : chaque dossier autorisé en écriture par les utilisateurs dans la politique de contrôle d’application est une porte ouverte. Vérifiez les règles fondées sur un chemin, préférez celles fondées sur l’éditeur ou l’empreinte, et observez d’abord la politique en mode audit avant de la faire appliquer. Les événements du mode audit indiquent précisément ce qui serait bloqué."},
+          {"t":"p","text":"Prévoyez une procédure de dérogation rapide et tracée, pour qu’un administrateur bloqué en urgence ne soit pas tenté de désactiver toute la protection sur la machine."},
+          {"t":"p","text":"Consignez enfin chaque changement de politique avec sa date et son auteur, pour comprendre rapidement pourquoi un script cesse de fonctionner."}
         ]
       }
     ],

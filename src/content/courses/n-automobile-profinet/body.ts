@@ -143,6 +143,17 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'warn', text: 'Une réponse qui dégrade la sûreté est inacceptable : une mesure de sécurité (désactiver une fonction) ne doit jamais mettre en danger les occupants.' },
         ],
       },
+      {
+        "id": "exercice-surface",
+        "title": "Se vérifier : par où entrer dans un véhicule ?",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Listez les interfaces : prise de diagnostic, modem cellulaire, Bluetooth, Wi-Fi, clé sans contact, borne de recharge, mise à jour à distance. Pour chacune, indiquez ce qu’elle atteint derrière la passerelle : c’est ce cheminement, plus que l’interface seule, qui fixe le risque."
+          },
+          {"t":"p","text":"Classez-les ensuite par portée : contact physique, proximité ou distance."}
+        ]
+      }
     ],
     useCases: [
       'Architecte sécurité chez un équipementier : intégrer la cybersécurité au cycle de développement d’un calculateur selon ISO/SAE 21434.',

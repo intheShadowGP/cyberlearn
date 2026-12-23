@@ -356,6 +356,18 @@ export const body: CourseBody = {
             "text": "N’inventez pas votre propre algorithme et n’implémentez pas vous-même un mécanisme post-quantique. Utilisez des bibliothèques éprouvées, suivez les recommandations des organismes de référence et testez."
           }
         ]
+      },
+      {
+        "id": "exemple-inventaire",
+        "title": "Exemple : une ligne d’inventaire utile",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Une ligne ne se limite pas à « RSA 2048 ». Elle précise où l’algorithme est utilisé, pour protéger quoi, pendant combien de temps la donnée doit rester secrète, qui maintient le composant et comment on le change. Un flux d’archives médicales à conserver des décennies passe avant un jeton de session valable une heure."
+          },
+          {"t":"p","text":"Ajoutez la date prévue de revue : un inventaire non actualisé devient vite faux."},
+          {"t":"p","text":"Une ligne incomplète vaut mieux qu’une ligne absente, à condition de signaler ce qui manque."}
+        ]
       }
     ],
     "useCases": [

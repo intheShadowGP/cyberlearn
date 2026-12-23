@@ -27,7 +27,7 @@ export const meta: CourseMeta = {
     { id: 'd-base-protections', label: 'Protections de base du poste', level: 2 },
     { id: 'd-base-observation', label: 'Journaux et observation du poste', level: 2 },
   ],
-  sectionCount: 6,
+  sectionCount: 7,
   questionCount: 42,
   quizSize: 10,
 };

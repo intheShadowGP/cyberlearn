@@ -26,7 +26,7 @@ export const meta: CourseMeta = {
     { id: 'a-hwiso', label: 'Isolation matérielle et canaux auxiliaires', level: 4 },
     { id: 'a-design', label: 'Principes de conception et modèle de menace', level: 4 },
   ],
-  sectionCount: 6,
+  sectionCount: 7,
   questionCount: 42,
   quizSize: 12,
 };

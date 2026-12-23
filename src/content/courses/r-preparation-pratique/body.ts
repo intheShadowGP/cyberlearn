@@ -155,6 +155,17 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'warn', text: "Vérifiez dans le règlement ce qui est **autorisé** (outils, notes, documentation). Un outil interdit utilisé par habitude peut entraîner l’invalidation de l’épreuve." },
         ],
       },
+      {
+        "id": "exercice-preuve",
+        "title": "Se vérifier : votre preuve est-elle rejouable ?",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Relisez vos notes une heure après : retrouvez-vous la cible, la commande, le résultat et l’heure sans vous fier à votre mémoire ? Sinon, complétez avant de passer à l’étape suivante."
+          },
+          {"t":"p","text":"Cette habitude rend aussi le rapport final beaucoup plus rapide à écrire."}
+        ]
+      }
     ],
     useCases: [
       'Planifier la préparation d’une épreuve pratique de plusieurs heures.',

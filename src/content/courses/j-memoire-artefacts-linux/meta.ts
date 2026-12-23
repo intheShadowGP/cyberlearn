@@ -28,7 +28,7 @@ export const meta: CourseMeta = {
     { id: 'j-conteneurs-cloud', label: 'Conteneurs, Kubernetes et machines virtuelles cloud', level: 3 },
     { id: 'j-integrite-linux', label: 'Intégrité d’un système Linux', level: 3 },
   ],
-  sectionCount: 7,
+  sectionCount: 8,
   questionCount: 42,
   quizSize: 10,
 };

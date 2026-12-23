@@ -154,6 +154,24 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'tip', text: 'Les preuves se conservent : journaux, copies de disque, messages. Effacer les traces « pour nettoyer » empêche de comprendre et de prouver.' },
         ],
       },
+      {
+        "id": "exercice-priorite",
+        "title": "Mise en situation : trois vulnérabilités, une seule équipe",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Une faille critique sur un serveur de test isolé, une faille élevée activement exploitée sur la passerelle d’accès distant, et une faille moyenne sur un site vitrine arrivent le même jour. La passerelle passe d’abord : elle est exposée, exploitée et donne accès au réseau."
+          },
+          {
+            "t": "p",
+            "text": "On note la décision, le délai retenu pour chacune et la mesure temporaire. Cette trace montre à un auditeur que la priorité vient d’un raisonnement et non de la seule couleur d’un tableau, et permet de revoir la décision si une nouvelle information arrive."
+          },
+          {"t":"p","text":"Fixez aussi la date à laquelle la vérification de la correction sera faite."},
+          {"t":"p","text":"Informez les propriétaires des trois systèmes, y compris de ce qui attendra et pourquoi."},
+          {"t":"p","text":"Revoyez la liste chaque semaine."},
+          {"t":"p","text":"Notez les arbitrages."}
+        ]
+      }
     ],
     useCases: [
       'Lancement d’un programme de sécurité dans une PME : inventaire automatisé, classification simple, cycle mensuel de correctifs, puis CIS Controls IG1.',

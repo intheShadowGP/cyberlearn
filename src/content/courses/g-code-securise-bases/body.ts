@@ -159,6 +159,17 @@ export const body: CourseBody = {
           { t: 'list', ordered: true, items: ["**Révoquer** immédiatement le secret chez le service concerné et en générer un nouveau.", "**Vérifier** dans les journaux du service si l’ancien secret a été utilisé.", "**Nettoyer** l’historique si nécessaire, sans considérer cette étape comme une protection.", "**Prévenir la récidive** : fichier d’exclusion du dépôt, détection automatique de secrets avant chaque commit."] },
         ],
       },
+      {
+        "id": "exercice-revue",
+        "title": "Se vérifier : trois questions pour relire une fonction",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "D’où viennent les données ? Que se passe-t-il si elles sont vides, énormes ou inattendues ? Que se passe-t-il si une opération échoue au milieu ? Posez ces questions à voix haute sur dix lignes de votre propre code : elles révèlent souvent un cas oublié que les tests du fonctionnement normal ne montrent pas."
+          },
+          {"t":"p","text":"Écrivez un test pour chaque cas découvert."}
+        ]
+      }
     ],
     useCases: [
       'Relire un petit script personnel avant de le partager : entrées, secrets, erreurs, dépendances.',

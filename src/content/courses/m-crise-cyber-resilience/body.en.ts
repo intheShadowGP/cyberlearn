@@ -373,6 +373,29 @@ export const body: CourseBody = {
             "text": "An exercise that does not involve those who will really decide does not test governance. Plan short but regular sessions."
           }
         ]
+      },
+      {
+        "id": "journal-decisions",
+        "title": "Keeping the decision log",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Under pressure, memory rebuilds events. A designated person records every piece of information received, its source, every decision, its author, the time and the assumptions of the moment."
+          },
+          {
+            "t": "code",
+            "lang": "text",
+            "code": "07:40  info   supervision : partages chiffrés sur SRV-FIC (source : astreinte)\n07:55  decision  isoler le VLAN serveurs — décideur : DSI — hypothèse : propagation en cours\n08:10  action  isolement effectif, vérifié par test de connectivité"
+          },
+          {
+            "t": "p",
+            "text": "The log serves during the crisis, to relay teams, then afterwards for lessons learned, insurance and possible proceedings. It is kept outside affected systems. Decisions are judged with the information available when they were made, not with what is known later."
+          },
+          {"t":"p","text":"Also name a deputy: the person keeping the log cannot stay awake for days, and the relief must continue in the same format without a gap."},
+          {"t":"p","text":"Test this format during exercises: a log nobody has ever kept will be kept badly on the day. Have a paper version ready to fill in."},
+          {"t":"p","text":"Number the entries to avoid duplicates."},
+          {"t":"p","text":"Timestamp each one."}
+        ]
       }
     ],
     "useCases": [

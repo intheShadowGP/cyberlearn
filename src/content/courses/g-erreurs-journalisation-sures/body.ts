@@ -232,7 +232,9 @@ const content: Omit<CourseBody, 'questions'> = {
           {
             "t": "p",
             "text": "On exclut les mots de passe, jetons, clés, cookies de session et numéros de carte, y compris lorsqu’ils se cachent dans une adresse ou un corps de requête recopié en entier. La meilleure protection est une liste des champs autorisés plutôt qu’une liste des champs à masquer. Les journaux contiennent souvent des données personnelles : leur durée de conservation et leurs accès se décident à l’avance."
-          }
+          },
+          {"t":"p","text":"Protégez également les journaux contre leur propre succès : une boucle d’erreurs peut remplir le disque et arrêter le service. On borne la taille, on met en place une rotation, on limite la répétition d’un même message en conservant un compteur, et l’on surveille l’espace disponible. La perte de journaux doit elle-même être signalée."},
+          {"t":"p","text":"Vérifiez l’heure : des serveurs désynchronisés rendent les chronologies trompeuses, et la synchronisation doit être supervisée."}
         ]
       },
       {
@@ -258,6 +260,38 @@ const content: Omit<CourseBody, 'questions'> = {
             "title": "Règle",
             "text": "une erreur imprévue ne doit jamais accorder plus de droits que le fonctionnement normal."
           }
+        ]
+      },
+      {
+        "id": "alerter",
+        "title": "Du journal à l’alerte : qui réagit, et à quoi",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Un journal que personne ne lit ne protège rien. Pour quelques événements, on définit une alerte avec un seuil, un destinataire et une action attendue : rafale de refus d’autorisation pour un même compte, erreurs internes en hausse soudaine, désactivation de la journalisation, tentative d’action d’administration depuis une origine inhabituelle."
+          },
+          {
+            "t": "p",
+            "text": "Le seuil se règle à partir de l’activité normale, mesurée pendant quelques semaines. Trop bas, il épuise les personnes d’astreinte qui finissent par ignorer les messages ; trop haut, il ne se déclenche jamais. Chaque alerte renvoie à une courte fiche : ce qu’elle signifie, ce qu’il faut vérifier en premier, et à qui transmettre si le doute persiste."
+          },
+          {
+            "t": "example",
+            "title": "Cas à analyser",
+            "blocks": [
+              {
+                "t": "p",
+                "text": "Pendant la nuit, un service renvoie mille erreurs « référence introuvable » à une seule adresse, avec des identifiants consécutifs. Aucune erreur n’est grave prise isolément, mais la série ressemble à une énumération. L’alerte utile porte sur le volume par origine, pas sur chaque erreur."
+              }
+            ]
+          },
+          {
+            "t": "p",
+            "text": "On vérifie enfin que la chaîne fonctionne de bout en bout : un événement témoin, émis volontairement, doit arriver dans la plateforme de collecte et déclencher la notification prévue. Sans cet essai, une panne de transport reste invisible jusqu’au jour où l’on cherche une trace qui n’existe pas."
+          },
+          {"t":"p","text":"Revoyez ces seuils après chaque changement important de l’application : une nouvelle fonction peut rendre normal un volume de refus qui ne l’était pas, ou masquer un abus dans un trafic plus élevé."},
+          {"t":"p","text":"Associez à chaque alerte un propriétaire nommé, et testez la notification après tout changement d’astreinte : une alerte envoyée à une boîte abandonnée est pire qu’une alerte absente, car chacun croit la surveillance assurée. Consignez les déclenchements et leur issue pour ajuster les règles."},
+          {"t":"p","text":"Évitez que le texte de l’alerte lui-même contienne des données sensibles : il circule par messagerie et sur des téléphones, hors des protections de la plateforme de journaux. Un identifiant et un lien vers le dossier suffisent."},
+          {"t":"p","text":"Testez chaque alerte en provoquant l’événement dans un environnement d’essai, puis confirmez qu’elle arrive bien à la bonne personne."}
         ]
       }
     ],

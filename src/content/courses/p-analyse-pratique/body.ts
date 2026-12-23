@@ -151,6 +151,29 @@ export const body: CourseBody = {
           { t: 'list', items: ["**Écrire le test avant la correction** et constater qu’il échoue pour la bonne raison.", "**Corriger la cause**, pas seulement le symptôme : refuser l’entrée précise ne règle pas la classe de défaut.", "**Chercher les cas voisins** : le même motif existe souvent ailleurs dans le code.", "**Relancer le fuzzing** sur la version corrigée pour vérifier qu’aucun nouveau plantage n’apparaît.", "**Consigner** la correction et le test dans le rapport."] },
         ],
       },
+      {
+        "id": "cas-longueur",
+        "title": "Étude de cas : une longueur annoncée et non vérifiée",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Un programme lit un message dont les deux premiers octets annoncent la longueur des données, puis copie ce nombre d’octets dans un tampon de taille fixe. Il fait confiance à une valeur choisie par l’émetteur."
+          },
+          {
+            "t": "code",
+            "lang": "c",
+            "code": "if (recu < 2) return ERREUR;\nsize_t n = ((size_t)msg[0] << 8) | msg[1];\nif (n > recu - 2 || n > sizeof tampon) return ERREUR;\nmemcpy(tampon, msg + 2, n);"
+          },
+          {
+            "t": "p",
+            "text": "La correction vérifie les deux bornes : ce qui a réellement été reçu et la place disponible. Oublier la première provoque une lecture hors limites, la seconde une écriture hors limites. Les cas de test à conserver sont une longueur nulle, la longueur maximale, la longueur maximale plus un et un message tronqué. Un sanitizer d’adresses les rend bavards si une borne est retirée par erreur."
+          },
+          {"t":"p","text":"Recherchez ensuite le même motif ailleurs : tous les champs de longueur lus sur le réseau méritent la même vérification. Regrouper la lecture dans une seule fonction testée évite de répéter l’erreur à chaque nouveau type de message."},
+          {"t":"p","text":"Ajoutez ensuite ce harnais de lecture au fuzzing : il explorera des longueurs incohérentes auxquelles personne n’avait pensé, et chaque plantage distinct deviendra un nouveau test."},
+          {"t":"p","text":"Documentez la correction dans le message de commit, avec la cause et le cas qui la démontre."},
+          {"t":"p","text":"Ajoutez ce cas aux tests automatiques."}
+        ]
+      }
     ],
     useCases: [
       'Analyser un plantage signalé par un client et en trouver la cause racine.',

@@ -123,6 +123,24 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'warn', text: "Before paying, compare the syllabus with the **exam outline published by the certifying body**: it is the only reference that counts." },
         ],
       },
+      {
+        "id": "decision-certification",
+        "title": "Check yourself: before registering",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Which job are you aiming for, and do real job offers ask for this certification? What official prerequisites, total cost including renewal, weekly time available? Check the certifying body’s website: syllabi and prices change, and a summary found elsewhere may be outdated."
+          },
+          {
+            "t": "p",
+            "text": "If the answer to the first question is vague, start with hands-on exercises and a showable personal project: they help you choose and have their own value in interviews."
+          },
+          {"t":"p","text":"Also set a realistic exam date: it structures preparation without crushing it."},
+          {"t":"p","text":"Finally, talk to someone doing the target job: they will tell you what really matters in hiring."},
+          {"t":"p","text":"Write your answers down."},
+          {"t":"p","text":"Reread them later."}
+        ]
+      }
     ],
     useCases: [
       'Building a career-change plan toward a SOC analyst position.',

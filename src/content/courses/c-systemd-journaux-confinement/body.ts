@@ -159,6 +159,17 @@ export const body: CourseBody = {
           },
         ],
       },
+      {
+        "id": "verifier-confinement",
+        "title": "Mesurer le confinement d’un service",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "La commande `systemd-analyze security nom.service` évalue les protections déclarées dans l’unité et signale celles qui manquent. Son score est une aide, pas un verdict : il ne sait pas ce dont le service a réellement besoin. On ajoute les restrictions une à une, en testant les fonctions de l’application et en lisant les journaux après chacune."
+          },
+          {"t":"p","text":"Gardez la trace de chaque directive ajoutée et de la raison de celles que vous refusez, afin que la prochaine personne n’ait pas à tout redécouvrir."}
+        ]
+      }
     ],
     useCases: [
       'Investigation : identifier un processus inconnu, son binaire et sa connexion sortante avant d’isoler la machine.',

@@ -150,6 +150,29 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'tip', text: "Un conteneur « privilégié » (`privileged: true`) ou monté avec le socket du moteur de conteneurs équivaut à un accès administrateur sur la machine hôte. Ces cas doivent être des exceptions documentées et approuvées." },
         ],
       },
+      {
+        "id": "reseau-pods",
+        "title": "Fermer les communications entre pods",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Par défaut, les pods d’un cluster peuvent généralement se joindre entre eux. Une **NetworkPolicy** restreint ces flux, à condition que le greffon réseau l’applique : créer l’objet sans greffon compatible ne bloque rien, et seul un essai le prouve."
+          },
+          {
+            "t": "code",
+            "lang": "yaml",
+            "code": "apiVersion: networking.k8s.io/v1\nkind: NetworkPolicy\nmetadata: { name: refus-par-defaut, namespace: boutique }\nspec:\n  podSelector: {}\n  policyTypes: [Ingress, Egress]"
+          },
+          {
+            "t": "p",
+            "text": "Cette politique refuse tout dans l’espace de noms, y compris les requêtes DNS : il faut ensuite ouvrir explicitement la résolution de noms et les flux nécessaires. On procède application par application, en observant d’abord les communications réelles."
+          },
+          {"t":"p","text":"Vérifiez chaque ouverture par un essai réussi depuis le pod autorisé et un essai refusé depuis un autre. Conservez ces essais avec les manifestes, afin de détecter qu’une mise à jour du réseau du cluster a cessé d’appliquer les politiques."},
+          {"t":"p","text":"Commencez par un espace de noms peu critique, puis étendez la méthode. Documentez les flux autorisés avec leur raison, comme pour un pare-feu classique, et revoyez-les lorsque l’application évolue."},
+          {"t":"p","text":"Associez à cette restriction un compte de service sans droits inutiles : le filtrage réseau ne limite pas ce qu’un pod peut demander à l’interface d’administration du cluster s’il y accède avec un jeton trop puissant."},
+          {"t":"p","text":"Vérifiez le refus par un essai."}
+        ]
+      }
     ],
     useCases: [
       'Revue des manifestes Kubernetes d’une application avant sa mise en production.',

@@ -174,6 +174,22 @@ export const body: CourseBody = {
           { t: 'p', text: "Dans l’exemple, le client (port éphémère 51514) contacte le port 443 du serveur : `[S]`, puis `[S.]` en réponse, puis `[.]` : la connexion est établie. Si la réponse au `[S]` était un `[R.]`, le port serait **fermé** ; si aucune réponse ne revenait, un pare-feu **filtrerait** probablement le trafic. Un grand nombre de `[S]` vers de nombreux ports différents, venant d’une même source, est la signature d’un **balayage de ports**." },
         ],
       },
+      {
+        "id": "depannage-exemple",
+        "title": "Mise en situation : « je n’ai plus Internet »",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "On teste de bas en haut et l’on s’arrête à la première couche qui échoue. Le câble ou le Wi-Fi est-il connecté ? Le poste a-t-il une adresse cohérente ? Joint-il sa passerelle ? Joint-il une adresse extérieure ? Résout-il un nom ? Le service répond-il sur son port ?"
+          },
+          {
+            "t": "p",
+            "text": "Une adresse en 169.254 indique par exemple qu’aucune réponse DHCP n’est arrivée. Si l’adresse extérieure répond mais pas le nom, la piste est le DNS. Cette méthode évite de changer des réglages au hasard et permet de décrire précisément la panne à la personne qui prend le relais."
+          },
+          {"t":"p","text":"Notez chaque résultat au fur et à mesure, avec l’heure : la suite de tests réussis est aussi informative que celui qui échoue, car elle évite à la personne suivante de les refaire."},
+          {"t":"p","text":"Ne concluez à une panne du fournisseur qu’après avoir vérifié votre propre réseau avec un second appareil."}
+        ]
+      }
     ],
     useCases: [
       "Analyse d'une alerte IDS : savoir qu'un « SYN flood » relève de la couche 4 oriente immédiatement vers les bons journaux (pare-feu, équilibreur).",

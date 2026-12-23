@@ -26,7 +26,7 @@ export const meta: CourseMeta = {
     { id: 'a-prot', label: 'Protections d’exécution et langages sûrs', level: 3 },
     { id: 'a-obs', label: 'Observation statique et dynamique d’un binaire', level: 3 },
   ],
-  sectionCount: 6,
+  sectionCount: 7,
   questionCount: 42,
   quizSize: 10,
 };

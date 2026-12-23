@@ -130,6 +130,24 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'tip', text: 'Signer les fichiers de modèle et préférer les formats qui ne contiennent que des poids : un modèle est un artefact de production comme un autre.' },
         ],
       },
+      {
+        "id": "cas-seuil",
+        "title": "Exemple chiffré : le piège de l’exactitude",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Sur 100 000 événements dont 100 sont malveillants, un détecteur qui ne signale jamais rien a une exactitude de 99,9 % et ne sert à rien. Un autre détecte 90 attaques avec 900 fausses alertes : son rappel est de 90 %, sa précision d’environ 9 %."
+          },
+          {
+            "t": "p",
+            "text": "Est-ce acceptable ? Cela dépend du temps des analystes et du coût d’une attaque manquée. Le seuil se choisit à partir de ces coûts, sur des données récentes et séparées de l’entraînement, puis se surveille car le comportement normal évolue."
+          },
+          {"t":"p","text":"Présentez toujours la matrice de confusion à côté des pourcentages : les nombres absolus parlent à ceux qui devront traiter les alertes."},
+          {"t":"p","text":"Comparez toujours à une règle simple : si elle fait aussi bien, le modèle n’apporte rien."},
+          {"t":"p","text":"Notez la période des données utilisées."},
+          {"t":"p","text":"Précisez leur source."}
+        ]
+      }
     ],
     useCases: [
       'Choix d’un outil de détection fondé sur l’IA : exiger précision, rappel et taux de faux positifs mesurés sur des données comparables aux siennes.',

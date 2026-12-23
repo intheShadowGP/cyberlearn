@@ -28,7 +28,7 @@ export const meta: CourseMeta = {
     { id: 'f-inj-autres', label: 'Injections de commande, NoSQL et gabarit', level: 2 },
     { id: 'f-inj-defense', label: 'Détection et défense en profondeur', level: 2 },
   ],
-  sectionCount: 8,
+  sectionCount: 9,
   questionCount: 46,
   quizSize: 10,
 };

@@ -162,6 +162,20 @@ export const body: CourseBody = {
           { t: 'callout', kind: 'warn', text: "Ne tardez pas à signaler en espérant « régler d’abord le problème » : le délai court dès que l’organisation a connaissance de la violation, et la décision de notifier revient au responsable désigné, pas à la personne qui découvre l’incident." },
         ],
       },
+      {
+        "id": "exercice-mesure",
+        "title": "Se vérifier : quelle réponse à ce risque ?",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Un ordinateur portable contenant des fichiers clients peut être volé. Réduire : chiffrer le disque et verrouiller la session. Éviter : ne plus copier ces fichiers sur les portables. Transférer : assurance, qui ne couvre pas tout. Accepter : décision écrite d’un responsable. Le choix revient à celui qui répond des données."
+          },
+          {"t":"p","text":"Notez la date de réexamen de la décision."},
+          {"t":"p","text":"Vérifiez que la mesure retenue est réellement appliquée."},
+          {"t":"p","text":"Gardez-en une trace écrite."},
+          {"t":"p","text":"Datez-la."}
+        ]
+      }
     ],
     useCases: [
       'Comprendre pourquoi son organisation impose un mot de passe individuel, un badge personnel et le verrouillage des postes.',
