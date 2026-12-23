@@ -857,5 +857,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "jfa-q41",
+    "prompt": "Qu’indique cet écart sur un volume NTFS ?",
+    "skills": [
+      "j-fav-anti"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "$SI création : 2019-01-01 00:00:00\n$FN création : 2026-03-14 09:12:44"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Un disque physiquement en fin de vie"
+      },
+      {
+        "id": "b",
+        "text": "Un fichier forcément créé en 2019"
+      },
+      {
+        "id": "c",
+        "text": "Une différence normale de fuseau horaire"
+      },
+      {
+        "id": "d",
+        "text": "Une possible falsification des horodatages"
+      }
+    ]
+  },
+  {
+    "id": "jfa-q42",
+    "prompt": "Il faut exporter ces journaux sans attendre la fin de l’enquête interne.",
+    "skills": [
+      "j-fav-cloud"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Journal d’activité cloud : rétention 90 jours, incident vieux de 80 jours"
+    },
+    "type": "truefalse"
   }
 ];

@@ -901,5 +901,49 @@ export const questions: Question[] = [
     "difficulty": 1,
     "type": "short",
     "placeholder": "verbe"
+  },
+  {
+    "id": "mgi-q44",
+    "prompt": "Que remarquer en premier ?",
+    "skills": [
+      "m-ini-humain"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "De : direction@exemp1e.com\nObjet : virement urgent et confidentiel"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Le message est correctement rédigé"
+      },
+      {
+        "id": "b",
+        "text": "L’objet est court et très clair"
+      },
+      {
+        "id": "c",
+        "text": "L’expéditeur signe de la direction"
+      },
+      {
+        "id": "d",
+        "text": "Le domaine imite l’adresse habituelle"
+      }
+    ]
+  },
+  {
+    "id": "mgi-q45",
+    "prompt": "Mieux vaut ne rien dire pour éviter des ennuis.",
+    "skills": [
+      "m-ini-incident"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Vous avez cliqué sur un lien douteux et saisi votre mot de passe"
+    },
+    "type": "truefalse"
   }
 ];

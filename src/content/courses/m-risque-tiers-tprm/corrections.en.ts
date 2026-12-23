@@ -385,6 +385,21 @@ export const corrections: CourseCorrections = {
         "A test exercise is described."
       ],
       "explanation": "An exit plan is prepared before the event and proven by an exercise."
+    },
+    "tpr-q42": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "Ask for current evidence, gauge the gap, then set a deadline and compensating measures.",
+      "whyWrong": {
+        "a": "It no longer attests the current state.",
+        "d": "Service continuity would be threatened.",
+        "c": "The risk remains after removal."
+      }
+    },
+    "tpr-q43": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "Recovering data in a usable format within a known delay reduces the dependency."
     }
   },
 };

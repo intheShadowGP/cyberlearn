@@ -805,5 +805,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "mem-q42",
+    "prompt": "Which category of flaw does this code show?",
+    "skills": [
+      "g-mem-vulns"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "c",
+      "code": "free(buf);\n...\nbuf->len = 0;"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "An integer overflow on the length"
+      },
+      {
+        "id": "b",
+        "text": "A read of an unauthorised file"
+      },
+      {
+        "id": "c",
+        "text": "A memory leak that is never reclaimed"
+      },
+      {
+        "id": "d",
+        "text": "Use of memory after it has been freed"
+      }
+    ]
+  },
+  {
+    "id": "mem-q43",
+    "prompt": "These protections make fixing a buffer overflow unnecessary.",
+    "skills": [
+      "g-mem-protect"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "ASLR enabled, DEP enabled"
+    },
+    "type": "truefalse"
   }
 ];

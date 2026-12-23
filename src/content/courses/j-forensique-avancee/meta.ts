@@ -28,6 +28,6 @@ export const meta: CourseMeta = {
     { id: 'j-fav-echelle', label: 'Passage à l’échelle et automatisation validée', level: 4 },
   ],
   sectionCount: 6,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 12,
 };

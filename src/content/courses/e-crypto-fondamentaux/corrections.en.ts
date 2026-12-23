@@ -357,6 +357,21 @@ export const corrections: CourseCorrections = {
         "The explanation links these choices to protecting confidentiality (and possibly to checking integrity)."
       ],
       "explanation": "Encrypting is not enough: the key must also be protected. Sending the file and the password through the same channel amounts to not encrypting."
+    },
+    "cfd-q41": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "Base64 changes the shape of data for transport: it provides no confidentiality whatsoever.",
+      "whyWrong": {
+        "d": "Base64 decodes in a single operation.",
+        "c": "No key is involved in Base64 at all.",
+        "a": "A signature requires a private key."
+      }
+    },
+    "cfd-q42": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "Different digests prove different contents: do not use the file and download it again."
     }
   },
 };

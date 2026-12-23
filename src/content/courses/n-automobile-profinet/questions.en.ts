@@ -836,5 +836,49 @@ export const questions: Question[] = [
     "difficulty": 3,
     "type": "short",
     "placeholder": "acronym"
+  },
+  {
+    "id": "apf-q41",
+    "prompt": "What does this change suggest?",
+    "skills": [
+      "n-auto-comm"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "CAN bus: frame ID 0x1A0 received every 10 ms\nSuddenly: 1,000 frames/s with the same ID"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Frames being injected onto the bus"
+      },
+      {
+        "id": "b",
+        "text": "An automatic encryption of the CAN bus"
+      },
+      {
+        "id": "c",
+        "text": "A clock update of the car dashboard"
+      },
+      {
+        "id": "d",
+        "text": "A vehicle battery reaching its end of life"
+      }
+    ]
+  },
+  {
+    "id": "apf-q42",
+    "prompt": "This free port poses no risk to the controllers.",
+    "skills": [
+      "n-profinet"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "PROFINET: free port on a workshop switch, reachable by the public"
+    },
+    "type": "truefalse"
   }
 ];

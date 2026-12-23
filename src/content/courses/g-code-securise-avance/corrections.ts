@@ -375,6 +375,21 @@ export const corrections: CourseCorrections = {
         "La vérification (nouveau scan, recherche d’exploitation) et le retour d’expérience sont mentionnés."
       ],
       "explanation": "La rapidité de la réponse dépend surtout de l’inventaire préparé avant l’incident."
+    },
+    "gca-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Une couverture figée indique que les entrées sont rejetées tôt : de bonnes graines et un harnais adapté ouvrent la voie.",
+      "whyWrong": {
+        "b": "La couverture ne bouge plus depuis le début.",
+        "c": "La plus grande partie du code n’est pas atteinte.",
+        "a": "On perdrait la détection sans gagner de couverture."
+      }
+    },
+    "gca-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Une branche évolue : épinglez l’action par l’empreinte complète du commit après l’avoir examinée."
     }
   },
 };

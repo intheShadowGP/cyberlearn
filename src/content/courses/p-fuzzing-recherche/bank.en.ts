@@ -154,4 +154,6 @@ export const bank: BankItem[] = [
     o: ['The minimized input that reproduces the defect', 'The sanitizer trace', 'The affected versions', 'A complete exploit published before the fix'],
     e: 'A minimized input, the trace and the versions let the vendor reproduce and fix. Publishing an exploit before the fix exposes users.',
     w: { 3: 'It exposes users before the fix.' } },
+  {"id":"fz-q41","t":"single","d":3,"s":["p-triage"],"p":"How should these results be handled?","ctx":{"lang":"text","code":"ASan: heap-buffer-overflow\n500 crashes, identical call stack"},"o":["Group them as one defect and minimise it","Open 500 tickets, one for each crash seen","Ignore them as they repeat far too often","Publish the crashing input straight away"],"w":{"1":"They very likely share the same cause.","2":"Repetition does not lower the severity.","3":"Disclosure has to stay coordinated."},"e":"Deduplicate by stack, shrink the input to the essentials, then analyse cause and severity."},
+  {"id":"fz-q42","t":"truefalse","d":2,"s":["p-disclosure"],"p":"You may exploit it further to convince the vendor it is serious.","ctx":{"lang":"text","code":"Flaw found at a third party, no testing authorisation"},"v":false,"e":"Stop at the minimal finding and report through the proper channel: unapproved exploitation stays illegal."},
 ];

@@ -788,5 +788,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "pvw-q41",
+    "prompt": "Un administrateur en 198.51.100.5 tente SSH. Que se passe-t-il ?",
+    "skills": [
+      "b-filtrage"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "1 deny  tcp any host 192.0.2.10 port 22\n2 permit tcp 198.51.100.0/24 host 192.0.2.10 port 22"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Les deux règles s’annulent et le flux passe"
+      },
+      {
+        "id": "b",
+        "text": "La première règle le bloque avant la seconde"
+      },
+      {
+        "id": "c",
+        "text": "La seconde règle, plus précise, l’emporte"
+      },
+      {
+        "id": "d",
+        "text": "Le pare-feu demande une confirmation"
+      }
+    ]
+  },
+  {
+    "id": "pvw-q42",
+    "prompt": "Ce réglage protège correctement un réseau sans fil d’entreprise.",
+    "skills": [
+      "b-vpn-wifi"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "SSID : Bureau  Sécurité : WEP"
+    },
+    "type": "truefalse"
   }
 ];

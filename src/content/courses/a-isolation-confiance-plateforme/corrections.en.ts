@@ -376,6 +376,21 @@ export const corrections: CourseCorrections = {
         "Describes a chain of trust (verified boot, measurement or attestation)."
       ],
       "explanation": "A good architecture starts from the threat, minimizes what is trusted and adds successive boundaries."
+    },
+    "tcb-q41": {
+      "type": "single",
+      "correct": "a",
+      "explanation": "Without Secure Boot, a modified loader or kernel can start with no signature check at all.",
+      "whyWrong": {
+        "b": "The TPM chip that is present serves that role.",
+        "d": "It is provided by the operating system itself.",
+        "c": "Secure boot has no effect on the network."
+      }
+    },
+    "tcb-q42": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "Only the required flow is open, so a compromise of the exposed component stays contained."
     }
   },
 };

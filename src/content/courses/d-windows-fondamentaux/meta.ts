@@ -28,6 +28,6 @@ export const meta: CourseMeta = {
     { id: 'd-base-observation', label: 'Journaux et observation du poste', level: 2 },
   ],
   sectionCount: 6,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 10,
 };

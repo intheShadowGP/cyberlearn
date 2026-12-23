@@ -377,6 +377,21 @@ export const corrections: CourseCorrections = {
         "Les preuves et l’analyse des causes sont citées."
       ],
       "explanation": "La classification précède la notification, qui suit les étapes et délais du texte en vigueur."
+    },
+    "dor-q41": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "On applique les critères de classification, puis on notifie l’autorité compétente dans les délais prévus.",
+      "whyWrong": {
+        "c": "Les incidents majeurs ont des délais courts.",
+        "a": "L’indisponibilité peut suffire à le classer.",
+        "d": "L’entité financière en reste responsable."
+      }
+    },
+    "dor-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "DORA exige des clauses de droit d’audit et une stratégie de sortie pour les fonctions critiques."
     }
   },
 };

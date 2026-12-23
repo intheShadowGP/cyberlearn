@@ -376,6 +376,21 @@ export const corrections: CourseCorrections = {
         "Décrit une chaîne de confiance (démarrage vérifié, mesure ou attestation)."
       ],
       "explanation": "Une bonne architecture part de la menace, minimise ce à quoi l’on fait confiance et ajoute des frontières successives."
+    },
+    "tcb-q41": {
+      "type": "single",
+      "correct": "a",
+      "explanation": "Sans Secure Boot, un chargeur ou un noyau modifié peut démarrer sans contrôle de signature.",
+      "whyWrong": {
+        "b": "La puce TPM présente assure ce rôle.",
+        "d": "Elle est assurée par le système d’exploitation.",
+        "c": "Le démarrage sécurisé n’agit pas sur le réseau."
+      }
+    },
+    "tcb-q42": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "Seul le flux nécessaire est ouvert : la compromission du composant exposé reste contenue."
     }
   },
 };

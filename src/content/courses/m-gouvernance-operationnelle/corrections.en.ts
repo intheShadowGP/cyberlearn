@@ -372,6 +372,21 @@ export const corrections: CourseCorrections = {
         "contain"
       ],
       "explanation": "Containment limits spread without destroying evidence: network isolation, account disabling, stopping a service."
+    },
+    "gop-q41": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "Priority combines severity, exposure and observed exploitation, not the score alone.",
+      "whyWrong": {
+        "a": "The score ignores the real exposure.",
+        "b": "An exploitation under way cannot wait.",
+        "d": "That delay leaves the portal open."
+      }
+    },
+    "gop-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Forgotten assets are neither patched nor watched: the inventory has to follow the changes."
     }
   },
 };

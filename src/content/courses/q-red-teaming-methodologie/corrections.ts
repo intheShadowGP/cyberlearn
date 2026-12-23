@@ -378,6 +378,21 @@ export const corrections: CourseCorrections = {
         "La vérification de la correction est définie."
       ],
       "explanation": "Un constat bien rédigé permet de comprendre, reproduire, corriger et vérifier."
+    },
+    "rtm-q41": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "La gravité combine impact et probabilité : répéter coûte peu, on note le taux et la fuite.",
+      "whyWrong": {
+        "a": "Un attaquant peut simplement réessayer.",
+        "c": "Les modèles sont par nature variables.",
+        "d": "La fuite a été démontrée en test."
+      }
+    },
+    "rtm-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Il faut un périmètre et un accord : les essais peuvent exposer des données réelles ou déclencher des actions."
     }
   },
 };

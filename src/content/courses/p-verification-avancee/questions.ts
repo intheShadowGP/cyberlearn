@@ -836,5 +836,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "un mot"
+  },
+  {
+    "id": "pva-q41",
+    "prompt": "Pourquoi l’exécution symbolique atteint-elle facilement ce cas ?",
+    "skills": [
+      "p-av-symbolique"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "c",
+      "code": "if (x * 3 + 7 == 310) crash();"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Elle résout la contrainte pour trouver x"
+      },
+      {
+        "id": "b",
+        "text": "Elle essaie toutes les valeurs au hasard"
+      },
+      {
+        "id": "c",
+        "text": "Elle modifie le code pour forcer le saut"
+      },
+      {
+        "id": "d",
+        "text": "Elle ignore les conditions du programme"
+      }
+    ]
+  },
+  {
+    "id": "pva-q42",
+    "prompt": "Cette preuve garantit la sécurité même si une clé à long terme fuit.",
+    "skills": [
+      "p-av-formel"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Protocole prouvé sûr sur un modèle sans perte de clés"
+    },
+    "type": "truefalse"
   }
 ];

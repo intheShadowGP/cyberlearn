@@ -842,5 +842,49 @@ export const questions: Question[] = [
     "difficulty": 3,
     "type": "short",
     "placeholder": "name of the framework"
+  },
+  {
+    "id": "mch-q41",
+    "prompt": "Which fix takes priority?",
+    "skills": [
+      "l-serverless-hybride"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Function “resize-image”\nRole: account administrator"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Limit its role to its data"
+      },
+      {
+        "id": "b",
+        "text": "Deploy the function into two regions"
+      },
+      {
+        "id": "c",
+        "text": "Lengthen the maximum execution time"
+      },
+      {
+        "id": "d",
+        "text": "Increase the memory of the function"
+      }
+    ]
+  },
+  {
+    "id": "mch-q42",
+    "prompt": "This rule is recommended for administering a server.",
+    "skills": [
+      "l-reseau-cloud"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Security group: inbound 3389 from 0.0.0.0/0"
+    },
+    "type": "truefalse"
   }
 ];

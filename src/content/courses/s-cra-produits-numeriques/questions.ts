@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "cra-q41",
+    "prompt": "Que demande le CRA en premier ?",
+    "skills": [
+      "cr-notif"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Fabricant : une vulnérabilité de son routeur\nest activement exploitée (après septembre 2026)"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Un rapport unique au bout d’une année"
+      },
+      {
+        "id": "b",
+        "text": "Une annonce publicitaire dans la presse"
+      },
+      {
+        "id": "c",
+        "text": "Une alerte précoce sous 24 heures"
+      },
+      {
+        "id": "d",
+        "text": "Rien tant qu’aucun correctif n’existe"
+      }
+    ]
+  },
+  {
+    "id": "cra-q42",
+    "prompt": "Ce réglage par défaut est conforme à une conception sécurisée.",
+    "skills": [
+      "cr-exigences"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Produit vendu avec le mot de passe « 0000 » identique partout"
+    },
+    "type": "truefalse"
   }
 ];

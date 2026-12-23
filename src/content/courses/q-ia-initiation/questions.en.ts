@@ -926,5 +926,49 @@ export const questions: Question[] = [
     "difficulty": 1,
     "type": "short",
     "placeholder": "one word"
+  },
+  {
+    "id": "qii-q45",
+    "prompt": "What problem does this action raise?",
+    "skills": [
+      "q-ini-donnees"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "You paste into a public assistant:\n“list of the team’s salaries”"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "The assistant is unable to read numbers"
+      },
+      {
+        "id": "b",
+        "text": "The text will be encrypted automatically"
+      },
+      {
+        "id": "c",
+        "text": "Personal data leaves the company"
+      },
+      {
+        "id": "d",
+        "text": "The list is too short to be of use"
+      }
+    ]
+  },
+  {
+    "id": "qii-q46",
+    "prompt": "The precise number proves the reference exists.",
+    "skills": [
+      "q-ini-limites"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "AI answer: a law quoted with a precise number"
+    },
+    "type": "truefalse"
   }
 ];

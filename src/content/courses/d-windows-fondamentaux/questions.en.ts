@@ -787,5 +787,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "dwf-q41",
+    "prompt": "Which setting should be fixed first?",
+    "skills": [
+      "d-base-comptes"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Name      Group\nguest     Administrators\nalice     Users"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "The account of alice limited to users"
+      },
+      {
+        "id": "b",
+        "text": "The order in which accounts are listed"
+      },
+      {
+        "id": "c",
+        "text": "The absence of a third local account"
+      },
+      {
+        "id": "d",
+        "text": "The guest account being an administrator"
+      }
+    ]
+  },
+  {
+    "id": "dwf-q42",
+    "prompt": "This computer is properly protected thanks to the antivirus.",
+    "skills": [
+      "d-base-protections"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Antivirus: enabled\nUpdates: paused for 8 months"
+    },
+    "type": "truefalse"
   }
 ];

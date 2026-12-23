@@ -376,6 +376,21 @@ export const corrections: CourseCorrections = {
         "Un tableau de décision ou des modèles sont recommandés."
       ],
       "explanation": "Plusieurs notifications peuvent s’appliquer : il faut les distinguer et les préparer à l’avance."
+    },
+    "nis-q41": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "La directive prévoit une alerte sous 24 heures, une notification sous 72 heures puis un rapport sous un mois.",
+      "whyWrong": {
+        "b": "Le rapport final vient bien plus tard.",
+        "d": "Ce délai dépasserait largement la règle.",
+        "a": "Un incident important se signale quand même."
+      }
+    },
+    "nis-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "La directive demande à la direction d’approuver les mesures, de superviser leur mise en œuvre et de se former."
     }
   },
 };

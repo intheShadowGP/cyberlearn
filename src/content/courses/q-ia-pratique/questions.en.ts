@@ -899,5 +899,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "two words"
+  },
+  {
+    "id": "qip-q44",
+    "prompt": "What should you do before giving this log to an assistant?",
+    "skills": [
+      "q-pra-prompts"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Log to analyse, containing:\n“token=eyJhbGci...”"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Translate the log into another language"
+      },
+      {
+        "id": "b",
+        "text": "Add the instruction “remember nothing”"
+      },
+      {
+        "id": "c",
+        "text": "Mask the token and any sensitive data"
+      },
+      {
+        "id": "d",
+        "text": "Send it as is in order to keep context"
+      }
+    ]
+  },
+  {
+    "id": "qip-q45",
+    "prompt": "This result is enough to deploy it for support.",
+    "skills": [
+      "q-pra-evaluation"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Assistant tested on 3 questions, 3 right answers"
+    },
+    "type": "truefalse"
   }
 ];

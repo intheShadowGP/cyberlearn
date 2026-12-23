@@ -837,5 +837,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "heo-q41",
+    "prompt": "What should the tester do?",
+    "skills": [
+      "h-cibles"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Authorised scope: 192.0.2.0/24\nHost discovered: 198.51.100.7"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Test it quietly without reporting it"
+      },
+      {
+        "id": "b",
+        "text": "Leave it untested and ask for confirmation"
+      },
+      {
+        "id": "c",
+        "text": "Test it since it seems linked to the system"
+      },
+      {
+        "id": "d",
+        "text": "Scan it lightly, which remains permitted"
+      }
+    ]
+  },
+  {
+    "id": "heo-q42",
+    "prompt": "This gap is a useful result to share between both teams.",
+    "skills": [
+      "h-post-equipes"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Red: access gained at 10:02\nBlue: no alert at 18:00"
+    },
+    "type": "truefalse"
   }
 ];

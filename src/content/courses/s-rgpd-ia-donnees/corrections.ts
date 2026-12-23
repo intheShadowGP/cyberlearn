@@ -376,6 +376,21 @@ export const corrections: CourseCorrections = {
         "Les preuves sont listées."
       ],
       "explanation": "La réponse combine alternative légitime, règles, formation et preuves."
+    },
+    "rgi-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "La santé est une catégorie particulière : sans base et garanties adaptées, ne la transmettez pas.",
+      "whyWrong": {
+        "b": "La forme du texte ne pose aucun problème.",
+        "a": "La nature de la tâche n’est pas en cause.",
+        "c": "Envoyer des données est bien un traitement."
+      }
+    },
+    "rgi-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "La personne doit pouvoir obtenir une intervention humaine, exprimer son point de vue et contester."
     }
   },
 };

@@ -415,6 +415,21 @@ export const corrections: CourseCorrections = {
         "a password manager"
       ],
       "explanation": "A password manager lets you have a long, unique password for every account without memorizing them all."
+    },
+    "oii-q45": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "A pressing message with an unknown link is checked through an address you type yourself.",
+      "whyWrong": {
+        "c": "A fake page can look very convincing.",
+        "a": "That would hand the access to the fraudster.",
+        "b": "That would spread the trap to others."
+      }
+    },
+    "oii-q46": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "If the forum leaks, the password gets tried on your email: use one password per service."
     }
   },
 };

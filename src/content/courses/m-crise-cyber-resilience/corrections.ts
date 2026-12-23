@@ -376,6 +376,21 @@ export const corrections: CourseCorrections = {
         "La surveillance renforcée et la rotation sont mentionnées."
       ],
       "explanation": "On reprend dans un ordre justifié, sur un socle sain, avec des contrôles et un renouvellement des secrets."
+    },
+    "cri-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "L’ampleur et l’annuaire atteint remplissent des critères de crise : on décide et on coordonne.",
+      "whyWrong": {
+        "c": "La propagation se poursuit pendant ce temps.",
+        "b": "L’annuaire touché dépasse le support courant.",
+        "a": "La cause n’est pas encore établie."
+      }
+    },
+    "cri-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "L’attaquant peut y lire les décisions : basculez sur un canal de secours prévu à l’avance."
     }
   },
 };

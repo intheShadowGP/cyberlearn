@@ -400,6 +400,21 @@ export const corrections: CourseCorrections = {
         "a": "Log rotation is part of the distribution.",
         "d": "An official package is not abnormal."
       }
+    },
+    "lsys-q44": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "With no root login and no passwords, brute force loses its target; rate limiting then cuts the noise.",
+      "whyWrong": {
+        "a": "Visibility would be lost and nothing blocked.",
+        "d": "The attempts would simply resume right after.",
+        "c": "The attack targets the address, not the name."
+      }
+    },
+    "lsys-q45": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "A hidden program under /tmp run at every boot is no legitimate service: preserve it, then analyse."
     }
   },
 };

@@ -887,5 +887,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "tcb-q41",
+    "prompt": "Which guarantee is missing on this machine?",
+    "skills": [
+      "a-hwiso"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Secure Boot: disabled\nTPM: present"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Verification of the components loaded at boot"
+      },
+      {
+        "id": "b",
+        "text": "Hardware storage for cryptographic keys"
+      },
+      {
+        "id": "c",
+        "text": "Encryption of the network communications"
+      },
+      {
+        "id": "d",
+        "text": "Separation between the user accounts"
+      }
+    ]
+  },
+  {
+    "id": "tcb-q42",
+    "prompt": "This rule limits what a compromised web server could reach.",
+    "skills": [
+      "a-design"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "web  ->  database: TCP 5432\nweb  ->  everything else: denied"
+    },
+    "type": "truefalse"
   }
 ];

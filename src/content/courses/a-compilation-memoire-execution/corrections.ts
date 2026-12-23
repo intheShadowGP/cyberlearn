@@ -378,6 +378,21 @@ export const corrections: CourseCorrections = {
         "Cite ce que l’on cherche : capacités, persistance, communications, indicateurs."
       ],
       "explanation": "L’analyse progresse du plus sûr (sans exécuter) au plus informatif (exécution contrôlée)."
+    },
+    "exec-q41": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "ELF indique Linux, « statically linked » aucune bibliothèque externe et « stripped » des symboles retirés.",
+      "whyWrong": {
+        "b": "Un script serait décrit comme un fichier texte.",
+        "a": "Le format ELF n’est pas celui de Windows.",
+        "d": "L’édition de liens ne dit rien de l’intention."
+      }
+    },
+    "exec-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "C’est un accès mémoire invalide : un simple bogue suffit à le provoquer, il faut analyser avant de conclure."
     }
   },
 };

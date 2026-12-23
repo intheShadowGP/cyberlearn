@@ -433,6 +433,21 @@ export const corrections: CourseCorrections = {
         "a": "Ce statut ne correspond pas à un échec à l’examen.",
         "b": "Ce n’est pas une certification ISO de gouvernance."
       }
+    },
+    "cert-q47": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "On investit là où l’écart est le plus grand, tout en rappelant régulièrement les points acquis.",
+      "whyWrong": {
+        "a": "Le gain possible y est bien plus faible.",
+        "c": "Sans travail de fond le point faible reste.",
+        "d": "La mémorisation demande de l’étalement."
+      }
+    },
+    "cert-q48": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "Elle atteste des connaissances à un niveau donné : la pratique et les projets complètent le profil."
     }
   },
 };

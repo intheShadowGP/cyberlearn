@@ -377,6 +377,21 @@ export const corrections: CourseCorrections = {
         "Updating the record or the DPIA is mentioned."
       ],
       "explanation": "Choosing a vendor is a compliance act: roles, contract, transfers and evidence."
+    },
+    "rgp-q41": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "Notify within 72 hours where there is risk; the breach is always documented in any case.",
+      "whyWrong": {
+        "b": "The legal deadline is counted in hours.",
+        "d": "The duty does not depend on a complaint.",
+        "a": "An accidental disclosure does count."
+      }
+    },
+    "rgp-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "A reply is due within a month, extendable in some cases provided the person is told."
     }
   },
 };

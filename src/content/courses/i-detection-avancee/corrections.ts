@@ -389,6 +389,21 @@ export const corrections: CourseCorrections = {
         "Une validation par rejeu et des indicateurs chiffrés sont proposés."
       ],
       "explanation": "Un taux élevé de faux positifs et un délai de détection long se traitent ensemble : données, qualité des règles, validation et indicateurs reliés à des décisions."
+    },
+    "ida-q41": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "La précision vaut environ 0,2 % contre 50 % : A doit être affinée avant d’épuiser les analystes.",
+      "whyWrong": {
+        "a": "Elle remonte moins de cas confirmés.",
+        "d": "La moitié de ses alertes sont vraies.",
+        "c": "La proportion de vrais diffère beaucoup."
+      }
+    },
+    "ida-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Sans test, elle peut être muette par erreur : rejouez le comportement et vérifiez qu’elle se déclenche."
     }
   },
 };

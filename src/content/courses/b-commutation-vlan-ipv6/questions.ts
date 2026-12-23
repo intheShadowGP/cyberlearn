@@ -859,5 +859,49 @@ export const questions: Question[] = [
         "text": "Ne surveiller que le trafic IPv4 du réseau"
       }
     ]
+  },
+  {
+    "id": "cvi-q41",
+    "prompt": "Quelle protection a réagi ?",
+    "skills": [
+      "b-l2-securite"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Port Gi0/7 : 1 adresse MAC autorisée\nViolation : 2e adresse apprise, port désactivé"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Le filtrage applicatif du pare-feu"
+      },
+      {
+        "id": "b",
+        "text": "La résolution des noms par DNS"
+      },
+      {
+        "id": "c",
+        "text": "Le chiffrement du réseau sans fil"
+      },
+      {
+        "id": "d",
+        "text": "La sécurité de port sur le commutateur"
+      }
+    ]
+  },
+  {
+    "id": "cvi-q42",
+    "prompt": "Cette adresse est joignable depuis n’importe quel réseau d’Internet.",
+    "skills": [
+      "b-ipv6"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "fe80::1a2b:3cff:fe4d:5e6f"
+    },
+    "type": "truefalse"
   }
 ];

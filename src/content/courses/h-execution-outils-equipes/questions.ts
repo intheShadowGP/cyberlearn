@@ -837,5 +837,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "heo-q41",
+    "prompt": "Que doit faire le testeur ?",
+    "skills": [
+      "h-cibles"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Périmètre autorisé : 192.0.2.0/24\nHôte découvert : 198.51.100.7"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Le tester discrètement sans le rapporter"
+      },
+      {
+        "id": "b",
+        "text": "Ne pas le tester et demander confirmation"
+      },
+      {
+        "id": "c",
+        "text": "Le tester puisqu’il semble lié au système"
+      },
+      {
+        "id": "d",
+        "text": "Le scanner légèrement, ce qui reste permis"
+      }
+    ]
+  },
+  {
+    "id": "heo-q42",
+    "prompt": "Cet écart est un résultat utile à partager entre les deux équipes.",
+    "skills": [
+      "h-post-equipes"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Rouge : accès obtenu à 10:02\nBleu : aucune alerte à 18:00"
+    },
+    "type": "truefalse"
   }
 ];

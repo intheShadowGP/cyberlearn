@@ -405,6 +405,21 @@ export const corrections: CourseCorrections = {
         "b": "Documents do not replace controls.",
         "c": "Periodic review is still needed."
       }
+    },
+    "gov-q44": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "Insurance shares the financial impact, but accountability and continuity remain yours.",
+      "whyWrong": {
+        "b": "The failure stays just as possible.",
+        "d": "A financial action is being taken.",
+        "a": "Insurance does not change likelihood."
+      }
+    },
+    "gov-q45": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "An untested plan often hides mistakes: exercise it and fix whatever fails along the way."
     }
   },
 };

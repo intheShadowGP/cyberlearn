@@ -374,6 +374,21 @@ export const corrections: CourseCorrections = {
       "whyWrong": {
         "d": "Cela aide l’attaquant à ajuster ses modifications."
       }
+    },
+    "aiml-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Avec des classes déséquilibrées l’exactitude trompe : regardez le rappel et la précision.",
+      "whyWrong": {
+        "a": "Toutes les menaces passent au travers.",
+        "b": "Son rappel est nul et non de moitié.",
+        "c": "Le rappel se calcule directement ici."
+      }
+    },
+    "aiml-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Les doublons fuient vers le test : le modèle reconnaît au lieu de généraliser, le score est surestimé."
     }
   },
 };

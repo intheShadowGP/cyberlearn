@@ -376,6 +376,21 @@ export const corrections: CourseCorrections = {
         "Fix verification is defined."
       ],
       "explanation": "A well-written finding allows understanding, reproducing, fixing and verifying."
+    },
+    "rtm-q41": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "Severity combines impact and likelihood: retrying is cheap, so record the rate and the leak.",
+      "whyWrong": {
+        "a": "An attacker can simply try again.",
+        "c": "Models are variable by their nature.",
+        "d": "The leak has been shown during testing."
+      }
+    },
+    "rtm-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "A scope and approval are required: tests may expose real data or trigger real actions."
     }
   },
 };

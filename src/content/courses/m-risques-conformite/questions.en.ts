@@ -923,5 +923,49 @@ export const questions: Question[] = [
         "text": "To avoid ever having to actually apply the measures that are described in them"
       }
     ]
+  },
+  {
+    "id": "gov-q44",
+    "prompt": "Which treatment option is chosen?",
+    "skills": [
+      "m-risk"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Risk: data centre failure\nDecision: take out an insurance policy"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "A technical cut in likelihood"
+      },
+      {
+        "id": "b",
+        "text": "Removal of the cause of the risk"
+      },
+      {
+        "id": "c",
+        "text": "Sharing, or transferring, the risk"
+      },
+      {
+        "id": "d",
+        "text": "Acceptance with no action at all"
+      }
+    ]
+  },
+  {
+    "id": "gov-q45",
+    "prompt": "This plan guarantees recovery after a disaster.",
+    "skills": [
+      "m-continuite"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Recovery plan written in 2023, never exercised"
+    },
+    "type": "truefalse"
   }
 ];

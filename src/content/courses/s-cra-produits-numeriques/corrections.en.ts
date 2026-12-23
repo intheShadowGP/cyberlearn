@@ -375,6 +375,21 @@ export const corrections: CourseCorrections = {
         "Notification and documentation are included."
       ],
       "explanation": "The CRA is prepared through repeatable processes: SBOM, disclosure, triage, notification, evidence."
+    },
+    "cra-q41": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "Exploited vulnerabilities are flagged within 24 hours, with further details due by 72 hours.",
+      "whyWrong": {
+        "a": "The first alert deadline is very short.",
+        "d": "The duty does not wait for a patch.",
+        "b": "Notification is addressed to the designated authorities."
+      }
+    },
+    "cra-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "The CRA expects secure by default settings, which a shared weak credential contradicts."
     }
   },
 };

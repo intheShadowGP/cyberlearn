@@ -27,6 +27,6 @@ export const meta: CourseMeta = {
     { id: 'p-av-distribue', label: 'Systèmes distribués et tolérance aux fautes byzantines', level: 3 },
   ],
   sectionCount: 7,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 10,
 };

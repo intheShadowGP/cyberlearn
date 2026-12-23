@@ -838,5 +838,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "gca-q41",
+    "prompt": "What should be done so the campaign progresses?",
+    "skills": [
+      "g-exp-fuzzing"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Fuzzing: 48 h of execution\nCoverage: flat at 12% since the first hour"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Turn off the memory error detectors"
+      },
+      {
+        "id": "b",
+        "text": "Leave it running unchanged for another week"
+      },
+      {
+        "id": "c",
+        "text": "Conclude that the program is free of defects"
+      },
+      {
+        "id": "d",
+        "text": "Add valid seeds and review the harness"
+      }
+    ]
+  },
+  {
+    "id": "gca-q42",
+    "prompt": "This reference guarantees the pipeline always runs the same code.",
+    "skills": [
+      "g-exp-chaine"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "uses: acme/deploy-action@main"
+    },
+    "type": "truefalse"
   }
 ];

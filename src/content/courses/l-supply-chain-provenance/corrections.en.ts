@@ -382,6 +382,21 @@ export const corrections: CourseCorrections = {
         "Communication and the VEX are mentioned."
       ],
       "explanation": "The quality of the response depends on the inventory and rebuild capability prepared before the incident."
+    },
+    "scp-q42": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Verifying a signature also means requiring the expected identity and issuer in the policy.",
+      "whyWrong": {
+        "c": "Anyone can sign an image of their own.",
+        "a": "Size proves nothing about origin.",
+        "b": "Renaming changes nothing in the content."
+      }
+    },
+    "scp-q43": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "It describes an old version: produce an SBOM at every build and keep it with that build."
     }
   },
 };

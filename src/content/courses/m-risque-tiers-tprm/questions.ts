@@ -879,5 +879,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "tpr-q42",
+    "prompt": "Quelle réaction est adaptée ?",
+    "skills": [
+      "tp-surveillance"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Fournisseur critique : certificat ISO 27001 expiré depuis 3 mois"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ignorer, un ancien certificat reste valable"
+      },
+      {
+        "id": "b",
+        "text": "Demander le renouvellement et évaluer le risque"
+      },
+      {
+        "id": "c",
+        "text": "Retirer le fournisseur de l’inventaire"
+      },
+      {
+        "id": "d",
+        "text": "Rompre le contrat dans l’heure sans préavis"
+      }
+    ]
+  },
+  {
+    "id": "tpr-q43",
+    "prompt": "Cette clause facilite la sortie du fournisseur.",
+    "skills": [
+      "tp-sortie"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Contrat : restitution des données au format ouvert sous 30 jours"
+    },
+    "type": "truefalse"
   }
 ];

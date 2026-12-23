@@ -879,5 +879,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "scp-q42",
+    "prompt": "Faut-il déployer cette image ?",
+    "skills": [
+      "sp-signature"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "cosign verify : signature valide\nIdentité du signataire : build@fork-inconnu"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Oui, si l’image est de petite taille"
+      },
+      {
+        "id": "b",
+        "text": "Oui, après l’avoir simplement renommée"
+      },
+      {
+        "id": "c",
+        "text": "Oui, toute signature valide suffit"
+      },
+      {
+        "id": "d",
+        "text": "Non, le signataire n’est pas celui attendu"
+      }
+    ]
+  },
+  {
+    "id": "scp-q43",
+    "prompt": "Cet inventaire permet de savoir si la version actuelle est touchée.",
+    "skills": [
+      "sp-sbom"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "SBOM générée il y a 14 mois, application livrée chaque semaine"
+    },
+    "type": "truefalse"
   }
 ];

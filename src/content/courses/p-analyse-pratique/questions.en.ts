@@ -835,5 +835,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "four letters"
+  },
+  {
+    "id": "pra-q41",
+    "prompt": "Which flaw class does this code show?",
+    "skills": [
+      "p-pra-classes"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "php",
+      "code": "include($_GET['page'] . '.php');"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "A collision of cryptographic hashes"
+      },
+      {
+        "id": "b",
+        "text": "A buffer overflow on the memory stack"
+      },
+      {
+        "id": "c",
+        "text": "A file inclusion controlled by user input"
+      },
+      {
+        "id": "d",
+        "text": "A denial attack on the DNS protocol"
+      }
+    ]
+  },
+  {
+    "id": "pra-q42",
+    "prompt": "This fix probably leaves the vulnerability exploitable.",
+    "skills": [
+      "p-pra-correction"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Fix: blocks the payload “' OR 1=1” only"
+    },
+    "type": "truefalse"
   }
 ];

@@ -836,5 +836,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "truefalse"
+  },
+  {
+    "id": "mzt-q41",
+    "prompt": "Que doit faire le service de clés ?",
+    "skills": [
+      "p-attestation"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Attestation : mesure du code = 7c1a...\nValeur de référence attendue : 9e42..."
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Remplacer la référence par la valeur reçue"
+      },
+      {
+        "id": "b",
+        "text": "Livrer la clé puisque l’attestation est signée"
+      },
+      {
+        "id": "c",
+        "text": "Livrer la clé mais avec une durée plus courte"
+      },
+      {
+        "id": "d",
+        "text": "Refuser de livrer la clé à cet environnement"
+      }
+    ]
+  },
+  {
+    "id": "mzt-q42",
+    "prompt": "Une enclave protège aussi contre les erreurs de logique du programme qu’elle exécute.",
+    "skills": [
+      "p-pqc"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Enclave matérielle utilisée pour le traitement"
+    },
+    "type": "truefalse"
   }
 ];

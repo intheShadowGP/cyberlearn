@@ -29,6 +29,6 @@ export const meta: CourseMeta = {
     { id: 'f-inj-defense', label: 'Détection et défense en profondeur', level: 2 },
   ],
   sectionCount: 8,
-  questionCount: 44,
+  questionCount: 46,
   quizSize: 10,
 };

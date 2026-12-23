@@ -857,5 +857,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "jfa-q41",
+    "prompt": "What does this gap on an NTFS volume suggest?",
+    "skills": [
+      "j-fav-anti"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "$SI created: 2019-01-01 00:00:00\n$FN created: 2026-03-14 09:12:44"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "A disk physically reaching its end"
+      },
+      {
+        "id": "b",
+        "text": "A file necessarily created in 2019"
+      },
+      {
+        "id": "c",
+        "text": "An ordinary time zone difference"
+      },
+      {
+        "id": "d",
+        "text": "A possible tampering with timestamps"
+      }
+    ]
+  },
+  {
+    "id": "jfa-q42",
+    "prompt": "These logs should be exported without waiting for the internal inquiry to end.",
+    "skills": [
+      "j-fav-cloud"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Cloud activity log: 90-day retention, incident 80 days old"
+    },
+    "type": "truefalse"
   }
 ];

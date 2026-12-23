@@ -899,5 +899,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "numéro"
+  },
+  {
+    "id": "opr-q44",
+    "prompt": "Quel contrôle a échoué ?",
+    "skills": [
+      "o-pra-autorisation"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "GET /factures/1042  (utilisateur : bob)\nRéponse 200 : facture d’alice"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Le chiffrement du trafic entre les deux"
+      },
+      {
+        "id": "b",
+        "text": "La sauvegarde de la base de factures"
+      },
+      {
+        "id": "c",
+        "text": "L’authentification par mot de passe de bob"
+      },
+      {
+        "id": "d",
+        "text": "La vérification du propriétaire de l’objet"
+      }
+    ]
+  },
+  {
+    "id": "opr-q45",
+    "prompt": "Ce compte permet de savoir qui a validé un paiement.",
+    "skills": [
+      "o-pra-sensibles"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Compte « compta » partagé par quatre personnes"
+    },
+    "type": "truefalse"
   }
 ];

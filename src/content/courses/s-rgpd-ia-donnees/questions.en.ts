@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "rgi-q41",
+    "prompt": "What GDPR problem does this prompt raise?",
+    "skills": [
+      "ri-prompts"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Prompt: “Write a review of Marie D.,\non sick leave since March”"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "It asks for a review and not a translation"
+      },
+      {
+        "id": "b",
+        "text": "It is written in far too brief a manner"
+      },
+      {
+        "id": "c",
+        "text": "None, as a prompt is never processing"
+      },
+      {
+        "id": "d",
+        "text": "It sends health data about a named person"
+      }
+    ]
+  },
+  {
+    "id": "rgi-q42",
+    "prompt": "This set-up respects the rights tied to automated decisions.",
+    "skills": [
+      "ri-droits"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Credit refused by a model alone, with no appeal"
+    },
+    "type": "truefalse"
   }
 ];

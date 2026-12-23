@@ -28,6 +28,6 @@ export const meta: CourseMeta = {
     { id: 'd-exp-reponse', label: 'Réponse à incident et reconstruction', level: 4 },
   ],
   sectionCount: 6,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 12,
 };

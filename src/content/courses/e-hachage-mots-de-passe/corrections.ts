@@ -374,6 +374,21 @@ export const corrections: CourseCorrections = {
         "Les jetons sont générés par un CSPRNG, longs, à usage unique et de durée courte."
       ],
       "explanation": "La sécurité de l’authentification résulte de plusieurs couches : le stockage limite les dégâts d’une fuite, la politique et le MFA limitent la compromission, la détection freine les essais massifs."
+    },
+    "hash-q41": {
+      "type": "single",
+      "correct": "a",
+      "explanation": "Sans sel, deux mots de passe égaux donnent la même empreinte, cassable par tables précalculées.",
+      "whyWrong": {
+        "b": "Des clés différentes donneraient deux valeurs.",
+        "c": "Une valeur aussi courte sans sel n’y ressemble pas.",
+        "d": "Une collision accidentelle est invraisemblable."
+      }
+    },
+    "hash-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Elle pousse à des variantes faibles ; on impose un changement en cas de compromission connue ou suspectée."
     }
   },
 };

@@ -928,5 +928,49 @@ export const questions: Question[] = [
         "text": "/28 (14 hosts)"
       }
     ]
+  },
+  {
+    "id": "ipv4-q45",
+    "prompt": "Why can this host not reach its gateway?",
+    "skills": [
+      "b-ipv4-calc"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Host: 192.0.2.130/26\nConfigured gateway: 192.0.2.1"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "A gateway must always end in 254"
+      },
+      {
+        "id": "b",
+        "text": "It sits in a different subnet"
+      },
+      {
+        "id": "c",
+        "text": "A /26 mask is not a valid mask"
+      },
+      {
+        "id": "d",
+        "text": "The host address is the broadcast one"
+      }
+    ]
+  },
+  {
+    "id": "ipv4-q46",
+    "prompt": "This inbound rule applies least privilege.",
+    "skills": [
+      "b-ipv4-secu"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "permit ip any any"
+    },
+    "type": "truefalse"
   }
 ];

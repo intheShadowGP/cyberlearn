@@ -404,6 +404,21 @@ export const corrections: CourseCorrections = {
         "binwalk"
       ],
       "explanation": "`binwalk` détecte les signatures de systèmes de fichiers et de blocs compressés ; avec `-e`, il les extrait pour permettre une analyse."
+    },
+    "iot-q44": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Quiconque extrait l’image obtient les mêmes accès sur tous les appareils : il faut un secret propre à chacun.",
+      "whyWrong": {
+        "a": "La taille n’est pas montrée ici.",
+        "c": "La commande ne dit rien à ce sujet.",
+        "b": "Aucune mise à jour n’est évoquée."
+      }
+    },
+    "iot-q45": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Un attaquant sur le trajet peut fournir son propre code : signez l’image et vérifiez-la avant installation."
     }
   },
 };

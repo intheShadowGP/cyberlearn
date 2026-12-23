@@ -404,6 +404,21 @@ export const corrections: CourseCorrections = {
         "c": "Sufficient but too large: it wastes addresses.",
         "a": "Only 2 hosts: not enough."
       }
+    },
+    "ipv4-q45": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "With a /26 the host belongs to the 128 to 191 block, while 192.0.2.1 falls in the 0 to 63 block.",
+      "whyWrong": {
+        "c": "It is a perfectly common mask.",
+        "d": "The broadcast of this block ends at 191.",
+        "a": "No rule imposes that value at all."
+      }
+    },
+    "ipv4-q46": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "It allows everything from anywhere to anywhere: least privilege needs precise flows and default deny."
     }
   },
 };

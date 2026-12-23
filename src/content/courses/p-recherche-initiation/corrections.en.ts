@@ -373,6 +373,21 @@ export const corrections: CourseCorrections = {
         "post-quantique"
       ],
       "explanation": "Post-quantum cryptography relies on problems that even a quantum computer cannot solve efficiently."
+    },
+    "pri-q42": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Fuzzing sends odd inputs to find such defects; record the input that reproduces it.",
+      "whyWrong": {
+        "c": "No secret appears in this test.",
+        "a": "A crash proves no intrusion at all.",
+        "b": "The invalid input explains it far better."
+      }
+    },
+    "pri-q43": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "That is its role: a contact and a policy. Its presence does not authorise testing the site."
     }
   },
 };

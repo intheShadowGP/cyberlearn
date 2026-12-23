@@ -837,5 +837,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "un mot"
+  },
+  {
+    "id": "gop-q41",
+    "prompt": "Laquelle corriger en premier ?",
+    "skills": [
+      "m-vulns"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "A : score 9,8, serveur isolé de test\nB : score 7,5, portail public, exploitée activement"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "La A, car son score est plus élevé"
+      },
+      {
+        "id": "b",
+        "text": "Aucune avant la revue annuelle"
+      },
+      {
+        "id": "c",
+        "text": "La B, exposée et déjà exploitée"
+      },
+      {
+        "id": "d",
+        "text": "La A et la B dans un an ensemble"
+      }
+    ]
+  },
+  {
+    "id": "gop-q42",
+    "prompt": "Cet inventaire suffit pour gérer les vulnérabilités.",
+    "skills": [
+      "m-actifs"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Inventaire : mis à jour il y a trois ans"
+    },
+    "type": "truefalse"
   }
 ];

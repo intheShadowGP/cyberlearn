@@ -803,5 +803,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "bdef-q41",
+    "prompt": "Which type of attack do these traces suggest?",
+    "skills": [
+      "b-dos-usurpation"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "UDP src port 53, 4000 sources, dst 203.0.113.10\nAverage size: 3000 bytes, no query was sent"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "An authorised zone transfer between servers"
+      },
+      {
+        "id": "b",
+        "text": "A repeated SSH connection attempt"
+      },
+      {
+        "id": "c",
+        "text": "A distributed software update download"
+      },
+      {
+        "id": "d",
+        "text": "A DNS reflection and amplification attack"
+      }
+    ]
+  },
+  {
+    "id": "bdef-q42",
+    "prompt": "This configuration line is acceptable on a production device.",
+    "skills": [
+      "b-durcissement-equipements"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "snmp-server community public RW"
+    },
+    "type": "truefalse"
   }
 ];

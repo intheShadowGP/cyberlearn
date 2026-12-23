@@ -866,5 +866,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "virt-q41",
+    "prompt": "Quel est le principal problème de cette commande ?",
+    "skills": [
+      "a-iso"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "bash",
+      "code": "$ docker run -v /:/host --privileged alpine"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Elle supprime les fichiers de l’hôte au démarrage"
+      },
+      {
+        "id": "b",
+        "text": "Elle donne au conteneur la maîtrise de l’hôte"
+      },
+      {
+        "id": "c",
+        "text": "Elle utilise une image trop petite pour servir"
+      },
+      {
+        "id": "d",
+        "text": "Elle empêche le conteneur d’accéder au réseau"
+      }
+    ]
+  },
+  {
+    "id": "virt-q42",
+    "prompt": "Cette ligne garantit la même image à chaque construction.",
+    "skills": [
+      "a-img"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "FROM ubuntu:latest"
+    },
+    "type": "truefalse"
   }
 ];

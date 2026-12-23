@@ -834,5 +834,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "nrm-q41",
+    "prompt": "How does a certifier usually class this case?",
+    "skills": [
+      "nm-certif"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Audit: one requirement of the standard is not implemented at all"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "As a strong point of the audited system"
+      },
+      {
+        "id": "b",
+        "text": "As a mere opportunity for improvement"
+      },
+      {
+        "id": "c",
+        "text": "As an item outside the scope of the audit"
+      },
+      {
+        "id": "d",
+        "text": "As a major nonconformity"
+      }
+    ]
+  },
+  {
+    "id": "nrm-q42",
+    "prompt": "This exclusion can be acceptable under ISO/IEC 27001.",
+    "skills": [
+      "nm-27002"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Statement of Applicability: a control excluded with a justification"
+    },
+    "type": "truefalse"
   }
 ];

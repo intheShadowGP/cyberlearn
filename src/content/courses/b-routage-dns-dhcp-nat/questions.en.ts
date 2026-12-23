@@ -799,5 +799,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "rdn-q41",
+    "prompt": "Which next hop does a packet to 10.1.2.40 take?",
+    "skills": [
+      "b-routage"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "0.0.0.0/0      via 192.0.2.1\n10.0.0.0/8     via 192.0.2.2\n10.1.2.0/24    via 192.0.2.3"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Through 192.0.2.2, the first route in 10"
+      },
+      {
+        "id": "b",
+        "text": "Through 192.0.2.1, the default route"
+      },
+      {
+        "id": "c",
+        "text": "Through all three, alternating per packet"
+      },
+      {
+        "id": "d",
+        "text": "Through 192.0.2.3, the most specific route"
+      }
+    ]
+  },
+  {
+    "id": "rdn-q42",
+    "prompt": "This address suggests the host received no DHCP answer.",
+    "skills": [
+      "b-dhcp-nat"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Host address: 169.254.17.8"
+    },
+    "type": "truefalse"
   }
 ];

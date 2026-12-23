@@ -375,6 +375,21 @@ export const corrections: CourseCorrections = {
         "La notification et la documentation sont incluses."
       ],
       "explanation": "Le CRA se prépare par des processus répétables : SBOM, divulgation, triage, notification, preuves."
+    },
+    "cra-q41": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "Les vulnérabilités exploitées se signalent sous 24 heures, puis des éléments complètent sous 72 heures.",
+      "whyWrong": {
+        "a": "Le délai de première alerte est très court.",
+        "d": "L’obligation n’attend pas le correctif.",
+        "b": "La notification vise les autorités désignées."
+      }
+    },
+    "cra-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Le CRA attend une configuration sûre par défaut : un identifiant commun et faible s’y oppose."
     }
   },
 };

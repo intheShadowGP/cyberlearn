@@ -783,5 +783,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "cfd-q41",
+    "prompt": "A colleague says this text is “encrypted”. What do you answer?",
+    "skills": [
+      "e-base-concepts"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "cm9vdDpwYXNzd29yZA=="
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is a signature proving who wrote it"
+      },
+      {
+        "id": "b",
+        "text": "It is encoding, reversible without any key"
+      },
+      {
+        "id": "c",
+        "text": "It is encrypted, but with a short key"
+      },
+      {
+        "id": "d",
+        "text": "It is a hash, impossible to reverse at all"
+      }
+    ]
+  },
+  {
+    "id": "cfd-q42",
+    "prompt": "The received file differs from the published one.",
+    "skills": [
+      "e-base-hash-signature"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "SHA-256 of the published file: 9f2c...\nSHA-256 of the received file: 41ab..."
+    },
+    "type": "truefalse"
   }
 ];

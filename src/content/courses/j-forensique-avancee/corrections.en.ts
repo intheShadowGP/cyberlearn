@@ -384,6 +384,21 @@ export const corrections: CourseCorrections = {
         "The method, alternative hypotheses and additional checks are mentioned."
       ],
       "explanation": "Acknowledging the limit and showing what compensates for it is the best defense against a technical challenge."
+    },
+    "jfa-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Common tools can alter $SI but hardly $FN, so the gap points towards timestomping.",
+      "whyWrong": {
+        "a": "Worn sectors do not rewrite dates.",
+        "b": "The $SI value is the easiest to change.",
+        "c": "A time zone cannot explain seven years."
+      }
+    },
+    "jfa-q42": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "They expire in ten days: export them immediately and compute their hash for integrity."
     }
   },
 };

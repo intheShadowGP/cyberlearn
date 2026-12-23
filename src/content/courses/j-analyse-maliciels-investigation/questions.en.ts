@@ -841,5 +841,49 @@ export const questions: Question[] = [
         "text": "The host’s whole range must be blocked"
       }
     ]
+  },
+  {
+    "id": "ami-q41",
+    "prompt": "What does this static analysis result mean?",
+    "skills": [
+      "j-mw-documents"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "invoice.docm\nContains: AutoOpen macro -> Shell(\"powershell\")"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "The file is an ordinary accounting invoice"
+      },
+      {
+        "id": "b",
+        "text": "The document is protected by a password"
+      },
+      {
+        "id": "c",
+        "text": "The macro can never actually run"
+      },
+      {
+        "id": "d",
+        "text": "It starts an interpreter on opening"
+      }
+    ]
+  },
+  {
+    "id": "ami-q42",
+    "prompt": "This configuration suits running an unknown sample.",
+    "skills": [
+      "j-mw-env"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Sandbox: network bridged onto the company LAN"
+    },
+    "type": "truefalse"
   }
 ];

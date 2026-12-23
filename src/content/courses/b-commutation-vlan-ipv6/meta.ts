@@ -26,6 +26,6 @@ export const meta: CourseMeta = {
     { id: 'b-ipv6-secu', label: 'Sécurité d’IPv6', level: 3 },
   ],
   sectionCount: 5,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 10,
 };

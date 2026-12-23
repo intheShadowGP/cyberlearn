@@ -368,6 +368,21 @@ export const corrections: CourseCorrections = {
         "It compares with a working host or considers a hijacking."
       ],
       "explanation": "Separating connectivity from name resolution, then comparing with a healthy host, is the fastest method to locate a network failure."
+    },
+    "rdn-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Longest prefix match wins: the /24 is more specific than the /8 and than the default route.",
+      "whyWrong": {
+        "a": "A longer prefix beats this one.",
+        "b": "It is used only without a better route.",
+        "c": "These routes do not share the same prefix."
+      }
+    },
+    "rdn-q42": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "The 169.254.0.0/16 range is self-assigned when no DHCP server answers the host."
     }
   },
 };

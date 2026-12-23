@@ -12,7 +12,7 @@ Plateforme d’apprentissage de la cybersécurité, du niveau débutant au nivea
 | Sujets cartographiés | 466 |
 | Sujets abordés dans au moins un cours publié (déclaratif : un cours peut aborder un sujet en une seule section) | 466 |
 | Cours complets (structure obligatoire 4.2 vérifiée au build) | 121, quatre niveaux (Débutant, Intermédiaire, Avancé, Expert) dans chacune des 19 disciplines |
-| Questions de cours (avec correction et explication) | 4970, soit une banque de 40 à 60 questions par cours, dans les deux langues |
+| Questions de cours (avec correction et explication) | 5182, soit une banque de 40 à 60 questions par cours, dans les deux langues |
 | Laboratoires interactifs | 43, couvrant les catégories de la section 6 (réseau, Linux, Windows, Active Directory, web, cryptographie, programmation, forensique, analyse de malware, IA, systèmes et données, SOC, OSINT, cloud, industriel), du niveau 1 (initiation) au niveau 4 (expert) |
 | Parcours métiers (avec examen final) | 13 |
 | Épreuves de démarche (dossier d’incident multi-sources, questions ordonnées) | 8 |

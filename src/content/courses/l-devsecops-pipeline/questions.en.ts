@@ -903,5 +903,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "acronym"
+  },
+  {
+    "id": "dso-q44",
+    "prompt": "Why is this workflow dangerous?",
+    "skills": [
+      "l-dso-ci"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "yaml",
+      "code": "on: pull_request_target\n  - run: npm install   # code from the proposed branch\n    env: { TOKEN: secret }"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Unreviewed code runs with access to secrets"
+      },
+      {
+        "id": "b",
+        "text": "Installing the packages takes too long"
+      },
+      {
+        "id": "c",
+        "text": "Pull requests are switched off entirely"
+      },
+      {
+        "id": "d",
+        "text": "The token expires before tests finish"
+      }
+    ]
+  },
+  {
+    "id": "dso-q45",
+    "prompt": "This command installs the versions recorded in the lock file.",
+    "skills": [
+      "l-dso-supply"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "npm ci  (with package-lock.json)"
+    },
+    "type": "truefalse"
   }
 ];

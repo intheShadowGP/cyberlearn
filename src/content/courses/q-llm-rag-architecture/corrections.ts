@@ -377,6 +377,21 @@ export const corrections: CourseCorrections = {
         "La rejouabilité à chaque changement est mentionnée."
       ],
       "explanation": "La preuve passe par des tests rejouables et chiffrés : droits, injection indirecte, exfiltration, consommation, à chaque changement."
+    },
+    "rag-q41": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "Il faut filtrer à la recherche selon les droits du demandeur, avant tout envoi au modèle.",
+      "whyWrong": {
+        "b": "La longueur dépend du modèle et de la consigne.",
+        "d": "Rien n’indique un refus d’ingestion.",
+        "a": "Le mélange n’affecte pas la langue."
+      }
+    },
+    "rag-q42": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "Un document indexé est relu par le modèle : contrôlez l’origine et traitez le contenu comme non fiable."
     }
   },
 };

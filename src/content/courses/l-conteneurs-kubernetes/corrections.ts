@@ -401,6 +401,21 @@ export const corrections: CourseCorrections = {
         "runasnonroot"
       ],
       "explanation": "`runAsNonRoot: true` fait échouer le démarrage d’un conteneur dont l’utilisateur est root."
+    },
+    "k8s-q44": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Privilégié et root ouvrent l’accès au nœud : exécutez avec un utilisateur ordinaire et des capacités minimales.",
+      "whyWrong": {
+        "b": "La mémoire ne change pas les privilèges.",
+        "a": "Deux copies auraient le même risque.",
+        "c": "Un nom n’a aucun effet sur les droits."
+      }
+    },
+    "k8s-q45": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Les couches et métadonnées gardent la valeur : injectez les secrets à l’exécution et changez celui-ci."
     }
   },
 };

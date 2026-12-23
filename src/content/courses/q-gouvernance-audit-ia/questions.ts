@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "qgo-q41",
+    "prompt": "Quelle action mener d’abord ?",
+    "skills": [
+      "qg-inventaire"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Équipe RH : outil d’IA de tri de CV\nRegistre des systèmes d’IA : absent"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Attendre une plainte avant de s’en occuper"
+      },
+      {
+        "id": "b",
+        "text": "Inscrire le système et évaluer ses risques"
+      },
+      {
+        "id": "c",
+        "text": "L’interdire partout sans aucun examen"
+      },
+      {
+        "id": "d",
+        "text": "Laisser l’équipe seule juger de son usage"
+      }
+    ]
+  },
+  {
+    "id": "qgo-q42",
+    "prompt": "Cette conclusion est suffisamment étayée.",
+    "skills": [
+      "qg-audit"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Audit : « le modèle est équitable », aucune mesure jointe"
+    },
+    "type": "truefalse"
   }
 ];

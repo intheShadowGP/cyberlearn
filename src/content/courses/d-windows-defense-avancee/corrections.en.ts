@@ -371,6 +371,21 @@ export const corrections: CourseCorrections = {
         "Proposes eradication, rebuild and lessons learned that improve detection."
       ],
       "explanation": "The quality of the response lies in the order: qualify, contain, collect, assess the extent, then only eradicate and rebuild."
+    },
+    "dwd-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Only domain controllers normally replicate: a user exercising that right points to DCSync.",
+      "whyWrong": {
+        "c": "A backup does not use these rights that way.",
+        "a": "Ordinary reading does not need those rights.",
+        "b": "It involves no replication rights at all."
+      }
+    },
+    "dwd-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "The previous key is still accepted: change it twice, spaced apart, after closing attacker access."
     }
   },
 };

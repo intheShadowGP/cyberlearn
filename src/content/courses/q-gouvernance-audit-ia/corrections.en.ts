@@ -375,6 +375,21 @@ export const corrections: CourseCorrections = {
         "Measures to prevent recurrence are proposed."
       ],
       "explanation": "An AI incident is handled as a security incident, with a multi-text assessment and prevention."
+    },
+    "qgo-q41": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "An unlisted system is neither assessed nor monitored, and recruitment is a sensitive use.",
+      "whyWrong": {
+        "a": "The harm would already be done by then.",
+        "c": "The decision should follow an assessment.",
+        "d": "Screening applicants commits the whole body."
+      }
+    },
+    "qgo-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "It must state the data, the groups compared, the metrics used and the results obtained."
     }
   },
 };

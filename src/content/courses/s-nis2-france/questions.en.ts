@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "nis-q41",
+    "prompt": "Which NIS2 deadline comes first?",
+    "skills": [
+      "ni-notif"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Essential entity: significant incident detected Monday 09:00"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "None, as long as the service is running"
+      },
+      {
+        "id": "b",
+        "text": "A final report by Monday afternoon"
+      },
+      {
+        "id": "c",
+        "text": "An early warning within 24 hours"
+      },
+      {
+        "id": "d",
+        "text": "A notification after three months"
+      }
+    ]
+  },
+  {
+    "id": "nis-q42",
+    "prompt": "This position is compatible with NIS2.",
+    "skills": [
+      "ni-gouv"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Management: “cybersecurity is an IT matter”"
+    },
+    "type": "truefalse"
   }
 ];

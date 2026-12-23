@@ -835,5 +835,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "quatre lettres"
+  },
+  {
+    "id": "pra-q41",
+    "prompt": "Quelle classe de défaut ce code présente-t-il ?",
+    "skills": [
+      "p-pra-classes"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "php",
+      "code": "include($_GET['page'] . '.php');"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Une collision d’empreintes cryptographiques"
+      },
+      {
+        "id": "b",
+        "text": "Un dépassement de tampon sur la pile mémoire"
+      },
+      {
+        "id": "c",
+        "text": "Une inclusion de fichier contrôlée par l’entrée"
+      },
+      {
+        "id": "d",
+        "text": "Une attaque par déni sur le protocole DNS"
+      }
+    ]
+  },
+  {
+    "id": "pra-q42",
+    "prompt": "Ce correctif laisse probablement la vulnérabilité exploitable.",
+    "skills": [
+      "p-pra-correction"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Correctif : bloque la charge « ' OR 1=1 » seulement"
+    },
+    "type": "truefalse"
   }
 ];

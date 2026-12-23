@@ -372,6 +372,21 @@ export const corrections: CourseCorrections = {
         "d": "On the contrary, it is often the only way to act on a remote server.",
         "c": "A wrong command runs as typed: caution remains necessary."
       }
+    },
+    "fpc-q42": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "The third “rw-” block grants read and write to others, therefore to any local account.",
+      "whyWrong": {
+        "c": "The third block also grants write access to others.",
+        "b": "The group is not the only one able to write.",
+        "a": "Lacking the x right does not prevent writing."
+      }
+    },
+    "fpc-q43": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "The content runs as it arrives, with full rights: download it, read it, and only then run it."
     }
   },
 };

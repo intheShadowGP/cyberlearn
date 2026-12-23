@@ -837,5 +837,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "fwf-q41",
+    "prompt": "Pourquoi placer un jeton dans l’adresse est-il risqué ?",
+    "skills": [
+      "f-base-http"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "GET /reset?token=8f3a91 HTTP/1.1"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "La page s’affiche alors beaucoup plus lentement"
+      },
+      {
+        "id": "b",
+        "text": "Le jeton devient illisible pour le serveur"
+      },
+      {
+        "id": "c",
+        "text": "Il finit dans les journaux et l’historique"
+      },
+      {
+        "id": "d",
+        "text": "La méthode GET interdit les paramètres"
+      }
+    ]
+  },
+  {
+    "id": "fwf-q42",
+    "prompt": "Masquer ce bouton empêche un utilisateur ordinaire de supprimer un compte.",
+    "skills": [
+      "f-base-acces"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "html",
+      "code": "<button hidden>Supprimer un compte</button>"
+    },
+    "type": "truefalse"
   }
 ];

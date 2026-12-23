@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "cri-q41",
+    "prompt": "Que doit faire le responsable à 09:20 ?",
+    "skills": [
+      "cr-bascule"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "09:00 un poste chiffré\n09:20 douze serveurs chiffrés, annuaire touché"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Communiquer aussitôt la cause à la presse"
+      },
+      {
+        "id": "b",
+        "text": "Traiter cela comme un ticket ordinaire"
+      },
+      {
+        "id": "c",
+        "text": "Attendre le lendemain pour avoir plus de recul"
+      },
+      {
+        "id": "d",
+        "text": "Activer la cellule de crise selon les critères"
+      }
+    ]
+  },
+  {
+    "id": "cri-q42",
+    "prompt": "Cette messagerie reste le bon canal pour coordonner la réponse.",
+    "skills": [
+      "cr-comm"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Canal de crise prévu : la messagerie de l’entreprise (compromise)"
+    },
+    "type": "truefalse"
   }
 ];

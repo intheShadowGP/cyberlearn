@@ -405,6 +405,21 @@ export const corrections: CourseCorrections = {
         "b": "A shared secret rules out accountability.",
         "a": "Monitoring it is, on the contrary, essential."
       }
+    },
+    "oia-q44": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "An attested identity with short-lived tokens stops a stolen secret working for years.",
+      "whyWrong": {
+        "a": "A leak would become even more likely.",
+        "b": "Rights and traceability would be distorted.",
+        "d": "An internal network is not safe by nature."
+      }
+    },
+    "oia-q45": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Zero Trust gives no trust to location alone: identity, device and context are all verified."
     }
   },
 };

@@ -373,6 +373,21 @@ export const corrections: CourseCorrections = {
         "Un réflexe de vigilance (vérifier l’adresse, éviter les liens douteux) est donné."
       ],
       "explanation": "Le cadenas protège le transport et l’identité du nom de domaine ; la confiance dans le site, elle, relève d’autres vérifications."
+    },
+    "fwf-q41": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "Les adresses sont enregistrées par les serveurs, proxys et navigateurs : limitez la durée et l’usage du jeton.",
+      "whyWrong": {
+        "d": "Elle les accepte tout à fait.",
+        "b": "Le serveur le lit sans difficulté.",
+        "a": "La vitesse n’est pas affectée."
+      }
+    },
+    "fwf-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "La requête peut être envoyée sans le bouton : le serveur doit vérifier les droits à chaque appel."
     }
   },
 };

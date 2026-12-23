@@ -933,5 +933,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "three words"
+  },
+  {
+    "id": "cl-q45",
+    "prompt": "What does this policy allow?",
+    "skills": [
+      "l-iam"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "{ \"Effect\": \"Allow\",\n  \"Action\": \"*\",\n  \"Resource\": \"*\" }"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Read-only access to the storage"
+      },
+      {
+        "id": "b",
+        "text": "Viewing of the billing page only"
+      },
+      {
+        "id": "c",
+        "text": "Any action on any resource"
+      },
+      {
+        "id": "d",
+        "text": "Signing in with no other right"
+      }
+    ]
+  },
+  {
+    "id": "cl-q46",
+    "prompt": "Updating the operating system is the cloud provider’s job.",
+    "skills": [
+      "l-shared"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "IaaS VM not patched for a year"
+    },
+    "type": "truefalse"
   }
 ];

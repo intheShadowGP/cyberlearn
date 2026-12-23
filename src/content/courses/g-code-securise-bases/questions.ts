@@ -901,5 +901,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "méthode"
+  },
+  {
+    "id": "cbs-q44",
+    "prompt": "La clé a été publiée dans le dépôt. Que faire d’abord ?",
+    "skills": [
+      "g-base-secrets"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "python",
+      "code": "API_KEY = \"sk_live_51H8...\"\n# fichier suivi par git"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Supprimer la ligne dans un nouveau commit"
+      },
+      {
+        "id": "b",
+        "text": "La renommer avec un nom moins évident"
+      },
+      {
+        "id": "c",
+        "text": "La révoquer et en créer une nouvelle"
+      },
+      {
+        "id": "d",
+        "text": "Rendre le dépôt privé et ne rien changer"
+      }
+    ]
+  },
+  {
+    "id": "cbs-q45",
+    "prompt": "Ce contrôle suffit à protéger le serveur contre un âge négatif.",
+    "skills": [
+      "g-base-entrees"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "javascript",
+      "code": "// validation uniquement dans le navigateur\nif (age < 0) return;"
+    },
+    "type": "truefalse"
   }
 ];

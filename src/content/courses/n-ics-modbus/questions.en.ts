@@ -930,5 +930,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "number"
+  },
+  {
+    "id": "ics-q45",
+    "prompt": "Why should this flow raise an alert?",
+    "skills": [
+      "n-modbus"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Office computer -> controller :502\nFunction 0x06 (write single register)"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "An unplanned host writes to it"
+      },
+      {
+        "id": "b",
+        "text": "The traffic is encrypted and unreadable"
+      },
+      {
+        "id": "c",
+        "text": "Modbus never normally uses port 502"
+      },
+      {
+        "id": "d",
+        "text": "Function 0x06 only reads a value back"
+      }
+    ]
+  },
+  {
+    "id": "ics-q46",
+    "prompt": "This design limits how an attack spreads from the office network.",
+    "skills": [
+      "n-segment"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "IT <-> industrial DMZ <-> OT\nNo direct flow IT -> controllers"
+    },
+    "type": "truefalse"
   }
 ];

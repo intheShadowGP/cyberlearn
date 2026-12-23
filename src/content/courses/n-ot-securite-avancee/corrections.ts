@@ -378,6 +378,21 @@ export const corrections: CourseCorrections = {
         "le sis"
       ],
       "explanation": "Un SIS (Safety Instrumented System) surveille des paramètres critiques et déclenche un arrêt ou une mise en sécurité. Il est protégé en priorité, car il est la dernière barrière."
+    },
+    "noa-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Un passage par un bastion, activé pour une intervention avec second facteur, réduit l’exposition.",
+      "whyWrong": {
+        "c": "On ne saurait toujours pas qui agit.",
+        "b": "Changer de port ne contrôle personne.",
+        "a": "La confiance n’empêche pas un vol d’accès."
+      }
+    },
+    "noa-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Un scan actif peut bloquer des équipements fragiles : privilégiez l’écoute passive et testez hors production."
     }
   },
 };

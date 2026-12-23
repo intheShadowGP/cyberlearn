@@ -909,5 +909,49 @@ export const questions: Question[] = [
     "difficulty": 1,
     "type": "short",
     "placeholder": "command"
+  },
+  {
+    "id": "for-q44",
+    "prompt": "In which order should you collect?",
+    "skills": [
+      "j-memoire"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Running machine: memory, connections, disk"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "It does not matter, nothing disappears"
+      },
+      {
+        "id": "b",
+        "text": "The backups, and nothing else at all"
+      },
+      {
+        "id": "c",
+        "text": "Memory and connections first, then disk"
+      },
+      {
+        "id": "d",
+        "text": "The disk, then memory and the network"
+      }
+    ]
+  },
+  {
+    "id": "for-q45",
+    "prompt": "This detail belongs in a report.",
+    "skills": [
+      "j-rapport"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "“Time given in UTC; the host clock was 3 min fast.”"
+    },
+    "type": "truefalse"
   }
 ];

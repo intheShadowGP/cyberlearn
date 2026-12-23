@@ -837,5 +837,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "two words"
+  },
+  {
+    "id": "mga-q41",
+    "prompt": "What is the expected annual loss?",
+    "skills": [
+      "m-adv-quantif"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Loss per incident: €200,000\nEstimated frequency: 0.5 per year"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "About €200,000"
+      },
+      {
+        "id": "b",
+        "text": "About €400,000"
+      },
+      {
+        "id": "c",
+        "text": "About €50,000"
+      },
+      {
+        "id": "d",
+        "text": "About €100,000"
+      }
+    ]
+  },
+  {
+    "id": "mga-q42",
+    "prompt": "This statement is sufficient evidence.",
+    "skills": [
+      "m-adv-preuve"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Control “MFA everywhere”: declared compliant by email"
+    },
+    "type": "truefalse"
   }
 ];

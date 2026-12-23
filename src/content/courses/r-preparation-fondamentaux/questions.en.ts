@@ -835,5 +835,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "two words"
+  },
+  {
+    "id": "rpf-q41",
+    "prompt": "Which change will help the most?",
+    "skills": [
+      "r-pf-methode"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Method: re-read the course 4 times\nTest result: no progress"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Re-read a fifth time but more slowly"
+      },
+      {
+        "id": "b",
+        "text": "Self-test from memory at spaced intervals"
+      },
+      {
+        "id": "c",
+        "text": "Switch to a different coloured notebook"
+      },
+      {
+        "id": "d",
+        "text": "Highlight even more sentences in the course"
+      }
+    ]
+  },
+  {
+    "id": "rpf-q42",
+    "prompt": "Using them is a normal way to prepare.",
+    "skills": [
+      "r-pf-integrite"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Forum: “real exam questions for sale”"
+    },
+    "type": "truefalse"
   }
 ];

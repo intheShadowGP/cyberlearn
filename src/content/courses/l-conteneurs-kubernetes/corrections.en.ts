@@ -401,6 +401,21 @@ export const corrections: CourseCorrections = {
         "runasnonroot"
       ],
       "explanation": "`runAsNonRoot: true` makes the start of a container whose user is root fail."
+    },
+    "k8s-q44": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Privileged root opens up the node: run as an ordinary user with minimal capabilities.",
+      "whyWrong": {
+        "b": "Memory does not change the privileges.",
+        "a": "Two copies would carry the same risk.",
+        "c": "A name has no effect on rights."
+      }
+    },
+    "k8s-q45": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Layers and metadata keep the value: inject secrets at run time and change this one."
     }
   },
 };

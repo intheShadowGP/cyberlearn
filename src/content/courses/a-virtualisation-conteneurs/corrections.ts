@@ -374,6 +374,21 @@ export const corrections: CourseCorrections = {
         "Propose des droits ciblés ou une alternative de déploiement."
       ],
       "explanation": "On accorde le droit précis dont l’application a besoin, jamais « tous les droits » par commodité."
+    },
+    "virt-q41": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "Racine de l’hôte montée et mode privilégié : l’isolation n’existe pratiquement plus.",
+      "whyWrong": {
+        "c": "La taille de l’image n’est pas un risque.",
+        "d": "Aucune option ne coupe le réseau ici.",
+        "a": "Rien n’est supprimé par le seul montage."
+      }
+    },
+    "virt-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "« latest » désigne une version qui change : épinglez une version précise ou une empreinte."
     }
   },
 };

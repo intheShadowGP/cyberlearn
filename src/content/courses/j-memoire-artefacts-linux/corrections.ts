@@ -375,6 +375,21 @@ export const corrections: CourseCorrections = {
         "d": "Aucun effet sur le démarrage.",
         "a": "Elle ne restaure rien."
       }
+    },
+    "jfm-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Une clé inconnue autorise une connexion sans mot de passe : préservez le fichier et ses dates avant retrait.",
+      "whyWrong": {
+        "a": "Ce fichier ne contient que des clés publiques.",
+        "c": "Le pare-feu n’est pas décrit ici.",
+        "b": "Les mises à jour n’ajoutent pas de clés."
+      }
+    },
+    "jfm-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Il peut avoir été effacé ou désactivé : l’absence est elle-même un indice à recouper avec d’autres sources."
     }
   },
 };

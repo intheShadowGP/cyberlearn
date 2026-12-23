@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "k8a-q41",
+    "prompt": "Quel est le problème de cette liaison ?",
+    "skills": [
+      "k8-rbac"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "yaml",
+      "code": "kind: ClusterRoleBinding\nroleRef: cluster-admin\nsubjects: system:serviceaccount:web:default"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Seuls les journaux deviennent illisibles"
+      },
+      {
+        "id": "b",
+        "text": "Tout pod web hérite de l’administration totale"
+      },
+      {
+        "id": "c",
+        "text": "Le compte de service ne peut plus démarrer"
+      },
+      {
+        "id": "d",
+        "text": "Le réseau entre espaces est coupé"
+      }
+    ]
+  },
+  {
+    "id": "k8a-q42",
+    "prompt": "Par défaut, les pods de cet espace ne peuvent pas être contactés par les autres.",
+    "skills": [
+      "k8-reseau"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "yaml",
+      "code": "# aucune NetworkPolicy dans l’espace de noms"
+    },
+    "type": "truefalse"
   }
 ];

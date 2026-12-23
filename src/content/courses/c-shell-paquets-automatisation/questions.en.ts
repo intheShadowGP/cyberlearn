@@ -807,5 +807,49 @@ export const questions: Question[] = [
         "text": "`free -h` to check the state of memory"
       }
     ]
+  },
+  {
+    "id": "csh-q41",
+    "prompt": "What is the danger of this line if the variable is empty?",
+    "skills": [
+      "c-shell"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "bash",
+      "code": "rm -rf $FOLDER/*"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "It does nothing and reports an error"
+      },
+      {
+        "id": "b",
+        "text": "It asks for confirmation for each file"
+      },
+      {
+        "id": "c",
+        "text": "It deletes only the hidden files"
+      },
+      {
+        "id": "d",
+        "text": "It tries to delete from the root"
+      }
+    ]
+  },
+  {
+    "id": "csh-q42",
+    "prompt": "Putting the password like this in a scheduled script is risk-free.",
+    "skills": [
+      "c-automatisation"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "bash",
+      "code": "mysqldump -u root -pPassword123 shop > b.sql"
+    },
+    "type": "truefalse"
   }
 ];

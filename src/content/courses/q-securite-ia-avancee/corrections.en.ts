@@ -372,6 +372,21 @@ export const corrections: CourseCorrections = {
         "d": "Repeating a trial does not make the model more vulnerable.",
         "c": "The aim is not to hinder the defense team but to measure."
       }
+    },
+    "qia-q42": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "The pickle format can run code: prefer a weights-only format and verify the origin.",
+      "whyWrong": {
+        "b": "Accuracy is a far lesser issue here.",
+        "a": "Nothing suggests it in this scenario.",
+        "d": "Layer names are not translated at all."
+      }
+    },
+    "qia-q43": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "A model can memorise and repeat excerpts: minimise the data and test for leakage."
     }
   },
 };

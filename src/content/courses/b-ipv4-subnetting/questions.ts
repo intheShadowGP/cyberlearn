@@ -928,5 +928,49 @@ export const questions: Question[] = [
         "text": "/28 (14 hôtes)"
       }
     ]
+  },
+  {
+    "id": "ipv4-q45",
+    "prompt": "Pourquoi ce poste ne joint-il pas sa passerelle ?",
+    "skills": [
+      "b-ipv4-calc"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Poste : 192.0.2.130/26\nPasserelle configurée : 192.0.2.1"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "La passerelle doit toujours finir par 254"
+      },
+      {
+        "id": "b",
+        "text": "Elle se trouve dans un autre sous-réseau"
+      },
+      {
+        "id": "c",
+        "text": "Le masque /26 n’est pas un masque valide"
+      },
+      {
+        "id": "d",
+        "text": "L’adresse du poste est celle de diffusion"
+      }
+    ]
+  },
+  {
+    "id": "ipv4-q46",
+    "prompt": "Cette règle d’entrée applique le moindre privilège.",
+    "skills": [
+      "b-ipv4-secu"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "permit ip any any"
+    },
+    "type": "truefalse"
   }
 ];

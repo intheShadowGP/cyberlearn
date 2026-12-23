@@ -26,6 +26,6 @@ export const meta: CourseMeta = {
     { id: 'r-ce-raisonnement', label: 'Décision fondée sur le risque et la proportionnalité', level: 4 },
   ],
   sectionCount: 8,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 12,
 };

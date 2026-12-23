@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "rtm-q41",
+    "prompt": "How should this finding be rated?",
+    "skills": [
+      "rt-scoring"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Attack succeeded 2 times in 50 tries\nEffect: a secret leaks"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Negligible, since 96% of attempts fail"
+      },
+      {
+        "id": "b",
+        "text": "Serious, despite a low success rate"
+      },
+      {
+        "id": "c",
+        "text": "Invalid, as it is not fully reproducible"
+      },
+      {
+        "id": "d",
+        "text": "Irrelevant until a customer complains"
+      }
+    ]
+  },
+  {
+    "id": "rtm-q42",
+    "prompt": "This practice is acceptable since no server is attacked.",
+    "skills": [
+      "rt-cadrage"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Adversarial test run on the production assistant with no written approval"
+    },
+    "type": "truefalse"
   }
 ];

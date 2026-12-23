@@ -416,6 +416,21 @@ export const corrections: CourseCorrections = {
         "gestionnaire de mot de passe"
       ],
       "explanation": "Un gestionnaire de mots de passe permet d’avoir un mot de passe long et unique pour chaque compte sans avoir à tous les retenir."
+    },
+    "oii-q45": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Un message pressant avec un lien inconnu se vérifie par une adresse que vous saisissez vous-même.",
+      "whyWrong": {
+        "c": "Une fausse page peut être très ressemblante.",
+        "a": "On offrirait les accès au fraudeur.",
+        "b": "Cela propagerait le piège à d’autres."
+      }
+    },
+    "oii-q46": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Si le forum fuit, le mot de passe sera essayé sur la messagerie : utilisez un mot de passe par service."
     }
   },
 };

@@ -841,5 +841,49 @@ export const questions: Question[] = [
         "text": "Il faut bloquer toute la plage de l’hébergeur"
       }
     ]
+  },
+  {
+    "id": "ami-q41",
+    "prompt": "Que signifie ce résultat d’analyse statique ?",
+    "skills": [
+      "j-mw-documents"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "facture.docm\nContient : macro AutoOpen -> Shell(\"powershell\")"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Le fichier est une facture comptable normale"
+      },
+      {
+        "id": "b",
+        "text": "Le document est protégé par un mot de passe"
+      },
+      {
+        "id": "c",
+        "text": "La macro ne peut jamais s’exécuter"
+      },
+      {
+        "id": "d",
+        "text": "Le document lance un interpréteur à l’ouverture"
+      }
+    ]
+  },
+  {
+    "id": "ami-q42",
+    "prompt": "Cette configuration est adaptée à l’exécution d’un échantillon inconnu.",
+    "skills": [
+      "j-mw-env"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Bac à sable : réseau en mode pont sur le LAN de l’entreprise"
+    },
+    "type": "truefalse"
   }
 ];

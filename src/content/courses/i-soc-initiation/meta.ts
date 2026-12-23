@@ -28,6 +28,6 @@ export const meta: CourseMeta = {
     { id: 'i-ini-cadre', label: 'Cadre, confidentialité et éthique', level: 1 },
   ],
   sectionCount: 8,
-  questionCount: 44,
+  questionCount: 46,
   quizSize: 10,
 };

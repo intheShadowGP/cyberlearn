@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "mrf-q41",
+    "prompt": "How should the compliance plan be organised?",
+    "skills": [
+      "mr-plan"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Text 1: log access events\nText 2: keep records of access"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wait until one text replaces the other"
+      },
+      {
+        "id": "b",
+        "text": "One shared control mapped to both texts"
+      },
+      {
+        "id": "c",
+        "text": "Two separate projects with two log sets"
+      },
+      {
+        "id": "d",
+        "text": "Apply only the most recent of the texts"
+      }
+    ]
+  },
+  {
+    "id": "mrf-q42",
+    "prompt": "That certification is enough to host this health data in France.",
+    "skills": [
+      "mr-hds"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Host: ISO 27001 certified only\nData: health records for a hospital"
+    },
+    "type": "truefalse"
   }
 ];

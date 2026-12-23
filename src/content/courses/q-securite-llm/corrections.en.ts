@@ -402,6 +402,21 @@ export const corrections: CourseCorrections = {
         "c": "Logging complements the usage policy; it does not replace it.",
         "a": "Logs are confidential."
       }
+    },
+    "ia-q44": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "An instruction hidden in content being read must carry no authority over assistant actions.",
+      "whyWrong": {
+        "b": "The text is aimed squarely at the assistant.",
+        "c": "No password is being guessed here.",
+        "a": "It comes from the page, not the person."
+      }
+    },
+    "ia-q45": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Output may carry code shaped by an injection: escape it like any other untrusted input."
     }
   },
 };

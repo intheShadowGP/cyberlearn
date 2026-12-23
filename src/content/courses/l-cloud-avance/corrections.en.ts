@@ -376,6 +376,21 @@ export const corrections: CourseCorrections = {
         "the mttd"
       ],
       "explanation": "MTTD (Mean Time To Detect) measures the mean detection delay. Reducing it limits the time available to the attacker. MTTR measures the response time."
+    },
+    "cav-q41": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "Policy as code rejects the resource at review, and an organisation guardrail blocks it too.",
+      "whyWrong": {
+        "d": "The exposure would last for months.",
+        "a": "It would be far too late to act.",
+        "b": "Logs often contain secrets and data."
+      }
+    },
+    "cav-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Prefer identity federation issuing short tokens: an old key can leak and never expires."
     }
   },
 };

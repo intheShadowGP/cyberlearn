@@ -404,6 +404,21 @@ export const corrections: CourseCorrections = {
         "a": "Residual risk is not a cost: it is the exposure that remains after the measures.",
         "d": "Residual risk does not depend on connectivity: it remains for any system after treatment."
       }
+    },
+    "ebp-q44": {
+      "type": "single",
+      "correct": "a",
+      "explanation": "Source, objective and path through a stakeholder form a strategic scenario, detailed later.",
+      "whyWrong": {
+        "c": "Nothing in it reduces the risk yet.",
+        "b": "A baseline lists applicable rules.",
+        "d": "No decision has been taken yet."
+      }
+    },
+    "ebp-q45": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Only an empowered manager can accept a high risk, in writing and reviewed periodically."
     }
   },
 };

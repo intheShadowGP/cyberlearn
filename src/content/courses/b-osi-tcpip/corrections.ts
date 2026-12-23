@@ -408,6 +408,21 @@ export const corrections: CourseCorrections = {
         "ss -tlnp"
       ],
       "explanation": "`ss` remplace progressivement `netstat` : `ss -tln` liste les ports TCP en écoute, `ss -tn` les connexions établies, et `-p` ajoute le processus associé."
+    },
+    "osi-q45": {
+      "type": "single",
+      "correct": "a",
+      "explanation": "La couche réseau fonctionne ; le refus vient du port : service arrêté ou pare-feu qui rejette.",
+      "whyWrong": {
+        "c": "Les réponses au ping montrent que le lien marche.",
+        "b": "La machine répond à cette adresse.",
+        "d": "Aucun nom n’est utilisé dans ces commandes."
+      }
+    },
+    "osi-q46": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "En réponse à un SYN, un paquet RST ferme aussitôt la tentative : aucun service n’accepte sur ce port."
     }
   },
 };

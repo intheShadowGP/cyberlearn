@@ -875,5 +875,49 @@ export const questions: Question[] = [
     "difficulty": 1,
     "type": "short",
     "placeholder": "number"
+  },
+  {
+    "id": "afund-q45",
+    "prompt": "Which item deserves to be examined first?",
+    "skills": [
+      "a-proc"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "PID  PPID USER  COMMAND\n812     1 root  sshd\n990   655 alice winword.exe\n991   990 alice powershell.exe -enc ..."
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "The PowerShell started by the word processor"
+      },
+      {
+        "id": "b",
+        "text": "The sshd service started by the initial process"
+      },
+      {
+        "id": "c",
+        "text": "The word processor opened by a user"
+      },
+      {
+        "id": "d",
+        "text": "The high number of the last listed processes"
+      }
+    ]
+  },
+  {
+    "id": "afund-q46",
+    "prompt": "This account cannot obtain administrative rights under any circumstances.",
+    "skills": [
+      "a-priv"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "bash",
+      "code": "$ id\nuid=1000(alice) gid=1000(alice) groups=1000(alice),27(sudo)"
+    },
+    "type": "truefalse"
   }
 ];

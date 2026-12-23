@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "rag-q41",
+    "prompt": "What is the main risk?",
+    "skills": [
+      "ra-acces"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Single vector index\nHR and public documents mixed together\nPermission filter: none"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "The model forgets the question’s language"
+      },
+      {
+        "id": "b",
+        "text": "The answers become far too short"
+      },
+      {
+        "id": "c",
+        "text": "A user receives excerpts they may not see"
+      },
+      {
+        "id": "d",
+        "text": "The index rejects the public documents"
+      }
+    ]
+  },
+  {
+    "id": "rag-q42",
+    "prompt": "This source can introduce malicious instructions into answers.",
+    "skills": [
+      "ra-pipeline"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Ingestion: any web page suggested by a user"
+    },
+    "type": "truefalse"
   }
 ];

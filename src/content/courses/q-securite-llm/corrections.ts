@@ -403,6 +403,21 @@ export const corrections: CourseCorrections = {
         "c": "La journalisation complète la politique d’usage, elle ne la remplace pas.",
         "a": "Les journaux sont confidentiels."
       }
+    },
+    "ia-q44": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Une instruction cachée dans un contenu lu ne doit avoir aucune autorité sur les actions de l’assistant.",
+      "whyWrong": {
+        "b": "Le texte vise précisément l’assistant.",
+        "c": "Aucun mot de passe n’est essayé ici.",
+        "a": "Elle vient de la page et non de la personne."
+      }
+    },
+    "ia-q45": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "La sortie peut contenir du code influencé par une injection : échappez-la comme toute entrée non fiable."
     }
   },
 };

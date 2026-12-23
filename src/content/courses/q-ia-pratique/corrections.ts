@@ -406,6 +406,21 @@ export const corrections: CourseCorrections = {
         "non-régression"
       ],
       "explanation": "Un jeu de tests versionné est rejoué à chaque changement de modèle, de consigne ou de données ; tout incident réel y devient un nouveau cas."
+    },
+    "qip-q44": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "On minimise ce qu’on partage ; un jeton exposé doit aussi être révoqué s’il a déjà circulé.",
+      "whyWrong": {
+        "d": "Le jeton pourrait être réutilisé ailleurs.",
+        "a": "La traduction conserve le secret intact.",
+        "b": "Une consigne ne garantit pas la suppression."
+      }
+    },
+    "qip-q45": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Trois essais ne disent rien des cas rares : préparez un jeu représentatif avec des pièges."
     }
   },
 };

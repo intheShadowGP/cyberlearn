@@ -373,6 +373,21 @@ export const corrections: CourseCorrections = {
         "Exception management is described."
       ],
       "explanation": "An effective gate rests on exploitable risk and controlled exceptions."
+    },
+    "sds-q41": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "Without reliable records an author can deny the act: log identity, action and time safely.",
+      "whyWrong": {
+        "c": "The service answers normally here.",
+        "d": "No data leaks in this case.",
+        "a": "No extra right is being obtained."
+      }
+    },
+    "sds-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Everything would be blocked: stop new serious defects and handle the backlog with a plan."
     }
   },
 };

@@ -843,5 +843,49 @@ export const questions: Question[] = [
         "text": "À accélérer le démarrage du serveur"
       }
     ]
+  },
+  {
+    "id": "jfm-q41",
+    "prompt": "Que suggère la seconde ligne ?",
+    "skills": [
+      "j-artefacts-linux"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "$ cat ~/.ssh/authorized_keys\nssh-ed25519 AAAA... alice@pc\nssh-rsa BBBB... root@vps-inconnu"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "La clé privée d’alice stockée en double"
+      },
+      {
+        "id": "b",
+        "text": "Une trace normale de mise à jour"
+      },
+      {
+        "id": "c",
+        "text": "Une configuration du pare-feu local"
+      },
+      {
+        "id": "d",
+        "text": "Un accès persistant ajouté par un tiers"
+      }
+    ]
+  },
+  {
+    "id": "jfm-q42",
+    "prompt": "Un historique vide prouve que personne n’a tapé de commande.",
+    "skills": [
+      "j-integrite-linux"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "$ history\n(fichier vide, serveur en service depuis un an)"
+    },
+    "type": "truefalse"
   }
 ];

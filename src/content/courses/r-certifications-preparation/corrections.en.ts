@@ -434,6 +434,21 @@ export const corrections: CourseCorrections = {
         "a": "This status does not mean the exam was failed.",
         "b": "It is not an ISO governance certification."
       }
+    },
+    "cert-q47": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "Invest where the gap is widest while regularly recalling what is already mastered.",
+      "whyWrong": {
+        "a": "The possible gain there is far smaller.",
+        "c": "Without real study the weak spot remains.",
+        "d": "Retention needs spacing out over time."
+      }
+    },
+    "cert-q48": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "It attests knowledge at a given level: practice and projects complete the profile."
     }
   },
 };

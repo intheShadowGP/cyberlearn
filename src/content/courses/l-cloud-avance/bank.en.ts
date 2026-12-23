@@ -153,4 +153,6 @@ export const bank: BankItem[] = [
     w: { 3: 'The logs are the evidence of the incident.' } },
   { id: 'cav-q40', t: 'short', d: 3, s: ['l-adv-resilience'], p: 'Which indicator measures the time elapsed between the start of an attack and its detection? (acronym)', a: ['mttd', 'the mttd'], ph: 'acronym',
     e: 'MTTD (Mean Time To Detect) measures the mean detection delay. Reducing it limits the time available to the attacker. MTTR measures the response time.' },
+  {"id":"cav-q41","t":"single","d":3,"s":["l-adv-policy"],"p":"Where is this configuration best stopped?","ctx":{"lang":"text","code":"resource \"bucket\" \"logs\" {\n  public_access = true\n}"},"o":["In the pipeline, before deployment","In a manual audit carried out yearly","After a user files a complaint","Nowhere, since logs are worthless"],"w":{"1":"The exposure would last for months.","2":"It would be far too late to act.","3":"Logs often contain secrets and data."},"e":"Policy as code rejects the resource at review, and an organisation guardrail blocks it too."},
+  {"id":"cav-q42","t":"truefalse","d":3,"s":["l-adv-identite"],"p":"Keeping this long-lived key is the best option.","ctx":{"lang":"text","code":"Static access key created in 2022, used by CI"},"v":false,"e":"Prefer identity federation issuing short tokens: an old key can leak and never expires."},
 ];

@@ -27,6 +27,6 @@ export const meta: CourseMeta = {
     { id: 'c-inspection', label: 'Inspection d’un système (processus, réseau, disque)', level: 2 },
   ],
   sectionCount: 6,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 10,
 };

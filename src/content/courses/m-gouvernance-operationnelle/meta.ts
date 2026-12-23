@@ -29,6 +29,6 @@ export const meta: CourseMeta = {
     { id: 'm-incident', label: 'Gestion des incidents et retour d’expérience', level: 2 },
   ],
   sectionCount: 7,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 10,
 };

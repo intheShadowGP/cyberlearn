@@ -906,5 +906,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "parameter"
+  },
+  {
+    "id": "id-q44",
+    "prompt": "What should you do with this request?",
+    "skills": [
+      "o-oauth"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "“Sudoku” app requests:\n  read and send your email"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Refuse, the rights exceed the need"
+      },
+      {
+        "id": "b",
+        "text": "Accept and then change your password later"
+      },
+      {
+        "id": "c",
+        "text": "Accept, as OAuth never grants any rights"
+      },
+      {
+        "id": "d",
+        "text": "Accept, but only from a mobile phone"
+      }
+    ]
+  },
+  {
+    "id": "id-q45",
+    "prompt": "Approving once is the right way to stop these prompts.",
+    "skills": [
+      "o-mfa"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "10 MFA prompts in 1 minute, none of them started by you"
+    },
+    "type": "truefalse"
   }
 ];

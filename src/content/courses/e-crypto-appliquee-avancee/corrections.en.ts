@@ -374,6 +374,21 @@ export const corrections: CourseCorrections = {
         "The inventory and the hybrid approach are mentioned."
       ],
       "explanation": "Prioritizing by sensitivity duration and update difficulty avoids spending energy on what is not threatened and forgetting the device that cannot be changed."
+    },
+    "cea-q41": {
+      "type": "single",
+      "correct": "a",
+      "explanation": "Repeating a GCM nonce leaks relations between messages and allows forged authentication tags.",
+      "whyWrong": {
+        "b": "The key length is not the issue here.",
+        "d": "It allows many distinct messages.",
+        "c": "It may be public but must be unique."
+      }
+    },
+    "cea-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Ordinary equality may leak through timing: use a constant-time comparison function instead."
     }
   },
 };

@@ -372,6 +372,21 @@ export const corrections: CourseCorrections = {
         "A vigilance reflex (check the address, avoid dubious links) is given."
       ],
       "explanation": "The padlock protects transport and the identity of the domain name; trust in the site depends on other checks."
+    },
+    "fwf-q41": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "Addresses are recorded by servers, proxies and browsers: limit the token’s lifetime and use.",
+      "whyWrong": {
+        "d": "It accepts them perfectly well.",
+        "b": "The server reads it without difficulty.",
+        "a": "Speed is not affected in any way."
+      }
+    },
+    "fwf-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "The request can be sent without the button: the server must check rights on every call."
     }
   },
 };

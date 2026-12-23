@@ -393,6 +393,21 @@ export const corrections: CourseCorrections = {
         "one"
       ],
       "explanation": "One hex digit is 4 bits, so two digits are 8 bits, one byte: `FF` = 255."
+    },
+    "afund-q45": {
+      "type": "single",
+      "correct": "a",
+      "explanation": "Parentage matters: a document has no reason to start an interpreter with an encoded command.",
+      "whyWrong": {
+        "b": "That is the normal situation for a service.",
+        "c": "Opening it is an ordinary office activity.",
+        "d": "The number only follows the creation order."
+      }
+    },
+    "afund-q46": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Membership of the sudo group allows privilege elevation, depending on the sudoers configuration."
     }
   },
 };

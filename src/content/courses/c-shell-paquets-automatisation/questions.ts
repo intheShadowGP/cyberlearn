@@ -807,5 +807,49 @@ export const questions: Question[] = [
         "text": "`free -h` pour contrôler l’état de la mémoire"
       }
     ]
+  },
+  {
+    "id": "csh-q41",
+    "prompt": "Quel danger présente cette ligne si la variable est vide ?",
+    "skills": [
+      "c-shell"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "bash",
+      "code": "rm -rf $DOSSIER/*"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Elle ne fait rien et signale une erreur"
+      },
+      {
+        "id": "b",
+        "text": "Elle demande une confirmation par fichier"
+      },
+      {
+        "id": "c",
+        "text": "Elle efface seulement les fichiers cachés"
+      },
+      {
+        "id": "d",
+        "text": "Elle tente d’effacer depuis la racine"
+      }
+    ]
+  },
+  {
+    "id": "csh-q42",
+    "prompt": "Placer le mot de passe ainsi dans un script planifié est sans risque.",
+    "skills": [
+      "c-automatisation"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "bash",
+      "code": "mysqldump -u root -pMotDePasse123 boutique > b.sql"
+    },
+    "type": "truefalse"
   }
 ];

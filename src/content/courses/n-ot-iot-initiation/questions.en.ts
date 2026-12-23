@@ -928,5 +928,49 @@ export const questions: Question[] = [
     "difficulty": 1,
     "type": "short",
     "placeholder": "one word"
+  },
+  {
+    "id": "noi-q45",
+    "prompt": "What should be done before putting it into service?",
+    "skills": [
+      "n-ini-objets"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "New camera: user admin / password admin"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the defaults so nothing gets forgotten"
+      },
+      {
+        "id": "b",
+        "text": "Change the password and update the camera"
+      },
+      {
+        "id": "c",
+        "text": "Plug it in first and see what happens"
+      },
+      {
+        "id": "d",
+        "text": "Hide the camera behind some furniture"
+      }
+    ]
+  },
+  {
+    "id": "noi-q46",
+    "prompt": "In industry, safety and availability weigh very heavily in decisions.",
+    "skills": [
+      "n-ini-priorites"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Factory: stopping a line = risk to people"
+    },
+    "type": "truefalse"
   }
 ];

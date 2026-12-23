@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "cjn-q41",
+    "prompt": "Which difference in application matters?",
+    "skills": [
+      "s-hierarchie"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Text A: European Union regulation\nText B: European Union directive"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "B always overrides A in a conflict"
+      },
+      {
+        "id": "b",
+        "text": "A applies directly, B must be transposed"
+      },
+      {
+        "id": "c",
+        "text": "A concerns public administrations only"
+      },
+      {
+        "id": "d",
+        "text": "A is optional whereas B is mandatory"
+      }
+    ]
+  },
+  {
+    "id": "cjn-q42",
+    "prompt": "This statement is acceptable evidence in an audit.",
+    "skills": [
+      "s-preuves"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Evidence of compliance: “we are careful”"
+    },
+    "type": "truefalse"
   }
 ];

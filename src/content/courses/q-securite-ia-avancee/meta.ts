@@ -27,6 +27,6 @@ export const meta: CourseMeta = {
     { id: 'q-adv-confidentialite', label: 'Confidentialité des modèles et des données', level: 4 },
   ],
   sectionCount: 7,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 12,
 };

@@ -377,6 +377,21 @@ export const corrections: CourseCorrections = {
         "a red team"
       ],
       "explanation": "A red team conducts, within an authorized and agreed framework, a realistic attack scenario to test the organization’s detection and response. DORA provides for threat-led tests for some entities."
+    },
+    "mga-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Multiply loss by frequency; the result remains an estimate carrying large uncertainty.",
+      "whyWrong": {
+        "b": "Multiply the two, do not divide.",
+        "a": "That would assume one incident a year.",
+        "c": "The frequency is one in two years."
+      }
+    },
+    "mga-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Evidence is measured: extract the configuration and the accounts lacking a second factor."
     }
   },
 };

@@ -370,6 +370,21 @@ export const corrections: CourseCorrections = {
         "Elle compare avec un poste qui fonctionne ou envisage un détournement."
       ],
       "explanation": "Séparer connectivité et résolution de noms, puis comparer avec un poste sain, est la méthode la plus rapide pour localiser une panne réseau."
+    },
+    "rdn-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "La correspondance la plus longue gagne : le /24 est plus précis que le /8 et que la route par défaut.",
+      "whyWrong": {
+        "a": "Un préfixe plus long l’emporte sur celui-ci.",
+        "b": "Elle ne sert que sans route plus précise.",
+        "c": "Ces routes n’ont pas le même préfixe."
+      }
+    },
+    "rdn-q42": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "La plage 169.254.0.0/16 est attribuée automatiquement quand aucun serveur DHCP ne répond."
     }
   },
 };

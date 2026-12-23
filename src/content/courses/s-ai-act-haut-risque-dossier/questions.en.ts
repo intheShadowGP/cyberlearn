@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "ahr-q41",
+    "prompt": "Why is this human oversight inadequate?",
+    "skills": [
+      "hr-supervision"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Operator: approves 300 decisions per hour\nwithout being able to view the criteria"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Three hundred an hour is a normal pace"
+      },
+      {
+        "id": "b",
+        "text": "It allows neither understanding nor override"
+      },
+      {
+        "id": "c",
+        "text": "It should be handed to a second model"
+      },
+      {
+        "id": "d",
+        "text": "Simply adding an approve button is enough"
+      }
+    ]
+  },
+  {
+    "id": "ahr-q42",
+    "prompt": "Compliance work is over once the system is on the market.",
+    "skills": [
+      "hr-surveillance"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "System placed on the market, documentation frozen since"
+    },
+    "type": "truefalse"
   }
 ];

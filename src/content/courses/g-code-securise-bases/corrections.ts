@@ -401,6 +401,21 @@ export const corrections: CourseCorrections = {
         "is_relative_to()"
       ],
       "explanation": "Après avoir résolu le chemin avec `resolve()`, `is_relative_to(base)` confirme qu’il reste dans le dossier autorisé et bloque `../`."
+    },
+    "cbs-q44": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "Un secret publié est considéré comme compromis : la révocation passe avant le nettoyage de l’historique.",
+      "whyWrong": {
+        "a": "L’ancienne valeur reste dans l’historique.",
+        "d": "La clé a pu être copiée avant.",
+        "b": "La valeur exposée reste utilisable."
+      }
+    },
+    "cbs-q45": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Une requête peut être envoyée sans passer par la page : le serveur doit valider lui-même."
     }
   },
 };

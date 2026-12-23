@@ -382,6 +382,21 @@ export const corrections: CourseCorrections = {
         "une red team"
       ],
       "explanation": "Une red team mène, dans un cadre autorisé et convenu, un scénario d’attaque réaliste afin de tester la détection et la réponse de l’organisation. DORA prévoit des tests fondés sur la menace pour certaines entités."
+    },
+    "mga-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "On multiplie la perte par la fréquence ; le résultat reste une estimation avec une forte incertitude.",
+      "whyWrong": {
+        "b": "Il faut multiplier, et non diviser.",
+        "a": "Cela supposerait un incident chaque année.",
+        "c": "La fréquence est de un sur deux ans."
+      }
+    },
+    "mga-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Une preuve se mesure : extrayez la configuration et la liste des comptes sans second facteur."
     }
   },
 };

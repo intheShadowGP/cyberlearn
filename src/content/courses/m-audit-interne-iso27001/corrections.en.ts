@@ -382,6 +382,21 @@ export const corrections: CourseCorrections = {
         "Reporting to the management review is mentioned."
       ],
       "explanation": "A gap is closed by evidence that the action on the cause is effective."
+    },
+    "aui-q42": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "A finding ties criterion, evidence and gap together: here the frequency is not honoured.",
+      "whyWrong": {
+        "d": "The planned frequency is not met.",
+        "a": "Evidence and requirement are factual.",
+        "b": "No harmful event is being described."
+      }
+    },
+    "aui-q43": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Nobody audits their own work: give the audit to someone independent of that process."
     }
   },
 };

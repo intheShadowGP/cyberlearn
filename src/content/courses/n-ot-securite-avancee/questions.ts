@@ -837,5 +837,49 @@ export const questions: Question[] = [
     "difficulty": 3,
     "type": "short",
     "placeholder": "sigle"
+  },
+  {
+    "id": "noa-q41",
+    "prompt": "Quelle amélioration apporter ?",
+    "skills": [
+      "n-adv-archi"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Fournisseur : accès distant permanent à l’automate, compte partagé"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Aucun changement, le fournisseur est de confiance"
+      },
+      {
+        "id": "b",
+        "text": "Un accès permanent mais par un autre port"
+      },
+      {
+        "id": "c",
+        "text": "Un mot de passe partagé simplement plus long"
+      },
+      {
+        "id": "d",
+        "text": "Un accès nominatif, ouvert à la demande et tracé"
+      }
+    ]
+  },
+  {
+    "id": "noa-q42",
+    "prompt": "C’est la méthode recommandée pour inventorier un réseau industriel.",
+    "skills": [
+      "n-adv-detection"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Scan de vulnérabilités actif lancé sur des automates en production"
+    },
+    "type": "truefalse"
   }
 ];

@@ -372,6 +372,21 @@ export const corrections: CourseCorrections = {
         "Version pinning and follow-up are included."
       ],
       "explanation": "Plugging in an MCP server is a security decision to review, isolate and follow."
+    },
+    "agm-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Received content is untrusted data: a high impact action needs limits and an approval.",
+      "whyWrong": {
+        "b": "A request is not a technical barrier.",
+        "c": "Size does not prevent injection.",
+        "a": "The call would remain just as possible."
+      }
+    },
+    "agm-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Restrict it to the needed folder: a faulty or malicious server could read every file."
     }
   },
 };

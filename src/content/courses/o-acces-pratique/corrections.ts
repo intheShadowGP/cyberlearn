@@ -408,6 +408,21 @@ export const corrections: CourseCorrections = {
         "4625"
       ],
       "explanation": "L’événement 4625 enregistre un échec d’ouverture de session ; une série de 4625 suivie d’un 4624 évoque une force brute réussie."
+    },
+    "opr-q44": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Être connecté ne suffit pas : le serveur doit vérifier que la ressource appartient au demandeur.",
+      "whyWrong": {
+        "c": "Bob est bien identifié par l’application.",
+        "a": "Le chiffrement ne décide pas des droits.",
+        "b": "Elle ne filtre aucune demande d’accès."
+      }
+    },
+    "opr-q45": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Toutes les actions portent le même nom : créez des comptes nominatifs avec les droits nécessaires."
     }
   },
 };

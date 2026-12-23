@@ -28,6 +28,6 @@ export const meta: CourseMeta = {
     { id: 'm-adv-resilience', label: 'Tests de résilience et exercices', level: 4 },
   ],
   sectionCount: 6,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 12,
 };

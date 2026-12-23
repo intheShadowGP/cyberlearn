@@ -29,6 +29,6 @@ export const meta: CourseMeta = {
     { id: 'e-kdf-alea', label: 'Dérivation de clés et génération d’aléa', level: 2 },
   ],
   sectionCount: 6,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 10,
 };

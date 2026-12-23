@@ -873,5 +873,49 @@ export const questions: Question[] = [
         "text": "A package installed some months ago from the official repository of the distribution"
       }
     ]
+  },
+  {
+    "id": "lsys-q44",
+    "prompt": "Which measure best reduces this risk in the long run?",
+    "skills": [
+      "c-sys-logs"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "sshd: Failed password for root from 203.0.113.7\n(repeated 600 times in 2 minutes)"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Delete the log to save some disk space"
+      },
+      {
+        "id": "b",
+        "text": "Forbid root login and require SSH keys"
+      },
+      {
+        "id": "c",
+        "text": "Change the name of the targeted machine"
+      },
+      {
+        "id": "d",
+        "text": "Restart the service after every wave"
+      }
+    ]
+  },
+  {
+    "id": "lsys-q45",
+    "prompt": "This unit should be treated as suspicious persistence.",
+    "skills": [
+      "c-sys-persistance"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "[Timer] OnBootSec=1min\n[Service] ExecStart=/tmp/.x/upd"
+    },
+    "type": "truefalse"
   }
 ];

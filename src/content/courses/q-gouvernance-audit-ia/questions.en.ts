@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "qgo-q41",
+    "prompt": "Which action comes first?",
+    "skills": [
+      "qg-inventaire"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "HR team: AI tool that sorts CVs\nAI system register: not listed"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wait for a complaint before dealing with it"
+      },
+      {
+        "id": "b",
+        "text": "Register the system and assess its risks"
+      },
+      {
+        "id": "c",
+        "text": "Ban it everywhere with no review at all"
+      },
+      {
+        "id": "d",
+        "text": "Let the team alone judge its own use"
+      }
+    ]
+  },
+  {
+    "id": "qgo-q42",
+    "prompt": "This conclusion is sufficiently supported.",
+    "skills": [
+      "qg-audit"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Audit: “the model is fair”, no measurement attached"
+    },
+    "type": "truefalse"
   }
 ];

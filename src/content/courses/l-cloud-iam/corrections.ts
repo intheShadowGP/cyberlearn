@@ -415,6 +415,21 @@ export const corrections: CourseCorrections = {
         "least privilege"
       ],
       "explanation": "Le moindre privilège limite l’impact d’une compromission : une identité ne peut faire que ce que son rôle exige."
+    },
+    "cl-q45": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "Les deux étoiles donnent les droits d’administrateur : listez les actions et ressources réellement utiles.",
+      "whyWrong": {
+        "a": "L’étoile couvre aussi les écritures.",
+        "b": "Rien ne la limite à la facturation.",
+        "d": "Elle accorde bien plus qu’une connexion."
+      }
+    },
+    "cl-q46": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "En IaaS, le client gère le système invité : les correctifs lui incombent."
     }
   },
 };

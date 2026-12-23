@@ -377,6 +377,21 @@ export const corrections: CourseCorrections = {
         "b": "Rien ne permet de l’affirmer.",
         "a": "Supprimer tout n’est pas proportionné."
       }
+    },
+    "ami-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "AutoOpen s’exécute à l’ouverture et appelle PowerShell : analysez la commande dans un environnement isolé.",
+      "whyWrong": {
+        "b": "Aucune protection n’est signalée ici.",
+        "a": "Une facture n’a pas besoin de lancer PowerShell.",
+        "c": "Elle s’exécute si les macros sont activées."
+      }
+    },
+    "ami-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "L’échantillon pourrait atteindre les machines réelles : isolez le réseau ou simulez les services."
     }
   },
 };

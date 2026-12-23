@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "aia-q41",
+    "prompt": "Comment l’AI Act traite-t-il ce projet ?",
+    "skills": [
+      "aa-interdits"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Projet : une mairie note ses habitants selon leur comportement\net restreint des services sans lien"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Le règlement ne concerne pas les mairies"
+      },
+      {
+        "id": "b",
+        "text": "Seule une mention de transparence suffit"
+      },
+      {
+        "id": "c",
+        "text": "C’est une pratique d’IA interdite"
+      },
+      {
+        "id": "d",
+        "text": "C’est un système à risque minimal"
+      }
+    ]
+  },
+  {
+    "id": "aia-q42",
+    "prompt": "Seul l’éditeur a des obligations au titre de l’AI Act.",
+    "skills": [
+      "aa-logique"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Entreprise : utilise un outil d’IA acheté à un éditeur"
+    },
+    "type": "truefalse"
   }
 ];

@@ -807,5 +807,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "dwd-q41",
+    "prompt": "What should be suspected?",
+    "skills": [
+      "d-exp-attaques"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Event 4662: directory replication rights used\nRequester: a user account, not a domain controller"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "A simple routine lookup in the directory"
+      },
+      {
+        "id": "b",
+        "text": "A perfectly normal clock synchronisation"
+      },
+      {
+        "id": "c",
+        "text": "A scheduled backup of the whole directory"
+      },
+      {
+        "id": "d",
+        "text": "Secret theft by replication (DCSync)"
+      }
+    ]
+  },
+  {
+    "id": "dwd-q42",
+    "prompt": "A single password change is enough to invalidate forged tickets.",
+    "skills": [
+      "d-exp-reponse"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "krbtgt account suspected compromised"
+    },
+    "type": "truefalse"
   }
 ];

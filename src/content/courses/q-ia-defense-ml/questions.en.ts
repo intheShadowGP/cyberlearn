@@ -837,5 +837,49 @@ export const questions: Question[] = [
         "text": "Returning detailed scores to anyone who asks"
       }
     ]
+  },
+  {
+    "id": "aiml-q41",
+    "prompt": "What is this detector worth?",
+    "skills": [
+      "q-ml-eval"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Test set: 990 benign, 10 malicious\nModel: always answers “benign”"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Excellent, with 99% correct answers"
+      },
+      {
+        "id": "b",
+        "text": "Average, as it detects half of the cases"
+      },
+      {
+        "id": "c",
+        "text": "Impossible to judge from these figures"
+      },
+      {
+        "id": "d",
+        "text": "99% accuracy yet it detects nothing"
+      }
+    ]
+  },
+  {
+    "id": "aiml-q42",
+    "prompt": "The score obtained reflects performance on new data well.",
+    "skills": [
+      "q-ml-donnees"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Training and test drawn from the same logs, duplicates included"
+    },
+    "type": "truefalse"
   }
 ];

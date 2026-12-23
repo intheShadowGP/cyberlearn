@@ -783,5 +783,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "cfd-q41",
+    "prompt": "Un collègue dit que ce texte est « chiffré ». Que répondre ?",
+    "skills": [
+      "e-base-concepts"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "cm9vdDpwYXNzd29yZA=="
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "C’est une signature prouvant l’auteur"
+      },
+      {
+        "id": "b",
+        "text": "C’est un encodage, réversible sans clé"
+      },
+      {
+        "id": "c",
+        "text": "C’est chiffré, mais avec une clé courte"
+      },
+      {
+        "id": "d",
+        "text": "C’est un hachage, impossible à inverser"
+      }
+    ]
+  },
+  {
+    "id": "cfd-q42",
+    "prompt": "Le fichier reçu diffère de celui publié.",
+    "skills": [
+      "e-base-hash-signature"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "SHA-256 du fichier publié : 9f2c...\nSHA-256 du fichier reçu : 41ab..."
+    },
+    "type": "truefalse"
   }
 ];

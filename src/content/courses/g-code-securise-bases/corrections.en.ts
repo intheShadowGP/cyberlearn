@@ -400,6 +400,21 @@ export const corrections: CourseCorrections = {
         "is_relative_to()"
       ],
       "explanation": "After resolving the path with `resolve()`, `is_relative_to(base)` confirms it stays inside the allowed folder and blocks `../`."
+    },
+    "cbs-q44": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "A published secret is treated as compromised: revocation comes before cleaning the history.",
+      "whyWrong": {
+        "a": "The old value stays in the history.",
+        "d": "The key may have been copied already.",
+        "b": "The exposed value remains usable."
+      }
+    },
+    "cbs-q45": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "A request can be sent without the page, so the server has to validate on its own side."
     }
   },
 };

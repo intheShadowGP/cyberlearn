@@ -30,6 +30,6 @@ export const meta: CourseMeta = {
     { id: 'f-detection-acces', label: 'Détection et limitation des abus', level: 3 },
   ],
   sectionCount: 7,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 10,
 };

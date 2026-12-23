@@ -836,5 +836,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "truefalse"
+  },
+  {
+    "id": "mzt-q41",
+    "prompt": "What should the key service do?",
+    "skills": [
+      "p-attestation"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Attestation: code measurement = 7c1a...\nExpected reference value: 9e42..."
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Replace the reference with the received value"
+      },
+      {
+        "id": "b",
+        "text": "Release the key since the attestation is signed"
+      },
+      {
+        "id": "c",
+        "text": "Release the key with a shorter lifetime"
+      },
+      {
+        "id": "d",
+        "text": "Refuse to release the key to this environment"
+      }
+    ]
+  },
+  {
+    "id": "mzt-q42",
+    "prompt": "An enclave also protects against logic errors in the program it runs.",
+    "skills": [
+      "p-pqc"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Hardware enclave used for processing"
+    },
+    "type": "truefalse"
   }
 ];

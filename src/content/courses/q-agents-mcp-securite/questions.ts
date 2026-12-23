@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "agm-q41",
+    "prompt": "Quel garde-fou est indispensable ?",
+    "skills": [
+      "ag-validation"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Agent : outil « virement(montant, iban) »\nSource de l’ordre : texte d’un e-mail reçu"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Masquer le nom de l’outil à l’utilisateur"
+      },
+      {
+        "id": "b",
+        "text": "Demander poliment à l’agent de faire attention"
+      },
+      {
+        "id": "c",
+        "text": "Utiliser un modèle plus grand et plus récent"
+      },
+      {
+        "id": "d",
+        "text": "Une validation humaine hors du texte de l’e-mail"
+      }
+    ]
+  },
+  {
+    "id": "agm-q42",
+    "prompt": "Ce niveau d’accès est justifié si l’outil ne sert qu’à lire un dossier.",
+    "skills": [
+      "ag-isolation"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Serveur MCP tiers installé avec accès à tout le disque"
+    },
+    "type": "truefalse"
   }
 ];

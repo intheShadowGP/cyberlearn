@@ -839,5 +839,49 @@ export const questions: Question[] = [
         "text": "It avoids testing the rule"
       }
     ]
+  },
+  {
+    "id": "rid-q41",
+    "prompt": "What do these features suggest?",
+    "skills": [
+      "k-obfuscation"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Sections: UPX0, UPX1\nImports: very few functions"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "The file is necessarily malicious"
+      },
+      {
+        "id": "b",
+        "text": "The binary was written in an interpreted language"
+      },
+      {
+        "id": "c",
+        "text": "The binary is probably compressed by a packer"
+      },
+      {
+        "id": "d",
+        "text": "The program uses no system function at all"
+      }
+    ]
+  },
+  {
+    "id": "rid-q42",
+    "prompt": "This code improves the performance of the program.",
+    "skills": [
+      "k-desassemblage-debogage"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "call IsDebuggerPresent\ntest eax, eax\njnz exit"
+    },
+    "type": "truefalse"
   }
 ];

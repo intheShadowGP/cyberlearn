@@ -28,6 +28,6 @@ export const meta: CourseMeta = {
     { id: 'e-secrets-pq', label: 'Gestion des secrets et cryptographie post-quantique', level: 3 },
   ],
   sectionCount: 6,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 10,
 };

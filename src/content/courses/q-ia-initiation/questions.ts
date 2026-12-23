@@ -926,5 +926,49 @@ export const questions: Question[] = [
     "difficulty": 1,
     "type": "short",
     "placeholder": "un mot"
+  },
+  {
+    "id": "qii-q45",
+    "prompt": "Quel problème pose ce geste ?",
+    "skills": [
+      "q-ini-donnees"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Vous collez dans un assistant public :\n« liste des salaires de l’équipe »"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "L’assistant ne sait pas lire les nombres"
+      },
+      {
+        "id": "b",
+        "text": "Le texte sera automatiquement chiffré"
+      },
+      {
+        "id": "c",
+        "text": "Des données personnelles sortent"
+      },
+      {
+        "id": "d",
+        "text": "La liste est trop courte pour être utile"
+      }
+    ]
+  },
+  {
+    "id": "qii-q46",
+    "prompt": "La précision du numéro prouve que la référence existe.",
+    "skills": [
+      "q-ini-limites"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Réponse de l’IA : une loi citée avec un numéro précis"
+    },
+    "type": "truefalse"
   }
 ];

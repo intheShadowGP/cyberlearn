@@ -374,6 +374,21 @@ export const corrections: CourseCorrections = {
         "the sis"
       ],
       "explanation": "A SIS (Safety Instrumented System) monitors critical parameters and triggers a shutdown or safe state. It is protected as a priority, as it is the last barrier."
+    },
+    "noa-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Going through a jump host, enabled per intervention with a second factor, reduces exposure.",
+      "whyWrong": {
+        "c": "Nobody would still know who is acting.",
+        "b": "Changing port controls no one at all.",
+        "a": "Trust does not stop stolen access."
+      }
+    },
+    "noa-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "An active scan can freeze fragile devices: prefer passive listening and test outside production."
     }
   },
 };

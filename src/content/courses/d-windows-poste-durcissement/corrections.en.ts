@@ -374,6 +374,21 @@ export const corrections: CourseCorrections = {
         "Gives a reasoned order of action (isolate, collect, disable the persistence, delete, widen the search)."
       ],
       "explanation": "Removing the malware without removing its persistence settles nothing: one first looks for how it comes back, then makes it disappear from all its entry points."
+    },
+    "wpo-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "A misleadingly named program in AppData that starts automatically is a classic persistence pattern.",
+      "whyWrong": {
+        "a": "It normally exists on every Windows system.",
+        "b": "That is true of any file in a profile.",
+        "c": "A user can write it without any rights."
+      }
+    },
+    "wpo-q42": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "Clearing the security log is rare in normal operations and may hide earlier actions."
     }
   },
 };

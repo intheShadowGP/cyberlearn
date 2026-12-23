@@ -879,5 +879,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "aui-q42",
+    "prompt": "Comment qualifier ce constat ?",
+    "skills": [
+      "au-constats"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Procédure : revue des accès chaque trimestre\nPreuve fournie : une revue il y a 11 mois"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Une simple opinion de l’auditeur"
+      },
+      {
+        "id": "b",
+        "text": "Un incident de sécurité avéré"
+      },
+      {
+        "id": "c",
+        "text": "Un écart à une exigence interne"
+      },
+      {
+        "id": "d",
+        "text": "Une conformité, puisqu’une revue existe"
+      }
+    ]
+  },
+  {
+    "id": "aui-q43",
+    "prompt": "Cette désignation respecte l’impartialité demandée.",
+    "skills": [
+      "au-prepa"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Auditeur : le responsable du processus audité"
+    },
+    "type": "truefalse"
   }
 ];

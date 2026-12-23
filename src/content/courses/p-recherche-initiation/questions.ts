@@ -835,5 +835,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "un mot composé"
+  },
+  {
+    "id": "pri-q42",
+    "prompt": "Qu’illustre cette observation ?",
+    "skills": [
+      "p-ini-fuzz"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Entrée : « 2026-13-45 »\nRésultat : le programme plante"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Un programme forcément piraté auparavant"
+      },
+      {
+        "id": "b",
+        "text": "Un matériel physiquement défectueux"
+      },
+      {
+        "id": "c",
+        "text": "Un mot de passe découvert par hasard"
+      },
+      {
+        "id": "d",
+        "text": "Une entrée inattendue révèle un défaut"
+      }
+    ]
+  },
+  {
+    "id": "pri-q43",
+    "prompt": "Ce fichier peut indiquer comment signaler une faille au responsable.",
+    "skills": [
+      "p-ini-divulgation"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Vous trouvez security.txt sur un site"
+    },
+    "type": "truefalse"
   }
 ];

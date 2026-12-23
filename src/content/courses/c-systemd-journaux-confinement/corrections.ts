@@ -400,6 +400,21 @@ export const corrections: CourseCorrections = {
         "a": "La rotation des journaux fait partie de la distribution.",
         "d": "Un paquet officiel n’est pas anormal."
       }
+    },
+    "lsys-q44": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "Sans connexion root ni mot de passe, la force brute perd sa cible ; un limiteur réduit ensuite le bruit.",
+      "whyWrong": {
+        "a": "On perdrait la visibilité sans rien bloquer.",
+        "d": "Les essais reprendraient aussitôt après.",
+        "c": "L’attaque vise l’adresse et non le nom."
+      }
+    },
+    "lsys-q45": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "Un programme caché sous /tmp lancé à chaque démarrage n’a rien d’un service légitime : préservez puis analysez."
     }
   },
 };

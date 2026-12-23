@@ -147,4 +147,6 @@ export const bank: BankItem[] = [
     w: { 3: 'It is unacceptable.' } },
   { id: 'rpp-q40', t: 'short', d: 2, s: ['r-pp-ethique'], p: 'Which word designates the set of systems you have the right to test in a mission? (one word)', a: ['scope', 'the scope'], ph: 'one word',
     e: 'The scope sets what can be tested: leaving it engages the tester’s responsibility.' },
+  {"id":"rpp-q42","t":"single","d":2,"s":["r-pp-notes"],"p":"What is missing for this note to serve the report?","ctx":{"lang":"text","code":"Note: “exploit worked on machine 3”"},"o":["The exact command, the proof and the time","A sentence expressing personal satisfaction","The brand of the computer used in the exam","The total number of machines in the exam"],"w":{"1":"It does not help to reproduce the result.","2":"The brand is of no use in this case.","3":"That count documents no proof."},"e":"Without the command and a timed proof the step cannot be reproduced nor graded."},
+  {"id":"rpp-q43","t":"truefalse","d":2,"s":["r-pp-methodo"],"p":"Switching target is a sound time management decision.","ctx":{"lang":"text","code":"3 hours stuck on one path, 4 machines remaining"},"v":true,"e":"A time box per path avoids losing everything on one point; return later with fresh eyes."},
 ];

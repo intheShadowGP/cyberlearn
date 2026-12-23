@@ -807,5 +807,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "dwd-q41",
+    "prompt": "Que faut-il suspecter ?",
+    "skills": [
+      "d-exp-attaques"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Événement 4662 : droits de réplication d’annuaire\nDemandeur : un compte utilisateur, pas un contrôleur"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Une simple consultation courante de l’annuaire"
+      },
+      {
+        "id": "b",
+        "text": "Une synchronisation d’horloge tout à fait normale"
+      },
+      {
+        "id": "c",
+        "text": "Une sauvegarde planifiée de tout l’annuaire"
+      },
+      {
+        "id": "d",
+        "text": "Une extraction de secrets par réplication"
+      }
+    ]
+  },
+  {
+    "id": "dwd-q42",
+    "prompt": "Un seul changement de son mot de passe suffit à invalider les tickets forgés.",
+    "skills": [
+      "d-exp-reponse"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Compte krbtgt soupçonné compromis"
+    },
+    "type": "truefalse"
   }
 ];

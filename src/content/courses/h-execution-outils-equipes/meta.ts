@@ -29,6 +29,6 @@ export const meta: CourseMeta = {
     { id: 'h-mesure', label: 'Mesure, rapport et suivi de la remédiation', level: 3 },
   ],
   sectionCount: 7,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 10,
 };

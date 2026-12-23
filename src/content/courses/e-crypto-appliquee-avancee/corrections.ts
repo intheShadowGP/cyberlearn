@@ -374,6 +374,21 @@ export const corrections: CourseCorrections = {
         "L’inventaire et l’approche hybride sont mentionnés."
       ],
       "explanation": "Prioriser selon la durée de sensibilité et la difficulté de mise à jour évite de dépenser de l’énergie sur ce qui n’est pas menacé et d’oublier l’appareil impossible à changer."
+    },
+    "cea-q41": {
+      "type": "single",
+      "correct": "a",
+      "explanation": "Répéter un nonce en GCM révèle des relations entre messages et permet de forger des authentifications.",
+      "whyWrong": {
+        "b": "La longueur de clé n’est pas en cause.",
+        "d": "Il permet beaucoup de messages distincts.",
+        "c": "Il peut être public mais doit être unique."
+      }
+    },
+    "cea-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Une égalité ordinaire peut fuir par le temps de réponse : utilisez une comparaison en temps constant."
     }
   },
 };

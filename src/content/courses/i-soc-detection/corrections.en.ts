@@ -386,6 +386,21 @@ export const corrections: CourseCorrections = {
         "d": "A public message is not an internal crisis channel.",
         "c": "Without coordination, the response is ineffective."
       }
+    },
+    "soc-q41": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "Look for a legitimate explanation, then contact the person and revoke sessions if needed.",
+      "whyWrong": {
+        "d": "That journey is impossible in 17 minutes.",
+        "b": "That would be excessive and destroy evidence.",
+        "a": "Nothing establishes that at this stage."
+      }
+    },
+    "soc-q42": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "10:00 at UTC+2 is 08:00 UTC: normalise time zones before rebuilding the timeline of events."
     }
   },
 };

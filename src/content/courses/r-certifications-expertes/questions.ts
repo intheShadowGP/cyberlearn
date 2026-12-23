@@ -852,5 +852,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "deux mots"
+  },
+  {
+    "id": "rce-q42",
+    "prompt": "Quel raisonnement adopter ?",
+    "skills": [
+      "r-ce-raisonnement"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Question d’examen : « Que faire EN PREMIER ? »\nSituation : fuite de données suspectée"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Choisir la réponse contenant le plus de mots"
+      },
+      {
+        "id": "b",
+        "text": "Choisir la réponse la plus technique proposée"
+      },
+      {
+        "id": "c",
+        "text": "Choisir toujours la mesure la plus coûteuse"
+      },
+      {
+        "id": "d",
+        "text": "Établir les faits avant de choisir une action"
+      }
+    ]
+  },
+  {
+    "id": "rce-q43",
+    "prompt": "Cette offre mérite d’être acceptée sans vérification.",
+    "skills": [
+      "r-ce-carriere"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Annonce : « certification experte, aucune expérience requise, garantie en 3 jours »"
+    },
+    "type": "truefalse"
   }
 ];

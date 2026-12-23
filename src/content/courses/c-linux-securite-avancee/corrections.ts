@@ -378,6 +378,21 @@ export const corrections: CourseCorrections = {
         "La décision de reconstruire après une compromission root et le renouvellement des secrets sont justifiés."
       ],
       "explanation": "Une intervention réussie préserve les preuves, établit l’étendue de l’intrusion et se termine par une décision argumentée, pas par un réflexe de nettoyage."
+    },
+    "lsec-q41": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "S, 5 et T indiquent une taille, une empreinte et une date différentes : à traiter comme une compromission possible.",
+      "whyWrong": {
+        "a": "La vérification porte sur les fichiers.",
+        "b": "La commande ne consulte aucun dépôt.",
+        "d": "Les indicateurs signalent le contenu modifié."
+      }
+    },
+    "lsec-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Le redémarrage efface la mémoire, les processus et les connexions : collectez d’abord les éléments volatils."
     }
   },
 };

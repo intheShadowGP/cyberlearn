@@ -367,6 +367,21 @@ export const corrections: CourseCorrections = {
         "La confidentialité du rapport et la contre-vérification sont mentionnées."
       ],
       "explanation": "Les failles de logique se découvrent en pensant comme un utilisateur malveillant : chaque cas d’abus devient ensuite un test automatisé de non-régression."
+    },
+    "xrc-q41": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "La vérification et la mise à jour séparées laissent une fenêtre : utilisez une transaction ou une contrainte.",
+      "whyWrong": {
+        "d": "Les requêtes peuvent partir sans la page.",
+        "a": "La protection doit être côté serveur.",
+        "b": "Le chiffrement ne règle pas la concurrence."
+      }
+    },
+    "xrc-q42": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "La directive interdit tout ancêtre encadrant, ce qui neutralise le détournement de clic par superposition."
     }
   },
 };

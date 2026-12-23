@@ -377,6 +377,21 @@ export const corrections: CourseCorrections = {
         "windows laps"
       ],
       "explanation": "LAPS (Local Administrator Password Solution) génère et renouvelle un mot de passe d’administrateur local unique par machine, stocké de façon contrôlée dans l’annuaire."
+    },
+    "pam-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Un coffre délivre le secret à une identité autorisée, le journalise et permet sa rotation.",
+      "whyWrong": {
+        "c": "L’encodage se décode sans aucune clé.",
+        "b": "Le secret reste lisible au même titre.",
+        "a": "La valeur reste écrite en clair."
+      }
+    },
+    "pam-q42": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "Hors de la période accordée le compte n’a pas le privilège : un vol de session y gagne beaucoup moins."
     }
   },
 };

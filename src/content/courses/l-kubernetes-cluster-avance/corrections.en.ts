@@ -373,6 +373,21 @@ export const corrections: CourseCorrections = {
         "Validation tests are defined."
       ],
       "explanation": "A network policy is designed by default deny, explicit allowances and tests."
+    },
+    "k8a-q41": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "The default account is mounted in pods, so one web flaw would hand over the cluster.",
+      "whyWrong": {
+        "c": "The binding adds rights to the account.",
+        "a": "Logs are not affected by it.",
+        "d": "RBAC does not filter network traffic."
+      }
+    },
+    "k8a-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "With no policy all traffic is allowed: set a default deny and then open what is needed."
     }
   },
 };

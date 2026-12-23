@@ -375,6 +375,21 @@ export const corrections: CourseCorrections = {
         "An automated regression test and a detection measure are proposed."
       ],
       "explanation": "Fixing the route does not tell whether it was exploited: log retro-analysis and the regression test complete the fix."
+    },
+    "acc-q41": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "SSRF uses the server to reach internal addresses, including cloud metadata and its secrets.",
+      "whyWrong": {
+        "b": "This address is not on the Internet at all.",
+        "d": "The path points to no picture at all.",
+        "a": "The request only performs a read."
+      }
+    },
+    "acc-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Secure, HttpOnly and SameSite are missing: it may travel in clear or be read by injected script."
     }
   },
 };

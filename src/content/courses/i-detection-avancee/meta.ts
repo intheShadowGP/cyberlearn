@@ -28,6 +28,6 @@ export const meta: CourseMeta = {
     { id: 'i-dav-pilotage', label: 'Pilotage, maturité et conformité du SOC', level: 4 },
   ],
   sectionCount: 6,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 12,
 };

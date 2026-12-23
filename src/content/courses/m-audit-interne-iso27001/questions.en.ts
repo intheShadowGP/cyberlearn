@@ -879,5 +879,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "aui-q42",
+    "prompt": "How should this finding be classed?",
+    "skills": [
+      "au-constats"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Procedure: quarterly access review\nEvidence provided: one review 11 months ago"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "A mere opinion held by the auditor"
+      },
+      {
+        "id": "b",
+        "text": "A proven security incident"
+      },
+      {
+        "id": "c",
+        "text": "A gap against an internal rule"
+      },
+      {
+        "id": "d",
+        "text": "Compliance, since a review does exist"
+      }
+    ]
+  },
+  {
+    "id": "aui-q43",
+    "prompt": "This appointment respects the required impartiality.",
+    "skills": [
+      "au-prepa"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Auditor: the owner of the audited process"
+    },
+    "type": "truefalse"
   }
 ];

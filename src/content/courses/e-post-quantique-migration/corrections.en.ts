@@ -379,6 +379,21 @@ export const corrections: CourseCorrections = {
         "Exceptions and proven libraries are mentioned."
       ],
       "explanation": "A migration is gradual, hybrid, measured and reversible, with exceptions documented along the way."
+    },
+    "pqm-q41": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "Long-lived data can be recorded now and decrypted later, so it has to be handled first.",
+      "whyWrong": {
+        "c": "Its value disappears after a few minutes.",
+        "d": "Data captured today will still be there.",
+        "a": "Priority follows how long protection is needed."
+      }
+    },
+    "pqm-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Cryptography also lives in VPNs, code, signatures, backups and embedded equipment."
     }
   },
 };

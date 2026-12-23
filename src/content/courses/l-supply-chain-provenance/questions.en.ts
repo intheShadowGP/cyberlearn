@@ -879,5 +879,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "scp-q42",
+    "prompt": "Should this image be deployed?",
+    "skills": [
+      "sp-signature"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "cosign verify: valid signature\nSigner identity: build@unknown-fork"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes, provided the image is small"
+      },
+      {
+        "id": "b",
+        "text": "Yes, after simply renaming it"
+      },
+      {
+        "id": "c",
+        "text": "Yes, any valid signature is enough"
+      },
+      {
+        "id": "d",
+        "text": "No, the signer is not the expected one"
+      }
+    ]
+  },
+  {
+    "id": "scp-q43",
+    "prompt": "This inventory tells whether the current version is affected.",
+    "skills": [
+      "sp-sbom"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "SBOM generated 14 months ago, application shipped weekly"
+    },
+    "type": "truefalse"
   }
 ];

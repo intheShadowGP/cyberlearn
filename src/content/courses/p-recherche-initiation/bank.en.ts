@@ -147,4 +147,6 @@ export const bank: BankItem[] = [
     w: { 3: 'It would be too late.' } },
   { id: 'pri-q40', t: 'short', d: 2, s: ['p-ini-horizons'], p: 'Which adjective describes cryptography designed to resist quantum computers? (one hyphenated word)', a: ['post-quantum', 'postquantum', 'post quantum', 'post-quantique'], ph: 'hyphenated word',
     e: 'Post-quantum cryptography relies on problems that even a quantum computer cannot solve efficiently.' },
+  {"id":"pri-q42","t":"single","d":1,"s":["p-ini-fuzz"],"p":"What does this observation illustrate?","ctx":{"lang":"text","code":"Input: “2026-13-45”\nResult: the program crashes"},"o":["An unexpected input reveals a defect","A password discovered purely by chance","A program that was surely hacked before","Some physically defective hardware"],"w":{"1":"No secret appears in this test.","2":"A crash proves no intrusion at all.","3":"The invalid input explains it far better."},"e":"Fuzzing sends odd inputs to find such defects; record the input that reproduces it."},
+  {"id":"pri-q43","t":"truefalse","d":1,"s":["p-ini-divulgation"],"p":"This file may state how to report a flaw to the owner.","ctx":{"lang":"text","code":"You find a security.txt file on a website"},"v":true,"e":"That is its role: a contact and a policy. Its presence does not authorise testing the site."},
 ];

@@ -928,5 +928,49 @@ export const questions: Question[] = [
     "difficulty": 1,
     "type": "short",
     "placeholder": "three words"
+  },
+  {
+    "id": "oii-q45",
+    "prompt": "What is the right behaviour?",
+    "skills": [
+      "o-ini-reflexes"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "SMS: “Your parcel is waiting. Sign in: http://post-track.example/x”"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reply to the text with your login details"
+      },
+      {
+        "id": "b",
+        "text": "Forward the message to all your contacts"
+      },
+      {
+        "id": "c",
+        "text": "Click to check that the page looks genuine"
+      },
+      {
+        "id": "d",
+        "text": "Do not click and go to the official site"
+      }
+    ]
+  },
+  {
+    "id": "oii-q46",
+    "prompt": "This is harmless since the forum holds little information.",
+    "skills": [
+      "o-ini-mdp"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Same password for your email and a small forum"
+    },
+    "type": "truefalse"
   }
 ];

@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "rag-q41",
+    "prompt": "Quel est le risque principal ?",
+    "skills": [
+      "ra-acces"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Index vectoriel unique\nDocuments RH et documents publics mélangés\nFiltre par droits : aucun"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Le modèle oublie la langue de la question"
+      },
+      {
+        "id": "b",
+        "text": "Les réponses deviennent beaucoup trop courtes"
+      },
+      {
+        "id": "c",
+        "text": "Un utilisateur reçoit des extraits interdits"
+      },
+      {
+        "id": "d",
+        "text": "L’index refuse les documents publics"
+      }
+    ]
+  },
+  {
+    "id": "rag-q42",
+    "prompt": "Cette source peut introduire des instructions malveillantes dans les réponses.",
+    "skills": [
+      "ra-pipeline"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Ingestion : toute page web suggérée par un utilisateur"
+    },
+    "type": "truefalse"
   }
 ];

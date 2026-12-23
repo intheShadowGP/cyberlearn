@@ -405,6 +405,21 @@ export const corrections: CourseCorrections = {
         "mfa"
       ],
       "explanation": "L’authentification multifacteur protège le compte aux droits illimités : on l’active avant tout autre réglage et on évite de l’utiliser au quotidien."
+    },
+    "cin-q44": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "Un lien ouvert circule librement : nommez les destinataires et fixez une date d’expiration.",
+      "whyWrong": {
+        "a": "Le lien continue de fonctionner.",
+        "d": "Il peut être transféré sans contrôle.",
+        "c": "Une note ne bloque aucun accès."
+      }
+    },
+    "cin-q45": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "Le second facteur manque à l’attaquant, même si l’hameçonnage en temps réel reste possible."
     }
   },
 };

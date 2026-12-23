@@ -374,6 +374,21 @@ export const corrections: CourseCorrections = {
       "type": "truefalse",
       "correct": true,
       "explanation": "A Byzantine protocol guarantees agreement among honest participants as long as the number of malicious participants stays below a threshold."
+    },
+    "mzt-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "A different measurement means unexpected code: no key until the gap is explained.",
+      "whyWrong": {
+        "b": "A signature does not make the value match.",
+        "c": "Unknown code would still read the data.",
+        "a": "The verification would lose all meaning."
+      }
+    },
+    "mzt-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "It isolates from the host, but faulty code inside remains faulty and may still leak data."
     }
   },
 };

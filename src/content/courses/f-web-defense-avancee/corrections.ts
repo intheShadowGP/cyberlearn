@@ -372,6 +372,21 @@ export const corrections: CourseCorrections = {
         "La prévention (moins de scripts tiers, CSP, SRI, inventaire) est proposée."
       ],
       "explanation": "Retirer le script ne suffit pas : il faut mesurer ce qui a pu être capturé et réduire durablement la surface offerte aux tiers."
+    },
+    "fwa-q41": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "L’API accepte un champ que l’utilisateur ne doit pas choisir : n’autorisez que les champs prévus.",
+      "whyWrong": {
+        "c": "Aucune syntaxe n’est détournée ici.",
+        "a": "La faille est dans la logique de l’API.",
+        "d": "La réponse montre un droit accordé."
+      }
+    },
+    "fwa-q42": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "Renvoyer n’importe quelle origine avec les cookies revient à n’imposer aucune limite entre sites."
     }
   },
 };

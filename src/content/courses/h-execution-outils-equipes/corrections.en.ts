@@ -373,6 +373,21 @@ export const corrections: CourseCorrections = {
         "The follow-up (actions, owners, retest, report) is described."
       ],
       "explanation": "The strength of a Purple Team exercise is turning each gap into a measurable, tracked action."
+    },
+    "heo-q41": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "Only the written scope is authorised: report the host to the client and wait for agreement.",
+      "whyWrong": {
+        "c": "An apparent link is not an authorisation.",
+        "a": "That would be acting outside any mandate.",
+        "d": "A light scan is still an unauthorised test."
+      }
+    },
+    "heo-q42": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "It shows missing detection: reviewing it together leads to adding the absent source or rule."
     }
   },
 };

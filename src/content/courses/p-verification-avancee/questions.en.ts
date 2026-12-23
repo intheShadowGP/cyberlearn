@@ -836,5 +836,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "one word"
+  },
+  {
+    "id": "pva-q41",
+    "prompt": "Why does symbolic execution reach this case easily?",
+    "skills": [
+      "p-av-symbolique"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "c",
+      "code": "if (x * 3 + 7 == 310) crash();"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "It solves the constraint to find x"
+      },
+      {
+        "id": "b",
+        "text": "It tries every value purely at random"
+      },
+      {
+        "id": "c",
+        "text": "It patches the code to force the jump"
+      },
+      {
+        "id": "d",
+        "text": "It skips the conditions of the program"
+      }
+    ]
+  },
+  {
+    "id": "pva-q42",
+    "prompt": "This proof guarantees security even if a long-term key leaks.",
+    "skills": [
+      "p-av-formel"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Protocol proven secure in a model with no key leakage"
+    },
+    "type": "truefalse"
   }
 ];

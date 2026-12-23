@@ -410,6 +410,21 @@ export const corrections: CourseCorrections = {
         "segmentation"
       ],
       "explanation": "Segmentation limits the spread of a compromise: each zone communicates only through explicitly allowed flows."
+    },
+    "noi-q45": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "Factory credentials are public: change them, update and isolate the device where possible.",
+      "whyWrong": {
+        "c": "It would be exposed within the first minutes.",
+        "a": "Those credentials are known to everyone.",
+        "d": "Hiding it does not protect network access."
+      }
+    },
+    "noi-q46": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "A poorly prepared IT action can injure or halt production, so act together with operators."
     }
   },
 };

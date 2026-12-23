@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "agm-q41",
+    "prompt": "Which safeguard is essential?",
+    "skills": [
+      "ag-validation"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Agent: tool “transfer(amount, iban)”\nSource of the order: text in a received email"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hiding the tool name from the user"
+      },
+      {
+        "id": "b",
+        "text": "Politely asking the agent to be careful"
+      },
+      {
+        "id": "c",
+        "text": "Using a bigger and more recent model"
+      },
+      {
+        "id": "d",
+        "text": "Human approval outside the email text"
+      }
+    ]
+  },
+  {
+    "id": "agm-q42",
+    "prompt": "This level of access is justified if the tool only reads one folder.",
+    "skills": [
+      "ag-isolation"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Third-party MCP server installed with access to the whole disk"
+    },
+    "type": "truefalse"
   }
 ];

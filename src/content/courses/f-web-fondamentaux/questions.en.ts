@@ -837,5 +837,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "fwf-q41",
+    "prompt": "Why is putting a token in the address risky?",
+    "skills": [
+      "f-base-http"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "GET /reset?token=8f3a91 HTTP/1.1"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "The page then displays much more slowly"
+      },
+      {
+        "id": "b",
+        "text": "The token becomes unreadable to the server"
+      },
+      {
+        "id": "c",
+        "text": "It ends up in logs and browser history"
+      },
+      {
+        "id": "d",
+        "text": "The GET method forbids any parameters"
+      }
+    ]
+  },
+  {
+    "id": "fwf-q42",
+    "prompt": "Hiding this button stops an ordinary user from deleting an account.",
+    "skills": [
+      "f-base-acces"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "html",
+      "code": "<button hidden>Delete an account</button>"
+    },
+    "type": "truefalse"
   }
 ];

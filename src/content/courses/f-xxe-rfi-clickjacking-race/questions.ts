@@ -786,5 +786,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "xrc-q41",
+    "prompt": "Quelle correction est adaptée ?",
+    "skills": [
+      "f-race"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "POST /coupon  (solde de coupons : 1)\n2 requêtes simultanées -> 2 réductions accordées"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Griser le bouton du navigateur après le premier clic"
+      },
+      {
+        "id": "b",
+        "text": "Renforcer le chiffrement de la communication réseau"
+      },
+      {
+        "id": "c",
+        "text": "Vérifier et débiter en une opération atomique"
+      },
+      {
+        "id": "d",
+        "text": "Ajouter un délai d’une seconde avant d’afficher la page"
+      }
+    ]
+  },
+  {
+    "id": "xrc-q42",
+    "prompt": "Cet en-tête empêche d’afficher la page dans un cadre d’un autre site.",
+    "skills": [
+      "f-clickjacking"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Content-Security-Policy: frame-ancestors 'none'"
+    },
+    "type": "truefalse"
   }
 ];

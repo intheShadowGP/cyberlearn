@@ -837,5 +837,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "fwa-q41",
+    "prompt": "Which flaw does this test expose?",
+    "skills": [
+      "f-exp-api"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "PATCH /api/me\n{\"name\":\"Ana\",\"role\":\"admin\"}\nResponse 200: role = admin"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "A badly configured server certificate"
+      },
+      {
+        "id": "b",
+        "text": "Mass assignment of protected fields"
+      },
+      {
+        "id": "c",
+        "text": "An injection into the database itself"
+      },
+      {
+        "id": "d",
+        "text": "A response compression weakness"
+      }
+    ]
+  },
+  {
+    "id": "fwa-q42",
+    "prompt": "This configuration lets a third-party site read authenticated data.",
+    "skills": [
+      "f-exp-navigateur"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Access-Control-Allow-Origin: (echoes the received origin)\nAccess-Control-Allow-Credentials: true"
+    },
+    "type": "truefalse"
   }
 ];

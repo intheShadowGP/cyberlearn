@@ -928,5 +928,49 @@ export const questions: Question[] = [
     "difficulty": 1,
     "type": "short",
     "placeholder": "un mot"
+  },
+  {
+    "id": "noi-q45",
+    "prompt": "Que faire avant de la mettre en service ?",
+    "skills": [
+      "n-ini-objets"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Caméra neuve : identifiant admin / mot de passe admin"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Garder les réglages pour ne rien oublier"
+      },
+      {
+        "id": "b",
+        "text": "Changer le mot de passe et la mettre à jour"
+      },
+      {
+        "id": "c",
+        "text": "La brancher d’abord et voir ce qui se passe"
+      },
+      {
+        "id": "d",
+        "text": "Masquer la caméra derrière un meuble"
+      }
+    ]
+  },
+  {
+    "id": "noi-q46",
+    "prompt": "En milieu industriel, la sûreté et la disponibilité pèsent très lourd dans les décisions.",
+    "skills": [
+      "n-ini-priorites"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Usine : arrêt d’une ligne = risque pour les personnes"
+    },
+    "type": "truefalse"
   }
 ];

@@ -375,6 +375,21 @@ export const corrections: CourseCorrections = {
         "Donne un ordre d’action raisonné (isoler, collecter, désactiver la persistance, supprimer, élargir la recherche)."
       ],
       "explanation": "Retirer le malware sans retirer sa persistance ne règle rien : on cherche d’abord comment il revient, puis on le fait disparaître de tous ses points d’entrée."
+    },
+    "wpo-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Un programme au nom trompeur placé dans AppData et lancé automatiquement est un motif classique de persistance.",
+      "whyWrong": {
+        "a": "Elle existe normalement sur Windows.",
+        "b": "C’est le cas de tout fichier de profil.",
+        "c": "Un utilisateur peut l’écrire sans droits."
+      }
+    },
+    "wpo-q42": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "Effacer le journal de sécurité est rare en exploitation normale et peut cacher des actions précédentes."
     }
   },
 };

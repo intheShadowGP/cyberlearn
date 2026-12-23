@@ -373,6 +373,21 @@ export const corrections: CourseCorrections = {
         "windows laps"
       ],
       "explanation": "LAPS (Local Administrator Password Solution) generates and renews a unique local administrator password per machine, stored in a controlled way in the directory."
+    },
+    "pam-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "A vault hands the secret to an authorised identity, logs the access and allows rotation.",
+      "whyWrong": {
+        "c": "Encoding is reversed without any key.",
+        "b": "The secret stays just as readable.",
+        "a": "The value remains written in clear."
+      }
+    },
+    "pam-q42": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "Outside the granted period the account lacks privilege, so a stolen session gains far less."
     }
   },
 };

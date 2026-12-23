@@ -374,6 +374,21 @@ export const corrections: CourseCorrections = {
         "Les garanties de sécurité et la preuve de suppression sont incluses."
       ],
       "explanation": "Les règles de changement de fournisseur se traduisent en clauses précises, avec sécurité et preuves."
+    },
+    "mrf-q41": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "On cartographie les exigences vers des contrôles, en gardant les différences de durée ou de portée.",
+      "whyWrong": {
+        "c": "On doublerait le travail sans bénéfice.",
+        "d": "L’autre texte reste pourtant applicable.",
+        "a": "Rien n’annonce un tel remplacement."
+      }
+    },
+    "mrf-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "L’hébergement de données de santé pour un tiers exige la certification HDS, au-delà d’ISO 27001."
     }
   },
 };

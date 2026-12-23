@@ -377,6 +377,21 @@ export const corrections: CourseCorrections = {
         "Reinforced monitoring and rotation are mentioned."
       ],
       "explanation": "Recover in a justified order, on a clean base, with checks and renewal of secrets."
+    },
+    "cri-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "The scale and the directory being hit meet crisis criteria: decide and coordinate.",
+      "whyWrong": {
+        "c": "The spread goes on in the meantime.",
+        "b": "A hit directory exceeds routine support.",
+        "a": "The cause is not yet established."
+      }
+    },
+    "cri-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "The attacker may read the decisions: switch to a backup channel prepared in advance."
     }
   },
 };

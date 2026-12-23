@@ -913,5 +913,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "two words"
+  },
+  {
+    "id": "web-q45",
+    "prompt": "Which fix addresses the root cause?",
+    "skills": [
+      "f-sqli"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "python",
+      "code": "req = \"SELECT * FROM users WHERE name='\" + name + \"'\"\ndb.execute(req)"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "A parameterised query with the value apart"
+      },
+      {
+        "id": "b",
+        "text": "Limit the name length to one hundred chars"
+      },
+      {
+        "id": "c",
+        "text": "Hide the error messages from the screen"
+      },
+      {
+        "id": "d",
+        "text": "Trim the spaces at the start and at the end"
+      }
+    ]
+  },
+  {
+    "id": "web-q46",
+    "prompt": "This policy effectively limits injected scripts.",
+    "skills": [
+      "f-csp"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Content-Security-Policy: script-src * 'unsafe-inline'"
+    },
+    "type": "truefalse"
   }
 ];

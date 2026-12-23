@@ -376,6 +376,21 @@ export const corrections: CourseCorrections = {
         "d": "Répéter un essai ne rend pas le modèle plus vulnérable.",
         "c": "Le but n’est pas de gêner l’équipe de défense mais de mesurer."
       }
+    },
+    "qia-q42": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "Le format pickle peut exécuter du code : préférez un format de poids seuls et vérifiez l’origine.",
+      "whyWrong": {
+        "b": "La précision est un enjeu bien moindre ici.",
+        "a": "Rien ne l’indique dans ce scénario.",
+        "d": "Les noms de couches ne sont pas traduits."
+      }
+    },
+    "qia-q43": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Un modèle peut mémoriser et restituer des extraits : minimisez les données et testez les fuites."
     }
   },
 };

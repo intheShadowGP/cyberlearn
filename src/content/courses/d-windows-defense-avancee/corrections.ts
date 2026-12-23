@@ -375,6 +375,21 @@ export const corrections: CourseCorrections = {
         "Propose l’éradication, la reconstruction et un retour d’expérience qui améliore la détection."
       ],
       "explanation": "La qualité de la réponse tient à l’ordre : qualifier, confiner, collecter, évaluer l’étendue, puis seulement éradiquer et reconstruire."
+    },
+    "dwd-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Seuls les contrôleurs répliquent normalement : ce droit utilisé par un utilisateur évoque DCSync.",
+      "whyWrong": {
+        "c": "Une sauvegarde n’utilise pas ces droits ainsi.",
+        "a": "La lecture courante n’exige pas ces droits.",
+        "b": "Aucun droit de réplication n’y intervient."
+      }
+    },
+    "dwd-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "L’ancienne clé reste acceptée : il faut deux changements espacés, après avoir fermé l’accès de l’attaquant."
     }
   },
 };

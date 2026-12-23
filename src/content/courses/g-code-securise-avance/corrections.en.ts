@@ -375,6 +375,21 @@ export const corrections: CourseCorrections = {
         "Verification (new scan, search for exploitation) and lessons learned are mentioned."
       ],
       "explanation": "The speed of the response depends above all on the inventory prepared before the incident."
+    },
+    "gca-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Flat coverage means inputs are rejected early: good seeds and a suitable harness open the way.",
+      "whyWrong": {
+        "b": "Coverage has not moved since the very start.",
+        "c": "Most of the code is never reached at all.",
+        "a": "Detection would be lost with no coverage gain."
+      }
+    },
+    "gca-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "A branch moves: pin the action to the full commit hash after having reviewed it."
     }
   },
 };

@@ -842,5 +842,49 @@ export const questions: Question[] = [
     "difficulty": 3,
     "type": "short",
     "placeholder": "nom du référentiel"
+  },
+  {
+    "id": "mch-q41",
+    "prompt": "Quelle correction est prioritaire ?",
+    "skills": [
+      "l-serverless-hybride"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Fonction « redimensionner-image »\nRôle : administrateur du compte"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Limiter son rôle à ses données"
+      },
+      {
+        "id": "b",
+        "text": "Déployer la fonction dans deux régions"
+      },
+      {
+        "id": "c",
+        "text": "Allonger le délai d’exécution maximal"
+      },
+      {
+        "id": "d",
+        "text": "Augmenter la mémoire de la fonction"
+      }
+    ]
+  },
+  {
+    "id": "mch-q42",
+    "prompt": "Cette règle est recommandée pour administrer un serveur.",
+    "skills": [
+      "l-reseau-cloud"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Groupe de sécurité : entrée 3389 depuis 0.0.0.0/0"
+    },
+    "type": "truefalse"
   }
 ];

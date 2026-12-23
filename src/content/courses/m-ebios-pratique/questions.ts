@@ -918,5 +918,49 @@ export const questions: Question[] = [
         "text": "Le risque des seuls systèmes qui ne sont pas connectés"
       }
     ]
+  },
+  {
+    "id": "ebp-q44",
+    "prompt": "Que décrit cette fiche dans EBIOS RM ?",
+    "skills": [
+      "m-ebp-strategique"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Source : concurrent\nObjectif : obtenir les formules\nChemin : via le prestataire informatique"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Un scénario stratégique"
+      },
+      {
+        "id": "b",
+        "text": "Un socle de sécurité"
+      },
+      {
+        "id": "c",
+        "text": "Une mesure de sécurité"
+      },
+      {
+        "id": "d",
+        "text": "Un risque résiduel accepté"
+      }
+    ]
+  },
+  {
+    "id": "ebp-q45",
+    "prompt": "Cette acceptation est valable.",
+    "skills": [
+      "m-ebp-traitement"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Risque élevé : « accepté » par le stagiaire"
+    },
+    "type": "truefalse"
   }
 ];

@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "pqm-q41",
+    "prompt": "Which system should be migrated first?",
+    "skills": [
+      "pq-prio"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "A: medical archives, secret for 30 years, RSA exchange\nB: session token, valid for 15 minutes"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Both on the very same day, without any exception"
+      },
+      {
+        "id": "b",
+        "text": "A, exposed to harvest now, decrypt later"
+      },
+      {
+        "id": "c",
+        "text": "B, because a session token is always more sensitive"
+      },
+      {
+        "id": "d",
+        "text": "Neither, as long as no suitable quantum machine exists"
+      }
+    ]
+  },
+  {
+    "id": "pqm-q42",
+    "prompt": "This inventory is enough to prepare the migration.",
+    "skills": [
+      "pq-inventaire"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Inventory: web certificates only"
+    },
+    "type": "truefalse"
   }
 ];

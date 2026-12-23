@@ -930,5 +930,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "nombre"
+  },
+  {
+    "id": "ics-q45",
+    "prompt": "Pourquoi ce flux doit-il alerter ?",
+    "skills": [
+      "n-modbus"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Poste bureautique -> automate :502\nFonction 0x06 (écriture d’un registre)"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Un poste non prévu modifie l’automate"
+      },
+      {
+        "id": "b",
+        "text": "Le trafic est chiffré et donc illisible"
+      },
+      {
+        "id": "c",
+        "text": "Modbus n’utilise normalement jamais le port 502"
+      },
+      {
+        "id": "d",
+        "text": "La fonction 0x06 ne fait que lire une valeur"
+      }
+    ]
+  },
+  {
+    "id": "ics-q46",
+    "prompt": "Cette architecture limite la propagation d’une attaque depuis la bureautique.",
+    "skills": [
+      "n-segment"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "IT <-> zone démilitarisée industrielle <-> OT\nAucun flux direct IT -> automates"
+    },
+    "type": "truefalse"
   }
 ];

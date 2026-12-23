@@ -378,6 +378,21 @@ export const corrections: CourseCorrections = {
         "The decision to rebuild after a root compromise and secret rotation are justified."
       ],
       "explanation": "A successful intervention preserves evidence, establishes the extent of the intrusion and ends with a reasoned decision, not a cleanup reflex."
+    },
+    "lsec-q41": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "S, 5 and T mean size, digest and date differ: treat this as a possible compromise and investigate.",
+      "whyWrong": {
+        "a": "The check is about files, not services.",
+        "b": "The command queries no repository at all.",
+        "d": "The flags report modified content instead."
+      }
+    },
+    "lsec-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "A reboot wipes memory, processes and connections: collect the volatile evidence first of all."
     }
   },
 };

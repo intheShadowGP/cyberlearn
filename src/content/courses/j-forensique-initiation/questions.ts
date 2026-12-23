@@ -930,5 +930,49 @@ export const questions: Question[] = [
     "difficulty": 1,
     "type": "short",
     "placeholder": "commande"
+  },
+  {
+    "id": "jfi-q45",
+    "prompt": "Que montrent ces deux empreintes égales ?",
+    "skills": [
+      "j-ini-integrite"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Image disque : SHA-256 = a41f...\nCopie de travail : SHA-256 = a41f..."
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Le disque ne contient aucun programme malveillant"
+      },
+      {
+        "id": "b",
+        "text": "Le disque d’origine a été effacé ensuite"
+      },
+      {
+        "id": "c",
+        "text": "La copie est identique à l’image d’origine"
+      },
+      {
+        "id": "d",
+        "text": "L’image est chiffrée de bout en bout"
+      }
+    ]
+  },
+  {
+    "id": "jfi-q46",
+    "prompt": "La première chose à faire est d’ouvrir les fichiers suspects pour voir.",
+    "skills": [
+      "j-ini-preuve"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Ordinateur allumé, incident en cours"
+    },
+    "type": "truefalse"
   }
 ];

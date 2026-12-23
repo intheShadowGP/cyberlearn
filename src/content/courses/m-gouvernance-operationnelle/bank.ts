@@ -153,4 +153,6 @@ export const bank: BankItem[] = [
     w: { 3: 'La fiche reste factuelle.' } },
   { id: 'gop-q30', t: 'short', d: 2, s: ['m-incident'], p: 'Comment appelle-t-on l’action d’isoler un système compromis pour limiter la propagation ? (un mot)', a: ['confinement', 'le confinement', 'containment', 'isolation'], ph: 'un mot',
     e: 'Le confinement limite la propagation sans détruire les preuves : isolement réseau, désactivation des comptes, arrêt d’un service.' },
+  {"id":"gop-q41","t":"single","d":2,"s":["m-vulns"],"p":"Laquelle corriger en premier ?","ctx":{"lang":"text","code":"A : score 9,8, serveur isolé de test\nB : score 7,5, portail public, exploitée activement"},"o":["La B, exposée et déjà exploitée","La A, car son score est plus élevé","Aucune avant la revue annuelle","La A et la B dans un an ensemble"],"w":{"1":"Le score ignore l’exposition réelle.","2":"Une exploitation en cours ne peut pas attendre.","3":"Ce délai laisse le portail ouvert."},"e":"La priorité combine gravité, exposition et exploitation observée, et pas seulement le score."},
+  {"id":"gop-q42","t":"truefalse","d":1,"s":["m-actifs"],"p":"Cet inventaire suffit pour gérer les vulnérabilités.","ctx":{"lang":"text","code":"Inventaire : mis à jour il y a trois ans"},"v":false,"e":"Les actifs oubliés ne sont ni corrigés ni surveillés : l’inventaire doit suivre les changements."},
 ];

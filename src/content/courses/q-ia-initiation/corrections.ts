@@ -412,6 +412,21 @@ export const corrections: CourseCorrections = {
         "hallucinations"
       ],
       "explanation": "On parle d’hallucination : le modèle génère un texte plausible mais inexact. D’où la nécessité de vérifier les réponses importantes."
+    },
+    "qii-q45": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "Un service externe peut conserver ce qu’on lui envoie : utilisez un outil autorisé ou anonymisez.",
+      "whyWrong": {
+        "a": "Il les traite sans aucune difficulté.",
+        "d": "La longueur ne crée aucun risque ici.",
+        "b": "Le service le lit pour répondre."
+      }
+    },
+    "qii-q46": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Un modèle peut inventer des références crédibles : vérifiez-les à la source officielle."
     }
   },
 };

@@ -372,6 +372,21 @@ export const corrections: CourseCorrections = {
         "continuing professional development"
       ],
       "explanation": "Continuing education (training credits, conferences, publications) is required by many bodies to keep the title."
+    },
+    "rpf-q41": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "Active spaced recall anchors better than passive re-reading and exposes the gaps.",
+      "whyWrong": {
+        "a": "Re-reading mostly gives an illusion.",
+        "d": "Highlighting forces no recall at all.",
+        "c": "Colour has no effect on memory."
+      }
+    },
+    "rpf-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "It is cheating that breaks the candidate agreement and can get the certification revoked."
     }
   },
 };

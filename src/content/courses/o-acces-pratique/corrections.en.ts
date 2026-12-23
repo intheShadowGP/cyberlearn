@@ -405,6 +405,21 @@ export const corrections: CourseCorrections = {
         "4625"
       ],
       "explanation": "Event 4625 records a failed logon; a series of 4625 followed by a 4624 suggests a successful brute force."
+    },
+    "opr-q44": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Being signed in is not enough: the server must check the resource belongs to the requester.",
+      "whyWrong": {
+        "c": "Bob is properly identified by the app.",
+        "a": "Encryption does not decide any rights.",
+        "b": "It filters no access request whatsoever."
+      }
+    },
+    "opr-q45": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "All actions carry one name: create individual accounts with the rights each person needs."
     }
   },
 };

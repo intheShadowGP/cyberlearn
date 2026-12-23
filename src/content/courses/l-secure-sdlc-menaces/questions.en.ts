@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "sds-q41",
+    "prompt": "Which STRIDE threat applies here?",
+    "skills": [
+      "sd-stride"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "User -> API: “transfer done”\nNo record of who requested it"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Elevation of privilege"
+      },
+      {
+        "id": "b",
+        "text": "Repudiation"
+      },
+      {
+        "id": "c",
+        "text": "Denial of service"
+      },
+      {
+        "id": "d",
+        "text": "Information disclosure"
+      }
+    ]
+  },
+  {
+    "id": "sds-q42",
+    "prompt": "This threshold is realistic to start tomorrow.",
+    "skills": [
+      "sd-portes"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Quality gate: block on any alert, 4,000 legacy alerts"
+    },
+    "type": "truefalse"
   }
 ];

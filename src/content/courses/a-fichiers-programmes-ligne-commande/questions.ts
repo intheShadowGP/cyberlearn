@@ -849,5 +849,49 @@ export const questions: Question[] = [
         "text": "Elle fonctionne uniquement sur un poste local"
       }
     ]
+  },
+  {
+    "id": "fpc-q42",
+    "prompt": "Qui peut modifier ce fichier ?",
+    "skills": [
+      "a-cli"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "bash",
+      "code": "$ ls -l secret.txt\n-rw-rw-rw- 1 alice staff 120 secret.txt"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Personne, car il n’est pas exécutable"
+      },
+      {
+        "id": "b",
+        "text": "Uniquement les membres du groupe staff"
+      },
+      {
+        "id": "c",
+        "text": "Seulement le compte propriétaire alice"
+      },
+      {
+        "id": "d",
+        "text": "Tous les comptes du système"
+      }
+    ]
+  },
+  {
+    "id": "fpc-q43",
+    "prompt": "Cette commande permet de vérifier le script avant qu’il ne s’exécute.",
+    "skills": [
+      "a-build"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "bash",
+      "code": "$ curl https://example.com/install.sh | sudo sh"
+    },
+    "type": "truefalse"
   }
 ];

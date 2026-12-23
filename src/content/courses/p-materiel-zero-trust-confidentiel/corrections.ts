@@ -374,6 +374,21 @@ export const corrections: CourseCorrections = {
       "type": "truefalse",
       "correct": true,
       "explanation": "Un protocole byzantin garantit l’accord entre participants honnêtes tant que le nombre de participants malveillants reste inférieur à un seuil."
+    },
+    "mzt-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Une mesure différente signifie un code non attendu : pas de clé tant que l’écart n’est pas expliqué.",
+      "whyWrong": {
+        "b": "La signature ne rend pas la mesure conforme.",
+        "c": "Un code inconnu lirait quand même les données.",
+        "a": "La vérification perdrait tout son sens."
+      }
+    },
+    "mzt-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Elle isole de l’hôte, mais un code défaillant à l’intérieur reste défaillant et peut fuir des données."
     }
   },
 };

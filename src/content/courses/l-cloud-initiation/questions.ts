@@ -901,5 +901,49 @@ export const questions: Question[] = [
     "difficulty": 1,
     "type": "short",
     "placeholder": "sigle"
+  },
+  {
+    "id": "cin-q44",
+    "prompt": "Quel réglage adopter ?",
+    "skills": [
+      "l-ini-stockage"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Partage : « Toute personne avec le lien »\nContenu : contrats clients"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Laisser ainsi mais changer le nom du dossier"
+      },
+      {
+        "id": "b",
+        "text": "Limiter l’accès à des personnes nommées"
+      },
+      {
+        "id": "c",
+        "text": "Ajouter une note demandant la discrétion"
+      },
+      {
+        "id": "d",
+        "text": "Envoyer le lien à moins de monde"
+      }
+    ]
+  },
+  {
+    "id": "cin-q45",
+    "prompt": "Ce compte reste protégé si seul le mot de passe est volé.",
+    "skills": [
+      "l-ini-comptes"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Connexion : mot de passe + code de l’application"
+    },
+    "type": "truefalse"
   }
 ];

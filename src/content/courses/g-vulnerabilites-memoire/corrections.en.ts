@@ -373,6 +373,21 @@ export const corrections: CourseCorrections = {
         "A gradual migration to a safe language or modern C++ is considered."
       ],
       "explanation": "Effective remediation combines immediate mitigation and the durable removal of the defect class."
+    },
+    "mem-q42": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "After free the pointer refers to reusable memory, so writing there corrupts other data.",
+      "whyWrong": {
+        "c": "The memory is precisely being freed here.",
+        "a": "No arithmetic is performed on len.",
+        "b": "No file appears anywhere in this excerpt."
+      }
+    },
+    "mem-q43": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "They complicate exploitation without removing the flaw, which can still crash or be bypassed."
     }
   },
 };

@@ -28,6 +28,6 @@ export const meta: CourseMeta = {
     { id: 'c-investigation-live', label: 'Investigation en direct et rootkits', level: 4 },
   ],
   sectionCount: 6,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 12,
 };

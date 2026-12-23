@@ -805,5 +805,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "mem-q42",
+    "prompt": "Quelle catégorie de défaut montre ce code ?",
+    "skills": [
+      "g-mem-vulns"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "c",
+      "code": "free(buf);\n...\nbuf->len = 0;"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Un dépassement d’entier sur la longueur"
+      },
+      {
+        "id": "b",
+        "text": "Une lecture d’un fichier non autorisé"
+      },
+      {
+        "id": "c",
+        "text": "Une fuite de mémoire jamais récupérée"
+      },
+      {
+        "id": "d",
+        "text": "Une utilisation de mémoire après libération"
+      }
+    ]
+  },
+  {
+    "id": "mem-q43",
+    "prompt": "Ces protections rendent inutile la correction d’un dépassement de tampon.",
+    "skills": [
+      "g-mem-protect"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "ASLR activé, DEP activé"
+    },
+    "type": "truefalse"
   }
 ];

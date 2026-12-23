@@ -402,6 +402,21 @@ export const corrections: CourseCorrections = {
         "sbom"
       ],
       "explanation": "An SBOM (Software Bill of Materials) lists components and their versions, making it quick to tell whether an announced vulnerability concerns the product."
+    },
+    "dso-q44": {
+      "type": "single",
+      "correct": "a",
+      "explanation": "An outside contribution can run install scripts and steal the token: split the workflows.",
+      "whyWrong": {
+        "b": "Slowness does not expose any secret.",
+        "c": "They are exactly what triggers it.",
+        "d": "Duration is not the issue shown."
+      }
+    },
+    "dso-q45": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "“npm ci” follows the lock strictly and fails on mismatch, which keeps builds reproducible."
     }
   },
 };

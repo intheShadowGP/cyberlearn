@@ -888,5 +888,49 @@ export const questions: Question[] = [
         "text": "The file is readable by all users"
       }
     ]
+  },
+  {
+    "id": "lnx-q45",
+    "prompt": "What does the “s” in these permissions mean?",
+    "skills": [
+      "c-perm-special"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "bash",
+      "code": "$ ls -l /usr/local/bin/tool\n-rwsr-xr-x 1 root root 9000 tool"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "The program runs with the rights of root"
+      },
+      {
+        "id": "b",
+        "text": "The file is just a symbolic link of the system"
+      },
+      {
+        "id": "c",
+        "text": "Only root is able to launch this program"
+      },
+      {
+        "id": "d",
+        "text": "The file is stored in encrypted form"
+      }
+    ]
+  },
+  {
+    "id": "lnx-q46",
+    "prompt": "This sudoers line respects least privilege.",
+    "skills": [
+      "c-users-sudo"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "alice ALL=(ALL) NOPASSWD: ALL"
+    },
+    "type": "truefalse"
   }
 ];

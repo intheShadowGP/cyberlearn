@@ -367,6 +367,21 @@ export const corrections: CourseCorrections = {
         "cvss"
       ],
       "explanation": "CVSS gives a score from 0 to 10 based on criteria such as ease of exploitation and impact; it is interpreted with the context."
+    },
+    "pra-q41": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "The user picks the file that runs: use an allow list of the permitted pages instead.",
+      "whyWrong": {
+        "b": "PHP manages the string memory here.",
+        "a": "No hashing is involved in this code.",
+        "d": "DNS appears nowhere in this line."
+      }
+    },
+    "pra-q42": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "It targets one example, not the cause: countless variants pass, so parameterise the queries."
     }
   },
 };

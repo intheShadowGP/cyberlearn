@@ -930,5 +930,49 @@ export const questions: Question[] = [
     "difficulty": 1,
     "type": "short",
     "placeholder": "command"
+  },
+  {
+    "id": "jfi-q45",
+    "prompt": "What do these two matching hashes show?",
+    "skills": [
+      "j-ini-integrite"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Disk image: SHA-256 = a41f...\nWorking copy: SHA-256 = a41f..."
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "The disk holds no malicious program at all"
+      },
+      {
+        "id": "b",
+        "text": "The original disk was wiped afterwards"
+      },
+      {
+        "id": "c",
+        "text": "The copy is identical to the original image"
+      },
+      {
+        "id": "d",
+        "text": "The image is encrypted from end to end"
+      }
+    ]
+  },
+  {
+    "id": "jfi-q46",
+    "prompt": "The first thing to do is open the suspicious files to look.",
+    "skills": [
+      "j-ini-preuve"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Computer switched on, incident ongoing"
+    },
+    "type": "truefalse"
   }
 ];

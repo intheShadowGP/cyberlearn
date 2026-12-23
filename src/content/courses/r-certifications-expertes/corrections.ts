@@ -374,6 +374,21 @@ export const corrections: CourseCorrections = {
         "le risque résiduel"
       ],
       "explanation": "Le risque résiduel est documenté et accepté explicitement par la direction ou le propriétaire du risque."
+    },
+    "rce-q42": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Les mots comme « premier » demandent l’ordre des étapes : on confirme et qualifie avant d’agir.",
+      "whyWrong": {
+        "b": "La technicité ne donne pas la priorité.",
+        "c": "Le coût n’indique pas la bonne étape.",
+        "a": "La longueur n’est pas un critère fiable."
+      }
+    },
+    "rce-q43": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Les certifications expertes reconnues ont des prérequis : vérifiez auprès de l’organisme certificateur."
     }
   },
 };

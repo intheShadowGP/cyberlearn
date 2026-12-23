@@ -837,5 +837,49 @@ export const questions: Question[] = [
     "difficulty": 3,
     "type": "short",
     "placeholder": "sigle"
+  },
+  {
+    "id": "cav-q41",
+    "prompt": "Où bloquer au mieux cette configuration ?",
+    "skills": [
+      "l-adv-policy"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "resource \"bucket\" \"logs\" {\n  public_access = true\n}"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Après une plainte d’un utilisateur"
+      },
+      {
+        "id": "b",
+        "text": "Nulle part, les journaux sont sans valeur"
+      },
+      {
+        "id": "c",
+        "text": "Dans le pipeline, avant le déploiement"
+      },
+      {
+        "id": "d",
+        "text": "Dans un audit manuel chaque année"
+      }
+    ]
+  },
+  {
+    "id": "cav-q42",
+    "prompt": "Conserver cette clé longue durée est la meilleure option.",
+    "skills": [
+      "l-adv-identite"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Clé d’accès statique créée en 2022, utilisée par la CI"
+    },
+    "type": "truefalse"
   }
 ];

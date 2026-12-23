@@ -375,6 +375,21 @@ export const corrections: CourseCorrections = {
         "A decision table or templates are recommended."
       ],
       "explanation": "Several notifications may apply: they must be distinguished and prepared in advance."
+    },
+    "nis-q41": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "The directive sets a 24-hour warning, a 72-hour notification and a report within a month.",
+      "whyWrong": {
+        "b": "The final report comes much later.",
+        "d": "That would far exceed the rule.",
+        "a": "A significant incident is still reported."
+      }
+    },
+    "nis-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "The directive asks management to approve measures, oversee them and follow training."
     }
   },
 };

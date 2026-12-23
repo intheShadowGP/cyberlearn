@@ -405,6 +405,21 @@ export const corrections: CourseCorrections = {
         "c": "The system does not encrypt files at creation.",
         "a": "Umask has no link with deleting files."
       }
+    },
+    "lnx-q45": {
+      "type": "single",
+      "correct": "a",
+      "explanation": "The setuid bit runs the program as its owner, so a flaw in it hands over root privileges.",
+      "whyWrong": {
+        "b": "A link would start with the letter “l”.",
+        "d": "Permissions indicate no encryption at all.",
+        "c": "Others do have the execute permission."
+      }
+    },
+    "lnx-q46": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "It allows any command as root without a password: one stolen session is enough to own the machine."
     }
   },
 };

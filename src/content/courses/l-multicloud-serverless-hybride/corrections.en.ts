@@ -380,6 +380,21 @@ export const corrections: CourseCorrections = {
         "the secnumcloud"
       ],
       "explanation": "SecNumCloud is ANSSI’s qualification framework for cloud providers. It notably covers protection against extraterritorial laws."
+    },
+    "mch-q41": {
+      "type": "single",
+      "correct": "a",
+      "explanation": "A flaw in image handling would give away the account: limit it to the reads and writes needed.",
+      "whyWrong": {
+        "d": "Memory does not reduce any right.",
+        "c": "Timeouts do not change permissions.",
+        "b": "The risk would simply be doubled."
+      }
+    },
+    "mch-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Remote Desktop open to the whole Internet is attacked constantly: use a bastion or a VPN."
     }
   },
 };

@@ -374,6 +374,21 @@ export const corrections: CourseCorrections = {
         "Security guarantees and proof of deletion are included."
       ],
       "explanation": "The switching rules translate into precise clauses, with security and evidence."
+    },
+    "mrf-q41": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "Map requirements to controls while keeping differences in retention or scope visible.",
+      "whyWrong": {
+        "c": "The work would double for no benefit.",
+        "d": "The other one still applies in full.",
+        "a": "Nothing announces any such replacement."
+      }
+    },
+    "mrf-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Hosting health data for a third party requires HDS certification, beyond ISO 27001."
     }
   },
 };

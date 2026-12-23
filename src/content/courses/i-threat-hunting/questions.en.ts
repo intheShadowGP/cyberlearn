@@ -842,5 +842,49 @@ export const questions: Question[] = [
         "text": "Disabling the whole SIEM while testing the rule"
       }
     ]
+  },
+  {
+    "id": "hunt-q42",
+    "prompt": "Which hunting hypothesis should be raised?",
+    "skills": [
+      "i-hunt-network"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Host -> 203.0.113.80:443 every 60 s\nFixed size, day and night"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "A fault in the host’s network cable"
+      },
+      {
+        "id": "b",
+        "text": "A beacon calling a command server"
+      },
+      {
+        "id": "c",
+        "text": "Ordinary web browsing by the user"
+      },
+      {
+        "id": "d",
+        "text": "A print job sent over and over"
+      }
+    ]
+  },
+  {
+    "id": "hunt-q43",
+    "prompt": "This hypothesis is enough to start an effective hunt.",
+    "skills": [
+      "i-hunt-method"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Hypothesis: “there may be something odd”"
+    },
+    "type": "truefalse"
   }
 ];

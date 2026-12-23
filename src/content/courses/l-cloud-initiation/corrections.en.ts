@@ -403,6 +403,21 @@ export const corrections: CourseCorrections = {
         "mfa"
       ],
       "explanation": "Multi-factor authentication protects the account with unlimited rights: enable it before any other setting and avoid using it day to day."
+    },
+    "cin-q44": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "An open link travels freely: name the recipients and set an expiry date on the share.",
+      "whyWrong": {
+        "a": "The link keeps on working.",
+        "d": "It can be forwarded with no control.",
+        "c": "A note blocks no access whatsoever."
+      }
+    },
+    "cin-q45": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "The attacker lacks the second factor, although real-time phishing remains a possibility."
     }
   },
 };

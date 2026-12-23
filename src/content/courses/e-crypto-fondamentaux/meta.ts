@@ -27,6 +27,6 @@ export const meta: CourseMeta = {
     { id: 'e-base-pratiques', label: 'Bonnes pratiques et erreurs à éviter', level: 1 },
   ],
   sectionCount: 6,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 10,
 };

@@ -376,6 +376,21 @@ export const corrections: CourseCorrections = {
         "Un test automatisé de non-régression et une mesure de détection sont proposés."
       ],
       "explanation": "Corriger la route ne dit pas si elle a été exploitée : la rétro-analyse des journaux et le test de non-régression complètent la correction."
+    },
+    "acc-q41": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "Une SSRF utilise le serveur pour atteindre des adresses internes, dont les métadonnées cloud et leurs secrets.",
+      "whyWrong": {
+        "b": "Cette adresse n’est pas sur Internet.",
+        "d": "Le chemin ne désigne aucune image.",
+        "a": "La demande ne fait qu’une lecture."
+      }
+    },
+    "acc-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Il manque Secure, HttpOnly et SameSite : il peut circuler en clair ou être lu par un script injecté."
     }
   },
 };

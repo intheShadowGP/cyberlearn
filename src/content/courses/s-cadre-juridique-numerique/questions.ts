@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "cjn-q41",
+    "prompt": "Quelle différence d’application retenir ?",
+    "skills": [
+      "s-hierarchie"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Texte A : règlement de l’Union européenne\nTexte B : directive de l’Union européenne"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Le B prime toujours sur le A en cas de conflit"
+      },
+      {
+        "id": "b",
+        "text": "Le A s’applique directement, le B se transpose"
+      },
+      {
+        "id": "c",
+        "text": "Le A ne concerne que les administrations"
+      },
+      {
+        "id": "d",
+        "text": "Le A est facultatif et le B obligatoire"
+      }
+    ]
+  },
+  {
+    "id": "cjn-q42",
+    "prompt": "Cette affirmation constitue une preuve recevable en audit.",
+    "skills": [
+      "s-preuves"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Preuve de conformité : « nous faisons attention »"
+    },
+    "type": "truefalse"
   }
 ];

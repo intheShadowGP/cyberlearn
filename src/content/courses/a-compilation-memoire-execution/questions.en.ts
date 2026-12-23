@@ -872,5 +872,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "exec-q41",
+    "prompt": "What can you deduce from this output before running anything?",
+    "skills": [
+      "a-fmt"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "$ file inconnu\ninconnu: ELF 64-bit LSB executable, x86-64, statically linked, stripped"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "A Windows program that depends on DLLs"
+      },
+      {
+        "id": "b",
+        "text": "An interpreted script readable as plain text"
+      },
+      {
+        "id": "c",
+        "text": "A self-contained Linux binary without symbols"
+      },
+      {
+        "id": "d",
+        "text": "A safe file since it is statically linked"
+      }
+    ]
+  },
+  {
+    "id": "exec-q42",
+    "prompt": "This message proves that an attack is under way.",
+    "skills": [
+      "a-mem"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Segmentation fault (core dumped)"
+    },
+    "type": "truefalse"
   }
 ];

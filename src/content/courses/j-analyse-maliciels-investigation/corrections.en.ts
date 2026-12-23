@@ -376,6 +376,21 @@ export const corrections: CourseCorrections = {
         "b": "Nothing allows asserting this.",
         "a": "Removing everything is not proportionate."
       }
+    },
+    "ami-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "AutoOpen runs on opening and calls PowerShell: analyse the command in an isolated environment.",
+      "whyWrong": {
+        "b": "No protection is reported here at all.",
+        "a": "An invoice has no need to start PowerShell.",
+        "c": "It runs whenever macros are enabled."
+      }
+    },
+    "ami-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "The sample could reach real machines: isolate the network or simulate the services instead."
     }
   },
 };

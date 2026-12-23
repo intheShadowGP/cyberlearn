@@ -843,5 +843,49 @@ export const questions: Question[] = [
         "text": "Speeding up server startup"
       }
     ]
+  },
+  {
+    "id": "jfm-q41",
+    "prompt": "What does the second line suggest?",
+    "skills": [
+      "j-artefacts-linux"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "$ cat ~/.ssh/authorized_keys\nssh-ed25519 AAAA... alice@pc\nssh-rsa BBBB... root@unknown-vps"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Alice’s private key stored a second time"
+      },
+      {
+        "id": "b",
+        "text": "A normal trace left by an update"
+      },
+      {
+        "id": "c",
+        "text": "A setting of the local firewall"
+      },
+      {
+        "id": "d",
+        "text": "Persistent access added by a third party"
+      }
+    ]
+  },
+  {
+    "id": "jfm-q42",
+    "prompt": "An empty history proves nobody typed any command.",
+    "skills": [
+      "j-integrite-linux"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "$ history\n(empty file, server in use for a year)"
+    },
+    "type": "truefalse"
   }
 ];

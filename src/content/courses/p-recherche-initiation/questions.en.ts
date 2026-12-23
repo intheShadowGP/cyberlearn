@@ -835,5 +835,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "hyphenated word"
+  },
+  {
+    "id": "pri-q42",
+    "prompt": "What does this observation illustrate?",
+    "skills": [
+      "p-ini-fuzz"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Input: “2026-13-45”\nResult: the program crashes"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "A program that was surely hacked before"
+      },
+      {
+        "id": "b",
+        "text": "Some physically defective hardware"
+      },
+      {
+        "id": "c",
+        "text": "A password discovered purely by chance"
+      },
+      {
+        "id": "d",
+        "text": "An unexpected input reveals a defect"
+      }
+    ]
+  },
+  {
+    "id": "pri-q43",
+    "prompt": "This file may state how to report a flaw to the owner.",
+    "skills": [
+      "p-ini-divulgation"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "You find a security.txt file on a website"
+    },
+    "type": "truefalse"
   }
 ];

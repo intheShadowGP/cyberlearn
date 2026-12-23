@@ -148,4 +148,6 @@ export const bank: BankItem[] = [
     w: { 3: 'C’est inacceptable.' } },
   { id: 'rpp-q40', t: 'short', d: 2, s: ['r-pp-ethique'], p: 'Quel mot désigne l’ensemble des systèmes que l’on a le droit de tester dans une mission ? (un mot)', a: ['périmètre', 'perimetre', 'le périmètre', 'scope'], ph: 'un mot',
     e: 'Le périmètre fixe ce qui peut être testé : en sortir engage la responsabilité du testeur.' },
+  {"id":"rpp-q42","t":"single","d":2,"s":["r-pp-notes"],"p":"Que manque-t-il pour que la note serve au rapport ?","ctx":{"lang":"text","code":"Note : « exploit OK sur la machine 3 »"},"o":["La commande exacte, la preuve et l’heure","Une phrase exprimant sa satisfaction personnelle","La marque de l’ordinateur utilisé pour l’examen","Le nombre total de machines de l’examen"],"w":{"1":"Elle n’aide pas à reproduire le résultat.","2":"La marque n’a pas d’utilité ici.","3":"Ce nombre ne documente aucune preuve."},"e":"Sans commande ni preuve horodatée, l’étape ne peut être ni reproduite ni notée."},
+  {"id":"rpp-q43","t":"truefalse","d":2,"s":["r-pp-methodo"],"p":"Changer de cible est une bonne décision de gestion du temps.","ctx":{"lang":"text","code":"3 heures bloquées sur la même piste, 4 machines restantes"},"v":true,"e":"Une limite de temps par piste évite de tout perdre sur un point ; on y revient avec un regard neuf."},
 ];

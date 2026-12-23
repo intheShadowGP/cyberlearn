@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "dor-q41",
+    "prompt": "What process does DORA expect?",
+    "skills": [
+      "do-incidents"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Bank: payments unavailable for 4 hours,\nmany customers affected"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Notify only if some data has leaked out"
+      },
+      {
+        "id": "b",
+        "text": "Classify the incident and notify if major"
+      },
+      {
+        "id": "c",
+        "text": "Wait for the annual report to mention it"
+      },
+      {
+        "id": "d",
+        "text": "Leave the IT provider to make the decision"
+      }
+    ]
+  },
+  {
+    "id": "dor-q42",
+    "prompt": "This contract meets DORA expectations for a critical function.",
+    "skills": [
+      "do-tiers"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Critical cloud contract: no audit and no exit clause"
+    },
+    "type": "truefalse"
   }
 ];

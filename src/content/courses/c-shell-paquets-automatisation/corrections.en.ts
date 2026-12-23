@@ -374,6 +374,21 @@ export const corrections: CourseCorrections = {
       "whyWrong": {
         "a": "An immediate reboot destroys the elements that would have helped to understand."
       }
+    },
+    "csh-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "The line becomes “rm -rf /*”: enable “set -u”, quote variables and check their value first.",
+      "whyWrong": {
+        "a": "The shell simply substitutes an empty string.",
+        "c": "The star pattern skips precisely those files.",
+        "b": "The -f option suppresses every question."
+      }
+    },
+    "csh-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "It is readable in the script and sometimes in the process list: use a protected file or a vault."
     }
   },
 };

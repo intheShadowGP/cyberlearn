@@ -29,6 +29,6 @@ export const meta: CourseMeta = {
     { id: 'p-structure', label: 'Fuzzing structuré, différentiel et à état', level: 4 },
   ],
   sectionCount: 7,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 10,
 };

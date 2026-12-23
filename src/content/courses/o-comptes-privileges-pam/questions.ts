@@ -837,5 +837,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "sigle"
+  },
+  {
+    "id": "pam-q41",
+    "prompt": "Quelle solution est la plus adaptée ?",
+    "skills": [
+      "o-secrets"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "deploy.sh :\n  export DB_ADMIN_PASSWORD=\"Ete2025!\""
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Renommer la variable de façon moins claire"
+      },
+      {
+        "id": "b",
+        "text": "Déplacer la ligne à la fin du fichier script"
+      },
+      {
+        "id": "c",
+        "text": "Encoder le mot de passe en base64 dans le script"
+      },
+      {
+        "id": "d",
+        "text": "Lire le secret dans un coffre à l’exécution"
+      }
+    ]
+  },
+  {
+    "id": "pam-q42",
+    "prompt": "Ce fonctionnement réduit la fenêtre d’abus d’un compte compromis.",
+    "skills": [
+      "o-priv-gouvernance"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Droit d’administration accordé 2 heures puis retiré automatiquement"
+    },
+    "type": "truefalse"
   }
 ];

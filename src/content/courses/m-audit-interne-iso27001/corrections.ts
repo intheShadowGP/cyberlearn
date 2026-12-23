@@ -384,6 +384,21 @@ export const corrections: CourseCorrections = {
         "La remontée en revue de direction est mentionnée."
       ],
       "explanation": "Un écart se clôt par une preuve d’efficacité de l’action sur la cause."
+    },
+    "aui-q42": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "Le constat relie un critère, une preuve et l’écart : ici la périodicité n’est pas tenue.",
+      "whyWrong": {
+        "d": "La fréquence prévue n’est pas respectée.",
+        "a": "La preuve et l’exigence sont factuelles.",
+        "b": "Aucun événement dommageable n’est décrit."
+      }
+    },
+    "aui-q43": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "On n’audite pas son propre travail : confiez l’audit à une personne indépendante du processus."
     }
   },
 };

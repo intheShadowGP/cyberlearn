@@ -28,6 +28,6 @@ export const meta: CourseMeta = {
     { id: 'g-exp-programme', label: 'Programme de sécurité du code et gestion des vulnérabilités', level: 4 },
   ],
   sectionCount: 6,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 12,
 };

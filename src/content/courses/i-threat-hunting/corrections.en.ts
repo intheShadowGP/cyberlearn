@@ -382,6 +382,21 @@ export const corrections: CourseCorrections = {
         "d": "Disabling the SIEM removes visibility.",
         "b": "Without control, a mistake isolates healthy machines."
       }
+    },
+    "hunt-q42": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "Regular timing and constant size suggest an automated program; check the process sending it.",
+      "whyWrong": {
+        "c": "A human is never that regular.",
+        "a": "Traffic is in fact flowing very well.",
+        "d": "Port 443 to the Internet is not for printing."
+      }
+    },
+    "hunt-q43": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "A good hypothesis names a technique, the data to query and what would confirm or refute it."
     }
   },
 };

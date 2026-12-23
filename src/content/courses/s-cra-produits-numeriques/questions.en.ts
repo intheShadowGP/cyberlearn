@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "cra-q41",
+    "prompt": "What does the CRA require first?",
+    "skills": [
+      "cr-notif"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Manufacturer: a vulnerability in its router\nis being actively exploited (after September 2026)"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "A single report after one full year"
+      },
+      {
+        "id": "b",
+        "text": "A public advertisement in the press"
+      },
+      {
+        "id": "c",
+        "text": "An early warning within 24 hours"
+      },
+      {
+        "id": "d",
+        "text": "Nothing until a patch is available"
+      }
+    ]
+  },
+  {
+    "id": "cra-q42",
+    "prompt": "This default setting is consistent with secure design.",
+    "skills": [
+      "cr-exigences"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Product sold with the same password “0000” everywhere"
+    },
+    "type": "truefalse"
   }
 ];

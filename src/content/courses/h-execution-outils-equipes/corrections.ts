@@ -373,6 +373,21 @@ export const corrections: CourseCorrections = {
         "Le suivi (actions, responsables, retest, rapport) est décrit."
       ],
       "explanation": "La force d’un exercice Purple Team est de transformer chaque lacune en action mesurable et suivie."
+    },
+    "heo-q41": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "Seul le périmètre écrit est autorisé : signalez l’hôte au commanditaire et attendez un accord.",
+      "whyWrong": {
+        "c": "Un lien apparent ne vaut pas autorisation.",
+        "a": "Ce serait une action hors de tout cadre.",
+        "d": "Un scan léger reste un test non autorisé."
+      }
+    },
+    "heo-q42": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "Il montre une détection manquante : le revoir ensemble permet d’ajouter la source ou la règle absente."
     }
   },
 };

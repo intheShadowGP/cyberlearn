@@ -412,6 +412,21 @@ export const corrections: CourseCorrections = {
         "b": "Les documents ne remplacent pas les contrôles.",
         "c": "La revue périodique reste nécessaire."
       }
+    },
+    "gov-q44": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "L’assurance partage la conséquence financière, mais la responsabilité et la continuité restent à gérer.",
+      "whyWrong": {
+        "b": "La panne reste tout aussi possible.",
+        "d": "Une action financière est bien prise.",
+        "a": "L’assurance ne change pas la probabilité."
+      }
+    },
+    "gov-q45": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Un plan non testé contient souvent des erreurs : exercez-le et corrigez ce qui échoue."
     }
   },
 };

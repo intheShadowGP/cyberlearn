@@ -860,5 +860,49 @@ export const questions: Question[] = [
         "text": "Par un message public sur les réseaux sociaux"
       }
     ]
+  },
+  {
+    "id": "soc-q41",
+    "prompt": "Quelle vérification mener en premier ?",
+    "skills": [
+      "i-triage"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "08:02 alice connexion depuis Paris\n08:19 alice connexion depuis Singapour"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fermer l’alerte comme faux positif"
+      },
+      {
+        "id": "b",
+        "text": "Supprimer le compte sans autre examen"
+      },
+      {
+        "id": "c",
+        "text": "Si un VPN ou un proxy explique le second lieu"
+      },
+      {
+        "id": "d",
+        "text": "Aucune, les voyages sont toujours possibles"
+      }
+    ]
+  },
+  {
+    "id": "soc-q42",
+    "prompt": "Ces deux événements peuvent être quasi simultanés.",
+    "skills": [
+      "i-sources"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Serveur A : 10:00:05 (UTC+2)\nPare-feu : 08:00:07 (UTC)"
+    },
+    "type": "truefalse"
   }
 ];

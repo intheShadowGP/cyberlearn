@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "cri-q41",
+    "prompt": "What should the lead do at 09:20?",
+    "skills": [
+      "cr-bascule"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "09:00 one computer encrypted\n09:20 twelve servers encrypted, directory hit"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tell the press the cause straight away"
+      },
+      {
+        "id": "b",
+        "text": "Handle it as an ordinary ticket"
+      },
+      {
+        "id": "c",
+        "text": "Wait until tomorrow for more hindsight"
+      },
+      {
+        "id": "d",
+        "text": "Activate the crisis unit"
+      }
+    ]
+  },
+  {
+    "id": "cri-q42",
+    "prompt": "This email remains the right channel to coordinate.",
+    "skills": [
+      "cr-comm"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Planned crisis channel: company email (compromised)"
+    },
+    "type": "truefalse"
   }
 ];

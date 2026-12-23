@@ -771,5 +771,49 @@ export const questions: Question[] = [
     "difficulty": 3,
     "type": "short",
     "placeholder": "acronym"
+  },
+  {
+    "id": "crypt-q41",
+    "prompt": "Which fix should this server receive?",
+    "skills": [
+      "e-tls-config"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Protocol: TLS 1.0\nSuite: RSA with 3DES"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Add a redirect towards a help page"
+      },
+      {
+        "id": "b",
+        "text": "Change the listening port of the web service"
+      },
+      {
+        "id": "c",
+        "text": "Lengthen the certificate validity period"
+      },
+      {
+        "id": "d",
+        "text": "Require TLS 1.2 or 1.3 with modern suites"
+      }
+    ]
+  },
+  {
+    "id": "crypt-q42",
+    "prompt": "It is safe to bypass this warning on a banking website.",
+    "skills": [
+      "e-pki-tls"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "NET::ERR_CERT_AUTHORITY_INVALID"
+    },
+    "type": "truefalse"
   }
 ];

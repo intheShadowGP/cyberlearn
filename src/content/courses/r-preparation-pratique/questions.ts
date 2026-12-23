@@ -835,5 +835,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "un mot"
+  },
+  {
+    "id": "rpp-q42",
+    "prompt": "Que manque-t-il pour que la note serve au rapport ?",
+    "skills": [
+      "r-pp-notes"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Note : « exploit OK sur la machine 3 »"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Une phrase exprimant sa satisfaction personnelle"
+      },
+      {
+        "id": "b",
+        "text": "La commande exacte, la preuve et l’heure"
+      },
+      {
+        "id": "c",
+        "text": "Le nombre total de machines de l’examen"
+      },
+      {
+        "id": "d",
+        "text": "La marque de l’ordinateur utilisé pour l’examen"
+      }
+    ]
+  },
+  {
+    "id": "rpp-q43",
+    "prompt": "Changer de cible est une bonne décision de gestion du temps.",
+    "skills": [
+      "r-pp-methodo"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "3 heures bloquées sur la même piste, 4 machines restantes"
+    },
+    "type": "truefalse"
   }
 ];

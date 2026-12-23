@@ -26,6 +26,6 @@ export const meta: CourseMeta = {
     { id: 'p-pra-correction', label: 'Correctifs, non-régression et rapport de vulnérabilité', level: 2 },
   ],
   sectionCount: 8,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 10,
 };

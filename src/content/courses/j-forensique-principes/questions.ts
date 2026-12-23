@@ -909,5 +909,49 @@ export const questions: Question[] = [
     "difficulty": 1,
     "type": "short",
     "placeholder": "commande"
+  },
+  {
+    "id": "for-q44",
+    "prompt": "Dans quel ordre collecter ?",
+    "skills": [
+      "j-memoire"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Machine allumée : mémoire, connexions, disque"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Peu importe, rien ne disparaît"
+      },
+      {
+        "id": "b",
+        "text": "Les sauvegardes, puis rien d’autre"
+      },
+      {
+        "id": "c",
+        "text": "Mémoire et connexions, puis le disque"
+      },
+      {
+        "id": "d",
+        "text": "Le disque, puis la mémoire et le réseau"
+      }
+    ]
+  },
+  {
+    "id": "for-q45",
+    "prompt": "Cette précision a sa place dans un rapport.",
+    "skills": [
+      "j-rapport"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "« Heure observée en UTC ; l’horloge du poste avançait de 3 min. »"
+    },
+    "type": "truefalse"
   }
 ];

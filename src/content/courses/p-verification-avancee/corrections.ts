@@ -369,6 +369,21 @@ export const corrections: CourseCorrections = {
         "partition réseau"
       ],
       "explanation": "Une partition réseau oblige à arbitrer entre disponibilité et cohérence : chaque groupe peut continuer de répondre au risque de diverger."
+    },
+    "pva-q41": {
+      "type": "single",
+      "correct": "a",
+      "explanation": "Le chemin se traduit en équation, ici x = 101, qu’un solveur résout directement.",
+      "whyWrong": {
+        "b": "C’est le principe d’un fuzzing aveugle.",
+        "d": "Elle les collecte au contraire avec soin.",
+        "c": "Le programme reste analysé sans modification."
+      }
+    },
+    "pva-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Une preuve ne vaut que sous ses hypothèses : ce cas n’est pas couvert et doit être modélisé."
     }
   },
 };

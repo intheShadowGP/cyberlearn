@@ -363,6 +363,21 @@ export const corrections: CourseCorrections = {
         "Proposes preventive measures (multifactor, lockout, log collection)."
       ],
       "explanation": "An isolated event says little; it is the sequence, the source and what follows the logon that allow concluding."
+    },
+    "dwf-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "A guest administrator gives full rights to anyone: remove it from the group and disable it.",
+      "whyWrong": {
+        "a": "That is the right setting for daily use.",
+        "c": "No number of accounts is required.",
+        "b": "Ordering has no effect on any rights."
+      }
+    },
+    "dwf-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Antivirus does not patch flaws: without updates they have stayed exploitable for months."
     }
   },
 };

@@ -415,6 +415,21 @@ export const corrections: CourseCorrections = {
         "the principle of least privilege"
       ],
       "explanation": "Least privilege limits the impact of a compromise: an identity can only do what its role requires."
+    },
+    "cl-q45": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "Both stars give administrator rights: list only the actions and resources really needed.",
+      "whyWrong": {
+        "a": "The star covers writing as well.",
+        "b": "Nothing limits it to billing.",
+        "d": "It grants far more than signing in."
+      }
+    },
+    "cl-q46": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "In IaaS the customer manages the guest system, so patching it is the customer’s own duty."
     }
   },
 };

@@ -840,5 +840,49 @@ export const questions: Question[] = [
         "text": "The minimized input that reproduces the defect"
       }
     ]
+  },
+  {
+    "id": "fz-q41",
+    "prompt": "How should these results be handled?",
+    "skills": [
+      "p-triage"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "ASan: heap-buffer-overflow\n500 crashes, identical call stack"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Publish the crashing input straight away"
+      },
+      {
+        "id": "b",
+        "text": "Ignore them as they repeat far too often"
+      },
+      {
+        "id": "c",
+        "text": "Open 500 tickets, one for each crash seen"
+      },
+      {
+        "id": "d",
+        "text": "Group them as one defect and minimise it"
+      }
+    ]
+  },
+  {
+    "id": "fz-q42",
+    "prompt": "You may exploit it further to convince the vendor it is serious.",
+    "skills": [
+      "p-disclosure"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Flaw found at a third party, no testing authorisation"
+    },
+    "type": "truefalse"
   }
 ];

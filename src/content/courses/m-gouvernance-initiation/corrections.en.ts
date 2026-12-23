@@ -401,6 +401,21 @@ export const corrections: CourseCorrections = {
         "to transfer"
       ],
       "explanation": "Transferring a risk means shifting all or part of its consequences to a third party (insurance, provider); overall responsibility stays with the organization."
+    },
+    "mgi-q44": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "A “1” replaces the “l”, with urgency and secrecy: verify elsewhere before any transfer.",
+      "whyWrong": {
+        "a": "Good writing guarantees nothing at all.",
+        "b": "Brevity is not a reliable clue.",
+        "c": "Anyone can write that title."
+      }
+    },
+    "mgi-q45": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Reporting quickly allows changing the password and blocking access before damage is done."
     }
   },
 };

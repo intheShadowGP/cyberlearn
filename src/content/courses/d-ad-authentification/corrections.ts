@@ -364,6 +364,21 @@ export const corrections: CourseCorrections = {
         "Propose de retirer le droit et de réserver la modification à un groupe restreint."
       ],
       "explanation": "Les droits sur les objets de l’annuaire créent des chemins d’attaque invisibles dans les listes de groupes : on les audite autant que les appartenances."
+    },
+    "ad-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Des demandes massives de tickets en RC4 visent à casser hors ligne les mots de passe des comptes de service.",
+      "whyWrong": {
+        "a": "Elle ne demande pas tant de tickets à la fois.",
+        "c": "La réplication produit d’autres types d’événements.",
+        "b": "Aucun mot de passe n’est modifié ici."
+      }
+    },
+    "ad-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Elle signale un écart d’horloge trop grand : Kerberos exige des heures synchronisées entre les machines."
     }
   },
 };

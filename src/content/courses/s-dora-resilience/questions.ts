@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "dor-q41",
+    "prompt": "Quelle est la démarche attendue par DORA ?",
+    "skills": [
+      "do-incidents"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Banque : paiements indisponibles 4 heures,\nnombreux clients touchés"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Notifier seulement si des données ont fuité"
+      },
+      {
+        "id": "b",
+        "text": "Classer l’incident et notifier s’il est majeur"
+      },
+      {
+        "id": "c",
+        "text": "Attendre le rapport annuel pour en parler"
+      },
+      {
+        "id": "d",
+        "text": "Laisser le prestataire informatique décider"
+      }
+    ]
+  },
+  {
+    "id": "dor-q42",
+    "prompt": "Ce contrat répond aux attentes de DORA pour une fonction critique.",
+    "skills": [
+      "do-tiers"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Contrat cloud critique : aucune clause d’audit ni de sortie"
+    },
+    "type": "truefalse"
   }
 ];

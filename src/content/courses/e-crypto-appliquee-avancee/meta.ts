@@ -40,6 +40,6 @@ export const meta: CourseMeta = {
     { id: 'e-exp-avancees', label: 'Primitives avancées et leurs limites', level: 4 },
   ],
   sectionCount: 6,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 12,
 };

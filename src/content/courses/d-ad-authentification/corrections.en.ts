@@ -363,6 +363,21 @@ export const corrections: CourseCorrections = {
         "Proposes removing the right and reserving modification to a restricted group."
       ],
       "explanation": "Rights on directory objects create attack paths invisible in group lists: they are audited as much as memberships."
+    },
+    "ad-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Mass RC4 ticket requests aim to crack service account passwords offline, so investigate them.",
+      "whyWrong": {
+        "a": "It does not request so many tickets at once.",
+        "c": "Replication produces other kinds of events.",
+        "b": "No password is being changed here."
+      }
+    },
+    "ad-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "It reports too large a clock skew: Kerberos requires synchronised time between the machines."
     }
   },
 };

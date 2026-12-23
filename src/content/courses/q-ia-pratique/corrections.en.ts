@@ -400,6 +400,21 @@ export const corrections: CourseCorrections = {
         "regression test"
       ],
       "explanation": "A versioned test set is replayed at every change of model, instructions or data; every real incident becomes a new case."
+    },
+    "qip-q44": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "Share the minimum; a token that has already circulated should also be revoked at once.",
+      "whyWrong": {
+        "d": "The token could be reused elsewhere.",
+        "a": "Translation keeps the secret intact.",
+        "b": "An instruction guarantees no deletion."
+      }
+    },
+    "qip-q45": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Three tries say nothing of rare cases: build a representative set that includes traps."
     }
   },
 };

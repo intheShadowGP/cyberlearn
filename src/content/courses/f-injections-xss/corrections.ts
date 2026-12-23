@@ -421,6 +421,21 @@ export const corrections: CourseCorrections = {
         "requêtes préparées"
       ],
       "explanation": "Une requête paramétrée (ou préparée) sépare la structure de la requête des valeurs : la saisie reste une donnée et ne peut plus modifier la logique de la requête."
+    },
+    "web-q45": {
+      "type": "single",
+      "correct": "a",
+      "explanation": "Le paramètre sépare le code de la donnée : la saisie n’est jamais lue comme du SQL.",
+      "whyWrong": {
+        "d": "Une apostrophe saisie resterait interprétée comme du SQL.",
+        "b": "Une injection courte reste possible.",
+        "c": "La requête resterait modifiable par la saisie."
+      }
+    },
+    "web-q46": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Toute origine et les scripts en ligne sont admis : la politique n’arrête pratiquement rien."
     }
   },
 };

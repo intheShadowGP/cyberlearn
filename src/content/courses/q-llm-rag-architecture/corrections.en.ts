@@ -374,6 +374,21 @@ export const corrections: CourseCorrections = {
         "Rerunning at each change is mentioned."
       ],
       "explanation": "Proof comes from repeatable, quantified tests: rights, indirect injection, exfiltration, consumption, at each change."
+    },
+    "rag-q41": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "Retrieval must filter on the requester’s rights before anything reaches the model.",
+      "whyWrong": {
+        "b": "Length depends on model and prompt.",
+        "d": "Nothing indicates an ingestion refusal.",
+        "a": "Mixing does not affect the language."
+      }
+    },
+    "rag-q42": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "An indexed document is read by the model: control its origin and treat content as untrusted."
     }
   },
 };

@@ -837,5 +837,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "one word"
+  },
+  {
+    "id": "gop-q41",
+    "prompt": "Which one should be fixed first?",
+    "skills": [
+      "m-vulns"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "A: score 9.8, isolated test server\nB: score 7.5, public portal, actively exploited"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "A, because its score is higher"
+      },
+      {
+        "id": "b",
+        "text": "Neither before the annual review"
+      },
+      {
+        "id": "c",
+        "text": "B, exposed and already exploited"
+      },
+      {
+        "id": "d",
+        "text": "A and B together in a year"
+      }
+    ]
+  },
+  {
+    "id": "gop-q42",
+    "prompt": "This inventory is enough to manage vulnerabilities.",
+    "skills": [
+      "m-actifs"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Inventory: last updated three years ago"
+    },
+    "type": "truefalse"
   }
 ];

@@ -408,6 +408,21 @@ export const corrections: CourseCorrections = {
         "ss -tlnp"
       ],
       "explanation": "`ss` is gradually replacing `netstat`: `ss -tln` lists listening TCP ports, `ss -tn` established connections, and `-p` adds the associated process."
+    },
+    "osi-q45": {
+      "type": "single",
+      "correct": "a",
+      "explanation": "The network layer works, so the refusal comes from the port: service stopped or firewall rejecting.",
+      "whyWrong": {
+        "c": "The ping replies show the link works.",
+        "b": "The machine does answer at this address.",
+        "d": "No name is used in either of these commands."
+      }
+    },
+    "osi-q46": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "A RST in answer to a SYN ends the attempt at once: no service accepts connections on that port."
     }
   },
 };

@@ -837,5 +837,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "acronym"
+  },
+  {
+    "id": "pam-q41",
+    "prompt": "Which solution fits best?",
+    "skills": [
+      "o-secrets"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "deploy.sh:\n  export DB_ADMIN_PASSWORD=\"Summer2025!\""
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rename the variable to something obscure"
+      },
+      {
+        "id": "b",
+        "text": "Move the line to the end of the script file"
+      },
+      {
+        "id": "c",
+        "text": "Base64-encode the password inside the script"
+      },
+      {
+        "id": "d",
+        "text": "Read the secret from a vault at run time"
+      }
+    ]
+  },
+  {
+    "id": "pam-q42",
+    "prompt": "This approach narrows the window for abusing a compromised account.",
+    "skills": [
+      "o-priv-gouvernance"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Admin right granted for 2 hours, then removed automatically"
+    },
+    "type": "truefalse"
   }
 ];

@@ -413,6 +413,21 @@ export const corrections: CourseCorrections = {
         "0x02"
       ],
       "explanation": "The three basic exception codes are 01 (illegal function), 02 (illegal data address) and 03 (illegal data value)."
+    },
+    "ics-q45": {
+      "type": "single",
+      "correct": "a",
+      "explanation": "Modbus has no authentication: a write from the office network shows segmentation is failing.",
+      "whyWrong": {
+        "c": "It is precisely its usual TCP port.",
+        "d": "It writes a register into the controller.",
+        "b": "Modbus TCP travels in clear text."
+      }
+    },
+    "ics-q46": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "The middle zone forces a controlled passage, so a compromised computer cannot reach controllers directly."
     }
   },
 };

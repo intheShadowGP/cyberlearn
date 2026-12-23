@@ -356,6 +356,21 @@ export const corrections: CourseCorrections = {
         "L’explication relie ces choix à la protection de la confidentialité (et éventuellement à la vérification d’intégrité)."
       ],
       "explanation": "Chiffrer ne suffit pas : il faut aussi protéger la clé. Envoyer le fichier et le mot de passe par le même canal revient à ne pas chiffrer."
+    },
+    "cfd-q41": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "Base64 change la forme des données pour les transporter : il n’apporte aucune confidentialité.",
+      "whyWrong": {
+        "d": "Base64 se décode en une seule opération.",
+        "c": "Aucune clé n’intervient dans Base64.",
+        "a": "Une signature exige une clé privée."
+      }
+    },
+    "cfd-q42": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "Des empreintes différentes prouvent des contenus différents : ne pas utiliser le fichier et retélécharger."
     }
   },
 };

@@ -153,4 +153,6 @@ export const bank: BankItem[] = [
     w: { 3: 'No bearing on recovery.' } },
   { id: 'mga-q40', t: 'short', d: 2, s: ['m-adv-resilience'], p: 'Which English term designates the exercise where a team simulates a realistic adversary to test detection and response? (two words)', a: ['red team', 'red teaming', 'a red team'], ph: 'two words',
     e: 'A red team conducts, within an authorized and agreed framework, a realistic attack scenario to test the organization’s detection and response. DORA provides for threat-led tests for some entities.' },
+  {"id":"mga-q41","t":"single","d":3,"s":["m-adv-quantif"],"p":"What is the expected annual loss?","ctx":{"lang":"text","code":"Loss per incident: €200,000\nEstimated frequency: 0.5 per year"},"o":["About €100,000","About €400,000","About €200,000","About €50,000"],"w":{"1":"Multiply the two, do not divide.","2":"That would assume one incident a year.","3":"The frequency is one in two years."},"e":"Multiply loss by frequency; the result remains an estimate carrying large uncertainty."},
+  {"id":"mga-q42","t":"truefalse","d":3,"s":["m-adv-preuve"],"p":"This statement is sufficient evidence.","ctx":{"lang":"text","code":"Control “MFA everywhere”: declared compliant by email"},"v":false,"e":"Evidence is measured: extract the configuration and the accounts lacking a second factor."},
 ];

@@ -412,6 +412,21 @@ export const corrections: CourseCorrections = {
         "segmentation"
       ],
       "explanation": "La segmentation limite la propagation d’une compromission : chaque zone ne communique que par des flux explicitement autorisés."
+    },
+    "noi-q45": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "Les identifiants d’usine sont publics : changez-les, mettez à jour et isolez l’objet si possible.",
+      "whyWrong": {
+        "c": "Elle serait exposée dès les premières minutes.",
+        "a": "Ces identifiants sont connus de tous.",
+        "d": "La cacher ne protège pas l’accès réseau."
+      }
+    },
+    "noi-q46": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "Une action informatique mal préparée peut blesser ou arrêter la production : on agit avec les exploitants."
     }
   },
 };

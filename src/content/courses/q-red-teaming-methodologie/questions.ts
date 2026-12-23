@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "rtm-q41",
+    "prompt": "Comment évaluer ce constat ?",
+    "skills": [
+      "rt-scoring"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Attaque réussie 2 fois sur 50 essais\nEffet : fuite d’un secret"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Négligeable, puisque 96 % des essais échouent"
+      },
+      {
+        "id": "b",
+        "text": "Grave, malgré un taux de succès faible"
+      },
+      {
+        "id": "c",
+        "text": "Non valide, car non reproductible à 100 %"
+      },
+      {
+        "id": "d",
+        "text": "Sans objet tant qu’aucun client ne se plaint"
+      }
+    ]
+  },
+  {
+    "id": "rtm-q42",
+    "prompt": "Cette pratique est acceptable car aucun serveur n’est attaqué.",
+    "skills": [
+      "rt-cadrage"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Test adversarial lancé sur l’assistant en production, sans accord écrit"
+    },
+    "type": "truefalse"
   }
 ];

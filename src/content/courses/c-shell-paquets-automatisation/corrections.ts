@@ -374,6 +374,21 @@ export const corrections: CourseCorrections = {
       "whyWrong": {
         "a": "Un redémarrage immédiat détruit les éléments qui auraient permis de comprendre."
       }
+    },
+    "csh-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "La ligne devient « rm -rf /* » : activez « set -u » et citez les variables, puis vérifiez leur valeur.",
+      "whyWrong": {
+        "a": "Le shell remplace la variable par du vide.",
+        "c": "Le motif étoile ignore justement ceux-ci.",
+        "b": "L’option -f supprime toute question."
+      }
+    },
+    "csh-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Il est lisible dans le script et parfois dans la liste des processus : utilisez un fichier protégé ou un coffre."
     }
   },
 };

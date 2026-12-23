@@ -27,6 +27,6 @@ export const meta: CourseMeta = {
     { id: 'a-orch', label: 'Orchestration, réseau et choix de l’isolation', level: 2 },
   ],
   sectionCount: 6,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 10,
 };

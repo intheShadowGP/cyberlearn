@@ -381,6 +381,21 @@ export const corrections: CourseCorrections = {
         "le secnumcloud"
       ],
       "explanation": "SecNumCloud est le référentiel de qualification de l’ANSSI pour les fournisseurs cloud. Il couvre notamment la protection contre les lois extraterritoriales."
+    },
+    "mch-q41": {
+      "type": "single",
+      "correct": "a",
+      "explanation": "Un défaut dans le traitement d’image donnerait le compte entier : limitez à la lecture et l’écriture utiles.",
+      "whyWrong": {
+        "d": "La mémoire ne réduit aucun droit.",
+        "c": "Le délai ne change pas les permissions.",
+        "b": "Le risque serait simplement doublé."
+      }
+    },
+    "mch-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Le bureau à distance ouvert à tout Internet est attaqué en continu : passez par un bastion ou un VPN."
     }
   },
 };

@@ -29,6 +29,6 @@ export const meta: CourseMeta = {
     { id: 'p-pqc', label: 'Agilité cryptographique et migration post-quantique', level: 4 },
   ],
   sectionCount: 7,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 10,
 };

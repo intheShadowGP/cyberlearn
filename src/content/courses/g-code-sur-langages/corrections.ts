@@ -378,6 +378,21 @@ export const corrections: CourseCorrections = {
         "Des mesures d’isolation ou de moindre privilège sont mentionnées."
       ],
       "explanation": "L’extraction d’archives cumule traversée de chemins et épuisement de ressources : on valide chaque entrée et on borne le total."
+    },
+    "code-q41": {
+      "type": "single",
+      "correct": "a",
+      "explanation": "Désérialiser avec pickle des données reçues permet d’exécuter du code : préférez JSON avec un schéma.",
+      "whyWrong": {
+        "b": "Le désordre peut aller bien au-delà.",
+        "c": "La précision n’est pas en jeu ici.",
+        "d": "Cette fonction lit des octets en mémoire."
+      }
+    },
+    "code-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Il révèle la base, des chemins et le code : montrez un message neutre et gardez le détail dans les journaux."
     }
   },
 };

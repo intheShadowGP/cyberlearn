@@ -375,6 +375,21 @@ export const corrections: CourseCorrections = {
         "la formation continue"
       ],
       "explanation": "La formation continue (crédits de formation, conférences, publications) est exigée par de nombreux organismes pour conserver le titre."
+    },
+    "rpf-q41": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "Le rappel actif et espacé fixe mieux qu’une relecture passive et révèle les lacunes.",
+      "whyWrong": {
+        "a": "La relecture donne surtout une illusion.",
+        "d": "Surligner n’oblige pas à retrouver.",
+        "c": "La couleur n’agit pas sur la mémoire."
+      }
+    },
+    "rpf-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "C’est une fraude qui viole l’accord du candidat et peut entraîner l’annulation de la certification."
     }
   },
 };

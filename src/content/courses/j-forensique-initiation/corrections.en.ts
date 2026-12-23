@@ -418,6 +418,21 @@ export const corrections: CourseCorrections = {
         "sha256sum -c"
       ],
       "explanation": "`sha256sum -c file.sha256` rereads the recorded hashes and prints “OK” for each file whose hash matches."
+    },
+    "jfi-q45": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "Matching hashes prove the copy is unaltered, and work is always done on that copy.",
+      "whyWrong": {
+        "a": "A hash says nothing about the content.",
+        "b": "Nothing here mentions any wiping.",
+        "d": "A hash does not encrypt any data."
+      }
+    },
+    "jfi-q46": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Opening them changes traces and may restart the attack: touch nothing and tell the lead."
     }
   },
 };

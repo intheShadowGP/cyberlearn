@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "ahr-q41",
+    "prompt": "Pourquoi ce contrôle humain est-il insuffisant ?",
+    "skills": [
+      "hr-supervision"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Opérateur : valide 300 décisions à l’heure\nsans pouvoir consulter les critères"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Trois cents décisions est un rythme normal"
+      },
+      {
+        "id": "b",
+        "text": "Il ne permet ni comprendre ni contester"
+      },
+      {
+        "id": "c",
+        "text": "Il devrait être confié à un second modèle"
+      },
+      {
+        "id": "d",
+        "text": "Il suffit d’ajouter un bouton de validation"
+      }
+    ]
+  },
+  {
+    "id": "ahr-q42",
+    "prompt": "Le travail de conformité est terminé après la mise sur le marché.",
+    "skills": [
+      "hr-surveillance"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Système mis sur le marché, documentation figée depuis"
+    },
+    "type": "truefalse"
   }
 ];

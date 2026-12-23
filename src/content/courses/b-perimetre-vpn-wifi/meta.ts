@@ -27,6 +27,6 @@ export const meta: CourseMeta = {
     { id: 'b-archi-reseau', label: 'Architecture réseau sécurisée', level: 3 },
   ],
   sectionCount: 5,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 10,
 };

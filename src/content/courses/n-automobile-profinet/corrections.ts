@@ -373,6 +373,21 @@ export const corrections: CourseCorrections = {
         "le vsoc"
       ],
       "explanation": "Le VSOC (Vehicle Security Operations Center) surveille les événements de sécurité des véhicules et des services associés, et coordonne la réponse."
+    },
+    "apf-q41": {
+      "type": "single",
+      "correct": "a",
+      "explanation": "CAN n’authentifie pas l’émetteur : une fréquence anormale est un indice classique d’injection.",
+      "whyWrong": {
+        "d": "Une batterie ne multiplie pas les trames.",
+        "b": "Le CAN classique ne se chiffre pas seul.",
+        "c": "Elle n’exige pas mille messages par seconde."
+      }
+    },
+    "apf-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Tout appareil branché peut voir et perturber le réseau temps réel : désactivez le port et protégez l’armoire."
     }
   },
 };

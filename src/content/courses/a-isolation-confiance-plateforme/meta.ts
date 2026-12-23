@@ -27,6 +27,6 @@ export const meta: CourseMeta = {
     { id: 'a-design', label: 'Principes de conception et modèle de menace', level: 4 },
   ],
   sectionCount: 6,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 12,
 };

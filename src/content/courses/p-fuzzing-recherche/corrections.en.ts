@@ -376,6 +376,21 @@ export const corrections: CourseCorrections = {
       "whyWrong": {
         "a": "It exposes users before the fix."
       }
+    },
+    "fz-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Deduplicate by stack, shrink the input to the essentials, then analyse cause and severity.",
+      "whyWrong": {
+        "c": "They very likely share the same cause.",
+        "b": "Repetition does not lower the severity.",
+        "a": "Disclosure has to stay coordinated."
+      }
+    },
+    "fz-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Stop at the minimal finding and report through the proper channel: unapproved exploitation stays illegal."
     }
   },
 };

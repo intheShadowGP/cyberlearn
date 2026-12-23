@@ -368,6 +368,21 @@ export const corrections: CourseCorrections = {
         "network partition"
       ],
       "explanation": "A network partition forces a trade-off between availability and consistency: each group may keep answering at the risk of diverging."
+    },
+    "pva-q41": {
+      "type": "single",
+      "correct": "a",
+      "explanation": "The path becomes an equation, here x = 101, which a constraint solver settles directly.",
+      "whyWrong": {
+        "b": "That is how blind fuzzing works instead.",
+        "d": "It collects them carefully instead.",
+        "c": "The program is analysed unmodified."
+      }
+    },
+    "pva-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "A proof holds only under its assumptions: this case is not covered and must be modelled."
     }
   },
 };

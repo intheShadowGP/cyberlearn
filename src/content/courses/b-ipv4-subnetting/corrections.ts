@@ -404,6 +404,21 @@ export const corrections: CourseCorrections = {
         "c": "Suffisant mais trop grand : il gaspille des adresses.",
         "a": "Seulement 2 hôtes : insuffisant."
       }
+    },
+    "ipv4-q45": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "Avec un /26, le poste appartient au bloc 128 à 191, alors que 192.0.2.1 relève du bloc 0 à 63.",
+      "whyWrong": {
+        "c": "C’est un masque parfaitement courant.",
+        "d": "La diffusion de ce bloc se termine à 191.",
+        "a": "Aucune règle n’impose cette valeur."
+      }
+    },
+    "ipv4-q46": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Elle autorise tout, de partout vers partout : le moindre privilège exige des flux précis et un refus par défaut."
     }
   },
 };

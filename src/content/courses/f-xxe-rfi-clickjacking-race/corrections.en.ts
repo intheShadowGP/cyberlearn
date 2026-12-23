@@ -367,6 +367,21 @@ export const corrections: CourseCorrections = {
         "The confidentiality of the report and re-verification are mentioned."
       ],
       "explanation": "Logic flaws are found by thinking like a malicious user: each abuse case then becomes an automated regression test."
+    },
+    "xrc-q41": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "Separate check and update leave a window: use a transaction or a database constraint.",
+      "whyWrong": {
+        "d": "Requests can be sent without the page.",
+        "a": "The protection has to be server side.",
+        "b": "Encryption does not solve concurrency."
+      }
+    },
+    "xrc-q42": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "The directive forbids any framing ancestor, which neutralises clickjacking by overlay."
     }
   },
 };

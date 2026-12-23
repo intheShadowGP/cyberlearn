@@ -795,5 +795,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "wpo-q41",
+    "prompt": "Pourquoi cette entrée est-elle suspecte ?",
+    "skills": [
+      "d-win-persistance"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "HKCU\\\\...\\\\Run\n  MajFlash = C:\\\\Users\\\\bob\\\\AppData\\\\Roaming\\\\x\\\\up.exe"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "La clé Run ne devrait jamais exister sur un poste sain"
+      },
+      {
+        "id": "b",
+        "text": "Le chemin contient le nom de la personne connectée"
+      },
+      {
+        "id": "c",
+        "text": "Une entrée HKCU exige toujours les droits administrateur"
+      },
+      {
+        "id": "d",
+        "text": "Un exécutable du profil relancé à chaque session"
+      }
+    ]
+  },
+  {
+    "id": "wpo-q42",
+    "prompt": "Cet événement mérite une enquête s’il n’était pas prévu.",
+    "skills": [
+      "d-win-journaux"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Événement 1102 : le journal d’audit a été effacé"
+    },
+    "type": "truefalse"
   }
 ];

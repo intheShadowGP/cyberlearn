@@ -369,6 +369,21 @@ export const corrections: CourseCorrections = {
         "the scope"
       ],
       "explanation": "The scope sets what can be tested: leaving it engages the tester’s responsibility."
+    },
+    "rpp-q42": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "Without the command and a timed proof the step cannot be reproduced nor graded.",
+      "whyWrong": {
+        "a": "It does not help to reproduce the result.",
+        "d": "The brand is of no use in this case.",
+        "c": "That count documents no proof."
+      }
+    },
+    "rpp-q43": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "A time box per path avoids losing everything on one point; return later with fresh eyes."
     }
   },
 };

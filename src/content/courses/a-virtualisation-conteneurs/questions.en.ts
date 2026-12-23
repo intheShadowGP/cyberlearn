@@ -866,5 +866,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "virt-q41",
+    "prompt": "What is the main problem with this command?",
+    "skills": [
+      "a-iso"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "bash",
+      "code": "$ docker run -v /:/host --privileged alpine"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "It deletes the host files when it starts"
+      },
+      {
+        "id": "b",
+        "text": "It hands control of the host to the container"
+      },
+      {
+        "id": "c",
+        "text": "It uses an image too small to be of use"
+      },
+      {
+        "id": "d",
+        "text": "It stops the container reaching the network"
+      }
+    ]
+  },
+  {
+    "id": "virt-q42",
+    "prompt": "This line guarantees the same image at every build.",
+    "skills": [
+      "a-img"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "FROM ubuntu:latest"
+    },
+    "type": "truefalse"
   }
 ];

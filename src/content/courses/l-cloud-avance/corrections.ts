@@ -379,6 +379,21 @@ export const corrections: CourseCorrections = {
         "le mttd"
       ],
       "explanation": "Le MTTD (Mean Time To Detect) mesure le délai moyen de détection. Le réduire limite le temps dont dispose l’attaquant. Le MTTR mesure le délai de réponse."
+    },
+    "cav-q41": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "Une politique en code refuse la ressource à la revue, et une barrière organisationnelle la bloque aussi.",
+      "whyWrong": {
+        "d": "L’exposition pourrait durer des mois entiers.",
+        "a": "Il serait bien trop tard pour agir.",
+        "b": "Les journaux contiennent souvent des secrets."
+      }
+    },
+    "cav-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Préférez une fédération d’identité qui délivre des jetons courts : une clé ancienne fuit sans expirer."
     }
   },
 };

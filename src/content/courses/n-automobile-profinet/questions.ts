@@ -836,5 +836,49 @@ export const questions: Question[] = [
     "difficulty": 3,
     "type": "short",
     "placeholder": "sigle"
+  },
+  {
+    "id": "apf-q41",
+    "prompt": "Que suggère ce changement ?",
+    "skills": [
+      "n-auto-comm"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Bus CAN : trame ID 0x1A0 reçue toutes les 10 ms\nSoudain : 1 000 trames/s avec le même ID"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Une injection de trames sur le bus"
+      },
+      {
+        "id": "b",
+        "text": "Un chiffrement automatique du bus CAN"
+      },
+      {
+        "id": "c",
+        "text": "Une mise à l’heure du tableau de bord"
+      },
+      {
+        "id": "d",
+        "text": "Une batterie de véhicule en fin de vie"
+      }
+    ]
+  },
+  {
+    "id": "apf-q42",
+    "prompt": "Ce port libre ne présente aucun risque pour les automates.",
+    "skills": [
+      "n-profinet"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "PROFINET : port libre d’un commutateur d’atelier, accessible au public"
+    },
+    "type": "truefalse"
   }
 ];

@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "rgp-q41",
+    "prompt": "Dans quel délai notifier la CNIL ?",
+    "skills": [
+      "rg-violations"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Lundi 10:00 : un fichier clients envoyé\nà un mauvais destinataire, risque pour les personnes"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jamais, une erreur humaine n’est pas une violation"
+      },
+      {
+        "id": "b",
+        "text": "Dans l’année qui suit, avec le bilan annuel"
+      },
+      {
+        "id": "c",
+        "text": "Dans les 72 heures après en avoir eu connaissance"
+      },
+      {
+        "id": "d",
+        "text": "Uniquement si une personne porte plainte"
+      }
+    ]
+  },
+  {
+    "id": "rgp-q42",
+    "prompt": "Ce délai reste conforme au RGPD.",
+    "skills": [
+      "rg-droits"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Demande d’accès reçue il y a 3 mois, sans réponse ni information"
+    },
+    "type": "truefalse"
   }
 ];

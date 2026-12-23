@@ -375,6 +375,21 @@ export const corrections: CourseCorrections = {
         "Le lien avec la documentation et la gestion des risques est établi."
       ],
       "explanation": "L’article 15 se démontre par des tests réels et des preuves intégrées au dossier."
+    },
+    "aia-q41": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "La notation sociale menant à un traitement défavorable injustifié figure parmi les pratiques interdites.",
+      "whyWrong": {
+        "d": "L’effet sur les droits est au contraire majeur.",
+        "b": "Informer ne rend pas la pratique licite.",
+        "a": "Les autorités publiques y sont soumises."
+      }
+    },
+    "aia-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Le déployeur a aussi des obligations selon le risque, comme la supervision et l’usage conforme."
     }
   },
 };

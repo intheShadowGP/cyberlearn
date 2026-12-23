@@ -928,5 +928,49 @@ export const questions: Question[] = [
     "difficulty": 1,
     "type": "short",
     "placeholder": "trois mots"
+  },
+  {
+    "id": "oii-q45",
+    "prompt": "Quelle est la bonne conduite ?",
+    "skills": [
+      "o-ini-reflexes"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "SMS : « Votre colis attend. Connectez-vous : http://poste-suivi.example/x »"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Répondre au SMS avec vos identifiants"
+      },
+      {
+        "id": "b",
+        "text": "Transférer le message à vos contacts"
+      },
+      {
+        "id": "c",
+        "text": "Cliquer pour vérifier que la page semble réelle"
+      },
+      {
+        "id": "d",
+        "text": "Ne pas cliquer et passer par le site officiel"
+      }
+    ]
+  },
+  {
+    "id": "oii-q46",
+    "prompt": "C’est sans risque puisque le forum contient peu d’informations.",
+    "skills": [
+      "o-ini-mdp"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Même mot de passe pour la messagerie et un petit forum"
+    },
+    "type": "truefalse"
   }
 ];

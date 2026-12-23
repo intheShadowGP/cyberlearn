@@ -29,6 +29,6 @@ export const meta: CourseMeta = {
     { id: 'g-fichiers', label: 'Fichiers, chemins, archives et concurrence', level: 3 },
   ],
   sectionCount: 7,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 10,
 };

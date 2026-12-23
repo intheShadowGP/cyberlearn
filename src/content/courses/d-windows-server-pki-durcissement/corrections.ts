@@ -368,6 +368,21 @@ export const corrections: CourseCorrections = {
         "Cite un élément de surveillance ou de journalisation des sauvegardes."
       ],
       "explanation": "Une sauvegarde accessible avec les mêmes droits que la production n’est qu’une copie de plus à chiffrer : la séparation des accès fait sa valeur."
+    },
+    "wsp-q41": {
+      "type": "single",
+      "correct": "a",
+      "explanation": "Si tout utilisateur choisit le sujet, il peut se faire passer pour un administrateur auprès de l’annuaire.",
+      "whyWrong": {
+        "b": "La durée n’apparaît pas dans ces réglages.",
+        "c": "Rien ici n’affecte sa disponibilité.",
+        "d": "Ce modèle sert à l’authentification des clients."
+      }
+    },
+    "wsp-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "SMBv1 est ancien et a servi à des attaques massives : désactivez-le après avoir recensé les clients."
     }
   },
 };

@@ -837,5 +837,49 @@ export const questions: Question[] = [
         "text": "Renvoyer des scores détaillés à tout demandeur"
       }
     ]
+  },
+  {
+    "id": "aiml-q41",
+    "prompt": "Que vaut ce détecteur ?",
+    "skills": [
+      "q-ml-eval"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Jeu de test : 990 sains, 10 malveillants\nModèle : répond toujours « sain »"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Excellent, avec 99 % de bonnes réponses"
+      },
+      {
+        "id": "b",
+        "text": "Moyen, car il détecte la moitié des cas"
+      },
+      {
+        "id": "c",
+        "text": "Impossible à évaluer avec ces chiffres"
+      },
+      {
+        "id": "d",
+        "text": "99 % d’exactitude mais aucune détection"
+      }
+    ]
+  },
+  {
+    "id": "aiml-q42",
+    "prompt": "Le score obtenu reflète bien la performance sur des données nouvelles.",
+    "skills": [
+      "q-ml-donnees"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Entraînement et test tirés des mêmes journaux, doublons inclus"
+    },
+    "type": "truefalse"
   }
 ];

@@ -26,6 +26,6 @@ export const meta: CourseMeta = {
     { id: 'r-pf-integrite', label: 'Intégrité et maintien de la certification', level: 2 },
   ],
   sectionCount: 8,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 10,
 };

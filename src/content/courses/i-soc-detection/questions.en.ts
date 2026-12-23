@@ -860,5 +860,49 @@ export const questions: Question[] = [
         "text": "Through a public message on social networks"
       }
     ]
+  },
+  {
+    "id": "soc-q41",
+    "prompt": "What should be checked first?",
+    "skills": [
+      "i-triage"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "08:02 alice sign-in from Paris\n08:19 alice sign-in from Singapore"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Close the alert as a false positive"
+      },
+      {
+        "id": "b",
+        "text": "Delete the account with no further review"
+      },
+      {
+        "id": "c",
+        "text": "Whether a VPN explains the second place"
+      },
+      {
+        "id": "d",
+        "text": "None, since travel is always a possibility"
+      }
+    ]
+  },
+  {
+    "id": "soc-q42",
+    "prompt": "These two events can be nearly simultaneous.",
+    "skills": [
+      "i-sources"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Server A: 10:00:05 (UTC+2)\nFirewall: 08:00:07 (UTC)"
+    },
+    "type": "truefalse"
   }
 ];

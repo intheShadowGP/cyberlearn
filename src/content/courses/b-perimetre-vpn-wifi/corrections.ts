@@ -364,6 +364,21 @@ export const corrections: CourseCorrections = {
         "La complémentarité segmentation et détection est affirmée."
       ],
       "explanation": "On suppose qu’un poste sera compromis un jour : la segmentation en réduit l’impact, la détection en réduit la durée."
+    },
+    "pvw-q41": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "Les règles sont lues dans l’ordre et la première qui correspond décide : placez l’exception avant le refus.",
+      "whyWrong": {
+        "c": "L’ordre prime sur la précision des règles.",
+        "a": "Aucune règle n’en annule une autre.",
+        "d": "Un filtrage ne pose aucune question."
+      }
+    },
+    "pvw-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "WEP se casse en quelques minutes : utilisez WPA3, ou à défaut WPA2 avec AES et une authentification solide."
     }
   },
 };

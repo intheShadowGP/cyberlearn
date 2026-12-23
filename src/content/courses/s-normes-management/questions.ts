@@ -834,5 +834,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "nrm-q41",
+    "prompt": "Comment un certificateur classe-t-il en général ce cas ?",
+    "skills": [
+      "nm-certif"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Audit : une exigence de la norme n’est pas du tout mise en œuvre"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Comme un point fort du système audité"
+      },
+      {
+        "id": "b",
+        "text": "Comme une simple piste d’amélioration"
+      },
+      {
+        "id": "c",
+        "text": "Comme un élément hors du périmètre d’audit"
+      },
+      {
+        "id": "d",
+        "text": "Comme une non-conformité majeure"
+      }
+    ]
+  },
+  {
+    "id": "nrm-q42",
+    "prompt": "Cette exclusion peut être acceptable au regard d’ISO/IEC 27001.",
+    "skills": [
+      "nm-27002"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Déclaration d’applicabilité : une mesure exclue avec justification"
+    },
+    "type": "truefalse"
   }
 ];

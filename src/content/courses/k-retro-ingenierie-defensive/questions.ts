@@ -839,5 +839,49 @@ export const questions: Question[] = [
         "text": "Elle évite de tester la règle"
       }
     ]
+  },
+  {
+    "id": "rid-q41",
+    "prompt": "Que conclure de ces caractéristiques ?",
+    "skills": [
+      "k-obfuscation"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Sections : UPX0, UPX1\nImports : très peu de fonctions"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Le fichier est forcément malveillant"
+      },
+      {
+        "id": "b",
+        "text": "Le binaire a été écrit en langage interprété"
+      },
+      {
+        "id": "c",
+        "text": "Il est probablement compressé par un packer"
+      },
+      {
+        "id": "d",
+        "text": "Le programme n’utilise aucune fonction système"
+      }
+    ]
+  },
+  {
+    "id": "rid-q42",
+    "prompt": "Ce code améliore les performances du programme.",
+    "skills": [
+      "k-desassemblage-debogage"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "call IsDebuggerPresent\ntest eax, eax\njnz quitter"
+    },
+    "type": "truefalse"
   }
 ];

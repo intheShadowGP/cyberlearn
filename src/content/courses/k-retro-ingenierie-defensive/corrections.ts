@@ -383,6 +383,21 @@ export const corrections: CourseCorrections = {
         "a": "La longueur n’est pas le critère.",
         "d": "Toute règle se teste."
       }
+    },
+    "rid-q41": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "Sections UPX et imports réduits signalent un empaquetage : dépaquetez avant d’analyser le code.",
+      "whyWrong": {
+        "b": "Ces sections décrivent un exécutable compilé.",
+        "a": "Des logiciels sains utilisent aussi UPX.",
+        "d": "Elles sont résolues après décompression."
+      }
+    },
+    "rid-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Il quitte si un débogueur est présent : c’est une technique pour gêner l’analyse."
     }
   },
 };

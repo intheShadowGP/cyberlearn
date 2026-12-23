@@ -933,5 +933,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "trois mots"
+  },
+  {
+    "id": "cl-q45",
+    "prompt": "Que permet cette politique ?",
+    "skills": [
+      "l-iam"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "{ \"Effect\": \"Allow\",\n  \"Action\": \"*\",\n  \"Resource\": \"*\" }"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "La lecture seule du stockage"
+      },
+      {
+        "id": "b",
+        "text": "La consultation de la facture"
+      },
+      {
+        "id": "c",
+        "text": "Toute action sur toute ressource"
+      },
+      {
+        "id": "d",
+        "text": "La connexion sans aucun autre droit"
+      }
+    ]
+  },
+  {
+    "id": "cl-q46",
+    "prompt": "La mise à jour du système revient au fournisseur cloud.",
+    "skills": [
+      "l-shared"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "VM IaaS non mise à jour depuis un an"
+    },
+    "type": "truefalse"
   }
 ];

@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "nis-q41",
+    "prompt": "Quelle échéance vient en premier selon NIS2 ?",
+    "skills": [
+      "ni-notif"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Entité essentielle : incident important détecté lundi à 09:00"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Aucune, tant que le service fonctionne"
+      },
+      {
+        "id": "b",
+        "text": "Un rapport final dès le lundi après-midi"
+      },
+      {
+        "id": "c",
+        "text": "Une alerte précoce sous 24 heures"
+      },
+      {
+        "id": "d",
+        "text": "Une notification au bout de trois mois"
+      }
+    ]
+  },
+  {
+    "id": "nis-q42",
+    "prompt": "Cette position est compatible avec NIS2.",
+    "skills": [
+      "ni-gouv"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Direction : « la cybersécurité, c’est l’affaire de l’informatique »"
+    },
+    "type": "truefalse"
   }
 ];

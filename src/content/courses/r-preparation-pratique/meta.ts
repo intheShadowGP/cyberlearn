@@ -26,6 +26,6 @@ export const meta: CourseMeta = {
     { id: 'r-pp-ethique', label: 'Éthique, droit et règles d’examen', level: 3 },
   ],
   sectionCount: 8,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 10,
 };

@@ -376,6 +376,21 @@ export const corrections: CourseCorrections = {
       "whyWrong": {
         "a": "Cela expose les utilisateurs avant la correction."
       }
+    },
+    "fz-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "On déduplique par pile, on réduit l’entrée à l’essentiel, puis on analyse la cause et la gravité.",
+      "whyWrong": {
+        "c": "Ils ont très probablement la même cause.",
+        "b": "La répétition ne diminue pas la gravité.",
+        "a": "La divulgation doit rester coordonnée."
+      }
+    },
+    "fz-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Arrêtez-vous au constat minimal et signalez par le canal prévu : exploiter sans accord reste illégal."
     }
   },
 };

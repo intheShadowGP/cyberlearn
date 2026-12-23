@@ -796,5 +796,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "hash-q41",
+    "prompt": "What does this table reveal?",
+    "skills": [
+      "e-pwd-storage"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "user   hash\nana    5f4dcc3b5aa765d61d8327deb882cf99\nbob    5f4dcc3b5aa765d61d8327deb882cf99"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Unsalted hashes: the two passwords are identical"
+      },
+      {
+        "id": "b",
+        "text": "Two passwords encrypted using two different keys"
+      },
+      {
+        "id": "c",
+        "text": "A proper protection provided by a slow hashing function"
+      },
+      {
+        "id": "d",
+        "text": "A mere coincidence with no practical importance at all"
+      }
+    ]
+  },
+  {
+    "id": "hash-q42",
+    "prompt": "This frequent expiry is recommended by current guidance.",
+    "skills": [
+      "e-pwd-politique"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Rule: change your password every 30 days"
+    },
+    "type": "truefalse"
   }
 ];

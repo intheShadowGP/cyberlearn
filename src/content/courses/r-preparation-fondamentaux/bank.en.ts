@@ -150,4 +150,6 @@ export const bank: BankItem[] = [
     w: { 3: 'It breaks the exam agreement.' } },
   { id: 'rpf-q40', t: 'short', d: 2, s: ['r-pf-integrite'], p: 'What is renewing your knowledge to keep your title called? (two words)', a: ['continuing education', 'continuous education', 'continuing professional development'], ph: 'two words',
     e: 'Continuing education (training credits, conferences, publications) is required by many bodies to keep the title.' },
+  {"id":"rpf-q41","t":"single","d":1,"s":["r-pf-methode"],"p":"Which change will help the most?","ctx":{"lang":"text","code":"Method: re-read the course 4 times\nTest result: no progress"},"o":["Self-test from memory at spaced intervals","Re-read a fifth time but more slowly","Highlight even more sentences in the course","Switch to a different coloured notebook"],"w":{"1":"Re-reading mostly gives an illusion.","2":"Highlighting forces no recall at all.","3":"Colour has no effect on memory."},"e":"Active spaced recall anchors better than passive re-reading and exposes the gaps."},
+  {"id":"rpf-q42","t":"truefalse","d":1,"s":["r-pf-integrite"],"p":"Using them is a normal way to prepare.","ctx":{"lang":"text","code":"Forum: “real exam questions for sale”"},"v":false,"e":"It is cheating that breaks the candidate agreement and can get the certification revoked."},
 ];

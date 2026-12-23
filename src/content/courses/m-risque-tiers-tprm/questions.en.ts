@@ -879,5 +879,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "tpr-q42",
+    "prompt": "What is the appropriate reaction?",
+    "skills": [
+      "tp-surveillance"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Critical supplier: ISO 27001 certificate expired 3 months ago"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ignore it, an old certificate stays valid"
+      },
+      {
+        "id": "b",
+        "text": "Ask for renewal and assess the risk"
+      },
+      {
+        "id": "c",
+        "text": "Remove the supplier from the inventory"
+      },
+      {
+        "id": "d",
+        "text": "End the contract within the hour"
+      }
+    ]
+  },
+  {
+    "id": "tpr-q43",
+    "prompt": "This clause makes leaving the supplier easier.",
+    "skills": [
+      "tp-sortie"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Contract: data returned in an open format within 30 days"
+    },
+    "type": "truefalse"
   }
 ];

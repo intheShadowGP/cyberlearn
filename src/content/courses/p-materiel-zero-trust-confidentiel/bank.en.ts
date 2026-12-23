@@ -153,4 +153,6 @@ export const bank: BankItem[] = [
     w: { 3: 'It exposes the data.' } },
   { id: 'mzt-q40', t: 'truefalse', d: 3, s: ['p-horizons'], p: 'Byzantine fault-tolerant consensus aims to stay correct despite malicious participants.', v: true,
     e: 'A Byzantine protocol guarantees agreement among honest participants as long as the number of malicious participants stays below a threshold.' },
+  {"id":"mzt-q41","t":"single","d":3,"s":["p-attestation"],"p":"What should the key service do?","ctx":{"lang":"text","code":"Attestation: code measurement = 7c1a...\nExpected reference value: 9e42..."},"o":["Refuse to release the key to this environment","Release the key since the attestation is signed","Release the key with a shorter lifetime","Replace the reference with the received value"],"w":{"1":"A signature does not make the value match.","2":"Unknown code would still read the data.","3":"The verification would lose all meaning."},"e":"A different measurement means unexpected code: no key until the gap is explained."},
+  {"id":"mzt-q42","t":"truefalse","d":2,"s":["p-pqc"],"p":"An enclave also protects against logic errors in the program it runs.","ctx":{"lang":"text","code":"Hardware enclave used for processing"},"v":false,"e":"It isolates from the host, but faulty code inside remains faulty and may still leak data."},
 ];

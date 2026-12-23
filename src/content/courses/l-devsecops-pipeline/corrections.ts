@@ -404,6 +404,21 @@ export const corrections: CourseCorrections = {
         "sbom"
       ],
       "explanation": "Un SBOM (Software Bill of Materials) liste les composants et leurs versions, ce qui permet de savoir rapidement si une vulnérabilité annoncée concerne le produit."
+    },
+    "dso-q44": {
+      "type": "single",
+      "correct": "a",
+      "explanation": "Une contribution externe peut lancer des scripts à l’installation et voler le jeton : séparez les workflows.",
+      "whyWrong": {
+        "b": "La lenteur n’expose aucun secret.",
+        "c": "Elles déclenchent justement ce workflow.",
+        "d": "La durée n’est pas le problème décrit."
+      }
+    },
+    "dso-q45": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "« npm ci » suit strictement le verrou et échoue s’il diverge, ce qui rend les constructions reproductibles."
     }
   },
 };

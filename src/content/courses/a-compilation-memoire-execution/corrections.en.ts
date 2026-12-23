@@ -375,6 +375,21 @@ export const corrections: CourseCorrections = {
         "Names what is sought: capabilities, persistence, communications, indicators."
       ],
       "explanation": "Analysis progresses from the safest (without running) to the most informative (controlled execution)."
+    },
+    "exec-q41": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "ELF means Linux, static linking means no external library, and stripped means symbols were removed.",
+      "whyWrong": {
+        "b": "A script would be reported as a text file.",
+        "a": "The ELF format is not the Windows one.",
+        "d": "Linking says nothing about its intent."
+      }
+    },
+    "exec-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "It is an invalid memory access: an ordinary bug is enough to cause it, so analyse before concluding."
     }
   },
 };

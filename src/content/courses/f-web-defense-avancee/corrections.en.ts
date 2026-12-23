@@ -372,6 +372,21 @@ export const corrections: CourseCorrections = {
         "Prevention (fewer third-party scripts, CSP, SRI, inventory) is proposed."
       ],
       "explanation": "Removing the script is not enough: you must measure what may have been captured and durably reduce the surface offered to third parties."
+    },
+    "fwa-q41": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "The API accepts a field the user must not choose: only allow the fields that are expected.",
+      "whyWrong": {
+        "c": "No syntax is being subverted here.",
+        "a": "The flaw lies in the API logic.",
+        "d": "The response shows a right being granted."
+      }
+    },
+    "fwa-q42": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "Echoing any origin while allowing cookies amounts to imposing no boundary between sites."
     }
   },
 };

@@ -373,6 +373,21 @@ export const corrections: CourseCorrections = {
         "L’épinglage de version et le suivi sont inclus."
       ],
       "explanation": "Brancher un serveur MCP est une décision de sécurité à revoir, isoler et suivre."
+    },
+    "agm-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Le contenu reçu est une donnée non fiable : une action à fort impact exige des limites et une approbation.",
+      "whyWrong": {
+        "b": "Une consigne n’est pas une barrière technique.",
+        "c": "La taille n’empêche pas l’injection.",
+        "a": "L’appel resterait possible tout autant."
+      }
+    },
+    "agm-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Il faut limiter au dossier utile : un serveur défaillant ou malveillant lirait tous les fichiers."
     }
   },
 };

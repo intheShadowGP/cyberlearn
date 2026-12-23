@@ -837,5 +837,49 @@ export const questions: Question[] = [
     "difficulty": 3,
     "type": "short",
     "placeholder": "acronym"
+  },
+  {
+    "id": "cav-q41",
+    "prompt": "Where is this configuration best stopped?",
+    "skills": [
+      "l-adv-policy"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "resource \"bucket\" \"logs\" {\n  public_access = true\n}"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "After a user files a complaint"
+      },
+      {
+        "id": "b",
+        "text": "Nowhere, since logs are worthless"
+      },
+      {
+        "id": "c",
+        "text": "In the pipeline, before deployment"
+      },
+      {
+        "id": "d",
+        "text": "In a manual audit carried out yearly"
+      }
+    ]
+  },
+  {
+    "id": "cav-q42",
+    "prompt": "Keeping this long-lived key is the best option.",
+    "skills": [
+      "l-adv-identite"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Static access key created in 2022, used by CI"
+    },
+    "type": "truefalse"
   }
 ];

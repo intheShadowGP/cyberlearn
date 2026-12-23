@@ -376,6 +376,21 @@ export const corrections: CourseCorrections = {
         "Une migration progressive vers un langage sûr ou C++ moderne est envisagée."
       ],
       "explanation": "La remédiation efficace combine l’atténuation immédiate et la suppression durable de la classe de défauts."
+    },
+    "mem-q42": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Après free, le pointeur désigne une zone qui peut être réattribuée : y écrire corrompt d’autres données.",
+      "whyWrong": {
+        "c": "La mémoire est justement libérée ici.",
+        "a": "Aucun calcul n’est effectué sur len.",
+        "b": "Aucun fichier n’apparaît dans l’extrait."
+      }
+    },
+    "mem-q43": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Elles compliquent l’exploitation sans supprimer le défaut, qui peut encore provoquer pannes ou contournements."
     }
   },
 };

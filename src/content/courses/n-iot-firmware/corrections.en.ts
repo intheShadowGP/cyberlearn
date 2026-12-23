@@ -400,6 +400,21 @@ export const corrections: CourseCorrections = {
         "binwalk"
       ],
       "explanation": "`binwalk` detects file system and compressed block signatures; with `-e`, it extracts them to allow analysis."
+    },
+    "iot-q44": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Anyone extracting the image gains access to every unit: each device needs its own secret.",
+      "whyWrong": {
+        "a": "Size is not shown in this output.",
+        "c": "The command says nothing about that.",
+        "b": "No update is mentioned at all here."
+      }
+    },
+    "iot-q45": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "An attacker on the path can supply their own code: sign the image and verify it before installing."
     }
   },
 };

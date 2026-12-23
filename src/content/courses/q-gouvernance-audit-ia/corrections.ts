@@ -378,6 +378,21 @@ export const corrections: CourseCorrections = {
         "Des mesures de prévention de la récidive sont proposées."
       ],
       "explanation": "Un incident d’IA se traite comme un incident de sécurité, avec une évaluation multi-textes et une prévention."
+    },
+    "qgo-q41": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "Un système non recensé n’est ni évalué ni suivi, alors que le recrutement est un usage sensible.",
+      "whyWrong": {
+        "a": "Le dommage serait alors déjà causé.",
+        "c": "La décision doit suivre une évaluation.",
+        "d": "Le tri de candidats engage l’organisme."
+      }
+    },
+    "qgo-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Il faut préciser les données, les groupes comparés, les métriques et les résultats obtenus."
     }
   },
 };

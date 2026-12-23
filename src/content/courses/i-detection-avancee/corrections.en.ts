@@ -383,6 +383,21 @@ export const corrections: CourseCorrections = {
         "Validation by replay and numerical indicators are proposed."
       ],
       "explanation": "A high false-positive rate and a long detection delay are handled together: data, rule quality, validation and indicators tied to decisions."
+    },
+    "ida-q41": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "Precision is about 0.2% against 50%: A needs tuning before it wears the analysts out.",
+      "whyWrong": {
+        "a": "It surfaces fewer confirmed cases.",
+        "d": "Half of its alerts are true ones.",
+        "c": "The share of true ones differs widely."
+      }
+    },
+    "ida-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Untested, it may be silent by mistake: replay the behaviour and check that it really fires."
     }
   },
 };

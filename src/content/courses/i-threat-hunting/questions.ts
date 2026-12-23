@@ -842,5 +842,49 @@ export const questions: Question[] = [
         "text": "Une désactivation complète du SIEM le temps du test"
       }
     ]
+  },
+  {
+    "id": "hunt-q42",
+    "prompt": "Quelle hypothèse de chasse formuler ?",
+    "skills": [
+      "i-hunt-network"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Poste -> 203.0.113.80:443 toutes les 60 s\nTaille fixe, nuit et jour"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Une panne du câble réseau du poste"
+      },
+      {
+        "id": "b",
+        "text": "Une balise vers un serveur de commande"
+      },
+      {
+        "id": "c",
+        "text": "Une navigation normale sur le web"
+      },
+      {
+        "id": "d",
+        "text": "Une impression envoyée en boucle"
+      }
+    ]
+  },
+  {
+    "id": "hunt-q43",
+    "prompt": "Cette hypothèse est suffisante pour démarrer une chasse efficace.",
+    "skills": [
+      "i-hunt-method"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Hypothèse : « il y a peut-être un truc bizarre »"
+    },
+    "type": "truefalse"
   }
 ];

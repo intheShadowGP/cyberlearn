@@ -419,6 +419,21 @@ export const corrections: CourseCorrections = {
         "prepared query"
       ],
       "explanation": "A parameterized (or prepared) query separates the query structure from the values: the input stays data and can no longer change the query logic."
+    },
+    "web-q45": {
+      "type": "single",
+      "correct": "a",
+      "explanation": "A bound parameter separates code from data, so user input is never read as SQL.",
+      "whyWrong": {
+        "d": "The quote would still be interpreted.",
+        "b": "A short injection remains possible.",
+        "c": "The query could still be altered."
+      }
+    },
+    "web-q46": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Any origin and inline scripts are allowed, so the policy stops practically nothing."
     }
   },
 };

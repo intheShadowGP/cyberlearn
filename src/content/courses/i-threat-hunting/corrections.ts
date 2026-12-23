@@ -383,6 +383,21 @@ export const corrections: CourseCorrections = {
         "d": "Désactiver le SIEM supprime la visibilité.",
         "b": "Sans contrôle, une erreur isole des machines saines."
       }
+    },
+    "hunt-q42": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "La périodicité et la taille constante évoquent un programme automatique ; à vérifier avec le processus émetteur.",
+      "whyWrong": {
+        "c": "Un humain n’est pas aussi régulier.",
+        "a": "Le trafic passe au contraire très bien.",
+        "d": "Le port 443 vers Internet ne sert pas à imprimer."
+      }
+    },
+    "hunt-q43": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Une bonne hypothèse nomme une technique, des données à consulter et ce qui la confirmerait ou l’infirmerait."
     }
   },
 };

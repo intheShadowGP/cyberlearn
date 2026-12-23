@@ -375,6 +375,21 @@ export const corrections: CourseCorrections = {
         "Evidence and root-cause analysis are cited."
       ],
       "explanation": "Classification comes before notification, which follows the stages and deadlines of the text in force."
+    },
+    "dor-q41": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "Apply the classification criteria, then notify the competent authority within the set deadlines.",
+      "whyWrong": {
+        "c": "Major incidents have short deadlines.",
+        "a": "Unavailability alone can qualify it.",
+        "d": "The financial entity stays responsible."
+      }
+    },
+    "dor-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "DORA requires audit rights and an exit strategy for critical or important functions."
     }
   },
 };

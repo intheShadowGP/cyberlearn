@@ -901,5 +901,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "method"
+  },
+  {
+    "id": "cbs-q44",
+    "prompt": "The key was pushed to the repository. What comes first?",
+    "skills": [
+      "g-base-secrets"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "python",
+      "code": "API_KEY = \"sk_live_51H8...\"\n# file tracked by git"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Delete the line in a new commit"
+      },
+      {
+        "id": "b",
+        "text": "Rename it to something less obvious"
+      },
+      {
+        "id": "c",
+        "text": "Revoke it and create a brand new one"
+      },
+      {
+        "id": "d",
+        "text": "Make the repository private and change nothing"
+      }
+    ]
+  },
+  {
+    "id": "cbs-q45",
+    "prompt": "This check is enough to protect the server against a negative age.",
+    "skills": [
+      "g-base-entrees"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "javascript",
+      "code": "// validation in the browser only\nif (age < 0) return;"
+    },
+    "type": "truefalse"
   }
 ];

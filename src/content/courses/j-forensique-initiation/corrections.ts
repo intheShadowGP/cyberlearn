@@ -420,6 +420,21 @@ export const corrections: CourseCorrections = {
         "sha256sum -c"
       ],
       "explanation": "`sha256sum -c fichier.sha256` relit les empreintes enregistrées et affiche « OK » pour chaque fichier dont l’empreinte correspond."
+    },
+    "jfi-q45": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "Des empreintes identiques prouvent que la copie n’a pas été altérée : on travaille toujours sur elle.",
+      "whyWrong": {
+        "a": "Une empreinte ne dit rien du contenu.",
+        "b": "Rien ne parle d’un effacement ici.",
+        "d": "Un hachage ne chiffre aucune donnée."
+      }
+    },
+    "jfi-q46": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Les ouvrir modifie des traces et peut relancer l’attaque : ne touchez à rien et prévenez le responsable."
     }
   },
 };

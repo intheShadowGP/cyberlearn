@@ -802,5 +802,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "cea-q41",
+    "prompt": "Quel est le problème ?",
+    "skills": [
+      "e-exp-implementation"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "AES-GCM, clé K\nMessage 1 : nonce = 000001\nMessage 2 : nonce = 000001"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Le nonce est réutilisé avec la même clé"
+      },
+      {
+        "id": "b",
+        "text": "La clé est trop longue pour ce mode"
+      },
+      {
+        "id": "c",
+        "text": "Le nonce devrait rester secret"
+      },
+      {
+        "id": "d",
+        "text": "GCM ne permet qu’un message par session"
+      }
+    ]
+  },
+  {
+    "id": "cea-q42",
+    "prompt": "Cette comparaison est adaptée à la vérification d’un MAC.",
+    "skills": [
+      "e-exp-protocoles"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "python",
+      "code": "if calculer_mac(msg) == mac_recu:\n    accepter()"
+    },
+    "type": "truefalse"
   }
 ];

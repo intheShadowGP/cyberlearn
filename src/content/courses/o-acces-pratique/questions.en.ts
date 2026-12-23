@@ -899,5 +899,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "number"
+  },
+  {
+    "id": "opr-q44",
+    "prompt": "Which control failed here?",
+    "skills": [
+      "o-pra-autorisation"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "GET /invoices/1042  (user: bob)\nResponse 200: alice’s invoice"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "The encryption of traffic between the two"
+      },
+      {
+        "id": "b",
+        "text": "The backup of the invoice database"
+      },
+      {
+        "id": "c",
+        "text": "The password authentication of bob"
+      },
+      {
+        "id": "d",
+        "text": "The check on who owns the object"
+      }
+    ]
+  },
+  {
+    "id": "opr-q45",
+    "prompt": "This account makes it possible to know who approved a payment.",
+    "skills": [
+      "o-pra-sensibles"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "“finance” account shared by four people"
+    },
+    "type": "truefalse"
   }
 ];

@@ -371,6 +371,21 @@ export const corrections: CourseCorrections = {
         "the residual risk"
       ],
       "explanation": "Residual risk is documented and explicitly accepted by management or the risk owner."
+    },
+    "rce-q42": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Words such as “first” ask for the order of steps: confirm and qualify before acting.",
+      "whyWrong": {
+        "b": "Being technical does not give priority.",
+        "c": "Cost does not point to the right step.",
+        "a": "Length is not a reliable criterion."
+      }
+    },
+    "rce-q43": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Recognised expert certifications carry prerequisites: check with the certifying body."
     }
   },
 };

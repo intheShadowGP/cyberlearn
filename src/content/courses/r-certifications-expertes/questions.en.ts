@@ -852,5 +852,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "two words"
+  },
+  {
+    "id": "rce-q42",
+    "prompt": "Which reasoning should you apply?",
+    "skills": [
+      "r-ce-raisonnement"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Exam question: “What should you do FIRST?”\nSituation: suspected data leak"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pick whichever answer has the most words"
+      },
+      {
+        "id": "b",
+        "text": "Pick the most technical answer offered"
+      },
+      {
+        "id": "c",
+        "text": "Always pick the most expensive measure"
+      },
+      {
+        "id": "d",
+        "text": "Establish the facts before choosing an action"
+      }
+    ]
+  },
+  {
+    "id": "rce-q43",
+    "prompt": "This offer deserves to be accepted without checking.",
+    "skills": [
+      "r-ce-carriere"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Advert: “expert certification, no experience needed, guaranteed in 3 days”"
+    },
+    "type": "truefalse"
   }
 ];

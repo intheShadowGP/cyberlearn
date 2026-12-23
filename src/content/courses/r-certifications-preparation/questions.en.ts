@@ -959,5 +959,49 @@ export const questions: Question[] = [
         "text": "Exam passed, required experience not yet acquired"
       }
     ]
+  },
+  {
+    "id": "cert-q47",
+    "prompt": "How should the remaining time be split?",
+    "skills": [
+      "r-prepa"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Exam in 6 weeks\nMock test: networking 40%, cryptography 85%"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mostly cryptography, which already goes well"
+      },
+      {
+        "id": "b",
+        "text": "Mostly networking, with light upkeep elsewhere"
+      },
+      {
+        "id": "c",
+        "text": "Nothing but new mock tests every single day"
+      },
+      {
+        "id": "d",
+        "text": "Wait until the final week to revise"
+      }
+    ]
+  },
+  {
+    "id": "cert-q48",
+    "prompt": "This certification attests a level of knowledge that practice still has to complete.",
+    "skills": [
+      "r-valeur"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "You have obtained an entry-level certification"
+    },
+    "type": "truefalse"
   }
 ];

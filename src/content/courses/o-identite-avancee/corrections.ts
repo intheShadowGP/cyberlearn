@@ -406,6 +406,21 @@ export const corrections: CourseCorrections = {
         "b": "Un secret partagé empêche toute imputabilité.",
         "a": "Sa surveillance est au contraire indispensable."
       }
+    },
+    "oia-q44": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "Une identité attestée et des jetons de courte durée évitent qu’un secret volé reste utilisable des années.",
+      "whyWrong": {
+        "a": "La fuite deviendrait encore plus probable.",
+        "b": "Les droits et la traçabilité seraient faussés.",
+        "d": "Le réseau interne n’est pas sûr par nature."
+      }
+    },
+    "oia-q45": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Zero Trust n’accorde pas de confiance au seul emplacement : identité, appareil et contexte sont vérifiés."
     }
   },
 };

@@ -27,6 +27,6 @@ export const meta: CourseMeta = {
     { id: 'p-ini-horizons', label: 'Quantique, cryptographie avancée et lecture d’une fiche CVE', level: 1 },
   ],
   sectionCount: 7,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 10,
 };

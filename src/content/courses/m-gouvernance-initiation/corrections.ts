@@ -402,6 +402,21 @@ export const corrections: CourseCorrections = {
         "transferer"
       ],
       "explanation": "Transférer un risque, c’est en déplacer tout ou partie des conséquences vers un tiers (assurance, prestataire) ; la responsabilité d’ensemble reste à l’organisation."
+    },
+    "mgi-q44": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Un « 1 » remplace le « l », avec urgence et secret : vérifiez par un autre canal avant tout virement.",
+      "whyWrong": {
+        "a": "Une bonne rédaction ne garantit rien.",
+        "b": "La brièveté n’est pas un indice fiable.",
+        "c": "N’importe qui peut écrire ce titre."
+      }
+    },
+    "mgi-q45": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Signaler vite permet de changer le mot de passe et de bloquer l’accès avant tout dégât."
     }
   },
 };

@@ -796,5 +796,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "hash-q41",
+    "prompt": "Que révèle cette table ?",
+    "skills": [
+      "e-pwd-storage"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "user   hash\nana    5f4dcc3b5aa765d61d8327deb882cf99\nbob    5f4dcc3b5aa765d61d8327deb882cf99"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Des hachages sans sel : mots de passe identiques"
+      },
+      {
+        "id": "b",
+        "text": "Des mots de passe chiffrés avec deux clés différentes"
+      },
+      {
+        "id": "c",
+        "text": "Une protection correcte assurée par une fonction lente"
+      },
+      {
+        "id": "d",
+        "text": "Une simple coïncidence sans aucune importance pratique"
+      }
+    ]
+  },
+  {
+    "id": "hash-q42",
+    "prompt": "Cette expiration fréquente est recommandée par les guides actuels.",
+    "skills": [
+      "e-pwd-politique"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Règle : changer de mot de passe tous les 30 jours"
+    },
+    "type": "truefalse"
   }
 ];

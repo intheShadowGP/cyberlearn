@@ -414,6 +414,21 @@ export const corrections: CourseCorrections = {
         "false positives"
       ],
       "explanation": "A false positive is an alert with no real threat. It is closed with the reason recorded, which helps improve detection rules."
+    },
+    "isi-q45": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Quarantine blocks one file, not necessarily the cause: find out how it arrived there.",
+      "whyWrong": {
+        "b": "The source stays unknown and may return.",
+        "c": "That would risk infecting the computer.",
+        "a": "The record would be lost for follow-up."
+      }
+    },
+    "isi-q46": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "An intrusion is often found weeks later, so logs need to be kept far longer than a day."
     }
   },
 };

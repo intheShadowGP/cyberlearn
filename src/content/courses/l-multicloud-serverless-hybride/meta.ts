@@ -29,6 +29,6 @@ export const meta: CourseMeta = {
     { id: 'l-mc-donnees', label: 'Clés de chiffrement, résidence et souveraineté', level: 3 },
   ],
   sectionCount: 7,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 10,
 };

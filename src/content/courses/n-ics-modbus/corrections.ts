@@ -418,6 +418,21 @@ export const corrections: CourseCorrections = {
         "0x02"
       ],
       "explanation": "Les trois codes d’exception de base sont 01 (fonction illégale), 02 (adresse de donnée illégale) et 03 (valeur de donnée illégale)."
+    },
+    "ics-q45": {
+      "type": "single",
+      "correct": "a",
+      "explanation": "Modbus n’authentifie pas : une écriture depuis la bureautique montre une segmentation défaillante.",
+      "whyWrong": {
+        "c": "C’est justement son port TCP habituel.",
+        "d": "Elle écrit un registre dans l’automate.",
+        "b": "Modbus TCP circule en clair."
+      }
+    },
+    "ics-q46": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "La zone intermédiaire impose un passage contrôlé : un poste compromis n’atteint pas l’automate en direct."
     }
   },
 };

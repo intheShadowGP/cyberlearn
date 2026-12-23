@@ -148,4 +148,6 @@ export const bank: BankItem[] = [
     o: ['Combining several independent detectors', 'Using features that are hard to manipulate', 'Retraining with the modified variants discovered', 'Returning detailed scores to anyone who asks'],
     e: 'Independent detectors, robust features and retraining reduce the effectiveness of evasion. Detailed scores help the attacker adjust modifications.',
     w: { 3: 'It helps the attacker adjust modifications.' } },
+  {"id":"aiml-q41","t":"single","d":3,"s":["q-ml-eval"],"p":"What is this detector worth?","ctx":{"lang":"text","code":"Test set: 990 benign, 10 malicious\nModel: always answers “benign”"},"o":["99% accuracy yet it detects nothing","Excellent, with 99% correct answers","Average, as it detects half of the cases","Impossible to judge from these figures"],"w":{"1":"Every single threat slips through.","2":"Its recall is zero and not a half.","3":"Recall can be computed directly here."},"e":"With unbalanced classes accuracy misleads: look at recall and at precision instead."},
+  {"id":"aiml-q42","t":"truefalse","d":3,"s":["q-ml-donnees"],"p":"The score obtained reflects performance on new data well.","ctx":{"lang":"text","code":"Training and test drawn from the same logs, duplicates included"},"v":false,"e":"Duplicates leak into the test set: the model recalls rather than generalises, inflating the score."},
 ];

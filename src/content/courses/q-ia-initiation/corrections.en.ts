@@ -408,6 +408,21 @@ export const corrections: CourseCorrections = {
         "hallucinations"
       ],
       "explanation": "It is called a hallucination: the model generates plausible but inaccurate text. Hence the need to verify important answers."
+    },
+    "qii-q45": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "An external service may keep what you send: use an approved tool or anonymise first.",
+      "whyWrong": {
+        "a": "It handles them without any difficulty.",
+        "d": "Length creates no risk in this case.",
+        "b": "The service reads it in order to answer."
+      }
+    },
+    "qii-q46": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "A model can invent believable references: check them against the official source."
     }
   },
 };

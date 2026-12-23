@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "rgi-q41",
+    "prompt": "Quel problème RGPD pose ce prompt ?",
+    "skills": [
+      "ri-prompts"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Prompt : « Rédige un avis sur Marie D.,\narrêt maladie depuis mars »"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Il demande un avis et non une traduction"
+      },
+      {
+        "id": "b",
+        "text": "Il est rédigé dans un français trop court"
+      },
+      {
+        "id": "c",
+        "text": "Aucun, un prompt n’est jamais un traitement"
+      },
+      {
+        "id": "d",
+        "text": "Il transmet une donnée de santé nominative"
+      }
+    ]
+  },
+  {
+    "id": "rgi-q42",
+    "prompt": "Cette organisation respecte les droits liés aux décisions automatisées.",
+    "skills": [
+      "ri-droits"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Refus de crédit décidé par un modèle seul, sans recours"
+    },
+    "type": "truefalse"
   }
 ];

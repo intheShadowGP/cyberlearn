@@ -917,5 +917,49 @@ export const questions: Question[] = [
         "text": "Il est exclu des politiques bloquantes, très protégé, et chaque utilisation déclenche une alerte"
       }
     ]
+  },
+  {
+    "id": "oia-q44",
+    "prompt": "Quelle évolution est préférable ?",
+    "skills": [
+      "o-adv-machines"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Service A -> Service B\nAuthentification : clé d’API fixe depuis 3 ans"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "La même clé copiée sur davantage de serveurs"
+      },
+      {
+        "id": "b",
+        "text": "Un compte humain utilisé par le service"
+      },
+      {
+        "id": "c",
+        "text": "Des identités de charge avec jetons courts"
+      },
+      {
+        "id": "d",
+        "text": "Aucune authentification sur le réseau interne"
+      }
+    ]
+  },
+  {
+    "id": "oia-q45",
+    "prompt": "Cette règle est conforme à une démarche Zero Trust.",
+    "skills": [
+      "o-adv-zt"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Règle : « depuis le réseau interne, tout est autorisé »"
+    },
+    "type": "truefalse"
   }
 ];

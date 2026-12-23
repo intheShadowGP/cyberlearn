@@ -27,6 +27,6 @@ export const meta: CourseMeta = {
     { id: 'a-obs', label: 'Observation statique et dynamique d’un binaire', level: 3 },
   ],
   sectionCount: 6,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 10,
 };

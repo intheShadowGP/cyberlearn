@@ -29,6 +29,6 @@ export const meta: CourseMeta = {
     { id: 'j-mw-rapport', label: 'Rapport, partage et cadre légal', level: 3 },
   ],
   sectionCount: 7,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 10,
 };

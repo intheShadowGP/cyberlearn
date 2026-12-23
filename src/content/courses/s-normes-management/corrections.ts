@@ -372,6 +372,21 @@ export const corrections: CourseCorrections = {
         "Un exercice et une preuve datée sont mentionnés."
       ],
       "explanation": "Les objectifs de reprise se démontrent par des exercices mesurés, pas par des déclarations."
+    },
+    "nrm-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "L’absence totale d’une exigence est généralement majeure et doit être traitée avant la certification.",
+      "whyWrong": {
+        "b": "Une exigence absente dépasse la suggestion.",
+        "a": "Rien n’est ici à saluer.",
+        "c": "Les exigences font partie de l’audit."
+      }
+    },
+    "nrm-q42": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "La déclaration justifie inclusions et exclusions à partir des risques ; l’auditeur en vérifie la cohérence."
     }
   },
 };

@@ -376,6 +376,21 @@ export const corrections: CourseCorrections = {
         "A gap analysis is recommended."
       ],
       "explanation": "A voluntary standard and a legal obligation have different purposes, evidence and consequences."
+    },
+    "cjn-q41": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "A regulation applies as is in member states; a directive sets a goal transposed into law.",
+      "whyWrong": {
+        "d": "Both acts are legally binding.",
+        "a": "No rule of that kind exists.",
+        "c": "A regulation can target companies."
+      }
+    },
+    "cjn-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Verifiable items are needed: approved policies, logs, minutes and test results."
     }
   },
 };

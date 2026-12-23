@@ -923,5 +923,49 @@ export const questions: Question[] = [
         "text": "Pour éviter d’avoir un jour à appliquer réellement les mesures qui y sont décrites"
       }
     ]
+  },
+  {
+    "id": "gov-q44",
+    "prompt": "Quelle option de traitement est choisie ?",
+    "skills": [
+      "m-risk"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Risque : panne du datacenter\nDécision : souscrire une assurance"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "La réduction technique de la probabilité"
+      },
+      {
+        "id": "b",
+        "text": "La suppression de la cause du risque"
+      },
+      {
+        "id": "c",
+        "text": "Le partage, ou transfert, du risque"
+      },
+      {
+        "id": "d",
+        "text": "L’acceptation sans aucune action"
+      }
+    ]
+  },
+  {
+    "id": "gov-q45",
+    "prompt": "Ce plan garantit la reprise en cas de sinistre.",
+    "skills": [
+      "m-continuite"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Plan de reprise rédigé en 2023, jamais exercé"
+    },
+    "type": "truefalse"
   }
 ];

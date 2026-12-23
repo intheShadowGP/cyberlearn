@@ -153,4 +153,6 @@ export const bank: BankItem[] = [
     w: { 3: 'The record stays factual.' } },
   { id: 'gop-q30', t: 'short', d: 2, s: ['m-incident'], p: 'What is the action of isolating a compromised system to limit spread called? (one word)', a: ['containment', 'isolation', 'contain'], ph: 'one word',
     e: 'Containment limits spread without destroying evidence: network isolation, account disabling, stopping a service.' },
+  {"id":"gop-q41","t":"single","d":2,"s":["m-vulns"],"p":"Which one should be fixed first?","ctx":{"lang":"text","code":"A: score 9.8, isolated test server\nB: score 7.5, public portal, actively exploited"},"o":["B, exposed and already exploited","A, because its score is higher","Neither before the annual review","A and B together in a year"],"w":{"1":"The score ignores the real exposure.","2":"An exploitation under way cannot wait.","3":"That delay leaves the portal open."},"e":"Priority combines severity, exposure and observed exploitation, not the score alone."},
+  {"id":"gop-q42","t":"truefalse","d":1,"s":["m-actifs"],"p":"This inventory is enough to manage vulnerabilities.","ctx":{"lang":"text","code":"Inventory: last updated three years ago"},"v":false,"e":"Forgotten assets are neither patched nor watched: the inventory has to follow the changes."},
 ];

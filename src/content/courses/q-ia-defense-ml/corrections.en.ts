@@ -370,6 +370,21 @@ export const corrections: CourseCorrections = {
       "whyWrong": {
         "d": "It helps the attacker adjust modifications."
       }
+    },
+    "aiml-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "With unbalanced classes accuracy misleads: look at recall and at precision instead.",
+      "whyWrong": {
+        "a": "Every single threat slips through.",
+        "b": "Its recall is zero and not a half.",
+        "c": "Recall can be computed directly here."
+      }
+    },
+    "aiml-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Duplicates leak into the test set: the model recalls rather than generalises, inflating the score."
     }
   },
 };

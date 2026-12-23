@@ -804,5 +804,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "acc-q41",
+    "prompt": "What is this request trying to obtain?",
+    "skills": [
+      "f-ssrf"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "POST /preview\nurl=http://169.254.169.254/latest/meta-data/"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "The deletion of the server logs"
+      },
+      {
+        "id": "b",
+        "text": "A public page belonging to a partner"
+      },
+      {
+        "id": "c",
+        "text": "Credentials from the metadata service"
+      },
+      {
+        "id": "d",
+        "text": "A simple picture to show as a preview"
+      }
+    ]
+  },
+  {
+    "id": "acc-q42",
+    "prompt": "This session cookie is properly protected.",
+    "skills": [
+      "f-session"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Set-Cookie: session=abc123; Path=/"
+    },
+    "type": "truefalse"
   }
 ];

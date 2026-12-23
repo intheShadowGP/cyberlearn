@@ -901,5 +901,49 @@ export const questions: Question[] = [
     "difficulty": 1,
     "type": "short",
     "placeholder": "acronym"
+  },
+  {
+    "id": "cin-q44",
+    "prompt": "Which setting should be adopted?",
+    "skills": [
+      "l-ini-stockage"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Sharing: “Anyone with the link”\nContent: customer contracts"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Leave it and rename the folder"
+      },
+      {
+        "id": "b",
+        "text": "Restrict access to named people only"
+      },
+      {
+        "id": "c",
+        "text": "Add a note asking for discretion"
+      },
+      {
+        "id": "d",
+        "text": "Send the link to fewer people"
+      }
+    ]
+  },
+  {
+    "id": "cin-q45",
+    "prompt": "This account stays protected if only the password is stolen.",
+    "skills": [
+      "l-ini-comptes"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Sign-in: password + code from the app"
+    },
+    "type": "truefalse"
   }
 ];

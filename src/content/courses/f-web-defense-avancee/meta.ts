@@ -28,6 +28,6 @@ export const meta: CourseMeta = {
     { id: 'f-exp-detection', label: 'Détection, correctif virtuel et réponse à incident', level: 4 },
   ],
   sectionCount: 6,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 12,
 };

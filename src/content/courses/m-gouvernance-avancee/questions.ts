@@ -837,5 +837,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "deux mots"
+  },
+  {
+    "id": "mga-q41",
+    "prompt": "Quelle est la perte annuelle attendue ?",
+    "skills": [
+      "m-adv-quantif"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Perte par incident : 200 000 €\nFréquence estimée : 0,5 par an"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Environ 200 000 €"
+      },
+      {
+        "id": "b",
+        "text": "Environ 400 000 €"
+      },
+      {
+        "id": "c",
+        "text": "Environ 50 000 €"
+      },
+      {
+        "id": "d",
+        "text": "Environ 100 000 €"
+      }
+    ]
+  },
+  {
+    "id": "mga-q42",
+    "prompt": "Cette déclaration est une preuve suffisante.",
+    "skills": [
+      "m-adv-preuve"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Contrôle « MFA partout » : déclaré conforme par e-mail"
+    },
+    "type": "truefalse"
   }
 ];

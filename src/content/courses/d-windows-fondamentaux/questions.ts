@@ -787,5 +787,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "dwf-q41",
+    "prompt": "Quel réglage corriger en priorité ?",
+    "skills": [
+      "d-base-comptes"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Nom       Groupe\ninvite    Administrateurs\nalice     Utilisateurs"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Le compte d’alice limité aux utilisateurs"
+      },
+      {
+        "id": "b",
+        "text": "L’ordre d’affichage des deux comptes"
+      },
+      {
+        "id": "c",
+        "text": "L’absence d’un troisième compte local"
+      },
+      {
+        "id": "d",
+        "text": "Le compte invité membre des administrateurs"
+      }
+    ]
+  },
+  {
+    "id": "dwf-q42",
+    "prompt": "Ce poste est correctement protégé grâce à l’antivirus.",
+    "skills": [
+      "d-base-protections"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Antivirus : activé\nMises à jour : suspendues depuis 8 mois"
+    },
+    "type": "truefalse"
   }
 ];

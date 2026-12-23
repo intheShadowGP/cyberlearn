@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "mrf-q41",
+    "prompt": "Comment organiser le plan de conformité ?",
+    "skills": [
+      "mr-plan"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Texte 1 : journaliser les accès\nTexte 2 : conserver des traces des accès"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Attendre qu’un seul texte remplace l’autre"
+      },
+      {
+        "id": "b",
+        "text": "Un contrôle commun relié aux deux exigences"
+      },
+      {
+        "id": "c",
+        "text": "Deux projets séparés avec deux journaux"
+      },
+      {
+        "id": "d",
+        "text": "Appliquer seulement le texte le plus récent"
+      }
+    ]
+  },
+  {
+    "id": "mrf-q42",
+    "prompt": "Cette certification suffit pour héberger ces données de santé en France.",
+    "skills": [
+      "mr-hds"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Hébergeur : certifié ISO 27001 uniquement\nDonnées : santé, pour le compte d’un hôpital"
+    },
+    "type": "truefalse"
   }
 ];

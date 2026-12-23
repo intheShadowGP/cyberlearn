@@ -374,6 +374,21 @@ export const corrections: CourseCorrections = {
         "scope"
       ],
       "explanation": "Le périmètre fixe ce qui peut être testé : en sortir engage la responsabilité du testeur."
+    },
+    "rpp-q42": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "Sans commande ni preuve horodatée, l’étape ne peut être ni reproduite ni notée.",
+      "whyWrong": {
+        "a": "Elle n’aide pas à reproduire le résultat.",
+        "d": "La marque n’a pas d’utilité ici.",
+        "c": "Ce nombre ne documente aucune preuve."
+      }
+    },
+    "rpp-q43": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "Une limite de temps par piste évite de tout perdre sur un point ; on y revient avec un regard neuf."
     }
   },
 };

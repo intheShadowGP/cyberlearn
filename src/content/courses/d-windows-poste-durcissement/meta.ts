@@ -27,6 +27,6 @@ export const meta: CourseMeta = {
     { id: 'd-win-persistance', label: 'Persistance et indices sur un poste', level: 3 },
   ],
   sectionCount: 6,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 10,
 };

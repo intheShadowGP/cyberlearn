@@ -376,6 +376,21 @@ export const corrections: CourseCorrections = {
         "isolation"
       ],
       "explanation": "Le confinement limite la propagation sans détruire les preuves : isolement réseau, désactivation des comptes, arrêt d’un service."
+    },
+    "gop-q41": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "La priorité combine gravité, exposition et exploitation observée, et pas seulement le score.",
+      "whyWrong": {
+        "a": "Le score ignore l’exposition réelle.",
+        "b": "Une exploitation en cours ne peut pas attendre.",
+        "d": "Ce délai laisse le portail ouvert."
+      }
+    },
+    "gop-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Les actifs oubliés ne sont ni corrigés ni surveillés : l’inventaire doit suivre les changements."
     }
   },
 };

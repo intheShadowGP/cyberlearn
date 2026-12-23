@@ -28,6 +28,6 @@ export const meta: CourseMeta = {
     { id: 'f-base-pratiques', label: 'Apprentissage responsable et signalement', level: 1 },
   ],
   sectionCount: 6,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 10,
 };

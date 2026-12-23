@@ -26,6 +26,6 @@ export const meta: CourseMeta = {
     { id: 'a-cli', label: 'Ligne de commande et shell', level: 1 },
   ],
   sectionCount: 5,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 10,
 };

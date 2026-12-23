@@ -852,5 +852,49 @@ export const questions: Question[] = [
         "text": "Because the model becomes easier to fool with each identical trial that is repeated"
       }
     ]
+  },
+  {
+    "id": "qia-q42",
+    "prompt": "What is the risk when loading it?",
+    "skills": [
+      "q-adv-chaine"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Downloaded model: weights.pkl\nOrigin: unknown account"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "A slowdown of the graphics processor"
+      },
+      {
+        "id": "b",
+        "text": "A loss of accuracy in the model’s answers"
+      },
+      {
+        "id": "c",
+        "text": "Execution of code held inside the file"
+      },
+      {
+        "id": "d",
+        "text": "A wrong translation of the layer names"
+      }
+    ]
+  },
+  {
+    "id": "qia-q43",
+    "prompt": "This data can never come out since there are only weights.",
+    "skills": [
+      "q-adv-confidentialite"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Model fine-tuned on non-anonymised customer files"
+    },
+    "type": "truefalse"
   }
 ];

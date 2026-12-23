@@ -374,6 +374,21 @@ export const corrections: CourseCorrections = {
         "Des tests de validation sont définis."
       ],
       "explanation": "Une politique réseau se conçoit par refus par défaut, autorisations explicites et tests."
+    },
+    "k8a-q41": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "Le compte par défaut est monté dans les pods : une faille web donnerait le contrôle du cluster.",
+      "whyWrong": {
+        "c": "La liaison ajoute des droits au compte.",
+        "a": "Les journaux ne sont pas concernés.",
+        "d": "RBAC ne filtre pas le trafic réseau."
+      }
+    },
+    "k8a-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Sans politique, tout le trafic est permis : posez un refus par défaut puis ouvrez le nécessaire."
     }
   },
 };

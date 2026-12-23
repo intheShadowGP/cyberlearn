@@ -901,5 +901,49 @@ export const questions: Question[] = [
     "difficulty": 1,
     "type": "short",
     "placeholder": "verb"
+  },
+  {
+    "id": "mgi-q44",
+    "prompt": "What should you notice first?",
+    "skills": [
+      "m-ini-humain"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "From: management@examp1e.com\nSubject: urgent confidential transfer"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "The message is properly written"
+      },
+      {
+        "id": "b",
+        "text": "The subject is short and very clear"
+      },
+      {
+        "id": "c",
+        "text": "The sender signs as management"
+      },
+      {
+        "id": "d",
+        "text": "The domain imitates the usual address"
+      }
+    ]
+  },
+  {
+    "id": "mgi-q45",
+    "prompt": "It is better to say nothing to avoid trouble.",
+    "skills": [
+      "m-ini-incident"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "You clicked a dubious link and typed your password"
+    },
+    "type": "truefalse"
   }
 ];

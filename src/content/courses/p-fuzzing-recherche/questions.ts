@@ -840,5 +840,49 @@ export const questions: Question[] = [
         "text": "L’entrée minimisée qui reproduit le défaut"
       }
     ]
+  },
+  {
+    "id": "fz-q41",
+    "prompt": "Comment traiter ces résultats ?",
+    "skills": [
+      "p-triage"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "ASan : heap-buffer-overflow\n500 plantages, même pile d’appels"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Publier aussitôt l’entrée qui provoque le crash"
+      },
+      {
+        "id": "b",
+        "text": "Les ignorer car ils se répètent trop souvent"
+      },
+      {
+        "id": "c",
+        "text": "Ouvrir 500 tickets, un par plantage observé"
+      },
+      {
+        "id": "d",
+        "text": "Les regrouper en un seul défaut et le réduire"
+      }
+    ]
+  },
+  {
+    "id": "fz-q42",
+    "prompt": "On peut l’exploiter davantage pour convaincre l’éditeur de sa gravité.",
+    "skills": [
+      "p-disclosure"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Faille trouvée chez un tiers, aucune autorisation de test"
+    },
+    "type": "truefalse"
   }
 ];

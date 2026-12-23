@@ -388,6 +388,21 @@ export const corrections: CourseCorrections = {
         "d": "Une communication publique n’est pas un canal de crise interne.",
         "c": "Sans coordination, la réponse est inefficace."
       }
+    },
+    "soc-q41": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "On cherche une explication légitime, puis on contacte la personne et on révoque les sessions au besoin.",
+      "whyWrong": {
+        "d": "Ce trajet est impossible en 17 minutes.",
+        "b": "La mesure serait disproportionnée et détruirait des preuves.",
+        "a": "Rien ne l’établit à ce stade."
+      }
+    },
+    "soc-q42": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "10:00 en UTC+2 correspond à 08:00 UTC : normalisez les fuseaux avant de reconstituer la chronologie."
     }
   },
 };

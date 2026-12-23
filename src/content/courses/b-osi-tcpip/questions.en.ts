@@ -950,5 +950,49 @@ export const questions: Question[] = [
     "difficulty": 1,
     "type": "short",
     "placeholder": "command"
+  },
+  {
+    "id": "osi-q45",
+    "prompt": "Where should you look first for the fault?",
+    "skills": [
+      "b-osi-diag"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "bash",
+      "code": "$ ping 192.0.2.10   -> replies received\n$ curl http://192.0.2.10 -> Connection refused"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "At the service expected to listen on port 80"
+      },
+      {
+        "id": "b",
+        "text": "At the IP address, which must be wrong"
+      },
+      {
+        "id": "c",
+        "text": "At the cable linking the two machines"
+      },
+      {
+        "id": "d",
+        "text": "At the resolution of the machine name"
+      }
+    ]
+  },
+  {
+    "id": "osi-q46",
+    "prompt": "This exchange shows that the queried port refuses the connection.",
+    "skills": [
+      "b-osi-transport"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "SYN ->\n<- RST, ACK"
+    },
+    "type": "truefalse"
   }
 ];

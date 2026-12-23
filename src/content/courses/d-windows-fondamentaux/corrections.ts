@@ -363,6 +363,21 @@ export const corrections: CourseCorrections = {
         "Propose des mesures préventives (multifacteur, verrouillage, collecte des journaux)."
       ],
       "explanation": "Un événement isolé dit peu ; c’est la séquence, la source et ce qui suit la connexion qui permettent de conclure."
+    },
+    "dwf-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Un invité administrateur offre tous les droits à quiconque : retirez-le du groupe et désactivez-le.",
+      "whyWrong": {
+        "a": "C’est le bon réglage au quotidien.",
+        "c": "Aucun nombre de comptes n’est requis.",
+        "b": "L’ordre n’a aucun effet sur les droits."
+      }
+    },
+    "dwf-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "L’antivirus ne corrige pas les failles : sans mises à jour, elles restent exploitables depuis des mois."
     }
   },
 };

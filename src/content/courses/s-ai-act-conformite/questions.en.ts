@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "aia-q41",
+    "prompt": "How does the AI Act treat this project?",
+    "skills": [
+      "aa-interdits"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Project: a city scores residents on their behaviour\nand restricts unrelated services"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "The regulation does not cover city councils"
+      },
+      {
+        "id": "b",
+        "text": "A simple transparency notice is enough"
+      },
+      {
+        "id": "c",
+        "text": "It is a prohibited AI practice"
+      },
+      {
+        "id": "d",
+        "text": "It is a minimal risk system"
+      }
+    ]
+  },
+  {
+    "id": "aia-q42",
+    "prompt": "Only the vendor has obligations under the AI Act.",
+    "skills": [
+      "aa-logique"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Company: uses an AI tool bought from a vendor"
+    },
+    "type": "truefalse"
   }
 ];

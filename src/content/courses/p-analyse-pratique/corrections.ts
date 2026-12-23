@@ -367,6 +367,21 @@ export const corrections: CourseCorrections = {
         "cvss"
       ],
       "explanation": "Le CVSS attribue une note de 0 à 10 à partir de critères comme la facilité d’exploitation et l’impact ; il s’interprète avec le contexte."
+    },
+    "pra-q41": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "L’utilisateur choisit le fichier exécuté : utilisez une liste de pages autorisées.",
+      "whyWrong": {
+        "b": "PHP gère ici la mémoire de la chaîne.",
+        "a": "Aucun hachage n’intervient dans ce code.",
+        "d": "Le DNS n’apparaît nulle part ici."
+      }
+    },
+    "pra-q42": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "Il vise un exemple et non la cause : d’innombrables variantes passent, il faut des requêtes paramétrées."
     }
   },
 };

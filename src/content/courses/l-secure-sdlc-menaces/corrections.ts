@@ -375,6 +375,21 @@ export const corrections: CourseCorrections = {
         "La gestion des exceptions est décrite."
       ],
       "explanation": "Une porte efficace est fondée sur le risque exploitable et sur des exceptions maîtrisées."
+    },
+    "sds-q41": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "Sans trace fiable, un auteur peut nier son action : journalisez identité, action et heure de façon protégée.",
+      "whyWrong": {
+        "c": "Le service répond normalement ici.",
+        "d": "Aucune donnée ne fuit dans ce cas.",
+        "a": "Aucun droit supplémentaire n’est obtenu."
+      }
+    },
+    "sds-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Tout serait bloqué : bloquez les nouveaux défauts graves et traitez l’existant avec un plan."
     }
   },
 };

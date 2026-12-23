@@ -60,7 +60,7 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
   },
   'b-defense-reseau-avancee': {
     'deni-service': ['bdef-q3', 'bdef-q1'],
-    'plan-controle': ['bdef-q9', 'bdef-q8'],
+    'plan-controle': ['bdef-q9', 'bdef-q42'],
     'visibilite': ['bdef-q15', 'bdef-q17'],
     'detection': ['bdef-q25', 'bdef-q22'],
     'segmentation': ['bdef-q29', 'bdef-q31'],
@@ -81,7 +81,7 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
     'transport': ['osi-q4', 'osi-q6'],
     'securite': ['osi-q9', 'osi-q10'],
     'commandes-couches': ['osi-q41'],
-    'lire-capture': ['osi-q31', 'osi-q42'],
+    'lire-capture': ['osi-q31', 'osi-q46'],
   },
   'b-perimetre-vpn-wifi': {
     'filtrage': ['pvw-q2', 'pvw-q18'],
@@ -178,7 +178,7 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
     'comptes': ['dwf-q10', 'dwf-q8'],
     'fichiers': ['dwf-q17', 'dwf-q15'],
     'cli': ['dwf-q22', 'dwf-q23'],
-    'protections': ['dwf-q32', 'dwf-q30'],
+    'protections': ['dwf-q32', 'dwf-q42'],
     'journaux': ['dwf-q37', 'dwf-q35'],
   },
   'd-windows-poste-durcissement': {
@@ -208,7 +208,7 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
     'symetrique': ['crypt-q3', 'crypt-q1'],
     'asymetrique': ['crypt-q20', 'crypt-q6'],
     'pki': ['crypt-q23', 'crypt-q9'],
-    'tls': ['crypt-q27', 'crypt-q11'],
+    'tls': ['crypt-q41', 'crypt-q27'],
     'donnees-repos': ['crypt-q32', 'crypt-q33'],
     'secrets-pq': ['crypt-q16'],
   },
@@ -255,7 +255,7 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
   },
   'f-injections-xss': {
     'cause': ['web-q1', 'web-q30'],
-    'sqli': ['web-q4', 'web-q20'],
+    'sqli': ['web-q4', 'web-q45'],
     'xss': ['web-q8', 'web-q25'],
     'csp': ['web-q16', 'web-q12'],
     'autres': ['web-q23', 'web-q32'],
@@ -290,7 +290,7 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
   'f-xxe-rfi-clickjacking-race': {
     'xxe': ['xrc-q1', 'xrc-q3'],
     'inclusion': ['xrc-q4', 'xrc-q5'],
-    'clickjacking': ['xrc-q9', 'xrc-q7'],
+    'clickjacking': ['xrc-q9', 'xrc-q42'],
     'race': ['xrc-q11', 'xrc-q22'],
     'methodo': ['xrc-q14', 'xrc-q15'],
     'televersement': ['xrc-q30', 'xrc-q28'],
@@ -402,7 +402,7 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
   'i-detection-avancee': {
     'archi': ['ida-q2', 'ida-q1'],
     'code': ['ida-q9', 'ida-q8'],
-    'valid': ['ida-q15', 'ida-q17'],
+    'valid': ['ida-q15', 'ida-q42'],
     'stat': ['ida-q23', 'ida-q24'],
     'reponse': ['ida-q31', 'ida-q29'],
     'pilotage': ['ida-q35', 'ida-q39'],
@@ -457,7 +457,7 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
     'statique': ['ami-q7', 'ami-q9'],
     'dynamique': ['ami-q12', 'ami-q38'],
     'detection': ['ami-q14'],
-    'documents': ['ami-q18', 'ami-q19'],
+    'documents': ['ami-q18', 'ami-q41'],
     'rapport': ['ami-q24', 'ami-q26'],
   },
   'j-forensique-avancee': {
@@ -475,7 +475,7 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
     'traces': ['jfi-q25', 'jfi-q24'],
     'chrono': ['jfi-q30', 'jfi-q31'],
     'demarche': ['jfi-q42', 'jfi-q9'],
-    'situation': ['jfi-q41'],
+    'situation': ['jfi-q41', 'jfi-q46'],
     'cadre': ['jfi-q35', 'jfi-q36'],
   },
   'j-forensique-principes': {
@@ -485,7 +485,7 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
     'chronologie': ['for-q14', 'for-q11'],
     'memoire': ['for-q19', 'for-q20'],
     'rapport': ['for-q26', 'for-q30'],
-    'cas-chronologie': ['for-q42'],
+    'cas-chronologie': ['for-q42', 'for-q45'],
   },
   'j-forensique-windows': {
     'preserver': ['j-win-q3', 'j-win-q33'],
@@ -508,7 +508,7 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
     'typologie': ['mw-q32', 'mw-q31'],
     'environnement': ['mw-q4'],
     'statique': ['mw-q34', 'mw-q5'],
-    'dynamique': ['mw-q36'],
+    'dynamique': ['mw-q36', 'mw-q45'],
     'yara': ['mw-q38', 'mw-q12'],
     'persistance': ['mw-q19', 'mw-q17'],
     'rapport': ['mw-q25', 'mw-q26'],
@@ -517,7 +517,7 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
   'k-malware-avance': {
     'campagnes': ['kma-q3', 'kma-q1'],
     'rancongiciel': ['kma-q9', 'kma-q10'],
-    'chaine': ['kma-q17', 'kma-q16'],
+    'chaine': ['kma-q17', 'kma-q43'],
     'memoire': ['kma-q22', 'kma-q21'],
     'echelle': ['kma-q28'],
     'ethique': ['kma-q36', 'kma-q35'],
@@ -582,11 +582,11 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
     'execution': ['k8s-q18', 'k8s-q19'],
     'admission': ['k8s-q28', 'k8s-q26'],
     'dockerfile-avant-apres': ['k8s-q41'],
-    'securitycontext': ['k8s-q3', 'k8s-q16'],
+    'securitycontext': ['k8s-q3', 'k8s-q44'],
   },
   'l-devsecops-pipeline': {
     'controles': ['dso-q1', 'dso-q2'],
-    'chaine': ['dso-q6', 'dso-q32'],
+    'chaine': ['dso-q45', 'dso-q6'],
     'ci': ['dso-q9', 'dso-q36'],
     'iac': ['dso-q13'],
     'gouvernance': ['dso-q18', 'dso-q17'],
@@ -626,10 +626,10 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
     'signature-transparence': ['scp-q4', 'scp-q13'],
     'sbom-vex': ['scp-q15', 'scp-q5'],
     'reproductibilite': ['scp-q33', 'scp-q17'],
-    'reponse-compromission': ['scp-q18'],
+    'reponse-compromission': ['scp-q18', 'scp-q43'],
   },
   'm-audit-interne-iso27001': {
-    'programme-principes': ['aui-q2', 'aui-q29'],
+    'programme-principes': ['aui-q2', 'aui-q43'],
     'preparation': ['aui-q3'],
     'conduite': ['aui-q9', 'aui-q31'],
     'constats': ['aui-q12', 'aui-q11'],
@@ -783,12 +783,12 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
     'federation': ['oii-q30', 'oii-q29'],
     'reflexes': ['oii-q35', 'oii-q36'],
     'choix-mfa': ['oii-q41'],
-    'audit-comptes': ['oii-q10'],
+    'audit-comptes': ['oii-q10', 'oii-q45'],
   },
   'o-identite-mfa-oauth': {
     'mfa': ['id-q2', 'id-q33'],
     'federation': ['id-q5', 'id-q6'],
-    'oauth': ['id-q35'],
+    'oauth': ['id-q35', 'id-q45'],
     'autorisation': ['id-q11', 'id-q12'],
     'cycle-vie': ['id-q17', 'id-q21'],
     'sessions': ['id-q24', 'id-q28'],
@@ -812,6 +812,7 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
   'p-materiel-zero-trust-confidentiel': {
     'zero-trust': ['mzt-q3', 'mzt-q1'],
     'racine': ['mzt-q35', 'mzt-q36'],
+    'confidential': ['mzt-q42'],
     'attestation': ['mzt-q24', 'mzt-q18'],
     'agilite': ['mzt-q25', 'mzt-q26'],
   },
@@ -870,7 +871,7 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
     'evaluation': ['qip-q22', 'qip-q17'],
     'controles': ['qip-q26', 'qip-q27'],
     'politique': ['qip-q34', 'qip-q33'],
-    'jeu-de-tests-exemple': ['qip-q42', 'qip-q3'],
+    'jeu-de-tests-exemple': ['qip-q42', 'qip-q44'],
     'cas-incident-ia': ['qip-q13'],
   },
   'q-llm-rag-architecture': {
@@ -901,7 +902,7 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
   },
   'q-securite-llm': {
     'architecture': ['ia-q33', 'ia-q1'],
-    'injection': ['ia-q35', 'ia-q5'],
+    'injection': ['ia-q35', 'ia-q44'],
     'agents': ['ia-q12', 'ia-q38'],
     'donnees': ['ia-q18', 'ia-q21'],
     'gouvernance': ['ia-q25', 'ia-q30'],
@@ -914,6 +915,7 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
     'carriere': ['rce-q27', 'rce-q29'],
     'raisonnement': ['rce-q34', 'rce-q38'],
     'argumenter-direction': ['rce-q41'],
+    'veille-competences': ['rce-q43'],
     'cout-total': ['rce-q26'],
   },
   'r-certifications-preparation': {
@@ -921,7 +923,7 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
     'choisir': ['cert-q25', 'cert-q6'],
     'valeur': ['cert-q20', 'cert-q35'],
     'preparer': ['cert-q10', 'cert-q28'],
-    'plan-semaines': ['cert-q31'],
+    'plan-semaines': ['cert-q31', 'cert-q47'],
     'promesses-trompeuses': ['cert-q16'],
   },
   'r-preparation-fondamentaux': {
@@ -937,7 +939,7 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
     'rapport': ['rpp-q17', 'rpp-q19'],
     'labo': ['rpp-q25', 'rpp-q29'],
     'ethique': ['rpp-q33', 'rpp-q37'],
-    'trame-premieres-heures': ['rpp-q41'],
+    'trame-premieres-heures': ['rpp-q41', 'rpp-q43'],
   },
   's-ai-act-conformite': {
     'logique': ['aia-q2', 'aia-q23'],
@@ -959,12 +961,12 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
     'surveillance-incidents': ['ahr-q17'],
   },
   's-cadre-juridique-numerique': {
-    'hierarchie': ['cjn-q1', 'cjn-q28'],
+    'hierarchie': ['cjn-q1', 'cjn-q41'],
     'normes-recommandations': ['cjn-q2', 'cjn-q29'],
     'acteurs': ['cjn-q11', 'cjn-q3'],
     'lire-un-texte': ['cjn-q24', 'cjn-q14'],
     'paysage': ['cjn-q16', 'cjn-q15'],
-    'prouver-sanctions': ['cjn-q25'],
+    'prouver-sanctions': ['cjn-q42', 'cjn-q25'],
     'cas': ['cjn-q30'],
   },
   's-conformite-multi-referentiels': {
@@ -1025,6 +1027,6 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
     'registre': ['rgp-q13', 'rgp-q12'],
     'aipd': ['rgp-q14', 'rgp-q15'],
     'sous-traitance-transferts': ['rgp-q30'],
-    'violations': ['rgp-q16', 'rgp-q29'],
+    'violations': ['rgp-q16', 'rgp-q41'],
   },
 };

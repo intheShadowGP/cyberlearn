@@ -803,5 +803,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "code-q41",
+    "prompt": "What is the risk of this line?",
+    "skills": [
+      "g-serialisation"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "python",
+      "code": "data = pickle.loads(request.body)"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Execution of code chosen by the sender"
+      },
+      {
+        "id": "b",
+        "text": "A mere type error when displaying data"
+      },
+      {
+        "id": "c",
+        "text": "A loss of precision on numeric values"
+      },
+      {
+        "id": "d",
+        "text": "A temporary file being left on disk"
+      }
+    ]
+  },
+  {
+    "id": "code-q42",
+    "prompt": "Showing this message to visitors helps the application’s security.",
+    "skills": [
+      "g-erreurs-logs"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "500 Error: ORA-00942 at /srv/app/db.py line 88"
+    },
+    "type": "truefalse"
   }
 ];

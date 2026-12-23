@@ -930,5 +930,49 @@ export const questions: Question[] = [
     "difficulty": 1,
     "type": "short",
     "placeholder": "deux mots"
+  },
+  {
+    "id": "isi-q45",
+    "prompt": "Quelle suite est appropriée ?",
+    "skills": [
+      "i-ini-alerte"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Alerte : antivirus, fichier mis en quarantaine\nPoste : PC-014, utilisatrice en réunion"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Effacer l’alerte pour alléger la console"
+      },
+      {
+        "id": "b",
+        "text": "Considérer l’affaire close grâce à la quarantaine"
+      },
+      {
+        "id": "c",
+        "text": "Sortir le fichier de quarantaine pour l’essayer"
+      },
+      {
+        "id": "d",
+        "text": "Vérifier l’origine du fichier et le reste du poste"
+      }
+    ]
+  },
+  {
+    "id": "isi-q46",
+    "prompt": "Cette durée suffit pour enquêter sur la plupart des incidents.",
+    "skills": [
+      "i-ini-journaux"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Journaux conservés : 24 heures"
+    },
+    "type": "truefalse"
   }
 ];

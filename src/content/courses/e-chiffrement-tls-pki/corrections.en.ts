@@ -370,6 +370,21 @@ export const corrections: CourseCorrections = {
         "CRYSTALS-Dilithium"
       ],
       "explanation": "FIPS 204 standardizes ML-DSA (derived from CRYSTALS-Dilithium) for signatures; FIPS 205 standardizes SLH-DSA, based on hash functions. Post-quantum signatures follow the key exchange in the migration, since they are not retroactively exposed."
+    },
+    "crypt-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "TLS 1.0 and 3DES are obsolete; recent versions also bring forward secrecy to connections.",
+      "whyWrong": {
+        "c": "Validity does not change the protocol.",
+        "a": "A redirect strengthens no encryption.",
+        "b": "The weakness would stay the same elsewhere."
+      }
+    },
+    "crypt-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "The authority is not trusted: the connection may be intercepted, so type nothing and check."
     }
   },
 };

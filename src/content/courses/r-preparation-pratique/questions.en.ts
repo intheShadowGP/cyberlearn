@@ -835,5 +835,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "one word"
+  },
+  {
+    "id": "rpp-q42",
+    "prompt": "What is missing for this note to serve the report?",
+    "skills": [
+      "r-pp-notes"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Note: “exploit worked on machine 3”"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "A sentence expressing personal satisfaction"
+      },
+      {
+        "id": "b",
+        "text": "The exact command, the proof and the time"
+      },
+      {
+        "id": "c",
+        "text": "The total number of machines in the exam"
+      },
+      {
+        "id": "d",
+        "text": "The brand of the computer used in the exam"
+      }
+    ]
+  },
+  {
+    "id": "rpp-q43",
+    "prompt": "Switching target is a sound time management decision.",
+    "skills": [
+      "r-pp-methodo"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "3 hours stuck on one path, 4 machines remaining"
+    },
+    "type": "truefalse"
   }
 ];

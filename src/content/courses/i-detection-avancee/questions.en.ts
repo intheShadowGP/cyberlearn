@@ -839,5 +839,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "ida-q41",
+    "prompt": "What do these figures show?",
+    "skills": [
+      "i-dav-stat"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Rule A: 900 alerts/day, 2 true\nRule B: 12 alerts/day, 6 true"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rule A necessarily catches more attacks"
+      },
+      {
+        "id": "b",
+        "text": "Rule A has a very poor precision"
+      },
+      {
+        "id": "c",
+        "text": "Both rules are of the same quality"
+      },
+      {
+        "id": "d",
+        "text": "Rule B is useless as it is so quiet"
+      }
+    ]
+  },
+  {
+    "id": "ida-q42",
+    "prompt": "The absence of alerts proves the rule works.",
+    "skills": [
+      "i-dav-valid"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Rule deployed, never tested, 0 alerts in 6 months"
+    },
+    "type": "truefalse"
   }
 ];

@@ -27,6 +27,6 @@ export const meta: CourseMeta = {
     { id: 'd-ad-chemins', label: 'Droits, délégation et chemins d’attaque AD', level: 3 },
   ],
   sectionCount: 6,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 10,
 };

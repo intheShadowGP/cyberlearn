@@ -386,6 +386,21 @@ export const corrections: CourseCorrections = {
         "Un exercice de test est décrit."
       ],
       "explanation": "Un plan de sortie se prépare avant l’événement et se prouve par un exercice."
+    },
+    "tpr-q42": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "On demande une preuve à jour, on mesure l’écart et on fixe un délai et des mesures compensatoires.",
+      "whyWrong": {
+        "a": "Il n’atteste plus la situation actuelle.",
+        "d": "La continuité du service serait menacée.",
+        "c": "Le risque existe toujours après retrait."
+      }
+    },
+    "tpr-q43": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "Récupérer ses données dans un format exploitable et un délai connu réduit la dépendance."
     }
   },
 };

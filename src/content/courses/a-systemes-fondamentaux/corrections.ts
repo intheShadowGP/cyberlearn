@@ -395,6 +395,21 @@ export const corrections: CourseCorrections = {
         "un"
       ],
       "explanation": "Un chiffre hexadécimal vaut 4 bits, donc deux chiffres valent 8 bits, soit un octet : `FF` = 255."
+    },
+    "afund-q45": {
+      "type": "single",
+      "correct": "a",
+      "explanation": "La filiation compte : un document n’a pas de raison de lancer un interpréteur avec une commande encodée.",
+      "whyWrong": {
+        "b": "C’est la situation normale d’un service.",
+        "c": "L’ouvrir est une activité ordinaire de bureau.",
+        "d": "Le numéro suit seulement l’ordre de création."
+      }
+    },
+    "afund-q46": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "L’appartenance au groupe sudo permet d’élever ses droits, selon la configuration de sudoers."
     }
   },
 };

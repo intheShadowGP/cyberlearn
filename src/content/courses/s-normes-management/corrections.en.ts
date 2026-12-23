@@ -372,6 +372,21 @@ export const corrections: CourseCorrections = {
         "An exercise and dated evidence are mentioned."
       ],
       "explanation": "Recovery objectives are shown through measured exercises, not declarations."
+    },
+    "nrm-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "A requirement entirely missing is usually major and must be resolved before certification.",
+      "whyWrong": {
+        "b": "A missing requirement exceeds a suggestion.",
+        "a": "There is nothing to praise in this.",
+        "c": "Requirements are part of the audit."
+      }
+    },
+    "nrm-q42": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "The statement justifies inclusions and exclusions from risk; the auditor checks consistency."
     }
   },
 };

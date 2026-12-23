@@ -873,5 +873,49 @@ export const questions: Question[] = [
         "text": "Un paquet installé depuis le dépôt officiel de la distribution"
       }
     ]
+  },
+  {
+    "id": "lsys-q44",
+    "prompt": "Quelle mesure réduit le mieux ce risque durablement ?",
+    "skills": [
+      "c-sys-logs"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "sshd: Failed password for root from 203.0.113.7\n(répété 600 fois en 2 minutes)"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Supprimer le journal pour gagner de la place"
+      },
+      {
+        "id": "b",
+        "text": "Interdire root et exiger des clés SSH"
+      },
+      {
+        "id": "c",
+        "text": "Changer le nom de la machine ciblée"
+      },
+      {
+        "id": "d",
+        "text": "Redémarrer le service après chaque vague"
+      }
+    ]
+  },
+  {
+    "id": "lsys-q45",
+    "prompt": "Cette unité mérite d’être traitée comme une persistance suspecte.",
+    "skills": [
+      "c-sys-persistance"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "[Timer] OnBootSec=1min\n[Service] ExecStart=/tmp/.x/maj"
+    },
+    "type": "truefalse"
   }
 ];

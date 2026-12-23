@@ -903,5 +903,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "tool"
+  },
+  {
+    "id": "iot-q44",
+    "prompt": "Which design problem shows up here?",
+    "skills": [
+      "n-iot-firmware"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "$ strings firmware.bin\n... admin:admin123\n... BEGIN RSA PRIVATE KEY"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "A firmware image that is far too large"
+      },
+      {
+        "id": "b",
+        "text": "Product updates that come far too often"
+      },
+      {
+        "id": "c",
+        "text": "A complete absence of any file system"
+      },
+      {
+        "id": "d",
+        "text": "Shared secrets embedded inside the firmware"
+      }
+    ]
+  },
+  {
+    "id": "iot-q45",
+    "prompt": "This update mechanism is acceptable for a home device.",
+    "skills": [
+      "n-iot-design"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Update: downloaded over HTTP, installed unchecked"
+    },
+    "type": "truefalse"
   }
 ];

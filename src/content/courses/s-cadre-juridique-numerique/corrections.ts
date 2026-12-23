@@ -377,6 +377,21 @@ export const corrections: CourseCorrections = {
         "Une analyse d’écart est recommandée."
       ],
       "explanation": "Une norme volontaire et une obligation légale ont des objets, des preuves et des conséquences différents."
+    },
+    "cjn-q41": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "Un règlement vaut tel quel dans les États membres ; une directive fixe un but transposé en droit national.",
+      "whyWrong": {
+        "d": "Les deux actes sont contraignants.",
+        "a": "Aucune règle de ce type n’existe.",
+        "c": "Un règlement peut viser des entreprises."
+      }
+    },
+    "cjn-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Il faut des éléments vérifiables : politiques approuvées, journaux, comptes rendus et résultats de tests."
     }
   },
 };

@@ -376,6 +376,21 @@ export const corrections: CourseCorrections = {
         "Le risque de supervision de pure forme est identifié."
       ],
       "explanation": "La supervision effective se prouve par des mesures de conception, des indicateurs et des tests."
+    },
+    "ahr-q41": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "La supervision exige des informations, du temps, de la compétence et le pouvoir d’écarter la sortie.",
+      "whyWrong": {
+        "c": "Le règlement attend une personne capable d’agir.",
+        "d": "Valider vite n’est pas superviser.",
+        "a": "Douze secondes ne permettent aucun examen."
+      }
+    },
+    "ahr-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "La surveillance après commercialisation est exigée : suivre les performances, les incidents et mettre à jour."
     }
   },
 };

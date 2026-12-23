@@ -418,6 +418,21 @@ export const corrections: CourseCorrections = {
         "faux positifs"
       ],
       "explanation": "Un faux positif est une alerte sans menace réelle. On le clôture en consignant la raison, ce qui aide à améliorer les règles de détection."
+    },
+    "isi-q45": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "La quarantaine bloque un fichier, pas forcément la cause : on cherche comment il est arrivé.",
+      "whyWrong": {
+        "b": "L’origine reste inconnue et peut revenir.",
+        "c": "On risquerait d’infecter le poste.",
+        "a": "La trace serait perdue pour le suivi."
+      }
+    },
+    "isi-q46": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Une intrusion est souvent découverte des semaines plus tard : conservez les journaux bien plus longtemps."
     }
   },
 };

@@ -377,6 +377,21 @@ export const corrections: CourseCorrections = {
         "Isolation or least-privilege measures are mentioned."
       ],
       "explanation": "Archive extraction combines path traversal and resource exhaustion: each entry is validated and the total is bounded."
+    },
+    "code-q41": {
+      "type": "single",
+      "correct": "a",
+      "explanation": "Unpickling received data allows code execution: prefer JSON validated against a schema instead.",
+      "whyWrong": {
+        "b": "The damage can go far beyond that.",
+        "c": "Precision is not at stake here at all.",
+        "d": "This function reads bytes held in memory."
+      }
+    },
+    "code-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "It reveals the database, paths and code: show a neutral message and keep the detail in the logs."
     }
   },
 };

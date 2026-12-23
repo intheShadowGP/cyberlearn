@@ -807,5 +807,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "lsec-q41",
+    "prompt": "How should this result be interpreted?",
+    "skills": [
+      "c-integrite-systeme"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "bash",
+      "code": "$ rpm -V openssh-server\nS.5....T.  /usr/sbin/sshd"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "The service is merely stopped at the moment"
+      },
+      {
+        "id": "b",
+        "text": "The package has a pending update available"
+      },
+      {
+        "id": "c",
+        "text": "The binary differs from the one in the package"
+      },
+      {
+        "id": "d",
+        "text": "The file permissions are too restrictive"
+      }
+    ]
+  },
+  {
+    "id": "lsec-q42",
+    "prompt": "Rebooting immediately is the best way to preserve the evidence.",
+    "skills": [
+      "c-investigation-live"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Suspect server still running"
+    },
+    "type": "truefalse"
   }
 ];

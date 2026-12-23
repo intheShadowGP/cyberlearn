@@ -365,6 +365,21 @@ export const corrections: CourseCorrections = {
         "Cites an element of backup monitoring or logging."
       ],
       "explanation": "A backup accessible with the same rights as production is just one more copy to encrypt: the separation of access is what gives it value."
+    },
+    "wsp-q41": {
+      "type": "single",
+      "correct": "a",
+      "explanation": "If any user picks the subject, they can impersonate an administrator towards the directory.",
+      "whyWrong": {
+        "b": "Duration does not appear in these settings.",
+        "c": "Nothing here affects its availability.",
+        "d": "This template is about authentication."
+      }
+    },
+    "wsp-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "SMBv1 is old and was used in mass attacks: disable it after listing the clients that need it."
     }
   },
 };

@@ -373,6 +373,21 @@ export const corrections: CourseCorrections = {
         "post-quantum"
       ],
       "explanation": "La cryptographie post-quantique repose sur des problèmes que même un ordinateur quantique ne sait pas résoudre efficacement."
+    },
+    "pri-q42": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Le fuzzing envoie des entrées anormales pour trouver ce genre de défaut ; on note l’entrée qui le reproduit.",
+      "whyWrong": {
+        "c": "Aucun secret n’apparaît dans cet essai.",
+        "a": "Un plantage ne prouve aucune intrusion.",
+        "b": "L’entrée invalide explique mieux l’erreur."
+      }
+    },
+    "pri-q43": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "C’est son rôle : donner un contact et une politique. Sa présence n’autorise pas à tester le site."
     }
   },
 };

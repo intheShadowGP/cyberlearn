@@ -380,6 +380,21 @@ export const corrections: CourseCorrections = {
         "Mentions a plan prepared in advance."
       ],
       "explanation": "Containing and preserving are linked requirements: the plan written in advance arbitrates between speed of action and quality of evidence."
+    },
+    "bdef-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Large unsolicited DNS answers from many servers are the mark of reflection using a spoofed source.",
+      "whyWrong": {
+        "b": "SSH uses TCP and a different port.",
+        "a": "It runs over TCP between a few servers.",
+        "c": "The targeted machine would have requested it."
+      }
+    },
+    "bdef-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "A default community with write access lets anyone change the device: use SNMPv3 and restrict access."
     }
   },
 };

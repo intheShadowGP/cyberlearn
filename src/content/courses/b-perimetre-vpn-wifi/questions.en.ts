@@ -788,5 +788,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "pvw-q41",
+    "prompt": "An administrator at 198.51.100.5 tries SSH. What happens?",
+    "skills": [
+      "b-filtrage"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "1 deny  tcp any host 192.0.2.10 port 22\n2 permit tcp 198.51.100.0/24 host 192.0.2.10 port 22"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "The two rules cancel out and it goes through"
+      },
+      {
+        "id": "b",
+        "text": "The first rule blocks it before the second one"
+      },
+      {
+        "id": "c",
+        "text": "The second rule wins as it is more precise"
+      },
+      {
+        "id": "d",
+        "text": "The firewall asks for a confirmation first"
+      }
+    ]
+  },
+  {
+    "id": "pvw-q42",
+    "prompt": "This setting properly protects a corporate wireless network.",
+    "skills": [
+      "b-vpn-wifi"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "SSID: Office  Security: WEP"
+    },
+    "type": "truefalse"
   }
 ];

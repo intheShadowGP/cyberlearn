@@ -380,6 +380,21 @@ export const corrections: CourseCorrections = {
         "Mentionne un plan préparé à l’avance."
       ],
       "explanation": "Confiner et préserver sont deux exigences liées : le plan de réponse écrit à l’avance arbitre entre vitesse d’action et qualité de la preuve."
+    },
+    "bdef-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "De grosses réponses DNS non sollicitées venant de nombreux serveurs signent une réflexion avec usurpation de source.",
+      "whyWrong": {
+        "b": "SSH utilise TCP et un autre port.",
+        "a": "Il passe en TCP entre quelques serveurs.",
+        "c": "Elle serait demandée par la machine visée."
+      }
+    },
+    "bdef-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Une communauté par défaut en écriture permet de modifier l’équipement : utilisez SNMPv3 et restreignez l’accès."
     }
   },
 };

@@ -369,6 +369,21 @@ export const corrections: CourseCorrections = {
         "c": "Peut casser des services et n’est pas recommandé par les éditeurs.",
         "e": "Ignorer IPv6 laisse un canal non surveillé."
       }
+    },
+    "cvi-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Le commutateur limite les adresses par port et coupe celui qui dépasse, par exemple un mini-commutateur ajouté.",
+      "whyWrong": {
+        "a": "Un pare-feu ne compte pas les MAC d’un port.",
+        "c": "Le port décrit ici est un port filaire.",
+        "b": "Le DNS n’intervient pas sur les ports."
+      }
+    },
+    "cvi-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Le préfixe fe80::/10 désigne une adresse de lien local, qui n’est jamais routée au-delà du lien."
     }
   },
 };

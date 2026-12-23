@@ -376,6 +376,21 @@ export const corrections: CourseCorrections = {
         "The risk of formal oversight is identified."
       ],
       "explanation": "Effective oversight is proven by design measures, indicators and tests."
+    },
+    "ahr-q41": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "Oversight needs information, time, competence and the authority to set aside the output.",
+      "whyWrong": {
+        "c": "The rules expect a person able to act.",
+        "d": "Approving fast is not overseeing.",
+        "a": "Twelve seconds allows no real review."
+      }
+    },
+    "ahr-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Post-market monitoring is required: track performance and incidents, then update the file."
     }
   },
 };

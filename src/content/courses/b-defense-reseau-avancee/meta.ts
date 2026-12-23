@@ -28,6 +28,6 @@ export const meta: CourseMeta = {
     { id: 'b-resilience-reponse', label: 'Résilience, confinement et préservation des preuves', level: 4 },
   ],
   sectionCount: 6,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 12,
 };

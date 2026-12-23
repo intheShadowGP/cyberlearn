@@ -369,6 +369,21 @@ export const corrections: CourseCorrections = {
         "c": "It can break services and is not recommended by vendors.",
         "e": "Ignoring IPv6 leaves an unmonitored channel."
       }
+    },
+    "cvi-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "The switch limits addresses per port and disables the offending one, for instance an added mini-switch.",
+      "whyWrong": {
+        "a": "A firewall does not count the MACs on a port.",
+        "c": "The port described here is a wired one.",
+        "b": "DNS plays no part in switch ports."
+      }
+    },
+    "cvi-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "The fe80::/10 prefix marks a link-local address, which is never routed beyond its link."
     }
   },
 };

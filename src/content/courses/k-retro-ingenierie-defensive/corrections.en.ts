@@ -379,6 +379,21 @@ export const corrections: CourseCorrections = {
         "a": "Length is not the criterion.",
         "d": "Every rule is tested."
       }
+    },
+    "rid-q41": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "UPX sections and few imports point to packing: unpack it before analysing the code.",
+      "whyWrong": {
+        "b": "These sections describe a compiled executable.",
+        "a": "Legitimate software uses UPX as well.",
+        "d": "They are resolved after unpacking."
+      }
+    },
+    "rid-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "It exits when a debugger is present, which is a technique meant to hinder analysis."
     }
   },
 };

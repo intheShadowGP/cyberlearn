@@ -374,6 +374,21 @@ export const corrections: CourseCorrections = {
         "Suggests targeted rights or a deployment alternative."
       ],
       "explanation": "The precise right the application needs is granted, never “all rights” for convenience."
+    },
+    "virt-q41": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "With the host root mounted and privileged mode on, isolation practically no longer exists.",
+      "whyWrong": {
+        "c": "Image size is not a security risk here.",
+        "d": "No option disables networking in this command.",
+        "a": "Mounting alone deletes nothing on the host."
+      }
+    },
+    "virt-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "“latest” points to a changing version: pin a precise version or a digest instead."
     }
   },
 };

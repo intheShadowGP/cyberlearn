@@ -906,5 +906,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "paramètre"
+  },
+  {
+    "id": "id-q44",
+    "prompt": "Que faire face à cette demande ?",
+    "skills": [
+      "o-oauth"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Application « Sudoku » demande :\n  lire et envoyer vos e-mails"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Refuser, les droits dépassent le besoin"
+      },
+      {
+        "id": "b",
+        "text": "Accepter puis changer de mot de passe ensuite"
+      },
+      {
+        "id": "c",
+        "text": "Accepter, OAuth ne transmet jamais de droits"
+      },
+      {
+        "id": "d",
+        "text": "Accepter uniquement depuis un téléphone"
+      }
+    ]
+  },
+  {
+    "id": "id-q45",
+    "prompt": "Approuver une fois est la bonne façon de faire cesser ces demandes.",
+    "skills": [
+      "o-mfa"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "10 demandes MFA reçues en 1 minute sans tentative de votre part"
+    },
+    "type": "truefalse"
   }
 ];

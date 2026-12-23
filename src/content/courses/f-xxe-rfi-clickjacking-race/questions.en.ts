@@ -786,5 +786,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "xrc-q41",
+    "prompt": "Which fix is appropriate?",
+    "skills": [
+      "f-race"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "POST /coupon  (coupons left: 1)\n2 simultaneous requests -> 2 discounts granted"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Grey out the button in the browser after the first click"
+      },
+      {
+        "id": "b",
+        "text": "Add stronger encryption to the network connection"
+      },
+      {
+        "id": "c",
+        "text": "Check and debit in one atomic step"
+      },
+      {
+        "id": "d",
+        "text": "Add a one-second delay before showing the page"
+      }
+    ]
+  },
+  {
+    "id": "xrc-q42",
+    "prompt": "This header stops the page being displayed in another site’s frame.",
+    "skills": [
+      "f-clickjacking"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Content-Security-Policy: frame-ancestors 'none'"
+    },
+    "type": "truefalse"
   }
 ];

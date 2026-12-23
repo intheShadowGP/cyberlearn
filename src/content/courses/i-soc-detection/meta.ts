@@ -29,6 +29,6 @@ export const meta: CourseMeta = {
     { id: 'i-ingenierie', label: 'Ingénierie de détection et indicateurs du SOC', level: 3 },
   ],
   sectionCount: 6,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 10,
 };

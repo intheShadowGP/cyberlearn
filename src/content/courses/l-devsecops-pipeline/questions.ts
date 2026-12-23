@@ -903,5 +903,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "sigle"
+  },
+  {
+    "id": "dso-q44",
+    "prompt": "Pourquoi ce workflow est-il dangereux ?",
+    "skills": [
+      "l-dso-ci"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "yaml",
+      "code": "on: pull_request_target\n  - run: npm install   # code de la branche proposée\n    env: { TOKEN: secret }"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Du code non revu s’exécute avec les secrets"
+      },
+      {
+        "id": "b",
+        "text": "L’installation des paquets est trop lente"
+      },
+      {
+        "id": "c",
+        "text": "Les demandes de fusion sont désactivées"
+      },
+      {
+        "id": "d",
+        "text": "Le jeton expire avant la fin des tests"
+      }
+    ]
+  },
+  {
+    "id": "dso-q45",
+    "prompt": "Cette commande installe les versions enregistrées dans le fichier de verrouillage.",
+    "skills": [
+      "l-dso-supply"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "npm ci  (avec package-lock.json)"
+    },
+    "type": "truefalse"
   }
 ];

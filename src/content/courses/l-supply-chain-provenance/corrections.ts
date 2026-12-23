@@ -382,6 +382,21 @@ export const corrections: CourseCorrections = {
         "La communication et le VEX sont mentionnés."
       ],
       "explanation": "La qualité de la réponse dépend de l’inventaire et de la capacité à reconstruire préparés avant l’incident."
+    },
+    "scp-q42": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Vérifier une signature, c’est aussi exiger l’identité et l’émetteur attendus dans la politique.",
+      "whyWrong": {
+        "c": "N’importe qui peut signer sa propre image.",
+        "a": "La taille ne prouve aucune origine.",
+        "b": "Le renommage ne change rien au contenu."
+      }
+    },
+    "scp-q43": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Il décrit une ancienne version : produisez une SBOM à chaque construction et conservez-la avec elle."
     }
   },
 };

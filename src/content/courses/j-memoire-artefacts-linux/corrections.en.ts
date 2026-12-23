@@ -374,6 +374,21 @@ export const corrections: CourseCorrections = {
         "d": "No effect on startup.",
         "a": "It restores nothing."
       }
+    },
+    "jfm-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "An unknown key allows password-less login: preserve the file and its dates before removing it.",
+      "whyWrong": {
+        "a": "This file only holds public keys.",
+        "c": "The firewall is not described here.",
+        "b": "Updates do not add any login keys."
+      }
+    },
+    "jfm-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "It may have been wiped or disabled: the absence is itself a clue to check against other sources."
     }
   },
 };

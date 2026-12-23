@@ -839,5 +839,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "ida-q41",
+    "prompt": "Que montrent ces chiffres ?",
+    "skills": [
+      "i-dav-stat"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Règle A : 900 alertes/jour, 2 vraies\nRègle B : 12 alertes/jour, 6 vraies"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "La règle A détecte forcément plus d’attaques"
+      },
+      {
+        "id": "b",
+        "text": "La règle A a une précision très faible"
+      },
+      {
+        "id": "c",
+        "text": "Les deux règles ont la même qualité"
+      },
+      {
+        "id": "d",
+        "text": "La règle B est inutile car peu bavarde"
+      }
+    ]
+  },
+  {
+    "id": "ida-q42",
+    "prompt": "L’absence d’alerte prouve que la règle fonctionne.",
+    "skills": [
+      "i-dav-valid"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Règle déployée, jamais testée, 0 alerte en 6 mois"
+    },
+    "type": "truefalse"
   }
 ];

@@ -807,5 +807,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "lsec-q41",
+    "prompt": "Comment interpréter ce résultat ?",
+    "skills": [
+      "c-integrite-systeme"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "bash",
+      "code": "$ rpm -V openssh-server\nS.5....T.  /usr/sbin/sshd"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Le service est simplement arrêté en ce moment"
+      },
+      {
+        "id": "b",
+        "text": "Le paquet attend une mise à jour disponible"
+      },
+      {
+        "id": "c",
+        "text": "Le binaire diffère de celui du paquet"
+      },
+      {
+        "id": "d",
+        "text": "Les droits du fichier sont trop restrictifs"
+      }
+    ]
+  },
+  {
+    "id": "lsec-q42",
+    "prompt": "Redémarrer immédiatement est le meilleur moyen de préserver les traces.",
+    "skills": [
+      "c-investigation-live"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Serveur suspect en cours d’exécution"
+    },
+    "type": "truefalse"
   }
 ];

@@ -153,4 +153,6 @@ export const bank: BankItem[] = [
     w: { 1: 'That is retention.', 2: 'That has nothing to do with it.', 3: 'That is encryption.' } },
   { id: 'mch-q30', t: 'short', d: 3, s: ['l-mc-donnees'], p: 'Which ANSSI framework qualifies trusted cloud service providers?', a: ['secnumcloud', 'sec num cloud', 'the secnumcloud'], ph: 'name of the framework',
     e: 'SecNumCloud is ANSSI’s qualification framework for cloud providers. It notably covers protection against extraterritorial laws.' },
+  {"id":"mch-q41","t":"single","d":3,"s":["l-serverless-hybride"],"p":"Which fix takes priority?","ctx":{"lang":"text","code":"Function “resize-image”\nRole: account administrator"},"o":["Limit its role to its data","Increase the memory of the function","Lengthen the maximum execution time","Deploy the function into two regions"],"w":{"1":"Memory does not reduce any right.","2":"Timeouts do not change permissions.","3":"The risk would simply be doubled."},"e":"A flaw in image handling would give away the account: limit it to the reads and writes needed."},
+  {"id":"mch-q42","t":"truefalse","d":2,"s":["l-reseau-cloud"],"p":"This rule is recommended for administering a server.","ctx":{"lang":"text","code":"Security group: inbound 3389 from 0.0.0.0/0"},"v":false,"e":"Remote Desktop open to the whole Internet is attacked constantly: use a bastion or a VPN."},
 ];

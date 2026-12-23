@@ -837,5 +837,49 @@ export const questions: Question[] = [
     "difficulty": 3,
     "type": "short",
     "placeholder": "acronym"
+  },
+  {
+    "id": "noa-q41",
+    "prompt": "Which improvement should be made?",
+    "skills": [
+      "n-adv-archi"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Vendor: permanent remote access to the controller, shared account"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "No change, the vendor is a trusted one"
+      },
+      {
+        "id": "b",
+        "text": "Permanent access but over a different port"
+      },
+      {
+        "id": "c",
+        "text": "Simply a longer version of the shared password"
+      },
+      {
+        "id": "d",
+        "text": "Named access, opened on demand and logged"
+      }
+    ]
+  },
+  {
+    "id": "noa-q42",
+    "prompt": "This is the recommended way to inventory an industrial network.",
+    "skills": [
+      "n-adv-detection"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Active vulnerability scan launched against production controllers"
+    },
+    "type": "truefalse"
   }
 ];

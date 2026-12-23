@@ -795,5 +795,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "wpo-q41",
+    "prompt": "Why is this entry suspicious?",
+    "skills": [
+      "d-win-persistance"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "HKCU\\\\...\\\\Run\n  FlashUpd = C:\\\\Users\\\\bob\\\\AppData\\\\Roaming\\\\x\\\\up.exe"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "The Run key should never exist on a healthy machine"
+      },
+      {
+        "id": "b",
+        "text": "The path contains the name of the signed-in person"
+      },
+      {
+        "id": "c",
+        "text": "An HKCU entry always requires administrator rights"
+      },
+      {
+        "id": "d",
+        "text": "A profile program run at each logon"
+      }
+    ]
+  },
+  {
+    "id": "wpo-q42",
+    "prompt": "This event deserves investigation if it was not planned.",
+    "skills": [
+      "d-win-journaux"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Event 1102: the audit log was cleared"
+    },
+    "type": "truefalse"
   }
 ];

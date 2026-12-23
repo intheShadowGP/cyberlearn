@@ -788,5 +788,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "wsp-q41",
+    "prompt": "What is the risk of this template?",
+    "skills": [
+      "d-certificats"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Certificate template: client authentication\nRequester supplies the subject name: yes\nEnrolment: all users"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Obtaining a certificate in another person’s name"
+      },
+      {
+        "id": "b",
+        "text": "Certificates that expire far too quickly"
+      },
+      {
+        "id": "c",
+        "text": "An authority that stops responding entirely"
+      },
+      {
+        "id": "d",
+        "text": "Disk encryption becoming impossible to use"
+      }
+    ]
+  },
+  {
+    "id": "wsp-q42",
+    "prompt": "Keeping it on a file server is recommended for security.",
+    "skills": [
+      "d-srv-hardening"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "SMB 1.0 protocol: enabled"
+    },
+    "type": "truefalse"
   }
 ];

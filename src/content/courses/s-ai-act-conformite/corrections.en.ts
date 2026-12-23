@@ -375,6 +375,21 @@ export const corrections: CourseCorrections = {
         "The link with documentation and risk management is established."
       ],
       "explanation": "Article 15 is shown through real tests and evidence integrated into the file."
+    },
+    "aia-q41": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "Social scoring leading to unjustified unfavourable treatment is among the banned practices.",
+      "whyWrong": {
+        "d": "The effect on rights is major instead.",
+        "b": "Informing does not make it lawful.",
+        "a": "Public authorities are subject to it."
+      }
+    },
+    "aia-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Deployers also have duties depending on risk, such as oversight and use as instructed."
     }
   },
 };

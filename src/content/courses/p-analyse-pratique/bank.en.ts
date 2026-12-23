@@ -150,4 +150,6 @@ export const bank: BankItem[] = [
     w: { 3: 'The color of the logo does not influence a vulnerability’s severity.' } },
   { id: 'pra-q40', t: 'short', d: 2, s: ['p-pra-correction'], p: 'Which four-letter acronym designates the common system for scoring the severity of vulnerabilities?', a: ['cvss'], ph: 'four letters',
     e: 'CVSS gives a score from 0 to 10 based on criteria such as ease of exploitation and impact; it is interpreted with the context.' },
+  {"id":"pra-q41","t":"single","d":3,"s":["p-pra-classes"],"p":"Which flaw class does this code show?","ctx":{"lang":"php","code":"include($_GET['page'] . '.php');"},"o":["A file inclusion controlled by user input","A buffer overflow on the memory stack","A collision of cryptographic hashes","A denial attack on the DNS protocol"],"w":{"1":"PHP manages the string memory here.","2":"No hashing is involved in this code.","3":"DNS appears nowhere in this line."},"e":"The user picks the file that runs: use an allow list of the permitted pages instead."},
+  {"id":"pra-q42","t":"truefalse","d":3,"s":["p-pra-correction"],"p":"This fix probably leaves the vulnerability exploitable.","ctx":{"lang":"text","code":"Fix: blocks the payload “' OR 1=1” only"},"v":true,"e":"It targets one example, not the cause: countless variants pass, so parameterise the queries."},
 ];

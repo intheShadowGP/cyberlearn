@@ -917,5 +917,49 @@ export const questions: Question[] = [
         "text": "It is excluded from blocking policies, heavily protected, and every use triggers an alert"
       }
     ]
+  },
+  {
+    "id": "oia-q44",
+    "prompt": "Which change is preferable?",
+    "skills": [
+      "o-adv-machines"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Service A -> Service B\nAuthentication: API key unchanged for 3 years"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "The same key copied onto more servers"
+      },
+      {
+        "id": "b",
+        "text": "A human account used by the service"
+      },
+      {
+        "id": "c",
+        "text": "Workload identities with short tokens"
+      },
+      {
+        "id": "d",
+        "text": "No authentication on the internal network"
+      }
+    ]
+  },
+  {
+    "id": "oia-q45",
+    "prompt": "This rule is consistent with a Zero Trust approach.",
+    "skills": [
+      "o-adv-zt"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Rule: “from the internal network, everything is allowed”"
+    },
+    "type": "truefalse"
   }
 ];

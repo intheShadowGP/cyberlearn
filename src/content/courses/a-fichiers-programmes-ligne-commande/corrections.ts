@@ -375,6 +375,21 @@ export const corrections: CourseCorrections = {
         "d": "Au contraire, elle est souvent le seul moyen d’agir sur un serveur distant.",
         "c": "Une commande erronée s’exécute telle quelle : la prudence reste nécessaire."
       }
+    },
+    "fpc-q42": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Le troisième bloc « rw- » accorde lecture et écriture aux autres, donc à n’importe quel compte local.",
+      "whyWrong": {
+        "c": "Le troisième bloc accorde aussi l’écriture aux autres.",
+        "b": "Le groupe n’est pas le seul à pouvoir écrire.",
+        "a": "L’absence du droit x n’empêche pas d’écrire."
+      }
+    },
+    "fpc-q43": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Le contenu est exécuté à mesure qu’il arrive, avec tous les droits : téléchargez, lisez, puis lancez."
     }
   },
 };

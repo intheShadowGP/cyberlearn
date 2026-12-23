@@ -902,5 +902,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "parameter"
+  },
+  {
+    "id": "k8s-q44",
+    "prompt": "Which correction should be made?",
+    "skills": [
+      "l-k8s-runtime"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "securityContext:\n  privileged: true\n  runAsUser: 0"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Add a second replica of the service"
+      },
+      {
+        "id": "b",
+        "text": "Raise the memory allotted to the container"
+      },
+      {
+        "id": "c",
+        "text": "Rename the container and its image"
+      },
+      {
+        "id": "d",
+        "text": "Drop privileged mode and running as root"
+      }
+    ]
+  },
+  {
+    "id": "k8s-q45",
+    "prompt": "This secret leaves the image if a later line removes it.",
+    "skills": [
+      "l-k8s-images"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "ENV DB_PASSWORD=S3cret!"
+    },
+    "type": "truefalse"
   }
 ];

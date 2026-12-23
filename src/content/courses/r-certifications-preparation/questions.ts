@@ -959,5 +959,49 @@ export const questions: Question[] = [
         "text": "Examen réussi, mais expérience requise pas encore acquise"
       }
     ]
+  },
+  {
+    "id": "cert-q47",
+    "prompt": "Comment répartir le temps restant ?",
+    "skills": [
+      "r-prepa"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Examen dans 6 semaines\nTest blanc : réseau 40 %, cryptographie 85 %"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Surtout la cryptographie, déjà bien réussie"
+      },
+      {
+        "id": "b",
+        "text": "Surtout le réseau, avec un peu d’entretien ailleurs"
+      },
+      {
+        "id": "c",
+        "text": "Rien que de nouveaux tests blancs chaque jour"
+      },
+      {
+        "id": "d",
+        "text": "Attendre la dernière semaine pour réviser"
+      }
+    ]
+  },
+  {
+    "id": "cert-q48",
+    "prompt": "Cette certification atteste un niveau de connaissances, que la pratique doit compléter.",
+    "skills": [
+      "r-valeur"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Vous avez obtenu une certification d’entrée"
+    },
+    "type": "truefalse"
   }
 ];

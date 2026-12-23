@@ -902,5 +902,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "paramètre"
+  },
+  {
+    "id": "k8s-q44",
+    "prompt": "Quelle correction apporter ?",
+    "skills": [
+      "l-k8s-runtime"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "securityContext:\n  privileged: true\n  runAsUser: 0"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ajouter une seconde réplique du service"
+      },
+      {
+        "id": "b",
+        "text": "Augmenter la mémoire allouée au conteneur"
+      },
+      {
+        "id": "c",
+        "text": "Renommer le conteneur et son image"
+      },
+      {
+        "id": "d",
+        "text": "Retirer le mode privilégié et root"
+      }
+    ]
+  },
+  {
+    "id": "k8s-q45",
+    "prompt": "Ce secret disparaît de l’image si une ligne suivante le supprime.",
+    "skills": [
+      "l-k8s-images"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "ENV DB_PASSWORD=S3cret!"
+    },
+    "type": "truefalse"
   }
 ];

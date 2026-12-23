@@ -27,6 +27,6 @@ export const meta: CourseMeta = {
     { id: 'b-reseau-diag', label: 'Diagnostic réseau (routes, DNS, DHCP)', level: 3 },
   ],
   sectionCount: 6,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 10,
 };

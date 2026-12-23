@@ -401,6 +401,21 @@ export const corrections: CourseCorrections = {
         "stat"
       ],
       "explanation": "`stat fichier` affiche les horodatages mtime, ctime et atime, utiles pour placer un fichier dans une chronologie."
+    },
+    "for-q44": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "On suit l’ordre de volatilité : ce qui s’efface le plus vite est collecté en premier.",
+      "whyWrong": {
+        "d": "La mémoire aurait changé pendant la copie.",
+        "b": "Elles ne contiennent pas l’état présent.",
+        "a": "Les données volatiles disparaissent très vite."
+      }
+    },
+    "for-q45": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "Elle permet à un tiers de recouper la chronologie et d’évaluer la fiabilité des heures citées."
     }
   },
 };

@@ -364,6 +364,21 @@ export const corrections: CourseCorrections = {
         "The complementarity of segmentation and detection is asserted."
       ],
       "explanation": "We assume a host will be compromised one day: segmentation reduces its impact, detection reduces its duration."
+    },
+    "pvw-q41": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "Rules are read in order and the first match decides: place the exception before the general deny.",
+      "whyWrong": {
+        "c": "Order takes priority over rule precision.",
+        "a": "No rule cancels another rule out.",
+        "d": "A packet filter never asks any question."
+      }
+    },
+    "pvw-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "WEP can be broken in minutes: use WPA3, or failing that WPA2 with AES and strong authentication."
     }
   },
 };

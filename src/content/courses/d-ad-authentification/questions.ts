@@ -796,5 +796,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "ad-q41",
+    "prompt": "Quelle technique ce motif évoque-t-il ?",
+    "skills": [
+      "d-ad-detect"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Événement 4769, chiffrement 0x17 (RC4)\nUn compte demande 40 tickets de service en 1 minute"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Une ouverture de session ordinaire"
+      },
+      {
+        "id": "b",
+        "text": "Un changement de mot de passe massif"
+      },
+      {
+        "id": "c",
+        "text": "Une réplication entre contrôleurs"
+      },
+      {
+        "id": "d",
+        "text": "Le Kerberoasting de comptes de service"
+      }
+    ]
+  },
+  {
+    "id": "ad-q42",
+    "prompt": "Cette erreur vient d’un mot de passe incorrect.",
+    "skills": [
+      "d-kerberos"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "KRB_AP_ERR_SKEW"
+    },
+    "type": "truefalse"
   }
 ];

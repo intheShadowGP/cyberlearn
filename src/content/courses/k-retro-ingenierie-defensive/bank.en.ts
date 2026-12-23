@@ -154,4 +154,6 @@ export const bank: BankItem[] = [
     o: ['It is more stable', 'It is always readable', 'It is shorter', 'It avoids testing the rule'],
     e: 'Strings change with each campaign; the decryption routine or the configuration structure often persists across variants. The rule becomes more robust.',
     w: { 1: 'A decryption routine is not always readable: its stability is its value.', 2: 'Length is not the criterion.', 3: 'Every rule is tested.' } },
+  {"id":"rid-q41","t":"single","d":3,"s":["k-obfuscation"],"p":"What do these features suggest?","ctx":{"lang":"text","code":"Sections: UPX0, UPX1\nImports: very few functions"},"o":["The binary is probably compressed by a packer","The binary was written in an interpreted language","The file is necessarily malicious","The program uses no system function at all"],"w":{"1":"These sections describe a compiled executable.","2":"Legitimate software uses UPX as well.","3":"They are resolved after unpacking."},"e":"UPX sections and few imports point to packing: unpack it before analysing the code."},
+  {"id":"rid-q42","t":"truefalse","d":3,"s":["k-desassemblage-debogage"],"p":"This code improves the performance of the program.","ctx":{"lang":"text","code":"call IsDebuggerPresent\ntest eax, eax\njnz exit"},"v":false,"e":"It exits when a debugger is present, which is a technique meant to hinder analysis."},
 ];

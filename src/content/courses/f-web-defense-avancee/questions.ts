@@ -837,5 +837,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "fwa-q41",
+    "prompt": "Quel défaut ce test met-il en évidence ?",
+    "skills": [
+      "f-exp-api"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "PATCH /api/me\n{\"nom\":\"Ana\",\"role\":\"admin\"}\nRéponse 200 : role = admin"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Un certificat serveur mal configuré"
+      },
+      {
+        "id": "b",
+        "text": "Une affectation massive de champs protégés"
+      },
+      {
+        "id": "c",
+        "text": "Une injection dans la base de données"
+      },
+      {
+        "id": "d",
+        "text": "Un défaut de compression des réponses"
+      }
+    ]
+  },
+  {
+    "id": "fwa-q42",
+    "prompt": "Cette configuration permet à un site tiers de lire des données authentifiées.",
+    "skills": [
+      "f-exp-navigateur"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Access-Control-Allow-Origin: (origine reçue)\nAccess-Control-Allow-Credentials: true"
+    },
+    "type": "truefalse"
   }
 ];

@@ -28,6 +28,6 @@ export const meta: CourseMeta = {
     { id: 'l-reponse', label: 'Journalisation et réponse dans le cloud', level: 2 },
   ],
   sectionCount: 8,
-  questionCount: 44,
+  questionCount: 46,
   quizSize: 10,
 };

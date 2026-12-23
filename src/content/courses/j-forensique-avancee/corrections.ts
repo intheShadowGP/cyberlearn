@@ -388,6 +388,21 @@ export const corrections: CourseCorrections = {
         "La méthode, les hypothèses alternatives et des vérifications complémentaires sont mentionnées."
       ],
       "explanation": "Reconnaître la limite et montrer ce qui la compense est la meilleure défense face à une contestation technique."
+    },
+    "jfa-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "$SI est modifiable par des outils courants, $FN beaucoup moins : l’écart oriente vers un « timestomping ».",
+      "whyWrong": {
+        "a": "Des secteurs usés ne réécrivent pas des dates.",
+        "b": "La valeur $SI est la plus facile à modifier.",
+        "c": "Un fuseau n’explique pas sept ans."
+      }
+    },
+    "jfa-q42": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "Ils expirent dans dix jours : exportez-les tout de suite et calculez leur empreinte."
     }
   },
 };

@@ -401,6 +401,21 @@ export const corrections: CourseCorrections = {
         "stat"
       ],
       "explanation": "`stat file` shows the mtime, ctime and atime timestamps, useful to place a file on a timeline."
+    },
+    "for-q44": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "Follow the order of volatility: whatever disappears fastest is collected first of all.",
+      "whyWrong": {
+        "d": "Memory would have changed during the copy.",
+        "b": "They do not hold the current state.",
+        "a": "Volatile data disappears very quickly indeed."
+      }
+    },
+    "for-q45": {
+      "type": "truefalse",
+      "correct": true,
+      "explanation": "It lets a third party cross-check the timeline and judge how reliable the quoted times are."
     }
   },
 };

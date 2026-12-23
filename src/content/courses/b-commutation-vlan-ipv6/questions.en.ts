@@ -859,5 +859,49 @@ export const questions: Question[] = [
         "text": "Monitoring only the network’s IPv4 traffic"
       }
     ]
+  },
+  {
+    "id": "cvi-q41",
+    "prompt": "Which protection reacted here?",
+    "skills": [
+      "b-l2-securite"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Port Gi0/7: 1 MAC address allowed\nViolation: 2nd address learned, port shut down"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Application filtering on the firewall"
+      },
+      {
+        "id": "b",
+        "text": "Name resolution through DNS"
+      },
+      {
+        "id": "c",
+        "text": "Encryption of the wireless network"
+      },
+      {
+        "id": "d",
+        "text": "Port security on the switch"
+      }
+    ]
+  },
+  {
+    "id": "cvi-q42",
+    "prompt": "This address is reachable from any network on the Internet.",
+    "skills": [
+      "b-ipv6"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "fe80::1a2b:3cff:fe4d:5e6f"
+    },
+    "type": "truefalse"
   }
 ];

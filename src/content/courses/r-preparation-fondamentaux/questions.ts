@@ -835,5 +835,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "deux mots"
+  },
+  {
+    "id": "rpf-q41",
+    "prompt": "Quel changement aidera le plus ?",
+    "skills": [
+      "r-pf-methode"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Méthode : relire le cours 4 fois\nRésultat au test : stagnation"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Relire une cinquième fois plus lentement"
+      },
+      {
+        "id": "b",
+        "text": "Se tester de mémoire à intervalles espacés"
+      },
+      {
+        "id": "c",
+        "text": "Changer de couleur de cahier de notes"
+      },
+      {
+        "id": "d",
+        "text": "Surligner davantage de phrases du cours"
+      }
+    ]
+  },
+  {
+    "id": "rpf-q42",
+    "prompt": "Les utiliser est une préparation normale.",
+    "skills": [
+      "r-pf-integrite"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Forum : « vraies questions de l’examen à vendre »"
+    },
+    "type": "truefalse"
   }
 ];

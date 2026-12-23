@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "k8a-q41",
+    "prompt": "What is the problem with this binding?",
+    "skills": [
+      "k8-rbac"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "yaml",
+      "code": "kind: ClusterRoleBinding\nroleRef: cluster-admin\nsubjects: system:serviceaccount:web:default"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only the logs become unreadable"
+      },
+      {
+        "id": "b",
+        "text": "Every web pod inherits full administration"
+      },
+      {
+        "id": "c",
+        "text": "The service account can no longer start"
+      },
+      {
+        "id": "d",
+        "text": "Networking between namespaces is cut"
+      }
+    ]
+  },
+  {
+    "id": "k8a-q42",
+    "prompt": "By default, pods in this namespace cannot be reached by others.",
+    "skills": [
+      "k8-reseau"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "yaml",
+      "code": "# no NetworkPolicy in the namespace"
+    },
+    "type": "truefalse"
   }
 ];

@@ -378,6 +378,21 @@ export const corrections: CourseCorrections = {
         "Les exceptions et les bibliothèques éprouvées sont mentionnées."
       ],
       "explanation": "Une migration est progressive, hybride, mesurée et réversible."
+    },
+    "pqm-q41": {
+      "type": "single",
+      "correct": "b",
+      "explanation": "Les données à longue durée de vie peuvent être enregistrées maintenant et déchiffrées plus tard.",
+      "whyWrong": {
+        "c": "Sa valeur disparaît après quelques minutes.",
+        "d": "Les données captées aujourd’hui resteront.",
+        "a": "La priorité suit la durée de protection."
+      }
+    },
+    "pqm-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "La cryptographie est aussi dans les VPN, le code, les signatures, les sauvegardes et les équipements."
     }
   },
 };

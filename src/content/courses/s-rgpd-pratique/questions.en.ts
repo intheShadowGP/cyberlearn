@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "rgp-q41",
+    "prompt": "Within what time should the CNIL be notified?",
+    "skills": [
+      "rg-violations"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Monday 10:00: a customer file sent\nto the wrong recipient, risk to the people concerned"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Never, as human error is not a breach"
+      },
+      {
+        "id": "b",
+        "text": "Within the year, along with the annual review"
+      },
+      {
+        "id": "c",
+        "text": "Within 72 hours of becoming aware"
+      },
+      {
+        "id": "d",
+        "text": "Only if someone lodges a complaint"
+      }
+    ]
+  },
+  {
+    "id": "rgp-q42",
+    "prompt": "This delay remains compliant with the GDPR.",
+    "skills": [
+      "rg-droits"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Access request received 3 months ago, no reply and no notice"
+    },
+    "type": "truefalse"
   }
 ];

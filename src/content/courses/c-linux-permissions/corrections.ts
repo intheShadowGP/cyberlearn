@@ -405,6 +405,21 @@ export const corrections: CourseCorrections = {
         "c": "Le système ne chiffre pas les fichiers à la création.",
         "a": "L’umask n’a aucun lien avec la suppression de fichiers."
       }
+    },
+    "lnx-q45": {
+      "type": "single",
+      "correct": "a",
+      "explanation": "Le bit setuid fait tourner le programme avec l’identité du propriétaire : un défaut y donne les droits root.",
+      "whyWrong": {
+        "b": "Un lien commencerait par la lettre « l ».",
+        "d": "Les permissions n’indiquent aucun chiffrement.",
+        "c": "Les autres ont le droit d’exécution."
+      }
+    },
+    "lnx-q46": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Elle permet toute commande en root sans mot de passe : une session volée suffit à contrôler la machine."
     }
   },
 };

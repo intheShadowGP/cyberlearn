@@ -887,5 +887,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "tcb-q41",
+    "prompt": "Quelle garantie manque sur cette machine ?",
+    "skills": [
+      "a-hwiso"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Secure Boot : désactivé\nTPM : présent"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "La vérification des composants au démarrage"
+      },
+      {
+        "id": "b",
+        "text": "Le stockage matériel de clés cryptographiques"
+      },
+      {
+        "id": "c",
+        "text": "Le chiffrement des communications réseau"
+      },
+      {
+        "id": "d",
+        "text": "La séparation entre les comptes utilisateurs"
+      }
+    ]
+  },
+  {
+    "id": "tcb-q42",
+    "prompt": "Cette règle limite ce qu’un serveur web compromis pourrait atteindre.",
+    "skills": [
+      "a-design"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "web  ->  base de données : TCP 5432\nweb  ->  tout le reste : refusé"
+    },
+    "type": "truefalse"
   }
 ];

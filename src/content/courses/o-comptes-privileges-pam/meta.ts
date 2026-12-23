@@ -29,6 +29,6 @@ export const meta: CourseMeta = {
     { id: 'o-priv-chemins', label: 'Chemins d’escalade et durcissement de l’annuaire', level: 3 },
   ],
   sectionCount: 7,
-  questionCount: 40,
+  questionCount: 42,
   quizSize: 10,
 };

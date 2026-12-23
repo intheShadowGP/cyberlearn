@@ -899,5 +899,49 @@ export const questions: Question[] = [
     "difficulty": 2,
     "type": "short",
     "placeholder": "deux mots"
+  },
+  {
+    "id": "qip-q44",
+    "prompt": "Que faire avant de soumettre ce journal à un assistant ?",
+    "skills": [
+      "q-pra-prompts"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Journal à analyser contenant :\n« token=eyJhbGci... »"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Traduire le journal dans une autre langue"
+      },
+      {
+        "id": "b",
+        "text": "Ajouter la consigne « ne retiens rien »"
+      },
+      {
+        "id": "c",
+        "text": "Masquer le jeton et les données sensibles"
+      },
+      {
+        "id": "d",
+        "text": "L’envoyer tel quel pour garder le contexte"
+      }
+    ]
+  },
+  {
+    "id": "qip-q45",
+    "prompt": "Ce résultat suffit à le déployer pour le support.",
+    "skills": [
+      "q-pra-evaluation"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Assistant testé sur 3 questions, 3 bonnes réponses"
+    },
+    "type": "truefalse"
   }
 ];

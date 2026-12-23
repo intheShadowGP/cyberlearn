@@ -918,5 +918,49 @@ export const questions: Question[] = [
         "text": "The risk of only the systems that are not connected"
       }
     ]
+  },
+  {
+    "id": "ebp-q44",
+    "prompt": "What does this sheet describe in EBIOS RM?",
+    "skills": [
+      "m-ebp-strategique"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Source: competitor\nObjective: obtain the formulas\nPath: through the IT provider"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "A strategic scenario"
+      },
+      {
+        "id": "b",
+        "text": "A security baseline"
+      },
+      {
+        "id": "c",
+        "text": "A security measure"
+      },
+      {
+        "id": "d",
+        "text": "An accepted residual risk"
+      }
+    ]
+  },
+  {
+    "id": "ebp-q45",
+    "prompt": "This acceptance is valid.",
+    "skills": [
+      "m-ebp-traitement"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "High risk: “accepted” by the intern"
+    },
+    "type": "truefalse"
   }
 ];

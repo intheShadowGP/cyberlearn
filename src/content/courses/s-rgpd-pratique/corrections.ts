@@ -378,6 +378,21 @@ export const corrections: CourseCorrections = {
         "La mise à jour du registre ou de l’AIPD est mentionnée."
       ],
       "explanation": "Le choix d’un fournisseur est un acte de conformité : rôles, contrat, transferts et preuves."
+    },
+    "rgp-q41": {
+      "type": "single",
+      "correct": "c",
+      "explanation": "La notification intervient sous 72 heures si un risque existe ; la violation est toujours documentée.",
+      "whyWrong": {
+        "b": "Le délai légal se compte en heures.",
+        "d": "L’obligation ne dépend pas d’une plainte.",
+        "a": "Une divulgation accidentelle en est une."
+      }
+    },
+    "rgp-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "La réponse est due en un mois, prolongeable dans certains cas à condition d’en informer la personne."
     }
   },
 };

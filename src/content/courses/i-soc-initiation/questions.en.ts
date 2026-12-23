@@ -930,5 +930,49 @@ export const questions: Question[] = [
     "difficulty": 1,
     "type": "short",
     "placeholder": "two words"
+  },
+  {
+    "id": "isi-q45",
+    "prompt": "What is the appropriate follow-up?",
+    "skills": [
+      "i-ini-alerte"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Alert: antivirus, file quarantined\nHost: PC-014, user in a meeting"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Clear the alert to tidy up the console"
+      },
+      {
+        "id": "b",
+        "text": "Consider it closed thanks to the quarantine"
+      },
+      {
+        "id": "c",
+        "text": "Take the file out of quarantine to try it"
+      },
+      {
+        "id": "d",
+        "text": "Check the file’s origin and the host"
+      }
+    ]
+  },
+  {
+    "id": "isi-q46",
+    "prompt": "This duration is enough to investigate most incidents.",
+    "skills": [
+      "i-ini-journaux"
+    ],
+    "difficulty": 1,
+    "context": {
+      "lang": "text",
+      "code": "Logs retained: 24 hours"
+    },
+    "type": "truefalse"
   }
 ];

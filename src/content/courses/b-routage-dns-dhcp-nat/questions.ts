@@ -799,5 +799,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "rdn-q41",
+    "prompt": "Par où part un paquet destiné à 10.1.2.40 ?",
+    "skills": [
+      "b-routage"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "0.0.0.0/0      via 192.0.2.1\n10.0.0.0/8     via 192.0.2.2\n10.1.2.0/24    via 192.0.2.3"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Par 192.0.2.2, la première route en 10"
+      },
+      {
+        "id": "b",
+        "text": "Par 192.0.2.1, la route par défaut"
+      },
+      {
+        "id": "c",
+        "text": "Par les trois en alternant à chaque paquet"
+      },
+      {
+        "id": "d",
+        "text": "Par 192.0.2.3, la route la plus précise"
+      }
+    ]
+  },
+  {
+    "id": "rdn-q42",
+    "prompt": "Cette adresse suggère que le poste n’a obtenu aucune réponse DHCP.",
+    "skills": [
+      "b-dhcp-nat"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Adresse du poste : 169.254.17.8"
+    },
+    "type": "truefalse"
   }
 ];

@@ -852,5 +852,49 @@ export const questions: Question[] = [
         "text": "Parce que le modèle devient plus facile à tromper à chaque essai identique répété"
       }
     ]
+  },
+  {
+    "id": "qia-q42",
+    "prompt": "Quel est le risque au chargement ?",
+    "skills": [
+      "q-adv-chaine"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Modèle téléchargé : poids.pkl\nOrigine : compte inconnu"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Un ralentissement du processeur graphique"
+      },
+      {
+        "id": "b",
+        "text": "Une perte de précision des réponses du modèle"
+      },
+      {
+        "id": "c",
+        "text": "L’exécution de code contenu dans le fichier"
+      },
+      {
+        "id": "d",
+        "text": "Une traduction erronée des noms de couches"
+      }
+    ]
+  },
+  {
+    "id": "qia-q43",
+    "prompt": "Ces données ne peuvent jamais ressortir puisque ce sont seulement des poids.",
+    "skills": [
+      "q-adv-confidentialite"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Modèle ajusté sur des dossiers clients non anonymisés"
+    },
+    "type": "truefalse"
   }
 ];

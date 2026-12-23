@@ -838,5 +838,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "gca-q41",
+    "prompt": "Que faire pour que la campagne progresse ?",
+    "skills": [
+      "g-exp-fuzzing"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Fuzzing : 48 h d’exécution\nCouverture : stable à 12 % depuis la 1re heure"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Désactiver les détecteurs d’erreurs mémoire"
+      },
+      {
+        "id": "b",
+        "text": "Laisser tourner à l’identique une semaine de plus"
+      },
+      {
+        "id": "c",
+        "text": "Conclure que le programme est exempt de défauts"
+      },
+      {
+        "id": "d",
+        "text": "Ajouter des graines valides et revoir le harnais"
+      }
+    ]
+  },
+  {
+    "id": "gca-q42",
+    "prompt": "Cette référence garantit que le pipeline exécute toujours le même code.",
+    "skills": [
+      "g-exp-chaine"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "uses: acme/deploy-action@main"
+    },
+    "type": "truefalse"
   }
 ];

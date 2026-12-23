@@ -408,6 +408,21 @@ export const corrections: CourseCorrections = {
         "a": "Ce n’est pas une notion de coût.",
         "d": "Il n’est pas lié à la connectivité."
       }
+    },
+    "ebp-q44": {
+      "type": "single",
+      "correct": "a",
+      "explanation": "Source, objectif et chemin par une partie prenante forment un scénario stratégique, détaillé ensuite.",
+      "whyWrong": {
+        "c": "Rien n’y réduit encore le risque.",
+        "b": "Le socle liste des règles applicables.",
+        "d": "Aucune décision n’est encore prise."
+      }
+    },
+    "ebp-q45": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Seul un responsable habilité peut accepter un risque élevé, de façon écrite et revue périodiquement."
     }
   },
 };

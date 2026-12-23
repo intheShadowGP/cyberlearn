@@ -788,5 +788,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "wsp-q41",
+    "prompt": "Quel est le risque de ce modèle ?",
+    "skills": [
+      "d-certificats"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Modèle de certificat : authentification client\nLe demandeur fournit le nom du sujet : oui\nInscription : tous les utilisateurs"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Obtenir un certificat au nom d’un autre"
+      },
+      {
+        "id": "b",
+        "text": "Des certificats qui expirent trop vite"
+      },
+      {
+        "id": "c",
+        "text": "Une autorité qui cesse de répondre"
+      },
+      {
+        "id": "d",
+        "text": "Un chiffrement des disques impossible"
+      }
+    ]
+  },
+  {
+    "id": "wsp-q42",
+    "prompt": "Le conserver sur un serveur de fichiers est recommandé pour la sécurité.",
+    "skills": [
+      "d-srv-hardening"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Protocole SMB 1.0 : activé"
+    },
+    "type": "truefalse"
   }
 ];

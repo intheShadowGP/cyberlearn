@@ -377,6 +377,21 @@ export const corrections: CourseCorrections = {
         "Evidence is listed."
       ],
       "explanation": "The answer combines a legitimate alternative, rules, training and evidence."
+    },
+    "rgi-q41": {
+      "type": "single",
+      "correct": "d",
+      "explanation": "Health is a special category: without a suitable basis and safeguards, do not send it.",
+      "whyWrong": {
+        "b": "The wording style raises no issue.",
+        "a": "The type of task is not the issue.",
+        "c": "Sending data does count as processing."
+      }
+    },
+    "rgi-q42": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "The person must be able to obtain human intervention, state their view and contest."
     }
   },
 };

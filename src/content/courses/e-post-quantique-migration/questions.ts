@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "pqm-q41",
+    "prompt": "Quel système migrer en priorité ?",
+    "skills": [
+      "pq-prio"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "A : archives médicales, secret 30 ans, échange RSA\nB : jeton de session, valable 15 minutes"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "Les deux le même jour, sans la moindre exception"
+      },
+      {
+        "id": "b",
+        "text": "Le A, exposé à la collecte pour déchiffrer plus tard"
+      },
+      {
+        "id": "c",
+        "text": "Le B, car un jeton de session est toujours plus sensible"
+      },
+      {
+        "id": "d",
+        "text": "Aucun, tant qu’aucune machine quantique adaptée n’existe"
+      }
+    ]
+  },
+  {
+    "id": "pqm-q42",
+    "prompt": "Cet inventaire suffit à préparer la migration.",
+    "skills": [
+      "pq-inventaire"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Inventaire : uniquement les certificats web"
+    },
+    "type": "truefalse"
   }
 ];

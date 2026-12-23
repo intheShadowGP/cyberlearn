@@ -796,5 +796,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "ad-q41",
+    "prompt": "Which technique does this pattern suggest?",
+    "skills": [
+      "d-ad-detect"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "Event 4769, encryption 0x17 (RC4)\nOne account requests 40 service tickets in 1 minute"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "An ordinary interactive user logon"
+      },
+      {
+        "id": "b",
+        "text": "A mass change of user passwords"
+      },
+      {
+        "id": "c",
+        "text": "Replication between domain controllers"
+      },
+      {
+        "id": "d",
+        "text": "Kerberoasting of service accounts"
+      }
+    ]
+  },
+  {
+    "id": "ad-q42",
+    "prompt": "This error is caused by a wrong password.",
+    "skills": [
+      "d-kerberos"
+    ],
+    "difficulty": 3,
+    "context": {
+      "lang": "text",
+      "code": "KRB_AP_ERR_SKEW"
+    },
+    "type": "truefalse"
   }
 ];

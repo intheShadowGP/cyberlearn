@@ -409,6 +409,21 @@ export const corrections: CourseCorrections = {
         "state"
       ],
       "explanation": "Le paramètre `state` est généré par le client, renvoyé inchangé par le serveur d’autorisation et vérifié au retour."
+    },
+    "id-q44": {
+      "type": "single",
+      "correct": "a",
+      "explanation": "Un jeu n’a pas à lire vos messages : les permissions demandées doivent correspondre à la fonction.",
+      "whyWrong": {
+        "c": "OAuth délègue précisément ces droits.",
+        "b": "Le jeton accordé peut rester valide.",
+        "d": "L’appareil ne change pas les droits donnés."
+      }
+    },
+    "id-q45": {
+      "type": "truefalse",
+      "correct": false,
+      "explanation": "Quelqu’un a probablement votre mot de passe : refusez, changez-le et signalez l’incident."
     }
   },
 };

@@ -852,5 +852,49 @@ export const questions: Question[] = [
     ],
     "difficulty": 3,
     "type": "open"
+  },
+  {
+    "id": "sds-q41",
+    "prompt": "Quelle menace STRIDE est visée ?",
+    "skills": [
+      "sd-stride"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Utilisateur -> API : « virement effectué »\nAucune trace de qui l’a demandé"
+    },
+    "type": "single",
+    "options": [
+      {
+        "id": "a",
+        "text": "L’élévation de privilège"
+      },
+      {
+        "id": "b",
+        "text": "La répudiation"
+      },
+      {
+        "id": "c",
+        "text": "Le déni de service"
+      },
+      {
+        "id": "d",
+        "text": "La divulgation d’information"
+      }
+    ]
+  },
+  {
+    "id": "sds-q42",
+    "prompt": "Ce seuil est réaliste pour démarrer demain.",
+    "skills": [
+      "sd-portes"
+    ],
+    "difficulty": 2,
+    "context": {
+      "lang": "text",
+      "code": "Porte de qualité : bloquer sur toute alerte, 4 000 alertes héritées"
+    },
+    "type": "truefalse"
   }
 ];
