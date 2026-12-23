@@ -34,6 +34,17 @@ export const solutions: CourseSolutions = {
           "text": "Safeguards: a maximum inbound prefix limit, an explicit inbound policy, and external monitoring of announcements."
         }
       ]
+    },
+    "cas-changement-routage": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Local preference acts on your outbound traffic; check it in the BGP table then with witness destinations.",
+            "Rollback is triggered by a threshold set in advance, not by a feeling."
+          ]
+        }
+      ]
     }
   }
 };

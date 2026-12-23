@@ -231,6 +231,23 @@ export const body: CourseBody = {
       ],
       steps: ['Listez les éléments du rapport à envoyer aux mainteneurs.', 'Évaluez la gravité pour chacun des deux usages.', 'Précisez le délai et le canal de divulgation.'],
     },
+      {
+        "id": "labo-plantages",
+        "kind": "analysis",
+        "title": "Trier les résultats d’une analyse",
+        "labId": "crash-triage-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Une campagne d’analyse produit plus de plantages que de défauts distincts."
+          }
+        ],
+        "steps": [
+          "Ouvrir le laboratoire et regrouper par signature de pile.",
+          "Estimer la gravité de chaque groupe.",
+          "Préparer la suite : reproduction minimale et correction."
+        ]
+      }
   ],
   questions,
   resources: [

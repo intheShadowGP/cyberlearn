@@ -38,6 +38,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "cas-terrain": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Séparer les délais indique si le retard vient du nom, du réseau ou du serveur.",
+            "Une capture d’un seul côté ne montre pas ce qui se passe au-delà ; il faut parfois une seconde mesure."
+          ]
+        }
+      ]
     }
   }
 };

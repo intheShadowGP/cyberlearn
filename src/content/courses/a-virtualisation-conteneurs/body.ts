@@ -206,6 +206,23 @@ export const body: CourseBody = {
       context: [{ t: 'p', text: 'Une société héberge trois charges : (A) le site vitrine développé en interne, (B) une plateforme qui exécute des scripts envoyés par des clients inconnus, (C) un poste d’analyse de pièces jointes suspectes pour le SOC.' }],
       steps: ['Choisir une isolation pour chacune des trois charges et justifier le choix.', 'Indiquer, pour chacune, une mesure complémentaire de défense en profondeur.', 'Dire quelle surveillance vous mettriez en place.'],
     },
+      {
+        "id": "labo-manifeste",
+        "kind": "analysis",
+        "title": "Ce qu’un conteneur partage avec son hôte",
+        "labId": "k8s-manifest-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Un conteneur partage le noyau de la machine. Relisez une configuration pour voir ce qui affaiblit l’isolation."
+          }
+        ],
+        "steps": [
+          "Ouvrir le laboratoire et repérer les réglages qui donnent accès à l’hôte.",
+          "Dire pour chacun quelle barrière d’isolation disparaît.",
+          "Comparer avec ce qu’apporterait une machine virtuelle."
+        ]
+      }
   ],
   questions,
   resources: [

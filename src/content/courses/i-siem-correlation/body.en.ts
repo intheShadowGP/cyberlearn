@@ -379,6 +379,22 @@ const content: Omit<CourseBody, 'questions'> = {
           "Open the lab and compute the current precision.",
           "Write the condition of the two new rules in plain words."
         ]
+      },
+      {
+        "id": "cas-terrain",
+        "kind": "case",
+        "title": "A rule that never fires",
+        "context": [
+          {
+            "t": "p",
+            "text": "A brute-force detection rule has been silent for six months."
+          }
+        ],
+        "steps": [
+          "Check sources and field format.",
+          "Generate a test event.",
+          "Decide to fix or retire."
+        ]
       }
   ],
   "resources": [

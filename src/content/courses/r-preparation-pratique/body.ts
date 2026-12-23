@@ -223,6 +223,23 @@ export const body: CourseBody = {
       ],
       steps: ['Indiquez ce que vous faites et ne faites pas.', 'Décrivez comment en informer le commanditaire.', 'Précisez ce que vous consignez dans le rapport.'],
     },
+      {
+        "id": "labo-plan-pratique",
+        "kind": "analysis",
+        "title": "Planifier l’entraînement à un examen pratique",
+        "labId": "revision-plan-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Un examen pratique évalue aussi la prise de notes et le rapport, souvent négligés."
+          }
+        ],
+        "steps": [
+          "Ouvrir le laboratoire et construire le plan.",
+          "Réserver des heures pour des épreuves chronométrées et la rédaction.",
+          "Prévoir ce que vous ferez en cas de blocage."
+        ]
+      }
   ],
   questions,
   resources: [

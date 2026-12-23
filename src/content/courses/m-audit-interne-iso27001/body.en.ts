@@ -448,7 +448,24 @@ export const body: CourseBody = {
         "Propose an effectiveness check.",
         "Say what must be reported to the management review."
       ]
-    }
+    },
+      {
+        "id": "labo-constats",
+        "kind": "analysis",
+        "title": "Writing evidence-based findings",
+        "labId": "iso-audit-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Move from audit method to writing findings."
+          }
+        ],
+        "steps": [
+          "Open the lab and select the useful evidence.",
+          "Write each finding with requirement, evidence and gap.",
+          "Check that no gap is invented."
+        ]
+      }
   ],
   "questions": questions,
   "resources": [

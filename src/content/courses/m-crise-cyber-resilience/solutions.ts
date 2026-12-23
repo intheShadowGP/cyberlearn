@@ -75,6 +75,17 @@ export const solutions: CourseSolutions = {
           "text": "**Restitution** : débriefing à chaud, grille d’observation (rôles, décisions, délais, communication), plan d’actions avec responsables et échéances, suivi en revue de direction. L’exercice reste fictif et n’agit sur aucun système réel."
         }
       ]
+    },
+    "labo-crise": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Une décision défendable indique ce qui était su à ce moment et ce qui sera revu.",
+            "Les actions du retour d’expérience ont un responsable et une date."
+          ]
+        }
+      ]
     }
   }
 };

@@ -219,6 +219,23 @@ export const body: CourseBody = {
       context: [{ t: 'p', text: 'In a 20-person agency, all employees are local administrators of their workstation “so they can install software”. The backup service runs under a domain administrator account.' }],
       steps: ['Identify the risks of this configuration.', 'Suggest an alternative organization for software installation.', 'Suggest a configuration for the backup service account.'],
     },
+      {
+        "id": "labo-persistance",
+        "kind": "analysis",
+        "title": "Linking processes and automatic start-up",
+        "labId": "windows-persistence-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "A program can restart by itself after a reboot. Watch how system mechanisms are abused."
+          }
+        ],
+        "steps": [
+          "Open the lab and follow the process chain.",
+          "For each mechanism found, say what triggers it.",
+          "State which privilege was needed to install it."
+        ]
+      }
   ],
   questions,
   resources: [

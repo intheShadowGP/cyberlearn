@@ -216,6 +216,23 @@ export const body: CourseBody = {
       ],
       steps: ['Identifier les faiblesses de la politique.', 'Proposer une politique cible (nonce, strict-dynamic, Trusted Types, SRI) et les modifications du code nécessaires.', 'Décrire le plan de déploiement progressif et la surveillance.'],
     },
+      {
+        "id": "labo-entetes",
+        "kind": "analysis",
+        "title": "Traduire une menace en en-têtes",
+        "labId": "http-headers-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Une modélisation de menace se conclut par des protections vérifiables dans les réponses HTTP."
+          }
+        ],
+        "steps": [
+          "Ouvrir le laboratoire et auditer la réponse.",
+          "Associer chaque correction à la menace réduite.",
+          "Indiquer comment empêcher la régression."
+        ]
+      }
   ],
   questions,
   resources: [

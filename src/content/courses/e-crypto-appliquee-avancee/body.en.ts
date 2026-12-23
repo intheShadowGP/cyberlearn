@@ -235,6 +235,23 @@ export const body: CourseBody = {
       context: [{ t: 'p', text: 'A payment platform must encrypt card numbers in the database (fields), sign its statements and be able to delete on request all of a customer’s data. It has a cloud KMS and an on-premises HSM. The engineers want “one single AES key in an environment variable to go fast”.' }],
       steps: ['Propose a key hierarchy (root, KEK, DEK) and say where each level is kept.', 'Describe the root key generation ceremony (roles, secret sharing, evidence).', 'Explain how to satisfy deletion on request (crypto-shredding), rotation and detection of abnormal uses.'],
     },
+      {
+        "id": "labo-primitives",
+        "kind": "analysis",
+        "title": "Checking the choice of primitives",
+        "labId": "crypto-choice-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "A design review starts with the need, then picks the construction."
+          }
+        ],
+        "steps": [
+          "Open the lab and handle each need.",
+          "Add the associated key management.",
+          "Note how to change algorithm later."
+        ]
+      }
   ],
   questions,
   resources: [

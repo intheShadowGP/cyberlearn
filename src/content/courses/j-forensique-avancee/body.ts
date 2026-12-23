@@ -191,6 +191,39 @@ export const body: CourseBody = {
       context: [{ t: 'p', text: 'Votre rapport indique qu’un document a été supprimé le 12 mars par le compte d’un salarié. L’avocat adverse soutient que l’horloge du poste était fausse, que l’outil utilisé n’est pas validé, que d’autres personnes avaient accès au compte et que le disque est un SSD où la suppression ne peut pas être datée avec certitude.' }],
       steps: ['Répondre point par point en indiquant ce que vous aviez documenté.', 'Dire ce que vous reconnaissez comme limite et comment le rapport la formule.', 'Proposer des vérifications complémentaires.'],
     },
+      {
+        "id": "labo-custody",
+        "kind": "analysis",
+        "title": "Contrôler la solidité d’une preuve",
+        "labId": "custody-log-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Avant une expertise, la traçabilité de la preuve doit résister à la contradiction."
+          }
+        ],
+        "steps": [
+          "Ouvrir le laboratoire et lire le registre.",
+          "Classer les ruptures selon leur gravité.",
+          "Dire ce qui reste utilisable et avec quelles réserves."
+        ]
+      },
+      {
+        "id": "cas-cloud-preuves",
+        "kind": "case",
+        "title": "Préparer une collecte dans un environnement cloud",
+        "context": [
+          {
+            "t": "p",
+            "text": "Une instance suspecte s’arrêtera automatiquement dans quelques heures. Les journaux ont une rétention limitée."
+          }
+        ],
+        "steps": [
+          "Ordonner les sources selon leur volatilité.",
+          "Indiquer qui autorise la collecte et dans quel cadre.",
+          "Décrire comment prouver l’intégrité des copies."
+        ]
+      }
   ],
   questions,
   resources: [

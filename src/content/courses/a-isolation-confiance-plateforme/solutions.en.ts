@@ -16,5 +16,16 @@ export const solutions: CourseSolutions = {
         { t: 'p', text: 'For a signed but vulnerable component: add it to the revocation list (dbx) and deploy the firmware and bootloader update; update the reference values; refuse the attestation of servers that have not applied the fix, which will be isolated then patched.' },
       ],
     },
+    "cas-chaine-demarrage": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "The list starts with hardware and firmware, then loader, kernel and hypervisor: one unverified link limits the whole chain.",
+            "Reducing the base means removing unneeded components and administrative rights."
+          ]
+        }
+      ]
+    }
   },
 };

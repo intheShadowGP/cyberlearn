@@ -237,6 +237,39 @@ export const body: CourseBody = {
       ],
       steps: ['Identifier la couche concernée.', 'Déterminer quels ports sont ouverts et fermés.', 'Qualifier l’activité et proposer une réaction.'],
     },
+      {
+        "id": "labo-ports",
+        "kind": "analysis",
+        "title": "Placer des services dans le modèle en couches",
+        "labId": "exposed-ports-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Un port ouvert relève de la couche transport, le service qu’il porte de la couche application. Appliquez cette distinction."
+          }
+        ],
+        "steps": [
+          "Ouvrir le laboratoire et lire les sept ports.",
+          "Indiquer pour chacun le protocole de transport et le service.",
+          "Choisir à quelle couche agit la mesure retenue."
+        ]
+      },
+      {
+        "id": "cas-terrain",
+        "kind": "case",
+        "title": "Un site inaccessible depuis un seul service",
+        "context": [
+          {
+            "t": "p",
+            "text": "Un service ne joint plus un site externe, les autres services y accèdent."
+          }
+        ],
+        "steps": [
+          "Tester chaque couche, de l’adresse au contenu.",
+          "Comparer avec un poste d’un autre service.",
+          "Formuler une hypothèse vérifiable."
+        ]
+      }
   ],
   questions,
   resources: [

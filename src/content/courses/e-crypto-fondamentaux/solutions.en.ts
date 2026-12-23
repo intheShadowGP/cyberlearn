@@ -42,5 +42,16 @@ export const solutions: CourseSolutions = {
         { t: 'p', text: 'Even with a valid certificate, nothing proves legitimacy: anyone can get a valid certificate for **their own** domain, including a phishing domain resembling a bank’s. The certificate proves that the name is controlled by the key holder, not that the organization is trustworthy.' },
       ],
     },
+    "cas-choix-primitive": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Encryption for secrecy, a MAC or signature for integrity, a signature to prove the issuer to a third party.",
+            "A hash alone can be recomputed by anyone who modifies the file."
+          ]
+        }
+      ]
+    }
   },
 };

@@ -25,5 +25,27 @@ export const solutions: CourseSolutions = {
         { t: 'callout', kind: 'tip', text: 'An IDS detects this pattern with a threshold: “more than N distinct ports contacted by the same source in T seconds”.' },
       ],
     },
+    "labo-ports": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Filtering by address and port acts on the network and transport layers without reading application content.",
+            "Closing the service removes the exposure; filtering only narrows it to allowed origins."
+          ]
+        }
+      ]
+    },
+    "cas-terrain": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "A layered method rules out link, addressing and routing before suspecting the application.",
+            "The difference between departments points to filtering, routing or naming specific to that network."
+          ]
+        }
+      ]
+    }
   },
 };

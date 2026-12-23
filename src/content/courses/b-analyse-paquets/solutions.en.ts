@@ -38,6 +38,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "cas-terrain": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Separating delays shows whether the lag comes from naming, network or server.",
+            "A single-side capture does not show what happens beyond; a second measurement may be needed."
+          ]
+        }
+      ]
     }
   }
 };

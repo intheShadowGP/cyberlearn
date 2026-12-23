@@ -53,5 +53,16 @@ export const solutions: CourseSolutions = {
         { t: 'p', text: 'Une **variable d’environnement** contenant la clé unique est rejetée : elle apparaît dans les processus, les journaux, les images de conteneurs et les sauvegardes, interdit la rotation et la suppression ciblée, et fait d’un seul vol un accès à toutes les données.' },
       ],
     },
+    "labo-primitives": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "On préfère une construction éprouvée d’une bibliothèque à un assemblage maison.",
+            "Versionner l’algorithme et la clé permet la migration."
+          ]
+        }
+      ]
+    }
   },
 };

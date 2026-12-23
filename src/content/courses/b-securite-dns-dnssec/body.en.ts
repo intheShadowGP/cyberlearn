@@ -364,7 +364,23 @@ export const body: CourseBody = {
         "Conclude with evidence for each failure."
       ],
       "labId": "pcap-triage-lab"
-    }
+    },
+      {
+        "id": "cas-inventaire-domaines",
+        "kind": "case",
+        "title": "Securing forgotten domains",
+        "context": [
+          {
+            "t": "p",
+            "text": "An inventory reveals four domains; two are unused and one points to a deleted service."
+          }
+        ],
+        "steps": [
+          "Rank the risks by urgency.",
+          "For each domain decide: keep, protect or remove the record.",
+          "Name an owner and a review."
+        ]
+      }
   ],
   "questions": questions,
   "resources": [

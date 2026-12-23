@@ -349,7 +349,23 @@ export const body: CourseBody = {
         "Decide on actions and justify them."
       ],
       "labId": "mail-headers-lab"
-    }
+    },
+      {
+        "id": "cas-migration-emetteur",
+        "kind": "case",
+        "title": "Changing sending provider without loss",
+        "context": [
+          {
+            "t": "p",
+            "text": "The company replaces its newsletter tool; DMARC is at p=reject."
+          }
+        ],
+        "steps": [
+          "Order the DNS changes before the first send.",
+          "Define the test message and expected results.",
+          "Plan removing the old provider."
+        ]
+      }
   ],
   "questions": questions,
   "resources": [

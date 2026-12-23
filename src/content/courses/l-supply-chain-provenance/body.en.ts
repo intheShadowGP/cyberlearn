@@ -430,7 +430,24 @@ export const body: CourseBody = {
         "Handle the case of the 15 services with no SBOM.",
         "State what to communicate and to whom."
       ]
-    }
+    },
+      {
+        "id": "labo-admission",
+        "kind": "analysis",
+        "title": "Admitting an artefact on evidence",
+        "labId": "supply-chain-provenance-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Apply provenance to a production admission gate."
+          }
+        ],
+        "steps": [
+          "Open the lab and examine the six files.",
+          "Write the resulting admission rule.",
+          "Plan how to handle an exception."
+        ]
+      }
   ],
   "questions": questions,
   "resources": [

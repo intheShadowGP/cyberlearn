@@ -90,6 +90,17 @@ export const solutions: CourseSolutions = {
           "text": "**Revue de direction** : l’écart, son impact potentiel (incapacité à restaurer), la décision sur les ressources, l’indicateur de suivi et la date de clôture prévue."
         }
       ]
+    },
+    "labo-constats": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Un constat sans preuve vérifiable n’est pas un constat ; une zone conforme se dit conforme.",
+            "L’action corrective vise la cause et porte un responsable et une échéance."
+          ]
+        }
+      ]
     }
   }
 };

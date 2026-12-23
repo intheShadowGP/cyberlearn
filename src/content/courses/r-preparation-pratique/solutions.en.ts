@@ -23,5 +23,16 @@ export const solutions: CourseSolutions = {
         { t: 'p', text: 'In the report, record the observation (host, apparently exposed service, date), the fact that no action was taken on that machine and the recommendation to test it within an authorized framework.' },
       ],
     },
+    "labo-plan-pratique": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Timed runs reveal method gaps that reading does not.",
+            "A time limit per target avoids losing everything on one item."
+          ]
+        }
+      ]
+    }
   },
 };

@@ -34,5 +34,16 @@ export const solutions: CourseSolutions = {
         { t: 'list', items: ['**Indicator 1**: share of priority ATT&CK techniques covered by a collected source and a tested rule (here 0 out of 4 fully covered, 2 partial).', '**Indicator 2**: number of silent sources detected and time to restore collection.'] },
       ],
     },
+    "cas-terrain": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "A remote access service or mobile device may explain it; check.",
+            "The conclusion cites evidence and confidence."
+          ]
+        }
+      ]
+    }
   },
 };

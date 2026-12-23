@@ -366,6 +366,22 @@ const content: Omit<CourseBody, 'questions'> = {
           "Open the lab and order the facts.",
           "Write a five-line conclusion."
         ]
+      },
+      {
+        "id": "cas-terrain",
+        "kind": "case",
+        "title": "A program run then deleted",
+        "context": [
+          {
+            "t": "p",
+            "text": "An unknown executable is gone from disk but was reportedly run."
+          }
+        ],
+        "steps": [
+          "List possible execution artefacts.",
+          "Cross-check their timestamps.",
+          "State a cautious conclusion."
+        ]
       }
   ],
   "resources": [

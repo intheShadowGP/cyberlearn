@@ -17,5 +17,16 @@ export const solutions: CourseSolutions = {
         { t: 'p', text: 'Surveillance : journaux de l’hyperviseur et du moteur de conteneurs, détection des démarrages de conteneurs privilégiés, des montages sensibles et des connexions sortantes inhabituelles.' },
       ],
     },
+    "labo-manifeste": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Un mode privilégié ou un montage de l’hôte supprime des barrières que le noyau partagé rend déjà fines.",
+            "Une machine virtuelle ajoute un noyau séparé, au prix de davantage de ressources."
+          ]
+        }
+      ]
+    }
   },
 };

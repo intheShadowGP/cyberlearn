@@ -186,6 +186,22 @@ export const body: CourseBody = {
       ],
       steps: ['Point out what is wrong with this certificate compared to the site visited.', 'Say what the browser should display and what to do.', 'Explain why a valid certificate would not be enough to prove that a site is legitimate.'],
     },
+      {
+        "id": "cas-choix-primitive",
+        "kind": "case",
+        "title": "Choosing a mechanism according to the need",
+        "context": [
+          {
+            "t": "p",
+            "text": "Three needs: keep a file secret, detect its modification, prove who issued it."
+          }
+        ],
+        "steps": [
+          "Match each need with a mechanism.",
+          "Say which key each one uses.",
+          "Explain what a hash alone does not prove."
+        ]
+      }
   ],
   questions,
   resources: [

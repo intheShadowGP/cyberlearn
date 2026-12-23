@@ -41,6 +41,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "cas-terrain": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "La politique par défaut refuse ; on autorise les connexions établies, HTTPS et l’administration depuis le seul réseau prévu.",
+            "Un retour automatique après délai évite de se couper l’accès."
+          ]
+        }
+      ]
     }
   }
 };

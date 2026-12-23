@@ -351,6 +351,22 @@ const content: Omit<CourseBody, 'questions'> = {
           "Ouvrez le laboratoire et notez les indices de chaque en-tête.",
           "Rédigez le message à envoyer aux destinataires."
         ]
+      },
+      {
+        "id": "cas-terrain",
+        "kind": "case",
+        "title": "Un collaborateur a saisi son mot de passe",
+        "context": [
+          {
+            "t": "p",
+            "text": "Une personne signale avoir saisi ses identifiants sur une page reçue par courriel une heure plus tôt."
+          }
+        ],
+        "steps": [
+          "Contenir le compte.",
+          "Chercher les effets : règles, envois, connexions.",
+          "Informer sans blâmer."
+        ]
       }
   ],
   "resources": [

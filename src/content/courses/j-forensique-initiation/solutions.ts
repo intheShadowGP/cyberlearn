@@ -41,5 +41,16 @@ export const solutions: CourseSolutions = {
         { t: 'list', items: ['Vérifier si la connexion de 08:15 vient de la même adresse que celle du pare-feu.', 'Identifier le programme lancé à 08:16 (emplacement, signature, empreinte).', 'Examiner la règle de transfert (destination) et la supprimer après préservation.', 'Contrôler la dérive des horloges des trois sources.'] },
       ],
     },
+    "cas-terrain": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "On travaille sur une copie dont l’empreinte est notée.",
+            "La conclusion distingue ce que les traces montrent de ce qu’elles suggèrent."
+          ]
+        }
+      ]
+    }
   },
 };

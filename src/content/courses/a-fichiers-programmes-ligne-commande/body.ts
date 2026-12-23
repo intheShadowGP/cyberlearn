@@ -219,6 +219,23 @@ export const body: CourseBody = {
       ],
       steps: ['Décrire ce que fait chacune des trois commandes et le rôle des deux tubes.', 'Dire ce que renvoie le résultat final et à quoi il peut servir.', 'Proposer comment adapter l’idée à un poste Windows avec PowerShell.'],
     },
+      {
+        "id": "labo-signatures",
+        "kind": "analysis",
+        "title": "Vérifier ce qu’est vraiment un fichier",
+        "labId": "hex-header-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Une pièce jointe nommée « facture » peut contenir autre chose. Exercez-vous à le vérifier sans l’ouvrir."
+          }
+        ],
+        "steps": [
+          "Ouvrir le laboratoire et lire les octets de début.",
+          "Associer chaque signature à un type de fichier.",
+          "Décider quoi faire d’un fichier dont le nom contredit le contenu."
+        ]
+      }
   ],
   questions,
   resources: [

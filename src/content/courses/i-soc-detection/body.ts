@@ -196,6 +196,22 @@ export const body: CourseBody = {
       ],
       steps: ['Indiquer, pour chaque technique, si elle est couverte, partiellement couverte ou non couverte, avec la source de journaux nécessaire.', 'Classer les sources à ajouter par priorité et justifier.', 'Proposer deux indicateurs pour suivre l’amélioration de la couverture.'],
     },
+      {
+        "id": "cas-terrain",
+        "kind": "case",
+        "title": "Une connexion depuis un pays inhabituel",
+        "context": [
+          {
+            "t": "p",
+            "text": "Le même compte se connecte à une heure d’intervalle depuis deux pays."
+          }
+        ],
+        "steps": [
+          "Collecter le contexte du compte.",
+          "Écarter les explications légitimes.",
+          "Qualifier et documenter."
+        ]
+      }
   ],
   questions,
   resources: [

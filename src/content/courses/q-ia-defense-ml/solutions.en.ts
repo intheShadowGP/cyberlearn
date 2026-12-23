@@ -40,5 +40,27 @@ export const solutions: CourseSolutions = {
         { t: 'list', items: ['**Examine** the data added over the last two weeks: sources, accounts behind the reports, distribution of labels.', '**Isolate** and remove the suspect examples, then retrain in a controlled environment.', '**Strengthen** label control (weighting, verification), drift monitoring and the model’s documentation.'] },
       ],
     },
+    "labo-partage": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Data classification and the tool used decide what is allowed.",
+            "Minimise: identifiers and secrets are removed or pseudonymised when they do not serve detection."
+          ]
+        }
+      ]
+    },
+    "cas-derive": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Compare precision, recall on a reviewed sample and the input distribution.",
+            "Retraining without investigating may teach the model that malicious behaviour is normal."
+          ]
+        }
+      ]
+    }
   },
 };

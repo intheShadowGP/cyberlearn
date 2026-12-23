@@ -22,5 +22,16 @@ export const solutions: CourseSolutions = {
         { t: 'p', text: '**Containment**: isolate the workstation from the network without powering it off (memory already acquired), block the address at the perimeter, reset the account’s credentials, search the fleet for the same document and the same address, then move to eradication. Everything is recorded with times and hashes.' },
       ],
     },
+    "cas-terrain": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "The offset is measured and documented without altering originals.",
+            "The timeline states the margin of error."
+          ]
+        }
+      ]
+    }
   },
 };

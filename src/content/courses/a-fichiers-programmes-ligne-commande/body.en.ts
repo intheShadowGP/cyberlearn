@@ -219,6 +219,23 @@ export const body: CourseBody = {
       ],
       steps: ['Describe what each of the three commands does and the role of the two pipes.', 'Say what the final result returns and what it can be used for.', 'Suggest how to adapt the idea to a Windows workstation with PowerShell.'],
     },
+      {
+        "id": "labo-signatures",
+        "kind": "analysis",
+        "title": "Checking what a file really is",
+        "labId": "hex-header-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "An attachment named “invoice” may hold something else. Practise checking it without opening it."
+          }
+        ],
+        "steps": [
+          "Open the lab and read the leading bytes.",
+          "Match each signature with a file type.",
+          "Decide what to do with a file whose name contradicts its content."
+        ]
+      }
   ],
   questions,
   resources: [

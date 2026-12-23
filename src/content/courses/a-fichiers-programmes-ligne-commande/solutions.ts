@@ -24,5 +24,16 @@ export const solutions: CourseSolutions = {
         { t: 'p', text: 'Ces trois exemples montrent que des notions de base — fichier, dépendance, frontière de confiance — sont déjà des leviers de sécurité, bien avant les techniques avancées.' },
       ],
     },
+    "labo-signatures": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Le contenu prime sur le nom : une contradiction est un motif de signalement, pas d’ouverture.",
+            "La signature indique un format probable ; elle ne prouve pas que le fichier est sûr."
+          ]
+        }
+      ]
+    }
   },
 };

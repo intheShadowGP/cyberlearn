@@ -37,6 +37,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "cas-terrain": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Several independent artefacts strengthen the conclusion; none is perfect alone.",
+            "Distinguish presence on disk from execution."
+          ]
+        }
+      ]
     }
   }
 };

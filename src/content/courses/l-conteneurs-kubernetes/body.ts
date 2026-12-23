@@ -228,6 +228,22 @@ export const body: CourseBody = {
       ],
       steps: ['Décrire l’enchaînement et ce qu’il révèle des droits du compte de service.', 'Indiquer ce qu’on préserve, puis les actions de confinement, dans l’ordre.', 'Proposer les mesures qui auraient évité ou détecté l’incident.'],
     },
+      {
+        "id": "cas-terrain",
+        "kind": "case",
+        "title": "Une image ancienne en production",
+        "context": [
+          {
+            "t": "p",
+            "text": "Un service tourne avec une image construite il y a un an, en tant qu’administrateur."
+          }
+        ],
+        "steps": [
+          "Inventorier les risques.",
+          "Reconstruire l’image correctement.",
+          "Ajouter un contrôle avant déploiement."
+        ]
+      }
   ],
   questions,
   resources: [

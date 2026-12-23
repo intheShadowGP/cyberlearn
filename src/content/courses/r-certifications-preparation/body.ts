@@ -186,6 +186,23 @@ export const body: CourseBody = {
       context: [{ t: 'p', text: 'A) Une juriste qui veut rejoindre une équipe conformité ; B) un administrateur systèmes de 6 ans d’expérience qui vise un poste de RSSI ; C) un étudiant passionné de CTF qui veut devenir pentesteur.' }],
       steps: ['Proposer une certification de départ pour chacun.', 'Proposer les modules prioritaires de la plateforme.', 'Justifier vos choix.'],
     },
+      {
+        "id": "labo-plan",
+        "kind": "analysis",
+        "title": "Répartir ses heures de préparation",
+        "labId": "revision-plan-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Choisir une certification oblige à organiser son temps selon le programme officiel."
+          }
+        ],
+        "steps": [
+          "Ouvrir le laboratoire et calculer le gain possible par domaine.",
+          "Répartir le budget d’heures et justifier.",
+          "Fixer une date de contrôle intermédiaire."
+        ]
+      }
   ],
   questions,
   resources: [

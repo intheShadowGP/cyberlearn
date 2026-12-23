@@ -41,6 +41,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "cas-terrain": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Decoding is done without execution, on a copy of the text.",
+            "An office parent process is suspicious: isolate, preserve logs and look for other machines."
+          ]
+        }
+      ]
     }
   }
 };

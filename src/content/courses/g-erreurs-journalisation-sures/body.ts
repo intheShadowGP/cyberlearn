@@ -369,6 +369,22 @@ const content: Omit<CourseBody, 'questions'> = {
           "Ouvrez le laboratoire et trouvez les trois défauts.",
           "Écrivez le test qui simule la panne."
         ]
+      },
+      {
+        "id": "cas-terrain",
+        "kind": "case",
+        "title": "Un incident sans traces",
+        "context": [
+          {
+            "t": "p",
+            "text": "Des comptes ont été modifiés ; les journaux ne disent ni par qui ni quand."
+          }
+        ],
+        "steps": [
+          "Lister les événements qui auraient dû être enregistrés.",
+          "Définir les champs et ce qui est exclu.",
+          "Prévoir protection et alerte."
+        ]
       }
   ],
   "resources": [

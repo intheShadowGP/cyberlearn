@@ -75,6 +75,17 @@ export const solutions: CourseSolutions = {
           "text": "**Debrief**: hot debrief, observation grid (roles, decisions, delays, communication), action plan with owners and deadlines, follow-up in management review. The exercise remains fictional and acts on no real system."
         }
       ]
+    },
+    "labo-crise": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "A defensible decision states what was known at the time and what will be reviewed.",
+            "Lessons-learned actions have an owner and a date."
+          ]
+        }
+      ]
     }
   }
 };

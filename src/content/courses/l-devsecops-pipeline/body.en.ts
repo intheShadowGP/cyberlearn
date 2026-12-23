@@ -222,6 +222,23 @@ export const body: CourseBody = {
       ],
       steps: ['Reconstruct the sequence and the pipeline’s design mistakes.', 'Indicate what is preserved and the containment actions, in order.', 'Propose the measures that would have prevented or detected the incident.'],
     },
+      {
+        "id": "labo-sbom",
+        "kind": "analysis",
+        "title": "Triaging components before release",
+        "labId": "sbom-triage-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "The pipeline produces a component inventory and a list of vulnerabilities to arbitrate."
+          }
+        ],
+        "steps": [
+          "Open the lab and prioritise.",
+          "Define the rule that blocks a release.",
+          "Plan how to handle an exception."
+        ]
+      }
   ],
   questions,
   resources: [

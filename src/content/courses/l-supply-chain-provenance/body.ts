@@ -430,7 +430,24 @@ export const body: CourseBody = {
         "Traitez le cas des 15 services sans SBOM.",
         "Indiquez ce qu’il faut communiquer et à qui."
       ]
-    }
+    },
+      {
+        "id": "labo-admission",
+        "kind": "analysis",
+        "title": "Admettre un artefact sur preuves",
+        "labId": "supply-chain-provenance-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Appliquez la chaîne de provenance à une porte d’admission en production."
+          }
+        ],
+        "steps": [
+          "Ouvrir le laboratoire et examiner les six dossiers.",
+          "Écrire la règle d’admission qui en découle.",
+          "Prévoir le traitement d’une exception."
+        ]
+      }
   ],
   "questions": questions,
   "resources": [

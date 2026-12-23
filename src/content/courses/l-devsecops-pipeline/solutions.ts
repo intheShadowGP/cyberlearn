@@ -33,5 +33,16 @@ export const solutions: CourseSolutions = {
         { t: 'list', items: ['**Prévention** : `pull_request` pour les contributions externes, `npm ci`, scripts d’installation désactivés, permissions minimales, fédération OIDC à la place de la clé statique, déploiement dans un environnement protégé et approuvé, runners éphémères avec filtrage sortant.', '**Détection** : alerte sur l’usage de la clé hors des adresses du pipeline, sur la création d’utilisateurs d’administration et sur les connexions sortantes inattendues des runners.', '**Gouvernance** : revue obligatoire des nouvelles dépendances et des modifications de workflows, protection des branches.'] },
       ],
     },
+    "labo-sbom": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "La gravité seule ne suffit pas : l’exploitation connue et l’exposition réelle comptent.",
+            "Toute exception a un responsable et une date d’expiration."
+          ]
+        }
+      ]
+    }
   },
 };

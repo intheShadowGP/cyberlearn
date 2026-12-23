@@ -41,5 +41,16 @@ export const solutions: CourseSolutions = {
         { t: 'list', items: ['Check whether the 08:15 sign-in comes from the same address as the one in the firewall.', 'Identify the program launched at 08:16 (location, signature, hash).', 'Examine the forwarding rule (destination) and delete it after preservation.', 'Check the clock drift of the three sources.'] },
       ],
     },
+    "cas-terrain": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Work on a copy whose hash is recorded.",
+            "The conclusion separates what traces show from what they suggest."
+          ]
+        }
+      ]
+    }
   },
 };

@@ -37,6 +37,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "cas-terrain": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "On vérifie le contenu, on renomme, et on stocke hors de la racine servie.",
+            "La distribution force le téléchargement et une durée de conservation est fixée."
+          ]
+        }
+      ]
     }
   }
 };

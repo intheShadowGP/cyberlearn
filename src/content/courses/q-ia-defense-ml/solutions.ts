@@ -40,5 +40,27 @@ export const solutions: CourseSolutions = {
         { t: 'list', items: ['**Examiner** les données ajoutées depuis deux semaines : sources, comptes à l’origine des signalements, distribution des étiquettes.', '**Isoler** et retirer les exemples suspects, puis réentraîner dans un environnement maîtrisé.', '**Renforcer** le contrôle des étiquettes (pondération, vérification), la surveillance de la dérive et la documentation du modèle.'] },
       ],
     },
+    "labo-partage": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "La classification des données et l’outil employé déterminent ce qui est permis.",
+            "On minimise : identifiants et secrets sont retirés ou pseudonymisés quand ils ne servent pas à la détection."
+          ]
+        }
+      ]
+    },
+    "cas-derive": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "On compare précision, rappel sur un échantillon relu et répartition des entrées.",
+            "Réentraîner sans enquêter peut apprendre le comportement malveillant comme normal."
+          ]
+        }
+      ]
+    }
   },
 };

@@ -206,6 +206,23 @@ export const body: CourseBody = {
       context: [{ t: 'p', text: 'A company hosts three workloads: (A) the showcase website developed in-house, (B) a platform that runs scripts sent by unknown customers, (C) a workstation for the SOC to analyze suspicious attachments.' }],
       steps: ['Choose an isolation for each of the three workloads and justify the choice.', 'Indicate, for each, an additional defense-in-depth measure.', 'Say what monitoring you would put in place.'],
     },
+      {
+        "id": "labo-manifeste",
+        "kind": "analysis",
+        "title": "What a container shares with its host",
+        "labId": "k8s-manifest-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "A container shares the machine’s kernel. Review a configuration to see what weakens isolation."
+          }
+        ],
+        "steps": [
+          "Open the lab and find the settings that give access to the host.",
+          "For each, say which isolation barrier disappears.",
+          "Compare with what a virtual machine would bring."
+        ]
+      }
   ],
   questions,
   resources: [

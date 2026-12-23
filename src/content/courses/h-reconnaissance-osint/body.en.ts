@@ -340,7 +340,23 @@ const content: Omit<CourseBody, 'questions'> = {
         "Propose two checks.",
         "Write the report sentence."
       ]
-    }
+    },
+      {
+        "id": "cas-perimetre-osint",
+        "kind": "case",
+        "title": "Scoping an open source search",
+        "context": [
+          {
+            "t": "p",
+            "text": "A customer asks to assess its public exposure, employees included."
+          }
+        ],
+        "steps": [
+          "Write what is authorised and what is excluded.",
+          "Say which personal data to collect and which to avoid.",
+          "Set retention and destruction."
+        ]
+      }
   ],
   "resources": [
     {

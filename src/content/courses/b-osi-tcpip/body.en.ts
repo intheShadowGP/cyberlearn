@@ -237,6 +237,39 @@ export const body: CourseBody = {
       ],
       steps: ['Identify the layer concerned.', 'Determine which ports are open and closed.', 'Characterize the activity and suggest a response.'],
     },
+      {
+        "id": "labo-ports",
+        "kind": "analysis",
+        "title": "Placing services in the layered model",
+        "labId": "exposed-ports-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "An open port belongs to the transport layer, the service behind it to the application layer. Apply that distinction."
+          }
+        ],
+        "steps": [
+          "Open the lab and read the seven ports.",
+          "For each, give the transport protocol and the service.",
+          "Say at which layer the chosen measure acts."
+        ]
+      },
+      {
+        "id": "cas-terrain",
+        "kind": "case",
+        "title": "A site unreachable from one department only",
+        "context": [
+          {
+            "t": "p",
+            "text": "One department can no longer reach an external site while others can."
+          }
+        ],
+        "steps": [
+          "Test each layer, from address to content.",
+          "Compare with a machine from another department.",
+          "State a testable hypothesis."
+        ]
+      }
   ],
   questions,
   resources: [

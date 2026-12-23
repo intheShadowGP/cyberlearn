@@ -41,6 +41,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "cas-terrain": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Default deny; allow established connections, HTTPS and management only from the intended network.",
+            "An automatic revert after a delay avoids locking yourself out."
+          ]
+        }
+      ]
     }
   }
 };

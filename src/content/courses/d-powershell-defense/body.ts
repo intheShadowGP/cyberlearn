@@ -393,6 +393,22 @@ const content: Omit<CourseBody, 'questions'> = {
           "Ouvrez le laboratoire et racontez la séquence en une phrase par bloc.",
           "Proposez deux réglages qui auraient limité l’attaque."
         ]
+      },
+      {
+        "id": "cas-terrain",
+        "kind": "case",
+        "title": "Un script encodé dans les journaux",
+        "context": [
+          {
+            "t": "p",
+            "text": "La journalisation montre un lancement de PowerShell avec une commande encodée sur un poste comptable."
+          }
+        ],
+        "steps": [
+          "Décoder sans exécuter.",
+          "Relier l’événement au compte et au processus parent.",
+          "Décider des actions immédiates."
+        ]
       }
   ],
   "resources": [

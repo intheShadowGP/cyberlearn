@@ -52,5 +52,16 @@ export const solutions: CourseSolutions = {
         { t: 'callout', kind: 'tip', text: 'Pour une page de paiement, le meilleur script tiers est celui qu’on n’y charge pas : déplacer la mesure d’audience hors de cette page réduit durablement la surface d’attaque.' },
       ],
     },
+    "labo-entetes": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Un en-tête est une défense du navigateur ; il ne remplace ni la validation ni le contrôle d’accès côté serveur.",
+            "Un test automatique sur les réponses évite la régression."
+          ]
+        }
+      ]
+    }
   },
 };

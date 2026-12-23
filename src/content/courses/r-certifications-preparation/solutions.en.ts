@@ -14,5 +14,16 @@ export const solutions: CourseSolutions = {
         { t: 'list', items: ['**A**: ISC2 CC then ISO 27001 Lead Implementer; modules M, O, A, B.', '**B**: CISSP or ISO 27001 Lead Implementer; modules M, I, L, O.', '**C**: eJPT then OSCP; modules H, F, C, D, G and the offensive labs.'] },
       ],
     },
+    "labo-plan": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Domain weight and gap to the target level drive allocation, not personal preference.",
+            "A mid-course check lets you correct the plan."
+          ]
+        }
+      ]
+    }
   },
 };

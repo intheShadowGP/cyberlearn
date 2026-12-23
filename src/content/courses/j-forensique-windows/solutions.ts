@@ -37,6 +37,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "cas-terrain": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Plusieurs artefacts indépendants renforcent la conclusion ; aucun n’est parfait seul.",
+            "On distingue présence sur disque et exécution."
+          ]
+        }
+      ]
     }
   }
 };

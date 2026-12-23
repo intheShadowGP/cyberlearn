@@ -30,6 +30,17 @@ export const solutions: CourseSolutions = {
           "text": "Les actions portent sur le blocage, la recherche des autres destinataires et la vérification des réponses envoyées."
         }
       ]
+    },
+    "cas-migration-emetteur": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Les clés DKIM sur votre domaine et l’autorisation d’envoi sont publiées avant la bascule, puis testées sur un message réel avec alignement.",
+            "L’ancien include et ses clés sont retirés après le dernier envoi, avec contrôle dans les rapports."
+          ]
+        }
+      ]
     }
   }
 };

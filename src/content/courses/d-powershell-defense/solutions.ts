@@ -41,6 +41,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "cas-terrain": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Le décodage se fait hors exécution, sur une copie du texte.",
+            "Un parent bureautique est suspect : on isole, on conserve les journaux et on cherche d’autres postes."
+          ]
+        }
+      ]
     }
   }
 };

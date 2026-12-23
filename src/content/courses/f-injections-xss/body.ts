@@ -250,6 +250,22 @@ export const body: CourseBody = {
       ],
       steps: ['Nommer l’injection de chaque extrait et décrire une charge d’attaque.', 'Écrire la correction de chaque extrait.', 'Proposer une mesure de détection ou de limitation d’impact pour l’ensemble.'],
     },
+      {
+        "id": "cas-terrain",
+        "kind": "case",
+        "title": "Une recherche qui réaffiche la saisie",
+        "context": [
+          {
+            "t": "p",
+            "text": "La page de recherche d’une application d’essai affiche le terme saisi tel quel."
+          }
+        ],
+        "steps": [
+          "Identifier le contexte d’affichage.",
+          "Choisir l’encodage adapté.",
+          "Écrire le test de non-régression."
+        ]
+      }
   ],
   questions,
   resources: [

@@ -30,6 +30,17 @@ export const solutions: CourseSolutions = {
           "text": "La preuve est le paquet cité, avec son heure et son code de réponse."
         }
       ]
+    },
+    "cas-inventaire-domaines": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "L’enregistrement vers un service supprimé est prioritaire car il peut être repris par un tiers.",
+            "Un domaine inutilisé se conserve et se protège plutôt que d’expirer, pour éviter sa réutilisation."
+          ]
+        }
+      ]
     }
   }
 };

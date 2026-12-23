@@ -186,6 +186,23 @@ export const body: CourseBody = {
       context: [{ t: 'p', text: 'A) A lawyer who wants to join a compliance team; B) a systems administrator with 6 years of experience aiming at a CISO position; C) a student passionate about CTFs who wants to become a penetration tester.' }],
       steps: ['Suggest a starting certification for each.', 'Suggest the priority modules of the platform.', 'Justify your choices.'],
     },
+      {
+        "id": "labo-plan",
+        "kind": "analysis",
+        "title": "Allocating preparation hours",
+        "labId": "revision-plan-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Choosing a certification requires organising time around the official syllabus."
+          }
+        ],
+        "steps": [
+          "Open the lab and compute the possible gain per domain.",
+          "Allocate the hour budget and justify.",
+          "Set an intermediate checkpoint date."
+        ]
+      }
   ],
   questions,
   resources: [

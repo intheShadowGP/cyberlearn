@@ -90,6 +90,17 @@ export const solutions: CourseSolutions = {
           "text": "**Management review**: the gap, its potential impact (inability to restore), the decision on resources, the tracking indicator and the planned closure date."
         }
       ]
+    },
+    "labo-constats": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "A finding without verifiable evidence is not a finding; a compliant area is reported compliant.",
+            "The corrective action targets the cause and has an owner and due date."
+          ]
+        }
+      ]
     }
   }
 };

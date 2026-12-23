@@ -202,6 +202,22 @@ export const body: CourseBody = {
       context: [{ t: 'p', text: 'A company wants no server to receive secrets (database keys, tokens) if it booted in a non-compliant state.' }],
       steps: ['Describe the boot mechanisms to enable (verification and measurement).', 'Describe the flow of an attestation before delivering a secret.', 'Indicate how to handle the discovery of a signed but vulnerable boot component.'],
     },
+      {
+        "id": "cas-chaine-demarrage",
+        "kind": "case",
+        "title": "Finding a server’s trusted base",
+        "context": [
+          {
+            "t": "p",
+            "text": "A server hosts sensitive workloads. Management asks what its security depends on."
+          }
+        ],
+        "steps": [
+          "List the components that must be trustworthy, from hardware to application.",
+          "For each, state how its integrity is checked.",
+          "Propose two reductions of the trusted base."
+        ]
+      }
   ],
   questions,
   resources: [

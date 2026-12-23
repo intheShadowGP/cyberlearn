@@ -191,6 +191,39 @@ export const body: CourseBody = {
       context: [{ t: 'p', text: 'Your report states that a document was deleted on March 12 by an employee’s account. The opposing lawyer argues that the workstation’s clock was wrong, that the tool used is not validated, that other people had access to the account and that the disk is an SSD where deletion cannot be dated with certainty.' }],
       steps: ['Answer point by point, indicating what you had documented.', 'Say what you acknowledge as a limit and how the report states it.', 'Propose additional checks.'],
     },
+      {
+        "id": "labo-custody",
+        "kind": "analysis",
+        "title": "Checking the strength of evidence",
+        "labId": "custody-log-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Before expert assessment, evidence traceability must withstand challenge."
+          }
+        ],
+        "steps": [
+          "Open the lab and read the log.",
+          "Rank the breaks by severity.",
+          "Say what remains usable and with what reservations."
+        ]
+      },
+      {
+        "id": "cas-cloud-preuves",
+        "kind": "case",
+        "title": "Preparing collection in a cloud environment",
+        "context": [
+          {
+            "t": "p",
+            "text": "A suspicious instance will shut down automatically in a few hours. Logs have limited retention."
+          }
+        ],
+        "steps": [
+          "Order the sources by volatility.",
+          "State who authorises collection and under what framework.",
+          "Describe how to prove the copies’ integrity."
+        ]
+      }
   ],
   questions,
   resources: [

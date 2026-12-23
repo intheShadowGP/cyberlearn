@@ -23,5 +23,16 @@ export const solutions: CourseSolutions = {
         { t: 'p', text: 'Le score est ensuite nuancé par le contexte de chaque produit utilisateur de la bibliothèque : exposition, droits du processus, données traitées.' },
       ],
     },
+    "labo-plantages": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Le regroupement évite de compter plusieurs fois le même défaut ; la signature reste une approximation à vérifier.",
+            "La gravité dépend de l’accès mémoire observé et de l’exposition de l’entrée."
+          ]
+        }
+      ]
+    }
   },
 };

@@ -37,6 +37,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "cas-terrain": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Le silence peut venir d’une source coupée ou d’un champ renommé, pas d’une absence d’attaque.",
+            "Un test régulier prouve que la chaîne fonctionne."
+          ]
+        }
+      ]
     }
   }
 };

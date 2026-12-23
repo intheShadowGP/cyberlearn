@@ -237,6 +237,22 @@ export const body: CourseBody = {
       ],
       steps: ['Convertir toutes les heures en UTC.', 'Ordonner les événements et décrire le récit.', 'Indiquer les vérifications complémentaires.'],
     },
+      {
+        "id": "cas-terrain",
+        "kind": "case",
+        "title": "Un ordinateur à examiner après un départ",
+        "context": [
+          {
+            "t": "p",
+            "text": "Un salarié parti est soupçonné d’avoir copié des fichiers."
+          }
+        ],
+        "steps": [
+          "Vérifier l’autorisation et le cadre.",
+          "Préserver avant d’examiner.",
+          "Noter chaque action."
+        ]
+      }
   ],
   questions,
   resources: [

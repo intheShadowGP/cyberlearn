@@ -364,7 +364,23 @@ export const body: CourseBody = {
         "Conclure avec la preuve pour chaque échec."
       ],
       "labId": "pcap-triage-lab"
-    }
+    },
+      {
+        "id": "cas-inventaire-domaines",
+        "kind": "case",
+        "title": "Sécuriser des domaines oubliés",
+        "context": [
+          {
+            "t": "p",
+            "text": "Un inventaire révèle quatre domaines ; deux ne servent plus et un pointe vers un service supprimé."
+          }
+        ],
+        "steps": [
+          "Classer les risques par urgence.",
+          "Décider pour chaque domaine : garder, protéger ou supprimer l’enregistrement.",
+          "Désigner un responsable et une revue."
+        ]
+      }
   ],
   "questions": questions,
   "resources": [

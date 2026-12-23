@@ -30,6 +30,17 @@ export const solutions: CourseSolutions = {
           "text": "The evidence is the quoted packet, with its time and response code."
         }
       ]
+    },
+    "cas-inventaire-domaines": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "The record pointing to a deleted service comes first because a third party may claim it.",
+            "Keep and protect an unused domain rather than let it expire, to prevent its reuse."
+          ]
+        }
+      ]
     }
   }
 };

@@ -448,7 +448,24 @@ export const body: CourseBody = {
         "Proposez une vérification d’efficacité.",
         "Dites ce qu’il faut remonter à la revue de direction."
       ]
-    }
+    },
+      {
+        "id": "labo-constats",
+        "kind": "analysis",
+        "title": "Rédiger des constats sur preuves",
+        "labId": "iso-audit-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Passez de la méthode d’audit à la rédaction de constats."
+          }
+        ],
+        "steps": [
+          "Ouvrir le laboratoire et sélectionner les preuves utiles.",
+          "Rédiger chaque constat avec exigence, preuve et écart.",
+          "Vérifier qu’aucun écart n’est inventé."
+        ]
+      }
   ],
   "questions": questions,
   "resources": [

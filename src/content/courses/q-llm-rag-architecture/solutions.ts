@@ -108,6 +108,28 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "labo-trace-agent": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Le contenu récupéré est une donnée non fiable ; les droits des outils se vérifient dans le code, pas dans l’invite.",
+            "Une confirmation humaine pour les envois et une liste de destinataires limitent les effets."
+          ]
+        }
+      ]
+    },
+    "cas-droits-documents": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Le filtrage a lieu à la recherche, avec l’identité de la personne, avant tout envoi au modèle.",
+            "Un compte témoin interroge des documents interdits et aucune réponse ne doit les citer ni les résumer."
+          ]
+        }
+      ]
     }
   }
 };

@@ -340,7 +340,23 @@ const content: Omit<CourseBody, 'questions'> = {
         "Proposez deux vérifications.",
         "Rédigez la phrase du rapport."
       ]
-    }
+    },
+      {
+        "id": "cas-perimetre-osint",
+        "kind": "case",
+        "title": "Délimiter une recherche en sources ouvertes",
+        "context": [
+          {
+            "t": "p",
+            "text": "Un client demande d’évaluer son exposition publique, employés compris."
+          }
+        ],
+        "steps": [
+          "Écrire ce qui est autorisé et ce qui est exclu.",
+          "Dire quelles données personnelles collecter et lesquelles éviter.",
+          "Fixer la conservation et la destruction."
+        ]
+      }
   ],
   "resources": [
     {

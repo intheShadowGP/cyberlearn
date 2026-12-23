@@ -34,5 +34,16 @@ export const solutions: CourseSolutions = {
         { t: 'list', items: ['**Prevention**: least-privilege RBAC (`web` can neither create pods nor read Secrets), Pod Security Admission at `restricted` forbidding `privileged` and `hostPath`, service-account tokens not mounted by default, default-deny NetworkPolicy.', '**Detection**: alerts on `exec` in production, creation of privileged pods, creation of `ClusterRoleBinding`; runtime detection (Falco) on shells in application containers.', '**Admission**: policy refusing any pod without a signed image and any binding to `cluster-admin` outside procedure.'] },
       ],
     },
+    "cas-terrain": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Up-to-date minimal base, unprivileged user, no secret in the image.",
+            "A deployment gate refuses non-compliant images."
+          ]
+        }
+      ]
+    }
   },
 };

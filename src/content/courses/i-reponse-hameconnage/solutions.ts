@@ -37,6 +37,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "cas-terrain": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "On réinitialise le mot de passe, révoque les sessions et vérifie l’authentification forte.",
+            "On recherche les autres destinataires et on remercie le signalement."
+          ]
+        }
+      ]
     }
   }
 };

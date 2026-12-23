@@ -223,6 +223,23 @@ export const body: CourseBody = {
       ],
       steps: ['State what you do and do not do.', 'Describe how to inform the client.', 'Specify what you record in the report.'],
     },
+      {
+        "id": "labo-plan-pratique",
+        "kind": "analysis",
+        "title": "Planning training for a practical exam",
+        "labId": "revision-plan-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "A practical exam also assesses note-taking and reporting, often neglected."
+          }
+        ],
+        "steps": [
+          "Open the lab and build the plan.",
+          "Reserve hours for timed runs and writing.",
+          "Plan what you will do when stuck."
+        ]
+      }
   ],
   questions,
   resources: [

@@ -37,6 +37,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "cas-terrain": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Who, what, when, from where and with what result, without passwords or tokens.",
+            "Logs are centralised, write-protected and monitored."
+          ]
+        }
+      ]
     }
   }
 };

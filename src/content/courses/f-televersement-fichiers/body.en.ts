@@ -366,6 +366,22 @@ const content: Omit<CourseBody, 'questions'> = {
           "Open the lab and note every defect.",
           "Propose the new pseudocode."
         ]
+      },
+      {
+        "id": "cas-terrain",
+        "kind": "case",
+        "title": "Uploading supporting documents",
+        "context": [
+          {
+            "t": "p",
+            "text": "A test application must accept PDFs and images from users."
+          }
+        ],
+        "steps": [
+          "Define accepted types, size and names.",
+          "Choose storage location and delivery method.",
+          "Plan scanning and deletion."
+        ]
       }
   ],
   "resources": [

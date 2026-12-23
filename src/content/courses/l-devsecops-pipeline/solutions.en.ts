@@ -33,5 +33,16 @@ export const solutions: CourseSolutions = {
         { t: 'list', items: ['**Prevention**: `pull_request` for external contributions, `npm ci`, install scripts disabled, minimal permissions, OIDC federation instead of the static key, deployment in a protected and approved environment, ephemeral runners with outbound filtering.', '**Detection**: alert on use of the key outside the pipeline’s addresses, on creation of administrator users and on unexpected outbound connections from runners.', '**Governance**: mandatory review of new dependencies and workflow changes, branch protection.'] },
       ],
     },
+    "labo-sbom": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Severity alone is not enough: known exploitation and real exposure matter.",
+            "Every exception has an owner and an expiry date."
+          ]
+        }
+      ]
+    }
   },
 };

@@ -342,6 +342,22 @@ const content: Omit<CourseBody, 'questions'> = {
           "Ouvrez le laboratoire et évaluez chaque paquet d’essai.",
           "Réécrivez la chaîne corrigée et la liste des essais négatifs."
         ]
+      },
+      {
+        "id": "cas-terrain",
+        "kind": "case",
+        "title": "Refondre les règles d’un serveur web",
+        "context": [
+          {
+            "t": "p",
+            "text": "Un serveur web accepte tout en entrée ; il doit servir HTTPS et être administré depuis un réseau précis."
+          }
+        ],
+        "steps": [
+          "Lister les flux nécessaires, entrants et sortants.",
+          "Écrire la politique par défaut et les exceptions.",
+          "Prévoir un retour arrière avant application."
+        ]
       }
   ],
   "resources": [

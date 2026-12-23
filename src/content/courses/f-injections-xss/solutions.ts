@@ -39,5 +39,16 @@ export const solutions: CourseSolutions = {
         { t: 'p', text: 'Mesures communes : compte de base aux droits minimaux, exécution du service avec un utilisateur sans privilège, journalisation des erreurs, alertes sur les motifs d’injection (`;`, `$ne`, `{{`, `UNION`) et tests de non-régression qui rejouent chaque charge après correction.' },
       ],
     },
+    "cas-terrain": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "L’échappement dépend du contexte : texte HTML, attribut, script ou adresse.",
+            "Un test envoie des caractères spéciaux et vérifie qu’ils apparaissent comme du texte."
+          ]
+        }
+      ]
+    }
   },
 };

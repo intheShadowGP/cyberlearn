@@ -42,5 +42,16 @@ export const solutions: CourseSolutions = {
         { t: 'p', text: 'Même avec un certificat valide, rien ne prouve la légitimité : n’importe qui peut obtenir un certificat valide pour **son propre** domaine, y compris un domaine d’hameçonnage ressemblant à celui d’une banque. Le certificat prouve que le nom est contrôlé par le détenteur de la clé, pas que l’organisation est digne de confiance.' },
       ],
     },
+    "cas-choix-primitive": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Chiffrement pour le secret, code d’authentification ou signature pour l’intégrité, signature pour prouver l’émetteur à un tiers.",
+            "Un hachage seul peut être recalculé par quiconque modifie le fichier."
+          ]
+        }
+      ]
+    }
   },
 };

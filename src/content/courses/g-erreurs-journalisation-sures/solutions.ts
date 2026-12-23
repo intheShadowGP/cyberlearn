@@ -37,6 +37,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "cas-terrain": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Qui, quoi, quand, d’où et avec quel résultat, sans mot de passe ni jeton.",
+            "Les journaux sont centralisés, protégés en écriture et surveillés."
+          ]
+        }
+      ]
     }
   }
 };

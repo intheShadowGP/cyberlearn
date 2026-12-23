@@ -427,6 +427,39 @@ export const body: CourseBody = {
           "Ouvrez le laboratoire et comparez droits de l’utilisateur et droits de la recherche.",
           "Proposez le filtrage à appliquer avant la génération."
         ]
+      },
+      {
+        "id": "labo-trace-agent",
+        "kind": "analysis",
+        "title": "Analyser la trace d’un assistant outillé",
+        "labId": "agent-trace-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Une architecture de récupération augmentée peut transmettre au modèle un texte hostile."
+          }
+        ],
+        "steps": [
+          "Ouvrir le laboratoire et repérer l’origine de l’instruction.",
+          "Situer dans l’architecture le point où la donnée devient une consigne.",
+          "Proposer des contrôles appliqués hors du modèle."
+        ]
+      },
+      {
+        "id": "cas-droits-documents",
+        "kind": "case",
+        "title": "Faire respecter les droits d’accès à la recherche",
+        "context": [
+          {
+            "t": "p",
+            "text": "Un assistant interne indexe les dossiers de plusieurs services ; chacun ne doit voir que les siens."
+          }
+        ],
+        "steps": [
+          "Dire à quel moment filtrer les documents.",
+          "Traiter le retrait d’un droit après indexation.",
+          "Définir un test qui prouve l’absence de fuite."
+        ]
       }
   ],
   "questions": questions,

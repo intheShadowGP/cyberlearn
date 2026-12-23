@@ -219,6 +219,23 @@ export const body: CourseBody = {
       context: [{ t: 'p', text: 'Dans une agence de 20 personnes, tous les salariés sont administrateurs locaux de leur poste « pour pouvoir installer des logiciels ». Le service de sauvegarde tourne sous un compte administrateur du domaine.' }],
       steps: ['Identifier les risques de cette configuration.', 'Proposer une organisation alternative pour l’installation de logiciels.', 'Proposer une configuration pour le compte du service de sauvegarde.'],
     },
+      {
+        "id": "labo-persistance",
+        "kind": "analysis",
+        "title": "Relier processus et démarrage automatique",
+        "labId": "windows-persistence-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Un programme peut se relancer seul après un redémarrage. Observez comment les mécanismes du système sont détournés."
+          }
+        ],
+        "steps": [
+          "Ouvrir le laboratoire et suivre la chaîne des processus.",
+          "Pour chaque mécanisme trouvé, indiquer ce qui le déclenche.",
+          "Indiquer quel privilège était nécessaire pour l’installer."
+        ]
+      }
   ],
   questions,
   resources: [

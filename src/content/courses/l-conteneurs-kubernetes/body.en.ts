@@ -228,6 +228,22 @@ export const body: CourseBody = {
       ],
       steps: ['Describe the sequence and what it reveals about the service account’s rights.', 'Indicate what is preserved, then the containment actions, in order.', 'Propose the measures that would have prevented or detected the incident.'],
     },
+      {
+        "id": "cas-terrain",
+        "kind": "case",
+        "title": "An old image in production",
+        "context": [
+          {
+            "t": "p",
+            "text": "A service runs an image built a year ago, as root."
+          }
+        ],
+        "steps": [
+          "Inventory the risks.",
+          "Rebuild the image properly.",
+          "Add a pre-deployment check."
+        ]
+      }
   ],
   questions,
   resources: [

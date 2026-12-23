@@ -209,6 +209,23 @@ export const body: CourseBody = {
       context: [{ t: 'p', text: 'Your monitoring reports a 4662 event with replication rights, issued by an employee’s account from a workstation. In the previous hour, a GPO was modified by the same account and an unknown scheduled task appeared on three servers.' }],
       steps: ['Qualify the situation and list the first checks.', 'Order the containment, collection and extent-assessment actions.', 'Describe the eradication, the rebuild and the lessons to draw.'],
     },
+      {
+        "id": "labo-base",
+        "kind": "analysis",
+        "title": "Measuring the gap to a security baseline",
+        "labId": "windows-baseline-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Hardening is only useful if checked machine by machine."
+          }
+        ],
+        "steps": [
+          "Open the lab and compare the machine with the baseline.",
+          "Rank the gaps by risk.",
+          "Plan the check after fixing."
+        ]
+      }
   ],
   questions,
   resources: [

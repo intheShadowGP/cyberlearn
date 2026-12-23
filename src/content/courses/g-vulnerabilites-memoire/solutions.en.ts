@@ -31,5 +31,27 @@ export const solutions: CourseSolutions = {
         { t: 'list', items: ['Hardened compilation (`-fstack-protector-strong`, `-D_FORTIFY_SOURCE=3`, `-fPIE -pie`, `-Wl,-z,relro,-z,now`, `-Wformat-security`) and blocking warnings.', 'Tests under ASan and UBSan and fuzzing of the message reader, which would detect overflow, use-after-free and double free.', 'Strategy: write the new message parser in a memory-safe language (Rust) or in modern C++, and keep C for the rest with the controls above.'] },
       ],
     },
+    "labo-revue-c": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Every received length must be compared with the available size before use, taking integer overflow into account.",
+            "The test uses the boundary value and the one just beyond."
+          ]
+        }
+      ]
+    },
+    "cas-priorite-protections": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Protections (canary, non-executable stack, randomised addresses) make exploitation harder without fixing the flaw.",
+            "Confinement limits the process’s rights; watching repeated crashes signals attempts."
+          ]
+        }
+      ]
+    }
   },
 };

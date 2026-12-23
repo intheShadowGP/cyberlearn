@@ -220,6 +220,39 @@ export const body: CourseBody = {
       ],
       steps: ['Nommer la vulnérabilité de chaque fonction et ce qu’un attaquant peut obtenir.', 'Réécrire les fonctions de façon sûre.', 'Proposer la compilation durcie, les tests et la stratégie de langage qui réduiraient ces risques à long terme.'],
     },
+      {
+        "id": "labo-revue-c",
+        "kind": "analysis",
+        "title": "Relire du code C qui traite des données reçues",
+        "labId": "code-review-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Appliquez les notions de débordement à un analyseur de paquets."
+          }
+        ],
+        "steps": [
+          "Ouvrir le laboratoire et suivre chaque longueur venant de l’extérieur.",
+          "Identifier la vérification manquante avant chaque copie.",
+          "Proposer une correction et une entrée de test."
+        ]
+      },
+      {
+        "id": "cas-priorite-protections",
+        "kind": "case",
+        "title": "Choisir les protections d’un service exposé",
+        "context": [
+          {
+            "t": "p",
+            "text": "Un service écrit en C reçoit des données d’Internet et ne peut pas être réécrit cette année."
+          }
+        ],
+        "steps": [
+          "Lister les protections de compilation et d’exécution à activer.",
+          "Indiquer ce que chacune empêche et ce qu’elle ne corrige pas.",
+          "Ajouter une mesure de confinement et une de détection."
+        ]
+      }
   ],
   questions,
   resources: [

@@ -17,5 +17,16 @@ export const solutions: CourseSolutions = {
         { t: 'p', text: 'Monitoring: hypervisor and container engine logs, detection of privileged container starts, sensitive mounts and unusual outbound connections.' },
       ],
     },
+    "labo-manifeste": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Privileged mode or a host mount removes barriers already thin because the kernel is shared.",
+            "A virtual machine adds a separate kernel, at the cost of more resources."
+          ]
+        }
+      ]
+    }
   },
 };

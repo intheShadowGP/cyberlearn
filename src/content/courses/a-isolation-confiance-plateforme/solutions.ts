@@ -16,5 +16,16 @@ export const solutions: CourseSolutions = {
         { t: 'p', text: 'Pour un composant signé mais vulnérable : l’ajouter à la liste de révocation (dbx) et déployer la mise à jour du micrologiciel et du chargeur ; mettre à jour les valeurs de référence ; refuser l’attestation des serveurs qui n’ont pas appliqué le correctif, qui seront isolés puis corrigés.' },
       ],
     },
+    "cas-chaine-demarrage": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "La liste part du matériel et du micrologiciel, puis du chargeur, du noyau et de l’hyperviseur : un maillon non vérifié limite toute la chaîne.",
+            "Réduire la base consiste à retirer des composants inutiles et des droits d’administration."
+          ]
+        }
+      ]
+    }
   },
 };

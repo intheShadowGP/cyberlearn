@@ -342,6 +342,22 @@ const content: Omit<CourseBody, 'questions'> = {
           "Open the lab and evaluate every test packet.",
           "Rewrite the corrected chain and the list of negative tests."
         ]
+      },
+      {
+        "id": "cas-terrain",
+        "kind": "case",
+        "title": "Rebuilding a web server’s rules",
+        "context": [
+          {
+            "t": "p",
+            "text": "A web server accepts all inbound traffic; it must serve HTTPS and be managed from one network."
+          }
+        ],
+        "steps": [
+          "List required inbound and outbound flows.",
+          "Write the default policy and exceptions.",
+          "Plan a rollback before applying."
+        ]
       }
   ],
   "resources": [

@@ -394,6 +394,22 @@ const content: Omit<CourseBody, 'questions'> = {
           "Ouvrez le laboratoire et classez chaque flux : réussi, refusé, sans réponse ou nom inconnu.",
           "Rédigez en trois lignes la vérification suivante pour chaque échec."
         ]
+      },
+      {
+        "id": "cas-terrain",
+        "kind": "case",
+        "title": "Une application « lente »",
+        "context": [
+          {
+            "t": "p",
+            "text": "Des utilisateurs se plaignent d’une application interne lente ; une capture a été prise côté poste."
+          }
+        ],
+        "steps": [
+          "Mesurer le temps de résolution, de connexion et de réponse.",
+          "Chercher retransmissions et fenêtres nulles.",
+          "Dire ce que la capture ne permet pas de conclure."
+        ]
       }
   ],
   "resources": [

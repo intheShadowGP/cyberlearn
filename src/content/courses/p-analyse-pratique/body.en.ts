@@ -231,6 +231,23 @@ export const body: CourseBody = {
       ],
       steps: ['List the elements of the report to send to the maintainers.', 'Assess the severity for each of the two uses.', 'Specify the delay and the disclosure channel.'],
     },
+      {
+        "id": "labo-plantages",
+        "kind": "analysis",
+        "title": "Triaging analysis results",
+        "labId": "crash-triage-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "An analysis campaign yields more crashes than distinct flaws."
+          }
+        ],
+        "steps": [
+          "Open the lab and group by stack signature.",
+          "Estimate each group’s severity.",
+          "Prepare next steps: minimal reproducer and fix."
+        ]
+      }
   ],
   questions,
   resources: [

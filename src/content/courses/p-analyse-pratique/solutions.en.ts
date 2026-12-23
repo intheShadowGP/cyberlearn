@@ -23,5 +23,16 @@ export const solutions: CourseSolutions = {
         { t: 'p', text: 'The score is then nuanced by the context of each product that uses the library: exposure, process rights, data processed.' },
       ],
     },
+    "labo-plantages": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Grouping avoids counting one flaw many times; a signature remains an approximation to verify.",
+            "Severity depends on the memory access observed and on how exposed the input is."
+          ]
+        }
+      ]
+    }
   },
 };

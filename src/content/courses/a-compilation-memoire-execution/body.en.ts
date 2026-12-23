@@ -210,6 +210,23 @@ export const body: CourseBody = {
       ],
       steps: ['Explain why this copy is dangerous and what an attacker can hope for.', 'Suggest a code fix and two compile-time or run-time protections.', 'Suggest a measure that limits the impact if a flaw remains.'],
     },
+      {
+        "id": "labo-hex-header",
+        "kind": "analysis",
+        "title": "Identifying a binary from its first bytes",
+        "labId": "hex-header-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "A compiled file is recognised by its header, whatever its extension. Apply hexadecimal reading to that question."
+          }
+        ],
+        "steps": [
+          "Open the lab and note the signatures shown.",
+          "Explain why the extension is not enough for an executable.",
+          "Name what the loader reads before running a program."
+        ]
+      }
   ],
   questions,
   resources: [

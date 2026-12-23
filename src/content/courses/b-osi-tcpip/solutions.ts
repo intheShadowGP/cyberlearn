@@ -25,5 +25,27 @@ export const solutions: CourseSolutions = {
         { t: 'callout', kind: 'tip', text: 'Un IDS détecte ce motif par un seuil : « plus de N ports distincts contactés par la même source en T secondes ».' },
       ],
     },
+    "labo-ports": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Un filtrage par adresse et port agit sur les couches réseau et transport, sans lire le contenu applicatif.",
+            "Fermer le service supprime l’exposition ; filtrer la réduit seulement aux origines autorisées."
+          ]
+        }
+      ]
+    },
+    "cas-terrain": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Une démarche par couches écarte d’abord lien, adressage et route avant de soupçonner l’application.",
+            "La différence entre services oriente vers le filtrage, le routage ou le nom propre à ce réseau."
+          ]
+        }
+      ]
+    }
   },
 };

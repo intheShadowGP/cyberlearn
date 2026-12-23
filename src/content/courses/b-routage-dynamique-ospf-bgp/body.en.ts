@@ -346,7 +346,23 @@ export const body: CourseBody = {
         "Write the outbound rule to apply.",
         "Add two independent safeguards."
       ]
-    }
+    },
+      {
+        "id": "cas-changement-routage",
+        "kind": "case",
+        "title": "Preparing a provider switch",
+        "context": [
+          {
+            "t": "p",
+            "text": "Outbound traffic must move from provider A to provider B tonight."
+          }
+        ],
+        "steps": [
+          "Describe the expected state before and after.",
+          "Choose the attribute to change and justify.",
+          "Set the rollback criterion."
+        ]
+      }
   ],
   "questions": questions,
   "resources": [

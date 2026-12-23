@@ -62,5 +62,27 @@ export const solutions: CourseSolutions = {
         { t: 'p', text: 'Typical answer: “The elements collected are consistent with a deletion by this account on March 12, with a high confidence level on the date (three concordant independent sources) and a medium level on the identity of the person, which the report does not seek to establish.”' },
       ],
     },
+    "labo-custody": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "A changed hash questions integrity; a traceability gap questions attribution.",
+            "Record the reservation rather than hide it or reconstruct an entry afterwards."
+          ]
+        }
+      ]
+    },
+    "cas-cloud-preuves": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Memory and live state come before disk snapshots and persistent logs, which must still be exported before expiry.",
+            "Each copy gets a hash, timestamp and custodian recorded immediately."
+          ]
+        }
+      ]
+    }
   },
 };

@@ -23,5 +23,16 @@ export const solutions: CourseSolutions = {
         { t: 'p', text: 'Dans le rapport, on consigne l’observation (hôte, service apparemment exposé, date), le fait qu’aucune action n’a été menée sur cette machine et la recommandation de la tester dans un cadre autorisé.' },
       ],
     },
+    "labo-plan-pratique": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Les entraînements chronométrés révèlent les lacunes de méthode qu’une lecture ne montre pas.",
+            "Une règle de temps maximal par cible évite de tout perdre sur un seul point."
+          ]
+        }
+      ]
+    }
   },
 };

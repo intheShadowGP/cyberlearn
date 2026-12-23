@@ -393,6 +393,22 @@ const content: Omit<CourseBody, 'questions'> = {
           "Open the lab and tell the sequence in one sentence per block.",
           "Propose two settings that would have limited the attack."
         ]
+      },
+      {
+        "id": "cas-terrain",
+        "kind": "case",
+        "title": "An encoded script in the logs",
+        "context": [
+          {
+            "t": "p",
+            "text": "Logs show PowerShell launched with an encoded command on an accounting machine."
+          }
+        ],
+        "steps": [
+          "Decode without executing.",
+          "Link the event to the account and parent process.",
+          "Decide immediate actions."
+        ]
       }
   ],
   "resources": [

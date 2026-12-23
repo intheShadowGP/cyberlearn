@@ -52,5 +52,16 @@ export const solutions: CourseSolutions = {
         { t: 'callout', kind: 'tip', text: 'For a payment page, the best third-party script is the one you do not load there: moving audience measurement off this page durably reduces the attack surface.' },
       ],
     },
+    "labo-entetes": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "A header is a browser-side defence; it replaces neither server validation nor access control.",
+            "An automated test on responses prevents regression."
+          ]
+        }
+      ]
+    }
   },
 };

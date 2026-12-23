@@ -36,5 +36,16 @@ export const solutions: CourseSolutions = {
         { t: 'callout', kind: 'tip', text: 'Order matters: collect before rebuilding, disable the persistence before deleting its files, reset the secrets once control is regained, otherwise the attacker reuses the ones they copied.' },
       ],
     },
+    "labo-base": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Gaps that open remote access or weaken authentication come first.",
+            "After fixing, measure again and record exceptions."
+          ]
+        }
+      ]
+    }
   },
 };

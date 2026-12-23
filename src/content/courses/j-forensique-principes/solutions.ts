@@ -22,5 +22,16 @@ export const solutions: CourseSolutions = {
         { t: 'p', text: '**Confinement** : isoler le poste du réseau sans l’éteindre (mémoire déjà acquise), bloquer l’adresse à la périphérie, réinitialiser les identifiants du compte, rechercher le même document et la même adresse sur le parc, puis passer à l’éradication. Le tout est consigné avec les heures et les empreintes.' },
       ],
     },
+    "cas-terrain": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Le décalage est mesuré et documenté sans modifier les originaux.",
+            "La chronologie indique la marge d’erreur."
+          ]
+        }
+      ]
+    }
   },
 };

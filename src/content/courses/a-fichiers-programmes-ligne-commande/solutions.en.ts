@@ -24,5 +24,16 @@ export const solutions: CourseSolutions = {
         { t: 'p', text: 'These three examples show that basic notions — file, dependency, trust boundary — are already security levers, well before advanced techniques.' },
       ],
     },
+    "labo-signatures": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Content outweighs name: a contradiction calls for reporting, not opening.",
+            "A signature indicates a likely format; it does not prove the file is safe."
+          ]
+        }
+      ]
+    }
   },
 };

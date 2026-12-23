@@ -222,6 +222,23 @@ export const body: CourseBody = {
       ],
       steps: ['Reconstituer l’enchaînement et les erreurs de conception du pipeline.', 'Indiquer ce qu’on préserve et les actions de confinement, dans l’ordre.', 'Proposer les mesures qui auraient évité ou détecté l’incident.'],
     },
+      {
+        "id": "labo-sbom",
+        "kind": "analysis",
+        "title": "Trier les composants avant livraison",
+        "labId": "sbom-triage-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Le pipeline produit une nomenclature et une liste de vulnérabilités à arbitrer."
+          }
+        ],
+        "steps": [
+          "Ouvrir le laboratoire et prioriser.",
+          "Définir la règle qui bloque une livraison.",
+          "Prévoir le traitement d’une exception."
+        ]
+      }
   ],
   questions,
   resources: [

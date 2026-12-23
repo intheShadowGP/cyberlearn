@@ -30,6 +30,17 @@ export const solutions: CourseSolutions = {
           "text": "Actions cover blocking, finding other recipients and checking replies that were sent."
         }
       ]
+    },
+    "cas-migration-emetteur": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "DKIM keys on your domain and sending authorisation are published before switching, then tested on a real message with alignment.",
+            "The old include and keys are removed after the last send, checked in reports."
+          ]
+        }
+      ]
     }
   }
 };

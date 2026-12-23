@@ -366,6 +366,22 @@ const content: Omit<CourseBody, 'questions'> = {
           "Ouvrez le laboratoire et ordonnez les faits.",
           "Rédigez une conclusion de cinq lignes."
         ]
+      },
+      {
+        "id": "cas-terrain",
+        "kind": "case",
+        "title": "Un programme exécuté puis supprimé",
+        "context": [
+          {
+            "t": "p",
+            "text": "Un exécutable inconnu n’est plus sur le disque mais aurait été lancé."
+          }
+        ],
+        "steps": [
+          "Lister les artefacts d’exécution possibles.",
+          "Croiser leurs horodatages.",
+          "Formuler une conclusion prudente."
+        ]
       }
   ],
   "resources": [

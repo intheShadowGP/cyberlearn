@@ -62,5 +62,27 @@ export const solutions: CourseSolutions = {
         { t: 'p', text: 'Réponse type : « Les éléments recueillis sont compatibles avec une suppression par ce compte le 12 mars, avec un niveau de confiance élevé sur la date (trois sources indépendantes concordantes) et un niveau moyen sur l’identité de la personne, que le rapport ne cherche pas à établir. »' },
       ],
     },
+    "labo-custody": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Une empreinte modifiée met en cause l’intégrité ; un trou de traçabilité met en cause l’attribution.",
+            "On documente la réserve au lieu de la masquer ni de reconstituer une entrée après coup."
+          ]
+        }
+      ]
+    },
+    "cas-cloud-preuves": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "La mémoire et l’état en cours passent avant l’instantané des disques et les journaux persistants, qu’il faut toutefois exporter avant expiration.",
+            "Chaque copie reçoit une empreinte, un horodatage et un responsable notés immédiatement."
+          ]
+        }
+      ]
+    }
   },
 };

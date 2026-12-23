@@ -37,6 +37,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "cas-terrain": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Check content, rename, and store outside the served root.",
+            "Delivery forces download and a retention period is set."
+          ]
+        }
+      ]
     }
   }
 };

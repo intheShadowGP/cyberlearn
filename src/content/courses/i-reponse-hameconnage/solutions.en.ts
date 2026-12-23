@@ -37,6 +37,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "cas-terrain": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Reset the password, revoke sessions and check strong authentication.",
+            "Find other recipients and thank the reporter."
+          ]
+        }
+      ]
     }
   }
 };

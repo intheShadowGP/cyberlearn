@@ -15,5 +15,16 @@ export const solutions: CourseSolutions = {
         { t: 'list', items: ['Remove local administration rights; offer a **catalog of approved applications** installable in self-service, or a request to the support desk.', 'Use **Windows LAPS** for unique local administrator passwords on each workstation.', 'Backup account: a dedicated service account (ideally a **gMSA**), rights limited to the data to be backed up, interactive logon forbidden, its use monitored.'] },
       ],
     },
+    "labo-persistance": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "A process has a parent, an account and a command line: these three show whether it is expected.",
+            "A per-user mechanism needs fewer rights than a service or a system task."
+          ]
+        }
+      ]
+    }
   },
 };

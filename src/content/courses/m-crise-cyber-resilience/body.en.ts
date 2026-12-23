@@ -475,7 +475,24 @@ export const body: CourseBody = {
         "Propose four injects.",
         "Describe the debrief."
       ]
-    }
+    },
+      {
+        "id": "labo-crise",
+        "kind": "analysis",
+        "title": "Deciding during a simulated crisis",
+        "labId": "crisis-simulation-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Test your crisis organisation on a fictitious ransomware case."
+          }
+        ],
+        "steps": [
+          "Open the lab and play the injects.",
+          "For each decision note the missing information.",
+          "Produce a lessons-learned with dated actions."
+        ]
+      }
   ],
   "questions": questions,
   "resources": [

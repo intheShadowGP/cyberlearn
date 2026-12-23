@@ -475,7 +475,24 @@ export const body: CourseBody = {
         "Proposez quatre injects.",
         "Décrivez la restitution."
       ]
-    }
+    },
+      {
+        "id": "labo-crise",
+        "kind": "analysis",
+        "title": "Décider pendant une crise simulée",
+        "labId": "crisis-simulation-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Mettez à l’épreuve votre organisation de crise sur un rançongiciel fictif."
+          }
+        ],
+        "steps": [
+          "Ouvrir le laboratoire et jouer les injects.",
+          "Noter pour chaque décision l’information manquante.",
+          "Produire un retour d’expérience avec actions datées."
+        ]
+      }
   ],
   "questions": questions,
   "resources": [

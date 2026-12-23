@@ -250,6 +250,22 @@ export const body: CourseBody = {
       ],
       steps: ['Name the injection in each extract and describe an attack payload.', 'Write the fix for each extract.', 'Propose a detection or impact-limiting measure for the whole.'],
     },
+      {
+        "id": "cas-terrain",
+        "kind": "case",
+        "title": "A search page echoing input",
+        "context": [
+          {
+            "t": "p",
+            "text": "A test application’s search page displays the typed term as is."
+          }
+        ],
+        "steps": [
+          "Identify the output context.",
+          "Choose the right encoding.",
+          "Write the regression test."
+        ]
+      }
   ],
   questions,
   resources: [

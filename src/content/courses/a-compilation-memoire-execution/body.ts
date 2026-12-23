@@ -210,6 +210,23 @@ export const body: CourseBody = {
       ],
       steps: ['Expliquer pourquoi cette copie est dangereuse et ce qu’un attaquant peut espérer.', 'Proposer une correction du code et deux protections de compilation ou d’exécution.', 'Proposer une mesure qui limite l’impact si une faille subsiste.'],
     },
+      {
+        "id": "labo-hex-header",
+        "kind": "analysis",
+        "title": "Identifier un binaire par ses premiers octets",
+        "labId": "hex-header-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Un fichier compilé se reconnaît à son en-tête, quelle que soit son extension. Appliquez la lecture hexadécimale à cette question."
+          }
+        ],
+        "steps": [
+          "Ouvrir le laboratoire et relever les signatures proposées.",
+          "Expliquer pourquoi l’extension ne suffit pas pour un exécutable.",
+          "Citer ce que le chargeur lit avant d’exécuter un programme."
+        ]
+      }
   ],
   questions,
   resources: [

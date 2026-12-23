@@ -203,6 +203,39 @@ export const body: CourseBody = {
       ],
       steps: ['Formulez deux hypothèses sur la cause (dérive, empoisonnement, régression).', 'Décrivez les actions de confinement, dans l’ordre.', 'Indiquez les vérifications à mener sur les données et la suite à donner.'],
     },
+      {
+        "id": "labo-partage",
+        "kind": "analysis",
+        "title": "Protéger les données d’entraînement et d’usage",
+        "labId": "ai-data-sharing-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Un modèle défensif se nourrit de journaux qui contiennent des données sensibles."
+          }
+        ],
+        "steps": [
+          "Ouvrir le laboratoire et traiter les huit demandes.",
+          "Transposer la règle aux journaux utilisés pour entraîner un modèle.",
+          "Indiquer ce qu’il faut retirer ou masquer avant usage."
+        ]
+      },
+      {
+        "id": "cas-derive",
+        "kind": "case",
+        "title": "Surveiller un détecteur dans le temps",
+        "context": [
+          {
+            "t": "p",
+            "text": "Un détecteur d’anomalies était satisfaisant au printemps ; en automne, les analystes le jugent bruyant."
+          }
+        ],
+        "steps": [
+          "Proposer des mesures à comparer entre les deux périodes.",
+          "Distinguer dérive des données et attaque de contournement.",
+          "Décider s’il faut réentraîner, ajuster le seuil ou enquêter."
+        ]
+      }
   ],
   questions,
   resources: [

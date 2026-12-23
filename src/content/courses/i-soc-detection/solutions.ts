@@ -34,5 +34,16 @@ export const solutions: CourseSolutions = {
         { t: 'list', items: ['**Indicateur 1** : part des techniques prioritaires ATT&CK couvertes par une source collectée et une règle testée (ici 0 sur 4 pleinement couvertes, 2 partielles).', '**Indicateur 2** : nombre de sources silencieuses détectées et délai de rétablissement de la collecte.'] },
       ],
     },
+    "cas-terrain": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Un service d’accès distant ou un appareil mobile peut expliquer l’écart ; on le vérifie.",
+            "La conclusion cite les preuves et le niveau de confiance."
+          ]
+        }
+      ]
+    }
   },
 };

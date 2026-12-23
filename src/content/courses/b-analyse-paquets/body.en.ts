@@ -394,6 +394,22 @@ const content: Omit<CourseBody, 'questions'> = {
           "Open the lab and classify each flow: successful, refused, unanswered or unknown name.",
           "Write in three lines the next check for each failure."
         ]
+      },
+      {
+        "id": "cas-terrain",
+        "kind": "case",
+        "title": "A “slow” application",
+        "context": [
+          {
+            "t": "p",
+            "text": "Users complain about a slow internal application; a capture was taken on a workstation."
+          }
+        ],
+        "steps": [
+          "Measure resolution, connection and response times.",
+          "Look for retransmissions and zero windows.",
+          "Say what the capture cannot establish."
+        ]
       }
   ],
   "resources": [

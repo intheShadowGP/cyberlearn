@@ -379,6 +379,22 @@ const content: Omit<CourseBody, 'questions'> = {
           "Ouvrez le laboratoire et calculez la précision actuelle.",
           "Écrivez en français la condition des deux nouvelles règles."
         ]
+      },
+      {
+        "id": "cas-terrain",
+        "kind": "case",
+        "title": "Une règle qui ne se déclenche jamais",
+        "context": [
+          {
+            "t": "p",
+            "text": "Une règle de détection de force brute est silencieuse depuis six mois."
+          }
+        ],
+        "steps": [
+          "Vérifier les sources et le format des champs.",
+          "Produire un événement de test.",
+          "Décider de corriger ou retirer."
+        ]
       }
   ],
   "resources": [

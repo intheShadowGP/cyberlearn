@@ -34,6 +34,17 @@ export const solutions: CourseSolutions = {
           "text": "Garde-fous : une limite maximale de préfixes en entrée, une politique d’entrée explicite, et la supervision externe des annonces."
         }
       ]
+    },
+    "cas-changement-routage": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "La préférence locale agit sur la sortie de votre réseau ; elle se vérifie dans la table BGP puis par des destinations témoins.",
+            "Le retour arrière est déclenché par un seuil défini à l’avance, pas par une impression."
+          ]
+        }
+      ]
     }
   }
 };

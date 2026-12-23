@@ -16,5 +16,16 @@ export const solutions: CourseSolutions = {
         { t: 'list', items: ['Protections de compilation et d’exécution : canari de pile, exécutable indépendant de la position (PIE) pour l’ASLR, pile non exécutable (NX) et avertissements stricts du compilateur.', 'Limitation de l’impact : exécuter le service sous un compte non privilégié, dans un conteneur durci ou avec un profil seccomp, afin qu’une exploitation ne donne pas les droits administrateur.', 'À plus long terme : tests de fuzzing sur les entrées, analyse statique, et réécriture du composant exposé dans un langage à mémoire sûre.'] },
       ],
     },
+    "labo-hex-header": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "La signature en tête du fichier décrit le format réel ; l’extension n’est qu’un nom choisi librement.",
+            "Le chargeur lit l’en-tête (format ELF ou PE) pour placer les segments en mémoire et trouver le point d’entrée."
+          ]
+        }
+      ]
+    }
   },
 };

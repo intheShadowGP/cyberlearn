@@ -231,6 +231,22 @@ export const body: CourseBody = {
       ],
       steps: ['Describe the chain of processes and what is suspect.', 'Say why `svchost32.exe` appears only in the scan and what this suggests.', 'List the checks to make on the disk, logs and network, then the containment actions.'],
     },
+      {
+        "id": "cas-terrain",
+        "kind": "case",
+        "title": "Two clocks that disagree",
+        "context": [
+          {
+            "t": "p",
+            "text": "Firewall and server give different times for the same event."
+          }
+        ],
+        "steps": [
+          "Measure the offset.",
+          "Normalise time zones.",
+          "Write the uncertainty into the timeline."
+        ]
+      }
   ],
   questions,
   resources: [

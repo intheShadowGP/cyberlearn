@@ -196,6 +196,22 @@ export const body: CourseBody = {
       ],
       steps: ['Indicate, for each technique, whether it is covered, partially covered or not covered, with the required log source.', 'Rank the sources to add by priority and justify.', 'Propose two indicators to track the improvement in coverage.'],
     },
+      {
+        "id": "cas-terrain",
+        "kind": "case",
+        "title": "A sign-in from an unusual country",
+        "context": [
+          {
+            "t": "p",
+            "text": "One account signs in from two countries an hour apart."
+          }
+        ],
+        "steps": [
+          "Gather account context.",
+          "Rule out legitimate explanations.",
+          "Qualify and document."
+        ]
+      }
   ],
   questions,
   resources: [

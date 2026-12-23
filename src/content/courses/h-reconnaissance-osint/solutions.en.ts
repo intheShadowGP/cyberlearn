@@ -26,6 +26,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "cas-perimetre-osint": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Written authorisation names the targets; private accounts and personal life are out of scope.",
+            "Keep only what serves the engagement, for an agreed period."
+          ]
+        }
+      ]
     }
   }
 };

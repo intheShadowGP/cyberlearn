@@ -53,5 +53,16 @@ export const solutions: CourseSolutions = {
         { t: 'p', text: 'An **environment variable** holding the single key is rejected: it shows up in processes, logs, container images and backups, rules out rotation and targeted deletion, and turns a single theft into access to all the data.' },
       ],
     },
+    "labo-primitives": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Prefer a proven library construction to a home-made assembly.",
+            "Versioning algorithm and key enables migration."
+          ]
+        }
+      ]
+    }
   },
 };

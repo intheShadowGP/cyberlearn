@@ -231,6 +231,22 @@ export const body: CourseBody = {
       ],
       steps: ['Décrire l’enchaînement des processus et ce qui est suspect.', 'Dire pourquoi `svchost32.exe` n’apparaît que dans le balayage et ce que cela suggère.', 'Lister les vérifications à faire sur le disque, les journaux et le réseau, puis les actions de confinement.'],
     },
+      {
+        "id": "cas-terrain",
+        "kind": "case",
+        "title": "Deux horloges qui divergent",
+        "context": [
+          {
+            "t": "p",
+            "text": "Le pare-feu et un serveur donnent des heures différentes pour le même événement."
+          }
+        ],
+        "steps": [
+          "Mesurer le décalage.",
+          "Normaliser les fuseaux.",
+          "Écrire l’incertitude dans la chronologie."
+        ]
+      }
   ],
   questions,
   resources: [

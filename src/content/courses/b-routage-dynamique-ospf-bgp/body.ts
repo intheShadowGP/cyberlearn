@@ -346,7 +346,23 @@ export const body: CourseBody = {
         "Écrire la règle de sortie à appliquer.",
         "Ajouter deux garde-fous indépendants."
       ]
-    }
+    },
+      {
+        "id": "cas-changement-routage",
+        "kind": "case",
+        "title": "Préparer une bascule de fournisseur",
+        "context": [
+          {
+            "t": "p",
+            "text": "Le trafic sortant doit passer du fournisseur A au fournisseur B cette nuit."
+          }
+        ],
+        "steps": [
+          "Décrire l’état attendu avant et après.",
+          "Choisir l’attribut à modifier et justifier.",
+          "Fixer le critère de retour arrière."
+        ]
+      }
   ],
   "questions": questions,
   "resources": [

@@ -118,6 +118,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "labo-admission": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Une signature valide ne suffit pas : identité du signataire, provenance, composants et exploitabilité se combinent.",
+            "Une exception est datée, justifiée, limitée dans le temps et approuvée."
+          ]
+        }
+      ]
     }
   }
 };

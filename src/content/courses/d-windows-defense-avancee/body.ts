@@ -209,6 +209,23 @@ export const body: CourseBody = {
       context: [{ t: 'p', text: 'Votre supervision signale un événement 4662 avec les droits de réplication, émis par le compte d’un employé depuis un poste de travail. Dans l’heure précédente, une GPO a été modifiée par ce même compte et une tâche planifiée inconnue est apparue sur trois serveurs.' }],
       steps: ['Qualifier la situation et lister les premières vérifications.', 'Ordonner les actions de confinement, de collecte et d’évaluation de l’étendue.', 'Décrire l’éradication, la reconstruction et les enseignements à tirer.'],
     },
+      {
+        "id": "labo-base",
+        "kind": "analysis",
+        "title": "Mesurer l’écart à une base de sécurité",
+        "labId": "windows-baseline-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Un durcissement n’est utile que s’il est vérifié poste par poste."
+          }
+        ],
+        "steps": [
+          "Ouvrir le laboratoire et comparer le poste à la base.",
+          "Classer les écarts selon le risque.",
+          "Prévoir la vérification après correction."
+        ]
+      }
   ],
   questions,
   resources: [

@@ -369,6 +369,22 @@ const content: Omit<CourseBody, 'questions'> = {
           "Open the lab and find the three defects.",
           "Write the test simulating the outage."
         ]
+      },
+      {
+        "id": "cas-terrain",
+        "kind": "case",
+        "title": "An incident without traces",
+        "context": [
+          {
+            "t": "p",
+            "text": "Accounts were changed; logs say neither by whom nor when."
+          }
+        ],
+        "steps": [
+          "List events that should have been recorded.",
+          "Define fields and exclusions.",
+          "Plan protection and alerting."
+        ]
       }
   ],
   "resources": [

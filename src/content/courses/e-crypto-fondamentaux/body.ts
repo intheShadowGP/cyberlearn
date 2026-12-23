@@ -186,6 +186,22 @@ export const body: CourseBody = {
       ],
       steps: ['Relever ce qui ne va pas dans ce certificat par rapport au site visité.', 'Dire ce que le navigateur devrait afficher et ce qu’il faut faire.', 'Expliquer pourquoi un certificat valide ne suffirait pas à prouver qu’un site est légitime.'],
     },
+      {
+        "id": "cas-choix-primitive",
+        "kind": "case",
+        "title": "Choisir un mécanisme selon le besoin",
+        "context": [
+          {
+            "t": "p",
+            "text": "Trois besoins : garder un fichier secret, détecter sa modification, prouver qui l’a émis."
+          }
+        ],
+        "steps": [
+          "Associer chaque besoin à un mécanisme.",
+          "Dire quelle clé chacun utilise.",
+          "Expliquer ce qu’un hachage seul ne prouve pas."
+        ]
+      }
   ],
   questions,
   resources: [

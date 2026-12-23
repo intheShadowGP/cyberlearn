@@ -14,5 +14,16 @@ export const solutions: CourseSolutions = {
         { t: 'list', items: ['**A** : ISC2 CC puis ISO 27001 Lead Implementer ; modules M, O, A, B.', '**B** : CISSP ou ISO 27001 Lead Implementer ; modules M, I, L, O.', '**C** : eJPT puis OSCP ; modules H, F, C, D, G et laboratoires offensifs.'] },
       ],
     },
+    "labo-plan": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Le poids du domaine et l’écart au niveau visé guident la répartition, pas la préférence personnelle.",
+            "Un contrôle à mi-parcours permet de corriger le plan."
+          ]
+        }
+      ]
+    }
   },
 };

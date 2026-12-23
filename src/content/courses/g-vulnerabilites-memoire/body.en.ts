@@ -220,6 +220,39 @@ export const body: CourseBody = {
       ],
       steps: ['Name the vulnerability of each function and what an attacker can obtain.', 'Rewrite the functions safely.', 'Propose the hardened compilation, the tests and the language strategy that would reduce these risks in the long run.'],
     },
+      {
+        "id": "labo-revue-c",
+        "kind": "analysis",
+        "title": "Reviewing C code that handles received data",
+        "labId": "code-review-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Apply overflow concepts to a packet parser."
+          }
+        ],
+        "steps": [
+          "Open the lab and follow every length coming from outside.",
+          "Identify the missing check before each copy.",
+          "Propose a fix and a test input."
+        ]
+      },
+      {
+        "id": "cas-priorite-protections",
+        "kind": "case",
+        "title": "Choosing protections for an exposed service",
+        "context": [
+          {
+            "t": "p",
+            "text": "A service written in C receives data from the Internet and cannot be rewritten this year."
+          }
+        ],
+        "steps": [
+          "List the compile-time and run-time protections to enable.",
+          "State what each prevents and what it does not fix.",
+          "Add one confinement and one detection measure."
+        ]
+      }
   ],
   questions,
   resources: [

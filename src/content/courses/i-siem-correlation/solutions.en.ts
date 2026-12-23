@@ -37,6 +37,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "cas-terrain": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Silence may come from a broken source or renamed field, not absence of attack.",
+            "A regular test proves the chain works."
+          ]
+        }
+      ]
     }
   }
 };

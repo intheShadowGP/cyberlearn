@@ -34,5 +34,16 @@ export const solutions: CourseSolutions = {
         { t: 'list', items: ['**Prévention** : RBAC au moindre privilège (`web` ne peut ni créer de pods ni lire les Secrets), Pod Security Admission en `restricted` interdisant `privileged` et `hostPath`, jetons de compte de service non montés par défaut, NetworkPolicy de refus par défaut.', '**Détection** : alertes sur `exec` en production, création de pods privilégiés, création de `ClusterRoleBinding` ; détection à l’exécution (Falco) sur les shells dans les conteneurs applicatifs.', '**Admission** : politique refusant tout pod sans image signée et tout binding vers `cluster-admin` hors procédure.'] },
       ],
     },
+    "cas-terrain": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Base à jour et minimale, utilisateur non privilégié, pas de secret dans l’image.",
+            "Une porte de déploiement refuse les images non conformes."
+          ]
+        }
+      ]
+    }
   },
 };

@@ -235,6 +235,23 @@ export const body: CourseBody = {
       context: [{ t: 'p', text: 'Une plateforme de paiement doit chiffrer en base les numéros de carte (champs), signer ses relevés et pouvoir supprimer à la demande toutes les données d’un client. Elle dispose d’un KMS cloud et d’un HSM sur site. Les ingénieurs souhaitent « une seule clé AES dans une variable d’environnement pour aller vite ».' }],
       steps: ['Proposer une hiérarchie de clés (racine, KEK, DEK) et dire où chaque niveau est conservé.', 'Décrire la cérémonie de génération de la clé racine (rôles, partage de secret, preuves).', 'Expliquer comment satisfaire la suppression à la demande (crypto-shredding), la rotation et la détection d’usages anormaux.'],
     },
+      {
+        "id": "labo-primitives",
+        "kind": "analysis",
+        "title": "Vérifier le choix des primitives",
+        "labId": "crypto-choice-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Une revue de conception commence par le besoin, puis choisit la construction."
+          }
+        ],
+        "steps": [
+          "Ouvrir le laboratoire et traiter chaque besoin.",
+          "Ajouter la gestion des clés associée.",
+          "Noter comment changer d’algorithme plus tard."
+        ]
+      }
   ],
   questions,
   resources: [

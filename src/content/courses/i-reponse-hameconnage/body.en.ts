@@ -351,6 +351,22 @@ const content: Omit<CourseBody, 'questions'> = {
           "Open the lab and note the clues in each header.",
           "Write the message to send to the recipients."
         ]
+      },
+      {
+        "id": "cas-terrain",
+        "kind": "case",
+        "title": "An employee typed their password",
+        "context": [
+          {
+            "t": "p",
+            "text": "A person reports entering credentials on a page received by email an hour earlier."
+          }
+        ],
+        "steps": [
+          "Contain the account.",
+          "Look for effects: rules, sends, sign-ins.",
+          "Inform without blaming."
+        ]
       }
   ],
   "resources": [

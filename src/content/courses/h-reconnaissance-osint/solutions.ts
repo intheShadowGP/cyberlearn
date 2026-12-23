@@ -26,6 +26,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "cas-perimetre-osint": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "L’autorisation écrite précise les cibles ; les comptes privés et la vie personnelle sont hors périmètre.",
+            "On ne garde que ce qui sert la mission, pour une durée convenue."
+          ]
+        }
+      ]
     }
   }
 };

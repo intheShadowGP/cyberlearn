@@ -349,7 +349,23 @@ export const body: CourseBody = {
         "Décider des actions et les justifier."
       ],
       "labId": "mail-headers-lab"
-    }
+    },
+      {
+        "id": "cas-migration-emetteur",
+        "kind": "case",
+        "title": "Changer de prestataire d’envoi sans perte",
+        "context": [
+          {
+            "t": "p",
+            "text": "L’entreprise remplace son outil de lettres d’information ; DMARC est en p=reject."
+          }
+        ],
+        "steps": [
+          "Ordonner les changements DNS avant le premier envoi.",
+          "Définir le message de test et les résultats attendus.",
+          "Prévoir le retrait de l’ancien prestataire."
+        ]
+      }
   ],
   "questions": questions,
   "resources": [

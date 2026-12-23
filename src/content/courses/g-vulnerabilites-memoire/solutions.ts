@@ -31,5 +31,27 @@ export const solutions: CourseSolutions = {
         { t: 'list', items: ['Compilation durcie (`-fstack-protector-strong`, `-D_FORTIFY_SOURCE=3`, `-fPIE -pie`, `-Wl,-z,relro,-z,now`, `-Wformat-security`) et avertissements bloquants.', 'Tests sous ASan et UBSan et fuzzing du lecteur de messages, qui détecteraient débordement, use-after-free et double free.', 'Stratégie : écrire le nouvel analyseur de messages dans un langage sûr pour la mémoire (Rust) ou en C++ moderne, et garder le C pour le reste avec les contrôles ci-dessus.'] },
       ],
     },
+    "labo-revue-c": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Toute longueur reçue doit être comparée à la taille disponible avant usage, en tenant compte du débordement d’entier.",
+            "Le test reprend la valeur limite et la valeur juste au-delà."
+          ]
+        }
+      ]
+    },
+    "cas-priorite-protections": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Les protections (canari, pile non exécutable, adresses aléatoires) compliquent l’exploitation sans corriger le défaut.",
+            "Le confinement limite les droits du processus ; la surveillance des plantages répétés signale des tentatives."
+          ]
+        }
+      ]
+    }
   },
 };

@@ -366,6 +366,22 @@ const content: Omit<CourseBody, 'questions'> = {
           "Ouvrez le laboratoire et relevez chaque défaut.",
           "Proposez le nouveau pseudo-code."
         ]
+      },
+      {
+        "id": "cas-terrain",
+        "kind": "case",
+        "title": "Des pièces justificatives en ligne",
+        "context": [
+          {
+            "t": "p",
+            "text": "Une application d’essai doit accepter des PDF et des images envoyés par des usagers."
+          }
+        ],
+        "steps": [
+          "Définir types, taille et noms acceptés.",
+          "Choisir le lieu de stockage et le mode de distribution.",
+          "Prévoir l’analyse et la suppression."
+        ]
       }
   ],
   "resources": [

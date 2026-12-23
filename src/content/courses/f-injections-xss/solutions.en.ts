@@ -39,5 +39,16 @@ export const solutions: CourseSolutions = {
         { t: 'p', text: 'Common measures: database account with minimal rights, service running as an unprivileged user, error logging, alerts on injection patterns (`;`, `$ne`, `{{`, `UNION`) and regression tests that replay each payload after the fix.' },
       ],
     },
+    "cas-terrain": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Escaping depends on context: HTML text, attribute, script or URL.",
+            "A test sends special characters and checks they appear as text."
+          ]
+        }
+      ]
+    }
   },
 };

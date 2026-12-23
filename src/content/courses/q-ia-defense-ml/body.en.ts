@@ -203,6 +203,39 @@ export const body: CourseBody = {
       ],
       steps: ['Formulate two hypotheses about the cause (drift, poisoning, regression).', 'Describe the containment actions, in order.', 'State the checks to carry out on the data and the follow-up.'],
     },
+      {
+        "id": "labo-partage",
+        "kind": "analysis",
+        "title": "Protecting training and usage data",
+        "labId": "ai-data-sharing-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "A defensive model feeds on logs that contain sensitive data."
+          }
+        ],
+        "steps": [
+          "Open the lab and handle the eight requests.",
+          "Transpose the rule to logs used to train a model.",
+          "State what to remove or mask before use."
+        ]
+      },
+      {
+        "id": "cas-derive",
+        "kind": "case",
+        "title": "Monitoring a detector over time",
+        "context": [
+          {
+            "t": "p",
+            "text": "An anomaly detector was satisfactory in spring; in autumn analysts find it noisy."
+          }
+        ],
+        "steps": [
+          "Propose measures to compare between the two periods.",
+          "Tell data drift apart from an evasion attack.",
+          "Decide whether to retrain, adjust the threshold or investigate."
+        ]
+      }
   ],
   questions,
   resources: [

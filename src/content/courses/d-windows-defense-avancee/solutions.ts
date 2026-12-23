@@ -36,5 +36,16 @@ export const solutions: CourseSolutions = {
         { t: 'callout', kind: 'tip', text: 'L’ordre compte : collecter avant de reconstruire, désactiver la persistance avant de supprimer ses fichiers, réinitialiser les secrets une fois le contrôle repris, sinon l’attaquant réutilise ceux qu’il a copiés.' },
       ],
     },
+    "labo-base": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Les écarts qui ouvrent un accès distant ou affaiblissent l’authentification passent en premier.",
+            "Après correction, on mesure de nouveau et on documente les exceptions."
+          ]
+        }
+      ]
+    }
   },
 };

@@ -202,6 +202,22 @@ export const body: CourseBody = {
       context: [{ t: 'p', text: 'Une société veut qu’aucun serveur ne reçoive de secrets (clés de base de données, jetons) s’il a démarré dans un état non conforme.' }],
       steps: ['Décrire les mécanismes de démarrage à activer (vérification et mesure).', 'Décrire le déroulement d’une attestation avant de délivrer un secret.', 'Indiquer comment traiter la découverte d’un composant de démarrage signé mais vulnérable.'],
     },
+      {
+        "id": "cas-chaine-demarrage",
+        "kind": "case",
+        "title": "Retrouver la base de confiance d’un serveur",
+        "context": [
+          {
+            "t": "p",
+            "text": "Un serveur héberge des charges sensibles. La direction demande de quoi dépend sa sécurité."
+          }
+        ],
+        "steps": [
+          "Lister les composants qui doivent être dignes de confiance, du matériel à l’application.",
+          "Indiquer pour chacun comment son intégrité est vérifiée.",
+          "Proposer deux réductions de la base de confiance."
+        ]
+      }
   ],
   questions,
   resources: [

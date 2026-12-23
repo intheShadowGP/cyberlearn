@@ -237,6 +237,22 @@ export const body: CourseBody = {
       ],
       steps: ['Convert all times to UTC.', 'Order the events and describe the story.', 'Indicate the additional checks.'],
     },
+      {
+        "id": "cas-terrain",
+        "kind": "case",
+        "title": "A computer to examine after a departure",
+        "context": [
+          {
+            "t": "p",
+            "text": "A departed employee is suspected of copying files."
+          }
+        ],
+        "steps": [
+          "Check authorisation and framework.",
+          "Preserve before examining.",
+          "Record every action."
+        ]
+      }
   ],
   questions,
   resources: [

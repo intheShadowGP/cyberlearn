@@ -427,6 +427,39 @@ export const body: CourseBody = {
           "Open the lab and compare user rights with search rights.",
           "Propose the filtering to apply before generation."
         ]
+      },
+      {
+        "id": "labo-trace-agent",
+        "kind": "analysis",
+        "title": "Analysing an assistant’s tool trace",
+        "labId": "agent-trace-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "A retrieval-augmented architecture can feed hostile text to the model."
+          }
+        ],
+        "steps": [
+          "Open the lab and find where the instruction came from.",
+          "Locate in the architecture where data becomes an instruction.",
+          "Propose controls enforced outside the model."
+        ]
+      },
+      {
+        "id": "cas-droits-documents",
+        "kind": "case",
+        "title": "Enforcing access rights at retrieval",
+        "context": [
+          {
+            "t": "p",
+            "text": "An internal assistant indexes several departments’ files; each person must see only their own."
+          }
+        ],
+        "steps": [
+          "Say at which point to filter documents.",
+          "Handle a right removed after indexing.",
+          "Define a test proving there is no leak."
+        ]
       }
   ],
   "questions": questions,

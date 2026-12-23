@@ -216,6 +216,23 @@ export const body: CourseBody = {
       ],
       steps: ['Identify the weaknesses of the policy.', 'Propose a target policy (nonce, strict-dynamic, Trusted Types, SRI) and the necessary code changes.', 'Describe the gradual deployment plan and the monitoring.'],
     },
+      {
+        "id": "labo-entetes",
+        "kind": "analysis",
+        "title": "Turning a threat into headers",
+        "labId": "http-headers-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Threat modelling ends with protections verifiable in HTTP responses."
+          }
+        ],
+        "steps": [
+          "Open the lab and audit the response.",
+          "Match each fix with the threat it reduces.",
+          "State how to prevent regression."
+        ]
+      }
   ],
   questions,
   resources: [

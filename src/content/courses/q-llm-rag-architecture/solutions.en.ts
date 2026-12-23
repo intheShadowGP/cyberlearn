@@ -108,6 +108,28 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "labo-trace-agent": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Retrieved content is untrusted data; tool rights are checked in code, not in the prompt.",
+            "Human confirmation for sending and a recipient allow-list limit the effects."
+          ]
+        }
+      ]
+    },
+    "cas-droits-documents": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Filtering happens at retrieval, with the person’s identity, before anything reaches the model.",
+            "A test account asks about forbidden documents and no answer may quote or summarise them."
+          ]
+        }
+      ]
     }
   }
 };

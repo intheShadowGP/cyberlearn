@@ -16,5 +16,16 @@ export const solutions: CourseSolutions = {
         { t: 'list', items: ['Compile-time and run-time protections: stack canary, position-independent executable (PIE) for ASLR, non-executable stack (NX) and strict compiler warnings.', 'Impact limitation: run the service under an unprivileged account, in a hardened container or with a seccomp profile, so that an exploitation does not give administrator rights.', 'Longer term: fuzzing on the inputs, static analysis, and rewriting the exposed component in a memory-safe language.'] },
       ],
     },
+    "labo-hex-header": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "The signature at the start of the file describes the real format; the extension is only a freely chosen name.",
+            "The loader reads the header (ELF or PE format) to place segments in memory and find the entry point."
+          ]
+        }
+      ]
+    }
   },
 };

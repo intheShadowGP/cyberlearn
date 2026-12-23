@@ -118,6 +118,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "labo-admission": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "A valid signature is not enough: signer identity, provenance, components and exploitability combine.",
+            "An exception is dated, justified, time-limited and approved."
+          ]
+        }
+      ]
     }
   }
 };
