@@ -12,7 +12,7 @@ export default defineConfig({
   // En CI, deux relances absorbent les aléas d'environnement (course sur l'index de recherche,
   // bandeau PWA, démarrage de firefox/webkit sous charge) ; en local, strict à 0 pour voir les flakes.
   retries: process.env.CI ? 2 : 0,
-  reporter: [['list']],
+  reporter: process.env.CI ? [['list'], ['github']] : [['list']],
   use: {
     baseURL: 'http://localhost:4173/cyberacademie/',
     trace: 'retain-on-failure',
