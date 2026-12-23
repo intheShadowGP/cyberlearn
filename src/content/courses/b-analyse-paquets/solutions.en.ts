@@ -27,6 +27,17 @@ export const solutions: CourseSolutions = {
           "text": "Display filter: `tcp.flags.syn == 1 && tcp.flags.ack == 0`. `-c` bounds the packet count."
         }
       ]
+    },
+    "labo-pcap-triage": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Unanswered: check filtering and capture on the server side.",
+            "Refused: check the service is listening. Unknown name: check the typing and the DNS zone."
+          ]
+        }
+      ]
     }
   }
 };

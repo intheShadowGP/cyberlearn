@@ -223,6 +223,22 @@ export const body: CourseBody = {
       ],
       steps: ['Interpret the readings and state the cause of the symptom.', 'Propose the immediate fix without losing useful information.', 'Propose the lasting measures that prevent a recurrence.'],
     },
+      {
+        "id": "labo-service-journal",
+        "kind": "analysis",
+        "title": "A service that keeps restarting",
+        "labId": "service-journal-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Use text filtering to isolate the cause in a repetitive log."
+          }
+        ],
+        "steps": [
+          "Open the lab, filter on “erreur” then on “status”.",
+          "Write the equivalent `journalctl` and `grep` command."
+        ]
+      }
   ],
   questions,
   resources: [

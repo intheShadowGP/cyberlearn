@@ -11,7 +11,7 @@ export const meta: LabMeta = {
   context:
     "Le poste PC-COMPTA-07 de Léa Dupuis a été signalé pour une connexion vers une adresse malveillante connue. L'équipe a collecté huit artefacts provenant de sources différentes, chacune avec son format de date. Vous devez établir la chronologie exacte de l'infection en UTC.",
   objective: 'Normaliser des horodatages hétérogènes, ordonner les événements et repérer une manipulation de dates.',
-  relatedCourses: ['j-forensique-principes'],
+  relatedCourses: ['j-forensique-initiation', 'j-forensique-principes'],
   steps: [
     'Repérez le format et le fuseau de chaque horodatage.',
     'Convertissez chaque valeur en UTC à l’aide du convertisseur.',

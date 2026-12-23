@@ -40,5 +40,16 @@ export const solutions: CourseSolutions = {
         { t: 'callout', kind: 'warn', text: 'A preloaded library can hide what `ls` and `ps` show: confirm these findings with trusted tools or from a rescue system.' },
       ],
     },
+    "labo-service-journal": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "StateDirectory=collecteur in the [Service] section.",
+            "`systemctl daemon-reload` then `systemctl restart collecteur`."
+          ]
+        }
+      ]
+    }
   },
 };

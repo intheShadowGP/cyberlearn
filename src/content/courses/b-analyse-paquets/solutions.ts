@@ -27,6 +27,17 @@ export const solutions: CourseSolutions = {
           "text": "Filtre d’affichage : `tcp.flags.syn == 1 && tcp.flags.ack == 0`. `-c` borne le nombre de paquets."
         }
       ]
+    },
+    "labo-pcap-triage": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Sans réponse : vérifier le filtrage et capturer côté serveur.",
+            "Refusé : vérifier que le service écoute. Nom inconnu : vérifier la saisie et la zone DNS."
+          ]
+        }
+      ]
     }
   }
 };

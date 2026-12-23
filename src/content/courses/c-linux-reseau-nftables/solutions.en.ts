@@ -30,6 +30,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "labo-nftables-review": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "SSH must be removed from the broad rule; ICMPv6 must be handled.",
+            "Negative tests: SSH from an outside address, database port."
+          ]
+        }
+      ]
     }
   }
 };

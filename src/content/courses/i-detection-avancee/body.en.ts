@@ -193,6 +193,22 @@ export const body: CourseBody = {
       context: [{ t: 'p', text: 'A twelve-person SOC covers business hours. It receives 900 alerts a day, closes 85 % of them as false positives, detects incidents on average in 11 days and has never replayed techniques to validate its rules. Management asks you for a twelve-month plan.' }],
       steps: ['Choose four management indicators and their twelve-month target.', 'Order the work items (data, rules, validation, automation) and justify.', 'Identify the legal and ethical risks to address.'],
     },
+      {
+        "id": "labo-siem-tuning",
+        "kind": "analysis",
+        "title": "Tuning a correlation without drowning analysts",
+        "labId": "siem-tuning-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Evaluate a detection with positive and negative cases, like a regression test."
+          }
+        ],
+        "steps": [
+          "Open the lab and classify each case as expected to fire or expected to be silent.",
+          "Define the tests to replay after each change."
+        ]
+      }
   ],
   questions,
   resources: [

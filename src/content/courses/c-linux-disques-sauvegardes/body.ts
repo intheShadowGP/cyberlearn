@@ -309,7 +309,23 @@ const content: Omit<CourseBody, 'questions'> = {
         "Proposez fréquence, emplacements et type de copies.",
         "Décrivez l’essai de restauration et sa périodicité."
       ]
-    }
+    },
+      {
+        "id": "labo-backup-restore",
+        "kind": "analysis",
+        "title": "La sauvegarde tient-elle face à un rançongiciel ?",
+        "labId": "backup-restore-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Confrontez un inventaire de sauvegardes à des objectifs RPO et RTO."
+          }
+        ],
+        "steps": [
+          "Ouvrez le laboratoire et calculez la perte de données de chaque copie.",
+          "Proposez deux changements pour tenir le RTO."
+        ]
+      }
   ],
   "resources": [
     {

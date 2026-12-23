@@ -26,6 +26,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "labo-mail-headers": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "From usurpé, enveloppe étrangère, Reply-To externe, DMARC en échec.",
+            "Message court : ne pas répondre ni payer, signaler si une action a déjà eu lieu, contact à joindre."
+          ]
+        }
+      ]
     }
   }
 };

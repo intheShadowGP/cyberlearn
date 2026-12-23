@@ -255,7 +255,23 @@ const content: Omit<CourseBody, 'questions'> = {
         "Indiquez quoi vérifier sur le compte.",
         "Cherchez l’étendue."
       ]
-    }
+    },
+      {
+        "id": "labo-mail-headers",
+        "kind": "analysis",
+        "title": "Un signalement : lire les en-têtes",
+        "labId": "mail-headers-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Menez la qualification complète d’un signalement, des en-têtes à la portée."
+          }
+        ],
+        "steps": [
+          "Ouvrez le laboratoire et notez les indices de chaque en-tête.",
+          "Rédigez le message à envoyer aux destinataires."
+        ]
+      }
   ],
   "resources": [
     {

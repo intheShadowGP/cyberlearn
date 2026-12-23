@@ -261,7 +261,23 @@ const content: Omit<CourseBody, 'questions'> = {
         "Choose the window and priority.",
         "List causes to check."
       ]
-    }
+    },
+      {
+        "id": "labo-siem-tuning",
+        "kind": "analysis",
+        "title": "Tuning a correlation without drowning analysts",
+        "labId": "siem-tuning-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Tune a noisy correlation from cases with known outcomes."
+          }
+        ],
+        "steps": [
+          "Open the lab and compute the current precision.",
+          "Write the condition of the two new rules in plain words."
+        ]
+      }
   ],
   "resources": [
     {

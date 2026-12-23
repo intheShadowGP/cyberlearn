@@ -51,5 +51,16 @@ export const solutions: CourseSolutions = {
         { t: 'list', items: ['**Legal and ethical**: informing employees about monitoring, proportionality, retention period, restricted access to data, notification procedures (GDPR, NIS2) ready in advance.', '**Execution risks**: analyst burnout (850 false positives a day), dependence on a few people, premature automation.'] },
       ],
     },
+    "labo-siem-tuning": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Fire: cases 3 and 6. Silent: cases 1, 2, 4, 5 and 7.",
+            "Replay these seven cases after every rule or log format change."
+          ]
+        }
+      ]
+    }
   },
 };

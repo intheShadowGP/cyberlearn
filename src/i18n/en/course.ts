@@ -28,6 +28,7 @@ export const course: Record<keyof typeof frCourse, string> = {
   'course.mistakes': 'Common mistakes',
   'course.bestPractices': 'Best practices',
   'course.keyPoints': 'Key points to remember',
+  'course.labs': 'Labs to put this course into practice',
   'course.practice': 'Hands-on practice',
   'course.eval.title': 'Comprehension questions and assessment',
   'course.locked': '**Assessment locked.** Pass first:',

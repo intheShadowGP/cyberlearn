@@ -26,6 +26,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "labo-siem-tuning": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Précision actuelle : 1/6.",
+            "Échecs puis succès depuis l’extérieur ; une source vers de nombreux comptes."
+          ]
+        }
+      ]
     }
   }
 };

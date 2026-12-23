@@ -309,7 +309,23 @@ const content: Omit<CourseBody, 'questions'> = {
         "Propose frequency, locations and copy types.",
         "Describe the restore trial and how often it runs."
       ]
-    }
+    },
+      {
+        "id": "labo-backup-restore",
+        "kind": "analysis",
+        "title": "Will the backup survive ransomware?",
+        "labId": "backup-restore-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Confront a backup inventory with RPO and RTO objectives."
+          }
+        ],
+        "steps": [
+          "Open the lab and compute the data loss of each copy.",
+          "Propose two changes to meet the RTO."
+        ]
+      }
   ],
   "resources": [
     {

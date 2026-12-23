@@ -277,7 +277,23 @@ const content: Omit<CourseBody, 'questions'> = {
         "Dites comment voir le code réel.",
         "Proposez les suites."
       ]
-    }
+    },
+      {
+        "id": "labo-powershell-logging",
+        "kind": "analysis",
+        "title": "Lire les blocs de script PowerShell",
+        "labId": "powershell-logging-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Analysez des blocs de script journalisés comme le ferait un analyste."
+          }
+        ],
+        "steps": [
+          "Ouvrez le laboratoire et racontez la séquence en une phrase par bloc.",
+          "Proposez deux réglages qui auraient limité l’attaque."
+        ]
+      }
   ],
   "resources": [
     {

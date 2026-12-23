@@ -11,7 +11,7 @@ export const meta: LabMeta = {
   context:
     "L'EDR a signalé des connexions sortantes régulières depuis le poste PC-RH-03 du service des ressources humaines. Vous disposez de la télémétrie Sysmon et du journal Sécurité de la matinée. Il faut comprendre comment le poste a été infecté et quels mécanismes de persistance éradiquer.",
   objective: 'Reconstituer une chaîne d’infection Windows et identifier tous les mécanismes de persistance.',
-  relatedCourses: ['a-systemes-fondamentaux', 'k-malware-analyse'],
+  relatedCourses: ['d-windows-poste-durcissement', 'a-systemes-fondamentaux', 'k-malware-analyse'],
   steps: [
     'Repérez la relation parent-enfant anormale entre processus.',
     'Suivez le téléchargement et la création du fichier exécutable.',

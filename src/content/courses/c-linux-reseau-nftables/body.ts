@@ -249,7 +249,23 @@ const content: Omit<CourseBody, 'questions'> = {
         "Indiquez où la placer.",
         "Décrivez le test."
       ]
-    }
+    },
+      {
+        "id": "labo-nftables-review",
+        "kind": "analysis",
+        "title": "Lire un jeu de règles nftables",
+        "labId": "nftables-review-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Un jeu de règles accepte plus que prévu : trouvez pourquoi sans l’exécuter."
+          }
+        ],
+        "steps": [
+          "Ouvrez le laboratoire et évaluez chaque paquet d’essai.",
+          "Réécrivez la chaîne corrigée et la liste des essais négatifs."
+        ]
+      }
   ],
   "resources": [
     {

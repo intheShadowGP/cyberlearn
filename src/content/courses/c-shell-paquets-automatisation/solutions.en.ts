@@ -34,5 +34,16 @@ export const solutions: CourseSolutions = {
         { t: 'callout', kind: 'tip', text: 'These steps lay the foundation; fine hardening (SSH, permissions, service confinement, SELinux/AppArmor) is covered in the level 2 and 3 C courses.' },
       ],
     },
+    "labo-service-journal": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "`journalctl -u collecteur | grep -E \"erreur|status=\"`.",
+            "The first error explains the following lines."
+          ]
+        }
+      ]
+    }
   },
 };

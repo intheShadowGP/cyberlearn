@@ -40,5 +40,16 @@ export const solutions: CourseSolutions = {
         { t: 'callout', kind: 'warn', text: 'Une bibliothèque préchargée peut masquer ce que montrent `ls` et `ps` : confirmez ces constats avec des outils fiables ou depuis un système de secours.' },
       ],
     },
+    "labo-service-journal": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "StateDirectory=collecteur dans la section [Service].",
+            "`systemctl daemon-reload` puis `systemctl restart collecteur`."
+          ]
+        }
+      ]
+    }
   },
 };

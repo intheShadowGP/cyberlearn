@@ -278,7 +278,23 @@ const content: Omit<CourseBody, 'questions'> = {
         "Write the display filter showing only connection openings.",
         "Add a size limit to the capture."
       ]
-    }
+    },
+      {
+        "id": "labo-pcap-triage",
+        "kind": "analysis",
+        "title": "Three faults in one capture",
+        "labId": "pcap-triage-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Apply the course method to a capture containing several simultaneous failures."
+          }
+        ],
+        "steps": [
+          "Open the lab and classify each flow: successful, refused, unanswered or unknown name.",
+          "Write in three lines the next check for each failure."
+        ]
+      }
   ],
   "resources": [
     {

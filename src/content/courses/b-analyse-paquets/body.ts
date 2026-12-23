@@ -278,7 +278,23 @@ const content: Omit<CourseBody, 'questions'> = {
         "Écrivez le filtre d’affichage qui ne montre que les ouvertures de connexion.",
         "Ajoutez une limite de taille à la capture."
       ]
-    }
+    },
+      {
+        "id": "labo-pcap-triage",
+        "kind": "analysis",
+        "title": "Trois pannes dans une capture",
+        "labId": "pcap-triage-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Appliquez la méthode du cours à une capture contenant plusieurs échecs simultanés."
+          }
+        ],
+        "steps": [
+          "Ouvrez le laboratoire et classez chaque flux : réussi, refusé, sans réponse ou nom inconnu.",
+          "Rédigez en trois lignes la vérification suivante pour chaque échec."
+        ]
+      }
   ],
   "resources": [
     {

@@ -30,6 +30,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "labo-powershell-logging": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Download, drop, persistence, document search.",
+            "Application control, Constrained Language Mode, outbound filtering."
+          ]
+        }
+      ]
     }
   }
 };

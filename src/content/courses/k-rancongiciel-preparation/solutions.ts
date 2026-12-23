@@ -26,6 +26,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "labo-backup-restore": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "A et D dépendent du compte d’administration compromis.",
+            "Confinement, préservation des preuves, rotation des secrets, reconstruction saine."
+          ]
+        }
+      ]
     }
   }
 };

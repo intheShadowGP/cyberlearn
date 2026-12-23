@@ -34,5 +34,16 @@ export const solutions: CourseSolutions = {
         { t: 'callout', kind: 'tip', text: 'Ces étapes posent le socle ; le durcissement fin (SSH, permissions, confinement des services, SELinux/AppArmor) est traité dans les cours C de niveaux 2 et 3.' },
       ],
     },
+    "labo-service-journal": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "`journalctl -u collecteur | grep -E \"erreur|status=\"`.",
+            "La première erreur explique les lignes suivantes."
+          ]
+        }
+      ]
+    }
   },
 };

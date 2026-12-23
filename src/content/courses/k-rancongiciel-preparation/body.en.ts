@@ -243,7 +243,23 @@ const content: Omit<CourseBody, 'questions'> = {
         "Say what not to do.",
         "Set the recovery order."
       ]
-    }
+    },
+      {
+        "id": "labo-backup-restore",
+        "kind": "analysis",
+        "title": "Will the backup survive ransomware?",
+        "labId": "backup-restore-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Check whether the described preparation survives the course’s encryption scenario."
+          }
+        ],
+        "steps": [
+          "Open the lab and identify the copies the attacker can reach.",
+          "List the actions required before any restore."
+        ]
+      }
   ],
   "resources": [
     {

@@ -26,6 +26,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "labo-backup-restore": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "B : 29 heures de perte. C : environ six jours.",
+            "Copie locale immuable pour le volume, test de restauration chronométré, clé hors ligne."
+          ]
+        }
+      ]
     }
   }
 };

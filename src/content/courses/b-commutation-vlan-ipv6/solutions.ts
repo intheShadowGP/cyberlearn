@@ -27,5 +27,16 @@ export const solutions: CourseSolutions = {
         { t: 'callout', kind: 'warn', text: 'Dans l’immédiat : localiser le port d’origine (nombre d’adresses MAC, volume ARP), l’isoler, puis activer les protections sur l’ensemble des commutateurs d’accès.' },
       ],
     },
+    "labo-switching-review": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Gi0/2 : `switchport mode access`, `switchport access vlan 10`, `spanning-tree bpduguard enable`.",
+            "Gi0/24 : `switchport trunk native vlan` sur un VLAN inutilisé et `switchport trunk allowed vlan 10,20,99`."
+          ]
+        }
+      ]
+    }
   },
 };

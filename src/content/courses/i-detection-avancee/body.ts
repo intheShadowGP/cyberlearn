@@ -193,6 +193,22 @@ export const body: CourseBody = {
       context: [{ t: 'p', text: 'Un SOC de douze personnes couvre les heures ouvrées. Il reçoit 900 alertes par jour, en clôt 85 % comme faux positifs, détecte les incidents en moyenne en 11 jours et n’a jamais rejoué de techniques pour valider ses règles. La direction vous demande un plan sur douze mois.' }],
       steps: ['Choisir quatre indicateurs de pilotage et leur cible à douze mois.', 'Ordonner les chantiers (données, règles, validation, automatisation) et justifier.', 'Identifier les risques juridiques et éthiques à traiter.'],
     },
+      {
+        "id": "labo-siem-tuning",
+        "kind": "analysis",
+        "title": "Régler une corrélation sans noyer les analystes",
+        "labId": "siem-tuning-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Évaluez une détection avec des cas positifs et négatifs, comme un test de non-régression."
+          }
+        ],
+        "steps": [
+          "Ouvrez le laboratoire et classez chaque cas en attendu signalé ou attendu ignoré.",
+          "Définissez les tests à rejouer après chaque modification."
+        ]
+      }
   ],
   questions,
   resources: [

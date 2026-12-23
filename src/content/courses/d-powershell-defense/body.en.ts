@@ -277,7 +277,23 @@ const content: Omit<CourseBody, 'questions'> = {
         "Say how to see the real code.",
         "Propose follow-up."
       ]
-    }
+    },
+      {
+        "id": "labo-powershell-logging",
+        "kind": "analysis",
+        "title": "Reading PowerShell script blocks",
+        "labId": "powershell-logging-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Analyse logged script blocks as an analyst would."
+          }
+        ],
+        "steps": [
+          "Open the lab and tell the sequence in one sentence per block.",
+          "Propose two settings that would have limited the attack."
+        ]
+      }
   ],
   "resources": [
     {

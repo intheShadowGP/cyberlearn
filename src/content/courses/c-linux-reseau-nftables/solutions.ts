@@ -30,6 +30,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "labo-nftables-review": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "SSH doit disparaître de la règle large ; ICMPv6 doit être traité.",
+            "Essais négatifs : SSH depuis une adresse extérieure, port de base de données."
+          ]
+        }
+      ]
     }
   }
 };

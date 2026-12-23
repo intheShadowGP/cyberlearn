@@ -51,5 +51,16 @@ export const solutions: CourseSolutions = {
         { t: 'list', items: ['**Juridique et éthique** : information des salariés sur la surveillance, proportionnalité, durée de rétention, accès restreint aux données, procédures de notification (RGPD, NIS2) prêtes à l’avance.', '**Risques d’exécution** : épuisement des analystes (850 faux positifs par jour), dépendance à quelques personnes, automatisation prématurée.'] },
       ],
     },
+    "labo-siem-tuning": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Signalés : cas 3 et 6. Ignorés : cas 1, 2, 4, 5 et 7.",
+            "Rejouer ces sept cas à chaque changement de règle ou de format de journal."
+          ]
+        }
+      ]
+    }
   },
 };

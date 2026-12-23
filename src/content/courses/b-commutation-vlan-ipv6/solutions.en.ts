@@ -27,5 +27,16 @@ export const solutions: CourseSolutions = {
         { t: 'callout', kind: 'warn', text: 'Immediately: locate the source port (number of MAC addresses, ARP volume), isolate it, then enable the protections on all the access switches.' },
       ],
     },
+    "labo-switching-review": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Gi0/2: `switchport mode access`, `switchport access vlan 10`, `spanning-tree bpduguard enable`.",
+            "Gi0/24: `switchport trunk native vlan` set to an unused VLAN and `switchport trunk allowed vlan 10,20,99`."
+          ]
+        }
+      ]
+    }
   },
 };

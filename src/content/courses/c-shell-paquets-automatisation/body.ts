@@ -223,6 +223,22 @@ export const body: CourseBody = {
       ],
       steps: ['Interpréter les relevés et énoncer la cause du symptôme.', 'Proposer la correction immédiate sans perdre d’information utile.', 'Proposer les mesures durables qui évitent la récidive.'],
     },
+      {
+        "id": "labo-service-journal",
+        "kind": "analysis",
+        "title": "Un service qui redémarre sans cesse",
+        "labId": "service-journal-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Utilisez le filtrage de texte pour isoler la cause dans un journal répétitif."
+          }
+        ],
+        "steps": [
+          "Ouvrez le laboratoire, filtrez sur « erreur » puis sur « status ».",
+          "Écrivez la commande `journalctl` et `grep` équivalente."
+        ]
+      }
   ],
   questions,
   resources: [

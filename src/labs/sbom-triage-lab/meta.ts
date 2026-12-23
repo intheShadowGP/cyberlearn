@@ -10,7 +10,7 @@ export const meta: LabMeta = {
   "offensive": false,
   "context": "Un scanner de composants vient de remonter huit vulnérabilités dans les dépendances de votre application. Corriger tout dans l’urgence est impossible, et chaque correction comporte un risque de régression. Votre rôle : appliquer une grille de décision fondée sur la présence du composant dans le produit livré, l’atteignabilité du code vulnérable et l’exploitation connue, puis préparer les déclarations VEX.",
   "objective": "Distinguer présence d’une vulnérabilité et exposition réelle, décider des échéances et justifier une déclaration « non affecté ».",
-  "relatedCourses": [
+  "relatedCourses": ['g-code-securise-bases', 
     "l-devsecops-pipeline"
   ],
   "steps": [

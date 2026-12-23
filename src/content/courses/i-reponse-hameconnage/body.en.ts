@@ -255,7 +255,23 @@ const content: Omit<CourseBody, 'questions'> = {
         "Say what to check on the account.",
         "Find the scope."
       ]
-    }
+    },
+      {
+        "id": "labo-mail-headers",
+        "kind": "analysis",
+        "title": "A user report: reading the headers",
+        "labId": "mail-headers-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Run the full qualification of a report, from headers to scope."
+          }
+        ],
+        "steps": [
+          "Open the lab and note the clues in each header.",
+          "Write the message to send to the recipients."
+        ]
+      }
   ],
   "resources": [
     {

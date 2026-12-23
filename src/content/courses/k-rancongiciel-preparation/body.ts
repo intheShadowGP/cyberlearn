@@ -243,7 +243,23 @@ const content: Omit<CourseBody, 'questions'> = {
         "Dites quoi ne pas faire.",
         "Fixez l’ordre de reprise."
       ]
-    }
+    },
+      {
+        "id": "labo-backup-restore",
+        "kind": "analysis",
+        "title": "La sauvegarde tient-elle face à un rançongiciel ?",
+        "labId": "backup-restore-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Vérifiez si la préparation décrite résiste au scénario de chiffrement du cours."
+          }
+        ],
+        "steps": [
+          "Ouvrez le laboratoire et identifiez les copies atteignables par l’attaquant.",
+          "Listez les actions à mener avant toute restauration."
+        ]
+      }
   ],
   "resources": [
     {

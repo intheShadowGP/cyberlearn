@@ -10,7 +10,7 @@ export const meta: LabMeta = {
   "offensive": false,
   "context": "La boîte de signalement de votre organisation vient de recevoir six courriels signalés par des collègues. Pour chacun, vous disposez de l’expéditeur, de l’objet, du lien affiché et de son véritable domaine, de la pièce jointe et du résultat des contrôles d’authentification du serveur de messagerie. Votre rôle : décider lesquels sont dangereux.",
   "objective": "Repérer les indices d’un courriel piégé (domaine du lien, pièce jointe, urgence, demande inhabituelle) et comprendre les limites des contrôles d’authentification.",
-  "relatedCourses": [
+  "relatedCourses": ['m-gouvernance-initiation', 
     "i-soc-initiation",
     "k-malware-initiation"
   ],

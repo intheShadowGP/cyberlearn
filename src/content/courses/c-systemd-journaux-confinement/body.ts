@@ -224,6 +224,22 @@ export const body: CourseBody = {
       ],
       steps: ['Classer chaque constat (légitime, suspect, à confirmer) en justifiant.', 'Indiquer l’ordre des actions : ce qu’on préserve et date avant de retirer.', 'Proposer la vérification de l’éviction et les règles de surveillance à poser ensuite.'],
     },
+      {
+        "id": "labo-service-journal",
+        "kind": "analysis",
+        "title": "Un service qui redémarre sans cesse",
+        "labId": "service-journal-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Diagnostiquez une panne provoquée par un confinement correct mais incomplet."
+          }
+        ],
+        "steps": [
+          "Ouvrez le laboratoire et situez la première erreur.",
+          "Rédigez la directive à ajouter et la commande de rechargement."
+        ]
+      }
   ],
   questions,
   resources: [

@@ -26,6 +26,7 @@ export const course = {
   'course.mistakes': 'Erreurs fréquentes',
   'course.bestPractices': 'Bonnes pratiques',
   'course.keyPoints': 'Points importants à retenir',
+  'course.labs': 'Laboratoires pour mettre ce cours en pratique',
   'course.practice': 'Mise en pratique',
   'course.eval.title': 'Questions de compréhension et évaluation',
   'course.locked': '**Évaluation verrouillée.** Validez d’abord :',

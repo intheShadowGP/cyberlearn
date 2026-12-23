@@ -168,6 +168,22 @@ export const body: CourseBody = {
       ],
       steps: ['Formuler les deux hypothèses d’attaque compatibles avec ces symptômes.', 'Indiquer comment les distinguer.', 'Donner les protections qui auraient empêché chacune.'],
     },
+      {
+        "id": "labo-switching-review",
+        "kind": "analysis",
+        "title": "Revue d’un commutateur d’accès",
+        "labId": "switching-review-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Relisez une configuration réelle dans sa forme et appliquez les protections de couche 2 du cours."
+          }
+        ],
+        "steps": [
+          "Ouvrez le laboratoire et relevez chaque faiblesse par interface.",
+          "Écrivez les commandes corrigées pour Gi0/2 et Gi0/24."
+        ]
+      }
   ],
   questions,
   resources: [

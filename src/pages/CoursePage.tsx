@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type MouseEvent } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { getModule } from '../content/catalog';
-import { COURSE_BY_ID, getCourse, getCourses, getLab, loadCourseBody, loadCourseCorrections, loadCourseSolutions } from '../content/registry';
+import { COURSE_BY_ID, getCourse, getCourses, getLab, getLabs, loadCourseBody, loadCourseCorrections, loadCourseSolutions } from '../content/registry';
 import { type CourseBody, type CourseMeta, type PracticeSolution, type Question } from '../content/types';
 import { Blocks } from '../components/Blocks';
 import { Inline } from '../components/Inline';
@@ -119,6 +119,7 @@ function CourseView({ meta }: { meta: CourseMeta }) {
   );
 
   const relatedScenarios = getScenarios(lang).filter((s) => s.relatedCourses.includes(meta.id));
+  const relatedLabs = getLabs(lang).filter((l) => l.relatedCourses.includes(meta.id));
   const sectionsRead = new Set(p?.sectionsRead ?? []);
   const practiceDone = new Set(p?.practiceDone ?? []);
   const totalSections = body?.lesson.sections.length ?? 0;
@@ -190,6 +191,16 @@ function CourseView({ meta }: { meta: CourseMeta }) {
               ))}
             </ul>
           </section>
+          {relatedLabs.length > 0 && (
+            <section aria-labelledby="course-labs-h">
+              <h2 id="course-labs-h" className="h3">{t('course.labs')}</h2>
+              <ul>
+                {relatedLabs.map((l) => (
+                  <li key={l.id}><Link to={`/laboratoires/${l.id}`}>{l.title}</Link></li>
+                ))}
+              </ul>
+            </section>
+          )}
           {relatedScenarios.length > 0 && (
             <section>
               <h2 className="h3">{t('course.scenarios')}</h2>

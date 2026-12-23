@@ -26,6 +26,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "labo-backup-restore": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "A and D depend on the compromised admin account.",
+            "Containment, evidence preservation, secret rotation, clean rebuild."
+          ]
+        }
+      ]
     }
   }
 };

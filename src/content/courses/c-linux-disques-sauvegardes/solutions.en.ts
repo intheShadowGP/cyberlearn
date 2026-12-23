@@ -26,6 +26,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "labo-backup-restore": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "B: 29 hours lost. C: about six days.",
+            "Local immutable copy for bulk data, timed restore test, offline key."
+          ]
+        }
+      ]
     }
   }
 };

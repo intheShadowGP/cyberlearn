@@ -224,6 +224,22 @@ export const body: CourseBody = {
       ],
       steps: ['Classify each finding (legitimate, suspicious, to confirm), justifying it.', 'State the order of actions: what is preserved and dated before removal.', 'Propose how to verify the eviction and the monitoring rules to set afterwards.'],
     },
+      {
+        "id": "labo-service-journal",
+        "kind": "analysis",
+        "title": "A service that keeps restarting",
+        "labId": "service-journal-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Diagnose a failure caused by a correct but incomplete confinement."
+          }
+        ],
+        "steps": [
+          "Open the lab and locate the first error.",
+          "Write the directive to add and the reload command."
+        ]
+      }
   ],
   questions,
   resources: [

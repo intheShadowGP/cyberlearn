@@ -168,6 +168,22 @@ export const body: CourseBody = {
       ],
       steps: ['State the two attack hypotheses consistent with these symptoms.', 'Indicate how to tell them apart.', 'Give the protections that would have prevented each one.'],
     },
+      {
+        "id": "labo-switching-review",
+        "kind": "analysis",
+        "title": "Reviewing an access switch",
+        "labId": "switching-review-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Review a realistically shaped configuration and apply the layer 2 protections of the course."
+          }
+        ],
+        "steps": [
+          "Open the lab and note each weakness per interface.",
+          "Write the corrected commands for Gi0/2 and Gi0/24."
+        ]
+      }
   ],
   questions,
   resources: [

@@ -261,7 +261,23 @@ const content: Omit<CourseBody, 'questions'> = {
         "Choisissez la fenêtre et la priorité.",
         "Listez les causes à vérifier."
       ]
-    }
+    },
+      {
+        "id": "labo-siem-tuning",
+        "kind": "analysis",
+        "title": "Régler une corrélation sans noyer les analystes",
+        "labId": "siem-tuning-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Réglez une corrélation bruyante à partir de cas dont l’issue est connue."
+          }
+        ],
+        "steps": [
+          "Ouvrez le laboratoire et calculez la précision actuelle.",
+          "Écrivez en français la condition des deux nouvelles règles."
+        ]
+      }
   ],
   "resources": [
     {

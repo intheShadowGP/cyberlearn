@@ -26,6 +26,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "labo-mail-headers": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Spoofed From, foreign envelope, external Reply-To, failing DMARC.",
+            "Short message: do not reply or pay, report if any action was taken, contact to reach."
+          ]
+        }
+      ]
     }
   }
 };

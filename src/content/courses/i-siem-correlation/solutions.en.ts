@@ -26,6 +26,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "labo-siem-tuning": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Current precision: 1/6.",
+            "Failures then success from outside; one source towards many accounts."
+          ]
+        }
+      ]
     }
   }
 };

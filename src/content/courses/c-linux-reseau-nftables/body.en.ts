@@ -249,7 +249,23 @@ const content: Omit<CourseBody, 'questions'> = {
         "Say where to put it.",
         "Describe the test."
       ]
-    }
+    },
+      {
+        "id": "labo-nftables-review",
+        "kind": "analysis",
+        "title": "Reading an nftables ruleset",
+        "labId": "nftables-review-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "A ruleset accepts more than intended: find out why without running it."
+          }
+        ],
+        "steps": [
+          "Open the lab and evaluate every test packet.",
+          "Rewrite the corrected chain and the list of negative tests."
+        ]
+      }
   ],
   "resources": [
     {

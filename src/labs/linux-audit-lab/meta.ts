@@ -11,7 +11,7 @@ export const meta: LabMeta = {
   context:
     "Le serveur web srv-web01 d'une PME présente des signes d'activité anormale. Vous disposez d'un accès en lecture avec le compte alice. Votre mission : repérer les chemins d'élévation de privilèges et les traces d'une éventuelle compromission, sans rien modifier.",
   objective: 'Identifier les mauvaises configurations menant à root et les indicateurs de compromission.',
-  relatedCourses: ['c-linux-permissions'],
+  relatedCourses: ['c-linux-securite-avancee', 'c-linux-permissions'],
   steps: [
     'Vérifier votre identité et vos droits (id, sudo -l).',
     'Examiner les comptes (/etc/passwd) et les tâches planifiées (/etc/crontab).',

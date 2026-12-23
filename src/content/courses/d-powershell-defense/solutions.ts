@@ -30,6 +30,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "labo-powershell-logging": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Téléchargement, dépôt, persistance, recherche de documents.",
+            "Contrôle d’application, mode de langage contraint, filtrage des sorties réseau."
+          ]
+        }
+      ]
     }
   }
 };
