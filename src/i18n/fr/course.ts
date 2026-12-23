@@ -40,7 +40,7 @@ export const course = {
   'course.verif.revised': 'Contenu rédigé ou révisé le {rev} ; liens des ressources vérifiés automatiquement le {links}.',
   'course.verif.versions': 'Référentiels : {list}.',
   'course.verif.evolving': 'Notions susceptibles d’évoluer : {list}.',
-  'course.verif.note': 'Aucune relecture par un expert tiers n’est revendiquée. Signalez toute erreur via le dépôt du projet.',
+  'course.verif.note': 'La relecture par des professionnels est en cours. Signalez toute erreur via le dépôt du projet.',
   'course.resources': 'Ressources complémentaires',
   'course.validated.msg': 'Cours validé et enregistré dans votre progression.',
   'course.validated.unlocked': ' Contenu débloqué : {list}.',

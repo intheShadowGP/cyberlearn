@@ -42,7 +42,7 @@ export const course: Record<keyof typeof frCourse, string> = {
   'course.verif.revised': 'Content written or revised on {rev}; resource links checked automatically on {links}.',
   'course.verif.versions': 'Reference documents: {list}.',
   'course.verif.evolving': 'Notions likely to change: {list}.',
-  'course.verif.note': 'No review by a third-party expert is claimed. Report any error through the project repository.',
+  'course.verif.note': 'Review by professionals is in progress. Report any error through the project repository.',
   'course.resources': 'Additional resources',
   'course.validated.msg': 'Course passed and saved in your progress.',
   'course.validated.unlocked': ' Unlocked content: {list}.',
