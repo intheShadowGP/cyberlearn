@@ -157,6 +157,15 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
     'defense': ['ad-q28', 'ad-q16'],
     'chemins': ['ad-q33', 'ad-q2'],
   },
+  'd-powershell-defense': {
+    'objets': ['d-ps-q1', 'd-ps-q3'],
+    'inventaire': ['d-ps-q7', 'd-ps-q8'],
+    'politique': ['d-ps-q11', 'd-ps-q12'],
+    'journaliser': ['d-ps-q30', 'd-ps-q16'],
+    'ecrire': ['d-ps-q22', 'd-ps-q20'],
+    'methode': ['d-ps-q25', 'd-ps-q24'],
+    'lire': ['d-ps-q33', 'd-ps-q34'],
+  },
   'd-windows-defense-avancee': {
     'menace': ['dwd-q2', 'dwd-q1'],
     'durcissement': ['dwd-q8', 'dwd-q12'],

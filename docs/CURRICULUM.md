@@ -11,8 +11,8 @@
 | Disciplines avec au moins un cours | 19 |
 | Sujets cartographiés | 466 |
 | Sujets abordés dans au moins un cours (déclaratif) | 466 |
-| Cours complets | 119 |
-| Questions de cours (avec correction) | 4890 |
+| Cours complets | 120 |
+| Questions de cours (avec correction) | 4930 |
 | Laboratoires | 43 |
 | Parcours | 13 |
 | Évaluations transversales, examens blancs et finaux | 38 |
@@ -25,7 +25,7 @@
 | A. Fondamentaux de l'informatique | 5 | 1, 2, 3, 4 | 16 / 16 |
 | B. Réseaux informatiques | 7 | 1, 2, 3, 4 | 36 / 36 |
 | C. Linux | 6 | 1, 2, 3, 4 | 22 / 22 |
-| D. Windows et Windows Server | 5 | 1, 2, 3, 4 | 25 / 25 |
+| D. Windows et Windows Server | 6 | 1, 2, 3, 4 | 25 / 25 |
 | E. Cryptographie | 6 | 1, 2, 3, 4 | 25 / 25 |
 | F. Sécurité Web | 5 | 1, 2, 3, 4 | 27 / 27 |
 | G. Programmation et sécurité du code | 6 | 1, 2, 3, 4 | 23 / 23 |
@@ -65,6 +65,7 @@
 | Linux : services, journaux, audit et confinement (`c-systemd-journaux-confinement`) | C | 3 · Avancé | 110 min | 8 | 43 | 3 | 5 |
 | Linux avancé : durcissement du noyau, intégrité, chaîne d’approvisionnement et investigation (`c-linux-securite-avancee`) | C | 4 · Expert | 150 min | 6 | 40 | 3 | 7 |
 | Windows : bien comprendre son poste, ses comptes et ses protections (`d-windows-fondamentaux`) | D | 1 · Débutant | 100 min | 6 | 40 | 3 | 5 |
+| PowerShell pour le défenseur (`d-powershell-defense`) | D | 2 · Intermédiaire | 70 min | 7 | 40 | 2 | 4 |
 | Windows : durcissement du poste de travail et journalisation (`d-windows-poste-durcissement`) | D | 2 · Intermédiaire | 120 min | 6 | 40 | 3 | 7 |
 | Active Directory : Kerberos, NTLM et attaques sur l’authentification (`d-ad-authentification`) | D | 3 · Avancé | 125 min | 6 | 40 | 3 | 5 |
 | Windows Server : services d’infrastructure, PKI et durcissement (`d-windows-server-pki-durcissement`) | D | 3 · Avancé | 130 min | 6 | 40 | 3 | 6 |

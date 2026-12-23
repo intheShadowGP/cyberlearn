@@ -124,4 +124,5 @@ export const VERIFICATION_EN: Record<string, { versions: string[]; evolving: str
   'i-reponse-hameconnage': { versions: ["RFC 7489","RFC 8601","MITRE ATT&CK (T1566)"], evolving: ["Message removal and session revocation features depending on the mail platform"] },
   'j-forensique-windows': { versions: ["RFC 3227","NIST SP 800-86"], evolving: ["Behaviour of Prefetch, Amcache and Shimcache across Windows versions"] },
   'k-rancongiciel-preparation': { versions: ["NIST SP 800-61 Rev. 3","MITRE ATT&CK (T1486)"], evolving: ["Methods of active groups and legal notification duties"] },
+  'd-powershell-defense': { versions: ["Windows PowerShell 5.1","PowerShell 7"], evolving: ["Name and features of Windows application control; availability of PowerShell 2.0"] },
 };

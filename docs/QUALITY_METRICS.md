@@ -7,15 +7,15 @@
 
 | Mesure | Valeur |
 | --- | --- |
-| Cours | 119 |
+| Cours | 120 |
 | Mots de leçon, médiane (FR) | 1746 |
 | Mots de leçon, minimum / maximum (FR) | 1001 / 2613 |
-| Cours de moins de 1 500 mots (FR) | 13 |
+| Cours de moins de 1 500 mots (FR) | 14 |
 | Rapport mots EN / FR, minimum – maximum | 0.79 – 0.94 |
 | Cours avec au moins un exercice lié à un laboratoire | 36 |
 | Cours sans aucune ressource externe HTTPS | 0 |
 | Questions à choix avec « pourquoi c’est faux » (moyenne des cours) | 100 % |
-| Explications de mauvaises réponses creuses (« Sans rapport. », « Ce n’est pas son rôle. »), sur le total (FR) | 0 sur 8386 |
+| Explications de mauvaises réponses creuses (« Sans rapport. », « Ce n’est pas son rôle. »), sur le total (FR) | 0 sur 8461 |
 | Paires de questions quasi identiques entre cours (similarité ≥ 0,5) | 22 |
 
 ## Par cours
@@ -41,6 +41,7 @@
 | `c-systemd-journaux-confinement` | C | 3 | 8 | 1756 | 1591 | 3 | 0 | 5 | 5 | 43 | U21 VF7 M5 C6 O4 | 100 % | 5 |
 | `c-linux-securite-avancee` | C | 4 | 6 | 2503 | 2240 | 3 | 1 | 7 | 7 | 40 | U18 C5 VF7 M6 O4 | 100 % | 6 |
 | `d-windows-fondamentaux` | D | 1 | 6 | 1736 | 1547 | 3 | 1 | 5 | 5 | 40 | U18 VF8 C7 M5 O2 | 100 % | 6 |
+| `d-powershell-defense` | D | 2 | 7 | 1024 | 865 | 2 | 0 | 4 | 4 | 40 | U23 VF8 C4 M3 O2 | 100 % | 5 |
 | `d-windows-poste-durcissement` | D | 2 | 6 | 2054 | 1809 | 3 | 1 | 7 | 7 | 40 | U17 VF7 C6 M6 O4 | 100 % | 5 |
 | `d-ad-authentification` | D | 3 | 6 | 2006 | 1742 | 3 | 1 | 5 | 5 | 40 | U18 VF7 C7 M5 O3 | 100 % | 5 |
 | `d-windows-server-pki-durcissement` | D | 3 | 6 | 2189 | 1880 | 3 | 0 | 6 | 6 | 40 | U16 VF9 M7 C5 O3 | 100 % | 5 |
