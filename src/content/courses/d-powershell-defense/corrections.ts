@@ -75,8 +75,8 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "Ces trois points touchent aux droits, à la persistance et à l’exposition. Relevez-les à la même fréquence.",
       "whyWrong": {
-        "b": "Sans intérêt de sécurité.",
-        "d": "Ce réglage ne change aucun risque."
+        "b": "Intrusif et hors du besoin d’un inventaire.",
+        "d": "Leur contenu n’est pas un inventaire système."
       }
     },
     "d-ps-q9": {
@@ -118,7 +118,7 @@ export const corrections: CourseCorrections = {
       "whyWrong": {
         "d": "Elle se contourne facilement.",
         "b": "Le moteur reste accessible autrement.",
-        "a": "L’apparence ne restreint rien."
+        "a": "Le programme reste exécutable autrement."
       }
     },
     "d-ps-q14": {
@@ -131,7 +131,7 @@ export const corrections: CourseCorrections = {
       "correct": "c",
       "explanation": "Même un code encodé apparaît une fois décodé pour être exécuté. L’événement associé porte le numéro 4104.",
       "whyWrong": {
-        "d": "Les touches pressées hors des scripts ne sont pas consignées.",
+        "d": "Elle consigne le contenu du code, pas son seul nom.",
         "a": "Aucune capture d’écran.",
         "b": "Les mises à jour ont leur journal."
       }
@@ -141,7 +141,7 @@ export const corrections: CourseCorrections = {
       "correct": "a",
       "explanation": "Un mot de passe passé en clair dans une commande y figure. Limitez qui peut les lire.",
       "whyWrong": {
-        "c": "Aucun effet sur l’écran.",
+        "c": "Le journal d’événements restreint son écriture.",
         "b": "La journalisation ne supprime rien.",
         "d": "Elle ne touche pas à la protection."
       }
@@ -224,7 +224,7 @@ export const corrections: CourseCorrections = {
     "d-ps-q25": {
       "type": "single",
       "correct": "c",
-      "explanation": "Invoke-Command renvoie des objets qui indiquent leur machine d’origine.",
+      "explanation": "Invoke-Command renvoie des objets qui indiquent leur machine d’origine. Le nom figure dans la propriété PSComputerName.",
       "whyWrong": {
         "b": "Elle ouvre un élément avec son programme.",
         "a": "Elle démarre un programme.",
@@ -234,7 +234,7 @@ export const corrections: CourseCorrections = {
     "d-ps-q26": {
       "type": "truefalse",
       "correct": true,
-      "explanation": "Ce canal sert aussi aux déplacements latéraux d’un intrus. Le nom figure dans la propriété PSComputerName."
+      "explanation": "Ce canal sert aussi aux déplacements latéraux d’un intrus. Relisez ces journaux régulièrement et alertez sur l’inhabituel."
     },
     "d-ps-q27": {
       "type": "open",
@@ -269,7 +269,7 @@ export const corrections: CourseCorrections = {
     "d-ps-q30": {
       "type": "truefalse",
       "correct": false,
-      "explanation": "Le code est consigné au moment de son exécution, donc après décodage. Activez la journalisation sur les cibles aussi."
+      "explanation": "Le code est consigné au moment de son exécution, donc après décodage. Activez ce réglage sur tous les postes et serveurs concernés."
     },
     "d-ps-q31": {
       "type": "single",

@@ -34,7 +34,7 @@ export const corrections: CourseCorrections = {
       "explanation": "Scope, hours and stop conditions frame the work and protect both parties.",
       "whyWrong": {
         "d": "Of no use to frame a test.",
-        "e": "Presentation sets no limit."
+        "e": "A result is not set before testing."
       }
     },
     "h-osint-q4": {
@@ -164,13 +164,13 @@ export const corrections: CourseCorrections = {
       "whyWrong": {
         "d": "That is the content itself.",
         "b": "It does not describe a file.",
-        "a": "It is not part of the document."
+        "a": "It concerns transmission, not the document."
       }
     },
     "h-osint-q19": {
       "type": "single",
       "correct": "a",
-      "explanation": "An exposed secret is compromised; trying it would be unauthorised access without a mandate.",
+      "explanation": "An exposed secret is compromised; trying it would be unauthorised access without a mandate. Warn the agreed contact without waiting.",
       "whyWrong": {
         "b": "That uses access without consent.",
         "c": "No purpose justifies it.",
@@ -180,7 +180,7 @@ export const corrections: CourseCorrections = {
     "h-osint-q20": {
       "type": "truefalse",
       "correct": true,
-      "explanation": "Requested skills often indicate products and versions. Warn the agreed contact without waiting."
+      "explanation": "Requested skills often indicate products and versions. Review job adverts before publication to limit the details."
     },
     "h-osint-q21": {
       "type": "single",
@@ -267,7 +267,7 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "Source, date and confidence allow verification and decision.",
       "whyWrong": {
-        "e": "No effect on reliability.",
+        "e": "Guessing a secret is outside reconnaissance.",
         "b": "Information foreign to the finding."
       }
     },
@@ -385,7 +385,7 @@ export const corrections: CourseCorrections = {
       "explanation": "What is removed before going online can never be collected by an outsider.",
       "whyWrong": {
         "b": "Size removes no information.",
-        "d": "A logo does not hold those details."
+        "d": "A picture can keep metadata and visible details."
       }
     }
   },

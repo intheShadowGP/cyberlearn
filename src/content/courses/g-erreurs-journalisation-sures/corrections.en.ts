@@ -51,7 +51,7 @@ export const corrections: CourseCorrections = {
       "whyWrong": {
         "a": "Haste pushes towards opening everything.",
         "c": "The damage would already be done.",
-        "d": "That event has nothing to do with code."
+        "d": "The failure may happen well before then."
       }
     },
     "g-err-q7": {
@@ -235,7 +235,7 @@ export const corrections: CourseCorrections = {
       "correct": "b",
       "explanation": "A structured formatter escapes newlines and keeps the data within its field.",
       "whyWrong": {
-        "c": "The newline would remain.",
+        "c": "A line break fits within the first hundred.",
         "d": "That neutralises nothing.",
         "a": "The useful information would be lost."
       }
@@ -254,7 +254,7 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "Refusal, discretion and a trace are the three expected effects. Automate this check in the test pipeline.",
       "whyWrong": {
-        "e": "An effect with no security meaning.",
+        "e": "That would leak internal information.",
         "b": "A handled outage needs no restart."
       }
     },

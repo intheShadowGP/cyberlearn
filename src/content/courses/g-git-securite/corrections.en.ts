@@ -211,7 +211,7 @@ export const corrections: CourseCorrections = {
       "whyWrong": {
         "c": "No security effect.",
         "d": "That is a performance matter.",
-        "a": "Purely cosmetic for logs."
+        "a": "Pagination does not protect someone else’s invoice."
       }
     },
     "g-git-q24": {
@@ -228,7 +228,7 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "A name almost identical to a well-known library is a common trick.",
       "whyWrong": {
-        "a": "This visual detail says nothing about the safety of the shipped code.",
+        "a": "Popularity proves neither upkeep nor safety.",
         "d": "A logo tells nothing about a library’s safety."
       }
     },
@@ -245,7 +245,7 @@ export const corrections: CourseCorrections = {
     "g-git-q27": {
       "type": "single",
       "correct": "c",
-      "explanation": "On a leak, damage is limited in scope and time. This is why such runs are started without sensitive secrets.",
+      "explanation": "On a leak, damage is limited in scope and time. Also give it an expiry date that is as short as possible.",
       "whyWrong": {
         "d": "A leak would reach everything.",
         "a": "It would open the whole account.",
@@ -255,7 +255,7 @@ export const corrections: CourseCorrections = {
     "g-git-q28": {
       "type": "single",
       "correct": "a",
-      "explanation": "CI runs the provided scripts: with secrets present, a malicious contributor reads them.",
+      "explanation": "CI runs the provided scripts: with secrets present, a malicious contributor reads them. This is why such runs are started without sensitive secrets.",
       "whyWrong": {
         "c": "Duration is not the issue.",
         "d": "Results remain visible.",
@@ -265,12 +265,12 @@ export const corrections: CourseCorrections = {
     "g-git-q29": {
       "type": "truefalse",
       "correct": true,
-      "explanation": "Hence the value of pinning to an immutable identifier. Every departure should trigger this review without delay."
+      "explanation": "Hence the value of pinning to an immutable identifier. The full hash of a commit plays that role of fixed identifier."
     },
     "g-git-q30": {
       "type": "single",
       "correct": "d",
-      "explanation": "Unused access is risk with no benefit. It runs the steps described in the repository on every push.",
+      "explanation": "Unused access is risk with no benefit. Every departure should trigger this review without delay.",
       "whyWrong": {
         "b": "It remains usable meanwhile.",
         "a": "Each person needs their own credentials.",
@@ -282,7 +282,7 @@ export const corrections: CourseCorrections = {
       "accepted": [
         "CI"
       ],
-      "explanation": "CI stands for continuous integration. Cleaning the history never replaces that change."
+      "explanation": "CI stands for continuous integration. It runs the steps described in the repository on every push."
     },
     "g-git-q32": {
       "type": "open",
@@ -292,7 +292,7 @@ export const corrections: CourseCorrections = {
         "Explains history keeps it",
         "Proposes prevention"
       ],
-      "explanation": "A short exposure does not guarantee nobody copied it. Automated checks help without deciding in the reviewer’s place."
+      "explanation": "A short exposure does not guarantee nobody copied it. Cleaning the history never replaces that change."
     },
     "g-git-q33": {
       "type": "open",
@@ -302,7 +302,7 @@ export const corrections: CourseCorrections = {
         "Independent reviewer and checklist",
         "Link with branch rules or CI"
       ],
-      "explanation": "Review is worth the time and attention it is allowed. Time for review is part of the work to be planned."
+      "explanation": "Review is worth the time and attention it is allowed. Automated checks help without deciding in the reviewer’s place."
     },
     "g-git-q34": {
       "type": "single",
@@ -320,7 +320,7 @@ export const corrections: CourseCorrections = {
       "explanation": "Line details are already in the diff; the motivation is lost if not written down.",
       "whyWrong": {
         "b": "The diff already shows those details.",
-        "a": "It does not help understand the code.",
+        "a": "Duration does not help understand the change.",
         "d": "Of no use for maintenance."
       }
     },
@@ -369,7 +369,7 @@ export const corrections: CourseCorrections = {
       "whyWrong": {
         "d": "It follows every new release.",
         "c": "The branch advances with each commit.",
-        "a": "An image references no code."
+        "a": "A version tag can be moved."
       }
     }
   },

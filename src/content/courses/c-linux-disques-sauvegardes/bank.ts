@@ -524,13 +524,13 @@ export const bank: BankItem[] = [
     "o": [
       "La perte de données tolérable",
       "Le délai de reprise attendu",
-      "La couleur des étiquettes des disques",
+      "La marque et le modèle des disques",
       "La version du navigateur des utilisateurs"
     ],
     "k": 2,
     "e": "Perte tolérable (RPO) et délai de reprise (RTO) déterminent fréquence, supports et méthode de restauration.",
     "w": {
-      "2": "Sans effet sur le dimensionnement de la stratégie.",
+      "2": "Le matériel vient après les objectifs de reprise.",
       "3": "Ne renseigne ni sur la perte ni sur le délai acceptables."
     }
   },

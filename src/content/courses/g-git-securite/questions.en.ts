@@ -504,7 +504,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "No colour in the logs"
+        "text": "No pagination of the results"
       },
       {
         "id": "b",
@@ -540,7 +540,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "The colour of its logo"
+        "text": "Its position in popularity rankings only"
       },
       {
         "id": "b",
@@ -744,7 +744,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "The writer’s mood"
+        "text": "The time spent writing it"
       },
       {
         "id": "b",
@@ -853,7 +853,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "By a copy of its logo"
+        "text": "By its major version number"
       },
       {
         "id": "b",

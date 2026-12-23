@@ -48,7 +48,7 @@ export const corrections: CourseCorrections = {
       "explanation": "Without place, time and filter you know neither what the capture could see nor which events to relate it to.",
       "whyWrong": {
         "d": "No effect on interpretation.",
-        "c": "Says nothing about the traffic."
+        "c": "A sales figure does not describe the capture."
       }
     },
     "b-pkt-q6": {

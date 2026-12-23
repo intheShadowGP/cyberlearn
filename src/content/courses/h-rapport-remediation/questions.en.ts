@@ -147,7 +147,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "A title written entirely in capitals"
+        "text": "A long theoretical reminder about the flaw"
       }
     ]
   },
@@ -301,7 +301,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Handle them at random as the mood takes you"
+        "text": "Handle them in order of discovery"
       },
       {
         "id": "b",
@@ -557,7 +557,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "A favourite colour"
+        "text": "The time spent testing"
       },
       {
         "id": "c",

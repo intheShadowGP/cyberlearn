@@ -112,7 +112,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "La couleur du câble raccordé"
+        "text": "Le débit annoncé par le fournisseur"
       },
       {
         "id": "d",

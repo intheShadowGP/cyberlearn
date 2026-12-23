@@ -140,10 +140,10 @@ export const bank: BankItem[] = [
     ],
     "p": "Quel type de connexion désigne le Bureau à distance dans un 4624 ?",
     "o": [
-      "10",
-      "La connexion de type 2, ouverte au clavier",
-      "3",
-      "5"
+      "Type 10",
+      "Type 2",
+      "Type 3",
+      "Type 5"
     ],
     "e": "Le type 10 correspond à une session interactive à distance. Relevez aussi l’adresse source de l’événement.",
     "w": {
@@ -336,7 +336,7 @@ export const bank: BankItem[] = [
       "Celui de l’analyste, sans le dire",
       "Aucun, seules les dates comptent"
     ],
-    "e": "Sans référence unique, l’ordre des événements devient faux. L’outil se configure avant l’incident, pas après.",
+    "e": "Sans référence unique, l’ordre des événements devient faux. Notez dans le rapport le fuseau de référence retenu.",
     "w": {
       "1": "Les heures ne seraient pas comparables.",
       "2": "Le lecteur ne pourrait pas vérifier.",
@@ -353,11 +353,11 @@ export const bank: BankItem[] = [
     "p": "Deux jeux de dates d’un fichier dans la MFT se contredisent nettement. Que faire ?",
     "o": [
       "Examiner une possible falsification et recouper",
-      "Celui propre à chaque source, sans rien convertir",
+      "Garder la date qui arrange le scénario",
       "Supprimer le fichier de l’analyse",
       "Conclure que le disque est défectueux"
     ],
-    "e": "L’écart est un indice, mais des opérations légitimes peuvent aussi en produire.",
+    "e": "L’écart est un indice, mais des opérations légitimes peuvent aussi en produire. On écrit alors les deux valeurs et leur source.",
     "w": {
       "1": "On fabriquerait une conclusion.",
       "2": "Un élément important serait ignoré.",
@@ -402,7 +402,7 @@ export const bank: BankItem[] = [
       "Une erreur à masquer dans le rapport",
       "La fin certaine de l’intrusion"
     ],
-    "e": "Il peut venir d’un journal effacé ou d’une source manquante. On écrit alors les deux valeurs et leur source.",
+    "e": "Il peut venir d’un journal effacé ou d’une source manquante. Indiquez la période concernée et les sources manquantes.",
     "w": {
       "1": "L’absence de trace ne prouve rien.",
       "2": "Le lecteur doit connaître la limite.",
@@ -464,13 +464,13 @@ export const bank: BankItem[] = [
       "Les outils et leurs versions",
       "Les filtres employés",
       "Le mobilier du bureau",
-      "L’humeur de l’analyste"
+      "La conclusion attendue"
     ],
     "k": 3,
     "e": "La reproductibilité repose sur des informations précises. Joignez-les en annexe du rapport.",
     "w": {
       "3": "Sans effet sur le résultat.",
-      "4": "Cela ne se reproduit pas."
+      "4": "La connaître d’avance biaiserait l’analyse."
     }
   },
   {
@@ -768,13 +768,13 @@ export const bank: BankItem[] = [
     "p": "Que regarder pour juger un service nouvellement installé ?",
     "o": [
       "Son chemin, son compte et sa date",
-      "La couleur de son icône",
+      "Son nom affiché uniquement",
       "La longueur de son nom seul",
       "Le nombre d’écrans du poste"
     ],
     "e": "Un chemin inhabituel et un compte très privilégié sont des signaux forts.",
     "w": {
-      "1": "Sans valeur pour l’enquête.",
+      "1": "Un nom s’imite et ne suffit pas à juger.",
       "2": "Un nom ne suffit pas à juger.",
       "3": "Le matériel d’affichage est sans lien."
     }

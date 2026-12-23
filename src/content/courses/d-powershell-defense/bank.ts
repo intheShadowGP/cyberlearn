@@ -142,14 +142,14 @@ export const bank: BankItem[] = [
       "Les administrateurs locaux",
       "Les tâches planifiées",
       "Les programmes à l’écoute",
-      "Les fonds d’écran",
-      "Le volume des haut-parleurs"
+      "L’historique de navigation de chacun",
+      "Les documents personnels"
     ],
     "k": 3,
     "e": "Ces trois points touchent aux droits, à la persistance et à l’exposition. Relevez-les à la même fréquence.",
     "w": {
-      "3": "Sans intérêt de sécurité.",
-      "4": "Ce réglage ne change aucun risque."
+      "3": "Intrusif et hors du besoin d’un inventaire.",
+      "4": "Leur contenu n’est pas un inventaire système."
     }
   },
   {
@@ -230,13 +230,13 @@ export const bank: BankItem[] = [
       "Par un contrôle d’application",
       "Par la seule stratégie d’exécution",
       "En renommant powershell.exe",
-      "En changeant la couleur de la console"
+      "En supprimant le raccourci du menu"
     ],
     "e": "App Control ou AppLocker décident ce qui peut s’exécuter et imposent le langage contraint.",
     "w": {
       "1": "Elle se contourne facilement.",
       "2": "Le moteur reste accessible autrement.",
-      "3": "L’apparence ne restreint rien."
+      "3": "Le programme reste exécutable autrement."
     }
   },
   {
@@ -260,13 +260,13 @@ export const bank: BankItem[] = [
     "p": "Qu’enregistre la journalisation des blocs de script ?",
     "o": [
       "Le code réellement exécuté",
-      "Les frappes de tout le clavier",
+      "Uniquement le nom des scripts lancés",
       "Les images des fenêtres ouvertes",
       "La liste des mises à jour"
     ],
     "e": "Même un code encodé apparaît une fois décodé pour être exécuté. L’événement associé porte le numéro 4104.",
     "w": {
-      "1": "Les touches pressées hors des scripts ne sont pas consignées.",
+      "1": "Elle consigne le contenu du code, pas son seul nom.",
       "2": "Aucune capture d’écran.",
       "3": "Les mises à jour ont leur journal."
     }
@@ -281,13 +281,13 @@ export const bank: BankItem[] = [
     "p": "Pourquoi protéger les journaux PowerShell ?",
     "o": [
       "Ils peuvent contenir des secrets tapés",
-      "Ils ralentissent l’affichage de l’écran de veille",
+      "Ils sont modifiables par tous par défaut",
       "Ils suppriment les fichiers lus",
       "Ils désactivent l’antivirus"
     ],
     "e": "Un mot de passe passé en clair dans une commande y figure. Limitez qui peut les lire.",
     "w": {
-      "1": "Aucun effet sur l’écran.",
+      "1": "Le journal d’événements restreint son écriture.",
       "2": "La journalisation ne supprime rien.",
       "3": "Elle ne touche pas à la protection."
     }
@@ -401,7 +401,7 @@ export const bank: BankItem[] = [
     "o": [
       "Une liste de commandes permises à un rôle",
       "Les droits complets pour toute l’équipe de support",
-      "La suppression des journaux",
+      "La suppression des journaux ensuite",
       "Un antivirus supplémentaire"
     ],
     "e": "La personne réalise sa tâche sans devenir administratrice. Les commandes non listées sont refusées.",
@@ -458,7 +458,7 @@ export const bank: BankItem[] = [
       "Start-Process",
       "Get-Item"
     ],
-    "e": "Invoke-Command renvoie des objets qui indiquent leur machine d’origine.",
+    "e": "Invoke-Command renvoie des objets qui indiquent leur machine d’origine. Le nom figure dans la propriété PSComputerName.",
     "w": {
       "1": "Elle ouvre un élément avec son programme.",
       "2": "Elle démarre un programme.",
@@ -475,7 +475,7 @@ export const bank: BankItem[] = [
     ],
     "p": "La gestion à distance doit être limitée aux postes d’administration et journalisée.",
     "v": true,
-    "e": "Ce canal sert aussi aux déplacements latéraux d’un intrus. Le nom figure dans la propriété PSComputerName."
+    "e": "Ce canal sert aussi aux déplacements latéraux d’un intrus. Relisez ces journaux régulièrement et alertez sur l’inhabituel."
   },
   {
     "id": "d-ps-q27",
@@ -542,7 +542,7 @@ export const bank: BankItem[] = [
     ],
     "p": "Une commande encodée reste invisible même avec la journalisation des blocs de script.",
     "v": false,
-    "e": "Le code est consigné au moment de son exécution, donc après décodage. Activez la journalisation sur les cibles aussi."
+    "e": "Le code est consigné au moment de son exécution, donc après décodage. Activez ce réglage sur tous les postes et serveurs concernés."
   },
   {
     "id": "d-ps-q31",

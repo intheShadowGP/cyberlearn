@@ -524,13 +524,13 @@ export const bank: BankItem[] = [
     "o": [
       "The tolerable data loss",
       "The expected recovery time",
-      "The colour of the disk labels",
+      "The make and model of the disks",
       "The users’ browser version"
     ],
     "k": 2,
     "e": "Tolerable loss (RPO) and recovery time (RTO) determine frequency, media and restore method.",
     "w": {
-      "2": "No effect on how the strategy is sized.",
+      "2": "Hardware comes after the recovery objectives.",
       "3": "Says nothing about acceptable loss or delay."
     }
   },

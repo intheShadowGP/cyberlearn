@@ -171,7 +171,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Wallpapers"
+        "text": "Everyone’s browsing history"
       },
       {
         "id": "c",
@@ -179,7 +179,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Speaker volume"
+        "text": "Personal documents"
       },
       {
         "id": "e",
@@ -270,7 +270,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "By changing the console colour"
+        "text": "By removing the menu shortcut"
       },
       {
         "id": "b",
@@ -318,7 +318,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Every keystroke of the keyboard"
+        "text": "Only the names of the scripts started"
       }
     ]
   },
@@ -341,7 +341,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "They slow down the screensaver display"
+        "text": "Anyone can edit them by default"
       },
       {
         "id": "d",
@@ -489,7 +489,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Removal of every one of the logs"
+        "text": "Clearing the logs afterwards"
       },
       {
         "id": "d",

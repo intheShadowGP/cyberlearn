@@ -77,7 +77,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "La liste des fonds d’écran installés"
+        "text": "La liste des paquets logiciels installés"
       },
       {
         "id": "b",
@@ -698,7 +698,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "La couleur de l’invite de commande"
+        "text": "Le fichier de règles a changé de date"
       },
       {
         "id": "e",

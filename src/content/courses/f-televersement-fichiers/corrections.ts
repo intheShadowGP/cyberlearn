@@ -10,7 +10,7 @@ export const corrections: CourseCorrections = {
       "explanation": "Un fichier interprété comme un script donne à son auteur la main sur le serveur.",
       "whyWrong": {
         "c": "La gêne reste sans conséquence de sécurité.",
-        "b": "L’apparence ne permet aucune attaque.",
+        "b": "La gêne n’ouvre aucun accès au serveur.",
         "d": "La lisibilité ne compromet rien."
       }
     },
@@ -23,8 +23,8 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "Disponibilité, navigateur des victimes et intégrité des fichiers sont concernés.",
       "whyWrong": {
-        "e": "Aucun lien avec le fichier reçu.",
-        "c": "Un tarif ne dépend pas d’un dépôt."
+        "e": "Un dépôt n’agit pas sur le certificat.",
+        "c": "Recevoir un fichier ne modifie pas le DNS."
       }
     },
     "f-upload-q3": {
@@ -94,8 +94,8 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "Plusieurs vérifications indépendantes compensent les limites de chacune.",
       "whyWrong": {
-        "c": "Elle ne dit rien du danger.",
-        "a": "Aucun programme ne tire un contrôle fiable d’un état d’esprit."
+        "c": "Il est choisi par l’expéditeur et ne prouve rien.",
+        "a": "La valeur est falsifiable par le client."
       }
     },
     "f-upload-q11": {
@@ -345,7 +345,7 @@ export const corrections: CourseCorrections = {
       "whyWrong": {
         "b": "Le fichier resterait diffusé.",
         "d": "La mesure serait sans proportion.",
-        "c": "L’apparence ne retire rien."
+        "c": "Le contenu resterait accessible à sa nouvelle adresse."
       }
     },
     "f-upload-q39": {

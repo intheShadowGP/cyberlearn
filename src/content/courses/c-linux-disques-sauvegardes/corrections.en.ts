@@ -261,7 +261,7 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "Tolerable loss (RPO) and recovery time (RTO) determine frequency, media and restore method.",
       "whyWrong": {
-        "a": "No effect on how the strategy is sized.",
+        "a": "Hardware comes after the recovery objectives.",
         "d": "Says nothing about acceptable loss or delay."
       }
     },

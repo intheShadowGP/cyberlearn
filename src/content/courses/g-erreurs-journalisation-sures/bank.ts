@@ -98,13 +98,13 @@ export const bank: BankItem[] = [
       "Dès la conception de la fonction",
       "Au moment précis où la panne finit par survenir",
       "Après la première fuite de données",
-      "Lors du prochain changement de logo"
+      "Lors de la prochaine montée de version"
     ],
     "e": "Un choix réfléchi se code et se teste ; un choix sous pression tend à ouvrir.",
     "w": {
       "1": "La précipitation pousse à tout ouvrir.",
       "2": "Le dommage serait déjà fait.",
-      "3": "Cet événement ne concerne pas le code."
+      "3": "La panne peut survenir bien avant."
     }
   },
   {
@@ -476,13 +476,13 @@ export const bank: BankItem[] = [
     "p": "Comment empêcher une entrée utilisateur de casser le format du journal ?",
     "o": [
       "Échapper ou retirer les caractères de contrôle",
-      "Écrire toute l’entrée de l’utilisateur en majuscules",
+      "Tronquer toute entrée à cent caractères",
       "Ajouter un espace à la fin",
       "Ne garder que la première lettre"
     ],
     "e": "Un formateur structuré échappe les retours à la ligne et garde la donnée dans son champ.",
     "w": {
-      "1": "Le retour à la ligne resterait.",
+      "1": "Un retour à la ligne tient dans les cent premiers.",
       "2": "Cela ne neutralise rien.",
       "3": "L’information utile serait perdue."
     }
@@ -510,13 +510,13 @@ export const bank: BankItem[] = [
       "L’accès est refusé",
       "La réponse ne révèle rien d’interne",
       "Une trace sans secret existe",
-      "L’écran change de couleur",
+      "Le détail de l’erreur est affiché",
       "Le serveur redémarre aussitôt"
     ],
     "k": 3,
     "e": "Refus, discrétion et trace sont les trois effets attendus. Automatisez ce contrôle dans la chaîne de tests.",
     "w": {
-      "3": "Effet sans rapport avec la sécurité.",
+      "3": "Ce serait une fuite d’informations internes.",
       "4": "Une panne gérée n’exige pas de redémarrage."
     }
   },

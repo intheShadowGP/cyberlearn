@@ -57,7 +57,7 @@ export const corrections: CourseCorrections = {
       "correct": "c",
       "explanation": "Another person can redo the steps and observe the same result.",
       "whyWrong": {
-        "d": "Formatting proves nothing.",
+        "d": "Theory does not show the site is affected.",
         "b": "A tool can be wrong.",
         "a": "A rating provides no evidence."
       }
@@ -128,7 +128,7 @@ export const corrections: CourseCorrections = {
       "correct": "d",
       "explanation": "Exposure and data sensitivity raise real impact. Write that reason next to the rating.",
       "whyWrong": {
-        "a": "Prioritisation must be reasoned.",
+        "a": "Discovery date measures no risk.",
         "c": "Being hidden does not make it worse.",
         "b": "The base score will not move."
       }
@@ -237,7 +237,7 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "Without owner or date, a finding does not move. The tracking table then becomes readable by all.",
       "whyWrong": {
-        "b": "Of no use for steering.",
+        "b": "It does not help track the fix.",
         "a": "Helps track nothing."
       }
     },

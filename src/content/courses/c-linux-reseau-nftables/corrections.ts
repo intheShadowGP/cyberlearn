@@ -35,7 +35,7 @@ export const corrections: CourseCorrections = {
       "explanation": "Les règles ne font que traduire des besoins de communication identifiés. Elle sert aussi de référence lors des revues.",
       "whyWrong": {
         "b": "Le matériel ne dit rien des besoins.",
-        "a": "Aucun intérêt pour le filtrage.",
+        "a": "Un logiciel installé n’exige pas un flux ouvert.",
         "d": "Le coût n’ouvre ni ne ferme un flux."
       }
     },
@@ -235,7 +235,7 @@ export const corrections: CourseCorrections = {
     "c-nft-q26": {
       "type": "single",
       "correct": "a",
-      "explanation": "La limite protège le stockage tout en gardant un échantillon utile. Relevez sa valeur avant et après un essai.",
+      "explanation": "La limite protège le stockage tout en gardant un échantillon utile. Un échantillon limité suffit à voir la tendance des refus.",
       "whyWrong": {
         "b": "Elle ne change aucun verdict.",
         "d": "La journalisation est permise.",
@@ -283,7 +283,7 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "Fonctionnement, fermeture et persistance couvrent l’essentiel. Ajoutez un essai depuis IPv6 si la machine en a une.",
       "whyWrong": {
-        "d": "Sans effet sur le filtrage.",
+        "d": "Une date ne prouve pas l’effet des règles.",
         "b": "N’apporte aucune vérification."
       }
     },

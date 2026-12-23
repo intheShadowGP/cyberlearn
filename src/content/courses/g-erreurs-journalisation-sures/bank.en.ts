@@ -98,13 +98,13 @@ export const bank: BankItem[] = [
       "When the function is designed",
       "At the very moment the outage finally happens",
       "After the first data leak",
-      "At the next logo change"
+      "At the next version upgrade"
     ],
     "e": "A considered choice is coded and tested; a choice under pressure tends to open up.",
     "w": {
       "1": "Haste pushes towards opening everything.",
       "2": "The damage would already be done.",
-      "3": "That event has nothing to do with code."
+      "3": "The failure may happen well before then."
     }
   },
   {
@@ -473,13 +473,13 @@ export const bank: BankItem[] = [
     "p": "How do you stop user input breaking the log format?",
     "o": [
       "Escape or strip control characters",
-      "Write the whole user input in capital letters",
+      "Cut every input to one hundred characters",
       "Add a space at the end",
       "Keep only the first letter"
     ],
     "e": "A structured formatter escapes newlines and keeps the data within its field.",
     "w": {
-      "1": "The newline would remain.",
+      "1": "A line break fits within the first hundred.",
       "2": "That neutralises nothing.",
       "3": "The useful information would be lost."
     }
@@ -507,13 +507,13 @@ export const bank: BankItem[] = [
       "Access is refused",
       "The response reveals nothing internal",
       "A log entry without secrets exists",
-      "The screen changes colour",
+      "The error details are displayed",
       "The server restarts at once"
     ],
     "k": 3,
     "e": "Refusal, discretion and a trace are the three expected effects. Automate this check in the test pipeline.",
     "w": {
-      "3": "An effect with no security meaning.",
+      "3": "That would leak internal information.",
       "4": "A handled outage needs no restart."
     }
   },

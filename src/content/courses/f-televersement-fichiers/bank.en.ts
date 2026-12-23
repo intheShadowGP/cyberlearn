@@ -12,13 +12,13 @@ export const bank: BankItem[] = [
     "o": [
       "Execution of the file by the server",
       "A slight delay in displaying the page",
-      "A badly chosen font in the interface",
+      "An upload wrongly refused to a member",
       "A file name that is too long to read"
     ],
     "e": "A file interpreted as a script hands its author control of the server.",
     "w": {
       "1": "The annoyance has no security consequence.",
-      "2": "Appearance enables no attack at all.",
+      "2": "The annoyance opens no access to the server.",
       "3": "Readability compromises nothing."
     }
   },
@@ -34,14 +34,14 @@ export const bank: BankItem[] = [
       "Filling the disk",
       "Script in another user’s browser",
       "Overwriting existing files",
-      "Wear of the server keyboard",
-      "A change in electricity prices"
+      "Expiry of the TLS certificate",
+      "A change of the site’s DNS record"
     ],
     "k": 3,
     "e": "Availability, victims’ browsers and file integrity are all at stake.",
     "w": {
-      "3": "No relation to the received file.",
-      "4": "A tariff does not depend on uploads."
+      "3": "An upload does not act on the certificate.",
+      "4": "Receiving a file does not change DNS."
     }
   },
   {
@@ -177,14 +177,14 @@ export const bank: BankItem[] = [
       "Allowed extension",
       "Content signature",
       "Maximum size",
-      "Dominant colour",
-      "Mood of the person pictured"
+      "Original file name",
+      "Type announced by the browser"
     ],
     "k": 3,
     "e": "Several independent checks make up for the limits of each one.",
     "w": {
-      "3": "It says nothing about danger.",
-      "4": "No program can derive a reliable check from a state of mind."
+      "3": "The sender chooses it, so it proves nothing.",
+      "4": "The client can forge that value."
     }
   },
   {
@@ -695,13 +695,13 @@ export const bank: BankItem[] = [
       "A fast takedown, caches included",
       "A wait until the next yearly audit",
       "The deletion of every single account",
-      "A change of the visual identity"
+      "Simply renaming the file"
     ],
     "e": "Copies may stay cached: you must know who acts and how to purge them.",
     "w": {
       "1": "The file would stay available.",
       "2": "The measure would be disproportionate.",
-      "3": "Appearance removes nothing."
+      "3": "The content would stay reachable at its new address."
     }
   },
   {

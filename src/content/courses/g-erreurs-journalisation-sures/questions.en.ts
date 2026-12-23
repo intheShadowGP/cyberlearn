@@ -125,7 +125,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "At the next logo change"
+        "text": "At the next version upgrade"
       }
     ]
   },
@@ -579,7 +579,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Write the whole user input in capital letters"
+        "text": "Cut every input to one hundred characters"
       },
       {
         "id": "d",
@@ -623,7 +623,7 @@ export const questions: Question[] = [
       },
       {
         "id": "e",
-        "text": "The screen changes colour"
+        "text": "The error details are displayed"
       }
     ]
   },

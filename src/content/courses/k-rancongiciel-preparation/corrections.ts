@@ -34,7 +34,7 @@ export const corrections: CourseCorrections = {
       "explanation": "Ces trois chemins reviennent régulièrement et se traitent par des mesures connues.",
       "whyWrong": {
         "a": "Il ne donne aucun accès.",
-        "e": "Une panne de piles n’ouvre rien."
+        "e": "C’est une étape de reprise, pas une porte d’entrée."
       }
     },
     "k-ransom-q4": {
@@ -47,7 +47,7 @@ export const corrections: CourseCorrections = {
       "correct": "d",
       "explanation": "Le mot de passe ne suffit plus à entrer. Préférez des méthodes résistantes à l’hameçonnage.",
       "whyWrong": {
-        "b": "Un message n’arrête aucune connexion.",
+        "b": "Elle se devine ou se vole comme un mot de passe.",
         "c": "Le service reste trouvé par balayage.",
         "a": "Cela n’authentifie personne."
       }
@@ -59,7 +59,7 @@ export const corrections: CourseCorrections = {
       "whyWrong": {
         "b": "Le filtrage de messagerie s’en charge.",
         "d": "Sans effet sur la politique de mots de passe.",
-        "a": "La facture électrique ne mesure aucune protection."
+        "a": "Le second facteur répond à ce risque."
       }
     },
     "k-ransom-q7": {
@@ -67,7 +67,7 @@ export const corrections: CourseCorrections = {
       "correct": "a",
       "explanation": "L’activité exposée se fait avec des droits ordinaires. Un compte à privilèges ne sert qu’à administrer.",
       "whyWrong": {
-        "b": "La vitesse ne change pas.",
+        "b": "La séparation ne filtre aucun courriel.",
         "c": "Les sauvegardes restent indispensables.",
         "d": "La séparation ne chiffre rien."
       }
@@ -82,9 +82,9 @@ export const corrections: CourseCorrections = {
       "correct": "c",
       "explanation": "La mesure ferme un chemin d’entrée réel et fréquent. Commencez par ce qui ouvre la porte.",
       "whyWrong": {
-        "b": "L’effet sur une intrusion est minime.",
+        "b": "Le service reste trouvé par balayage.",
         "a": "Le risque resterait entier.",
-        "d": "Le matériel ne protège pas l’accès."
+        "d": "Un secret volé reste utilisable entre deux changements."
       }
     },
     "k-ransom-q10": {
@@ -131,8 +131,8 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "Données, fonctionnement et délai disent si les objectifs sont tenus. Notez les résultats et corrigez les écarts.",
       "whyWrong": {
-        "b": "Sans effet sur la reprise.",
-        "a": "Cela ne mesure rien."
+        "b": "Elle ne prouve pas que l’on peut reprendre.",
+        "a": "Elle ne dit rien du contenu restauré."
       }
     },
     "k-ransom-q15": {
@@ -141,7 +141,7 @@ export const corrections: CourseCorrections = {
       "explanation": "L’attaquant retire les moyens de restauration locale juste avant d’agir.",
       "whyWrong": {
         "d": "C’est une opération normale.",
-        "c": "Une réunion ne déclenche aucune action sur les machines.",
+        "c": "Imprimer un document ne prépare en rien un chiffrement.",
         "a": "Sans trace technique."
       }
     },
@@ -154,8 +154,8 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "Ils traduisent une prise de contrôle et une exfiltration en préparation. Chacun mérite une alerte examinée rapidement.",
       "whyWrong": {
-        "e": "Sans valeur de détection.",
-        "d": "C’est un changement attendu."
+        "e": "C’est un comportement attendu et annoncé.",
+        "d": "Isolément, elle n’a rien d’inhabituel."
       }
     },
     "k-ransom-q17": {
@@ -216,8 +216,8 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "Contacts, communication et décision évitent d’improviser sous pression.",
       "whyWrong": {
-        "d": "Sans utilité en crise.",
-        "e": "Aucune aide pour réagir."
+        "d": "Le paiement est déconseillé et se décide sur les faits.",
+        "e": "La crise demande des rôles, pas des reproches."
       }
     },
     "k-ransom-q24": {
@@ -227,7 +227,7 @@ export const corrections: CourseCorrections = {
       "whyWrong": {
         "d": "Il ne copie aucune donnée.",
         "b": "Rien n’est modifié sur les machines.",
-        "a": "Autour d’une table, aucune machine n’est sollicitée."
+        "a": "Seule une restauration réelle le vérifie."
       }
     },
     "k-ransom-q25": {
@@ -248,12 +248,12 @@ export const corrections: CourseCorrections = {
         "Cite des signes précurseurs",
         "Relie détection et réduction des dégâts"
       ],
-      "explanation": "Chaque étape interrompue évite une partie du dommage. Elle permet aussi de justifier les décisions."
+      "explanation": "Chaque étape interrompue évite une partie du dommage. La vitesse de détection compte donc autant que la prévention."
     },
     "k-ransom-q27": {
       "type": "single",
       "correct": "d",
-      "explanation": "Sans savoir comment l’attaquant est entré, il pourra recommencer.",
+      "explanation": "Sans savoir comment l’attaquant est entré, il pourra recommencer. Elle permet aussi de justifier les décisions.",
       "whyWrong": {
         "c": "Cela n’a aucun sens défensif.",
         "b": "Les traces ne restaurent rien.",
@@ -271,7 +271,7 @@ export const corrections: CourseCorrections = {
       "explanation": "Accepter une heure de perte impose de sauvegarder au moins chaque heure.",
       "whyWrong": {
         "c": "La rançon est fixée par l’attaquant.",
-        "b": "Un écran plus grand ne change pas ce que l’on peut perdre.",
+        "b": "C’est l’objectif de reprise, pas la perte de données.",
         "d": "On ne la choisit pas."
       }
     },

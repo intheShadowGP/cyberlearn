@@ -84,7 +84,7 @@ export const questions: Question[] = [
       },
       {
         "id": "e",
-        "text": "Clavier sans fil déchargé"
+        "text": "Sauvegarde restaurée"
       }
     ]
   },
@@ -112,7 +112,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Un fond d’écran affichant un avertissement"
+        "text": "Une question secrète en plus"
       },
       {
         "id": "c",
@@ -135,11 +135,11 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "La consommation électrique"
+        "text": "L’exploitation d’un mot de passe volé"
       },
       {
         "id": "b",
-        "text": "La création de mots de passe par les salariés"
+        "text": "L’arrivée de courriels frauduleux venus de l’extérieur"
       },
       {
         "id": "c",
@@ -166,7 +166,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Cela double simplement la vitesse de la messagerie"
+        "text": "Cela empêche tout message piégé d’arriver"
       },
       {
         "id": "c",
@@ -202,7 +202,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Déployer partout le fond d’écran de sensibilisation"
+        "text": "Changer le port de l’accès distant"
       },
       {
         "id": "c",
@@ -210,7 +210,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Acheter un nouvel écran"
+        "text": "Imposer un changement de mot de passe mensuel"
       }
     ]
   },
@@ -315,11 +315,11 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Le nom du stagiaire"
+        "text": "La date d’achat du support"
       },
       {
         "id": "b",
-        "text": "La couleur du boîtier"
+        "text": "La taille des fichiers copiés"
       },
       {
         "id": "c",
@@ -385,11 +385,11 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Une nouvelle imprimante prévue"
+        "text": "Une connexion aux heures de bureau"
       },
       {
         "id": "e",
-        "text": "Un changement de fond d’écran"
+        "text": "Un redémarrage après mise à jour"
       }
     ]
   },
@@ -485,7 +485,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Trop de comptes inutiles ont été désactivés"
+        "text": "Une sauvegarde qui était tout simplement trop récente"
       },
       {
         "id": "b",
@@ -524,11 +524,11 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Le menu de la semaine"
+        "text": "Le montant à payer décidé d’avance"
       },
       {
         "id": "e",
-        "text": "La liste des anniversaires"
+        "text": "La liste des futurs coupables"
       }
     ]
   },
@@ -543,7 +543,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Mesurer la vitesse du réseau"
+        "text": "Vérifier l’intégrité des sauvegardes"
       },
       {
         "id": "b",
@@ -632,7 +632,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "La taille des écrans"
+        "text": "Le délai maximal de redémarrage"
       },
       {
         "id": "c",

@@ -120,7 +120,7 @@ export const questions: Question[] = [
       },
       {
         "id": "e",
-        "text": "Le fond d’écran de son poste"
+        "text": "Ses courriels déjà lus et archivés"
       }
     ]
   },
@@ -404,7 +404,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Avoir deux écrans différents pour effectuer la même tâche"
+        "text": "Une confiance écrite entre les membres"
       },
       {
         "id": "d",
@@ -439,7 +439,7 @@ export const questions: Question[] = [
       },
       {
         "id": "e",
-        "text": "La couleur préférée"
+        "text": "L’ancienneté de la personne"
       }
     ]
   },
@@ -651,7 +651,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Mesurer la vitesse du réseau"
+        "text": "Accorder à tous les mêmes droits"
       },
       {
         "id": "c",
@@ -741,15 +741,15 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "La liste des imprimantes du service"
+        "text": "La date prévue de la prochaine revue"
       },
       {
         "id": "b",
-        "text": "Le logo de l’entreprise placé en tête du tableau de revue"
+        "text": "La liste complète des applications"
       },
       {
         "id": "c",
-        "text": "Le nom du fournisseur d’électricité"
+        "text": "Le nom du responsable de la revue"
       },
       {
         "id": "d",

@@ -90,7 +90,7 @@ export const corrections: CourseCorrections = {
     "i-phish-q10": {
       "type": "single",
       "correct": "a",
-      "explanation": "Each relay adds its line above the previous ones. This spelling is common in reports.",
+      "explanation": "Each relay adds its line above the previous ones. The dates on each line help check that order.",
       "whyWrong": {
         "d": "The top line is the most recent.",
         "c": "Order reflects the route, not names.",
@@ -136,7 +136,7 @@ export const corrections: CourseCorrections = {
       "whyWrong": {
         "d": "Mailbox capacity is not at stake.",
         "a": "Receiving a message is no fault.",
-        "b": "Throughput is irrelevant."
+        "b": "Hunting for a culprit discourages reporting."
       }
     },
     "i-phish-q16": {
@@ -149,7 +149,7 @@ export const corrections: CourseCorrections = {
       "explanation": "They show who received, visited and what then happened on accounts.",
       "whyWrong": {
         "c": "It traces no message.",
-        "b": "Holds nothing about the campaign."
+        "b": "They record neither messages nor clicks."
       }
     },
     "i-phish-q17": {
@@ -159,7 +159,7 @@ export const corrections: CourseCorrections = {
       "whyWrong": {
         "d": "It cannot be searched for in logs.",
         "b": "It identifies no threat.",
-        "c": "It belongs to your own tools."
+        "c": "Too general to search for automatically."
       }
     },
     "i-phish-q18": {
@@ -191,8 +191,8 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "These three let an attacker come back after a password change.",
       "whyWrong": {
-        "e": "Plays no part in persistent access.",
-        "b": "It grants access to nothing."
+        "e": "It reveals no persistent access.",
+        "b": "It gives the attacker no access."
       }
     },
     "i-phish-q21": {
@@ -260,7 +260,7 @@ export const corrections: CourseCorrections = {
       "accepted": [
         "phishing"
       ],
-      "explanation": "Phishing imitates a trusted contact to obtain an action. It complements technical protections."
+      "explanation": "Phishing imitates a trusted contact to obtain an action. It remains one of the most common ways into an organisation."
     },
     "i-phish-q29": {
       "type": "single",
@@ -282,8 +282,8 @@ export const corrections: CourseCorrections = {
       "correct": "a",
       "explanation": "It is the period during which the attacker can keep acting. Track this figure from one incident to the next.",
       "whyWrong": {
-        "c": "No effect on security.",
-        "b": "It concerns purchasing.",
+        "c": "That delay does not depend on your team.",
+        "b": "It measures a schedule, not a response.",
         "d": "A lunch break limits nothing the attacker does."
       }
     },
@@ -332,7 +332,7 @@ export const corrections: CourseCorrections = {
       "correct": "d",
       "explanation": "The text is free-form: only the destination says where you would go.",
       "whyWrong": {
-        "b": "Colour says nothing about destination.",
+        "b": "A link’s appearance is easily imitated.",
         "a": "Size does not reveal the link.",
         "c": "That does not show where the link leads."
       }

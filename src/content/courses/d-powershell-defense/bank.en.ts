@@ -142,14 +142,14 @@ export const bank: BankItem[] = [
       "Local administrators",
       "Scheduled tasks",
       "Listening programs",
-      "Wallpapers",
-      "Speaker volume"
+      "Everyone’s browsing history",
+      "Personal documents"
     ],
     "k": 3,
     "e": "These three concern rights, persistence and exposure. Record them at a regular frequency.",
     "w": {
-      "3": "Of no security interest.",
-      "4": "That setting changes no risk."
+      "3": "Intrusive and beyond what an inventory needs.",
+      "4": "Their content is not a system inventory."
     }
   },
   {
@@ -230,13 +230,13 @@ export const bank: BankItem[] = [
       "Through application control",
       "Through execution policy alone",
       "By renaming powershell.exe",
-      "By changing the console colour"
+      "By removing the menu shortcut"
     ],
     "e": "App Control or AppLocker decide what may run and enforce constrained language.",
     "w": {
       "1": "It is easily bypassed.",
       "2": "The engine remains reachable otherwise.",
-      "3": "Appearance restricts nothing."
+      "3": "The program can still be run otherwise."
     }
   },
   {
@@ -260,13 +260,13 @@ export const bank: BankItem[] = [
     "p": "What does script block logging record?",
     "o": [
       "The code actually executed",
-      "Every keystroke of the keyboard",
+      "Only the names of the scripts started",
       "Pictures of open windows",
       "The list of updates"
     ],
     "e": "Even encoded code appears once decoded for execution. The related event has the number 4104.",
     "w": {
-      "1": "Keys pressed outside scripts are never recorded.",
+      "1": "It records the code itself, not just its name.",
       "2": "No screen capture.",
       "3": "Updates have their own log."
     }
@@ -281,13 +281,13 @@ export const bank: BankItem[] = [
     "p": "Why protect PowerShell logs?",
     "o": [
       "They may contain typed secrets",
-      "They slow down the screensaver display",
+      "Anyone can edit them by default",
       "They delete the files read",
       "They disable antivirus"
     ],
     "e": "A password passed in clear in a command appears there. Restrict who is allowed to read them.",
     "w": {
-      "1": "No effect on the screen.",
+      "1": "The event log restricts who can write to it.",
       "2": "Logging deletes nothing.",
       "3": "It does not touch protection."
     }
@@ -401,7 +401,7 @@ export const bank: BankItem[] = [
     "o": [
       "A list of commands allowed to a role",
       "Full rights for the whole support team",
-      "Removal of every one of the logs",
+      "Clearing the logs afterwards",
       "A second antivirus product to install"
     ],
     "e": "The person performs their task without becoming an administrator. Commands that are not listed are refused.",
@@ -458,7 +458,7 @@ export const bank: BankItem[] = [
       "Start-Process",
       "Get-Item"
     ],
-    "e": "Invoke-Command returns objects stating their source machine.",
+    "e": "Invoke-Command returns objects stating their source machine. The name is in the PSComputerName property.",
     "w": {
       "1": "It opens an item with its program.",
       "2": "It starts a program.",
@@ -475,7 +475,7 @@ export const bank: BankItem[] = [
     ],
     "p": "Remote management should be limited to administration workstations and logged.",
     "v": true,
-    "e": "This channel also serves an intruder’s lateral movement. The name is in the PSComputerName property."
+    "e": "This channel also serves an intruder’s lateral movement. Review those logs regularly and alert on anything unusual."
   },
   {
     "id": "d-ps-q27",
@@ -542,7 +542,7 @@ export const bank: BankItem[] = [
     ],
     "p": "An encoded command stays invisible even with script block logging.",
     "v": false,
-    "e": "The code is recorded as it executes, hence after decoding. Enable logging on the targets as well."
+    "e": "The code is recorded as it executes, hence after decoding. Turn this setting on for every computer and server concerned."
   },
   {
     "id": "d-ps-q31",

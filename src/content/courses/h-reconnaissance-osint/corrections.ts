@@ -34,7 +34,7 @@ export const corrections: CourseCorrections = {
       "explanation": "Périmètre, horaires et arrêt encadrent l’intervention et protègent les deux parties.",
       "whyWrong": {
         "d": "Aucun intérêt pour encadrer un test.",
-        "e": "La présentation ne fixe aucune limite."
+        "e": "On ne fixe pas un résultat avant l’essai."
       }
     },
     "h-osint-q4": {
@@ -164,13 +164,13 @@ export const corrections: CourseCorrections = {
       "whyWrong": {
         "d": "C’est le contenu lui-même.",
         "b": "Il ne décrit pas un fichier.",
-        "a": "Elle ne fait pas partie du document."
+        "a": "Elle concerne la transmission, pas le document."
       }
     },
     "h-osint-q19": {
       "type": "single",
       "correct": "a",
-      "explanation": "Un secret exposé est compromis ; l’essayer serait un accès non autorisé sans mandat.",
+      "explanation": "Un secret exposé est compromis ; l’essayer serait un accès non autorisé sans mandat. Prévenez le contact prévu sans attendre.",
       "whyWrong": {
         "b": "Cela utilise un accès sans accord.",
         "c": "Aucune finalité ne le justifie.",
@@ -180,7 +180,7 @@ export const corrections: CourseCorrections = {
     "h-osint-q20": {
       "type": "truefalse",
       "correct": true,
-      "explanation": "Les compétences demandées indiquent souvent produits et versions. Prévenez le contact prévu sans attendre."
+      "explanation": "Les compétences demandées indiquent souvent produits et versions. Relisez les annonces avant publication pour limiter les détails."
     },
     "h-osint-q21": {
       "type": "single",
@@ -268,7 +268,7 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "Source, date et confiance permettent de vérifier et de décider.",
       "whyWrong": {
-        "e": "Sans effet sur la fiabilité.",
+        "e": "Deviner un secret sort de la reconnaissance.",
         "b": "Information étrangère au constat."
       }
     },
@@ -386,7 +386,7 @@ export const corrections: CourseCorrections = {
       "explanation": "Ce qui est retiré avant la mise en ligne ne pourra jamais être collecté par un tiers.",
       "whyWrong": {
         "b": "La taille ne retire aucune information.",
-        "d": "Un logo ne contient pas ces détails."
+        "d": "Une image peut garder métadonnées et détails visibles."
       }
     }
   },

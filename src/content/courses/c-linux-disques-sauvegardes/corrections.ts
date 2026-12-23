@@ -261,7 +261,7 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "Perte tolérable (RPO) et délai de reprise (RTO) déterminent fréquence, supports et méthode de restauration.",
       "whyWrong": {
-        "a": "Sans effet sur le dimensionnement de la stratégie.",
+        "a": "Le matériel vient après les objectifs de reprise.",
         "d": "Ne renseigne ni sur la perte ni sur le délai acceptables."
       }
     },

@@ -84,7 +84,7 @@ export const questions: Question[] = [
       },
       {
         "id": "e",
-        "text": "The colour of the final report"
+        "text": "The expected score of the flaws"
       }
     ]
   },
@@ -393,7 +393,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "The list of network printers"
+        "text": "The network checksum of the packets"
       },
       {
         "id": "b",
@@ -657,7 +657,7 @@ export const questions: Question[] = [
       },
       {
         "id": "e",
-        "text": "The typeface"
+        "text": "A guessed password"
       }
     ]
   },
@@ -930,7 +930,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Change the logo colour"
+        "text": "Turn every document into a picture"
       }
     ]
   }

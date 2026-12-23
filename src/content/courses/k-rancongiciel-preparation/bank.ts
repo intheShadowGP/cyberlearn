@@ -56,13 +56,13 @@ export const bank: BankItem[] = [
       "Hameçonnage",
       "Service exposé non corrigé",
       "Écran mal réglé",
-      "Clavier sans fil déchargé"
+      "Sauvegarde restaurée"
     ],
     "k": 3,
     "e": "Ces trois chemins reviennent régulièrement et se traitent par des mesures connues.",
     "w": {
       "3": "Il ne donne aucun accès.",
-      "4": "Une panne de piles n’ouvre rien."
+      "4": "C’est une étape de reprise, pas une porte d’entrée."
     }
   },
   {
@@ -86,13 +86,13 @@ export const bank: BankItem[] = [
     "p": "Quelle mesure protège le mieux un accès distant contre un mot de passe volé ?",
     "o": [
       "L’authentification multifacteur",
-      "Un fond d’écran affichant un avertissement",
+      "Une question secrète en plus",
       "Un changement de port seul",
       "Une adresse de site plus longue"
     ],
     "e": "Le mot de passe ne suffit plus à entrer. Préférez des méthodes résistantes à l’hameçonnage.",
     "w": {
-      "1": "Un message n’arrête aucune connexion.",
+      "1": "Elle se devine ou se vole comme un mot de passe.",
       "2": "Le service reste trouvé par balayage.",
       "3": "Cela n’authentifie personne."
     }
@@ -107,15 +107,15 @@ export const bank: BankItem[] = [
     "p": "Que limite principalement le cloisonnement réseau ?",
     "o": [
       "La propagation entre les machines",
-      "La création de mots de passe par les salariés",
+      "L’arrivée de courriels frauduleux venus de l’extérieur",
       "La création de mots de passe",
-      "La consommation électrique"
+      "L’exploitation d’un mot de passe volé"
     ],
     "e": "Un poste compromis n’atteint que ce que sa zone autorise. Définissez les flux autorisés entre les zones.",
     "w": {
       "1": "Le filtrage de messagerie s’en charge.",
       "2": "Sans effet sur la politique de mots de passe.",
-      "3": "La facture électrique ne mesure aucune protection."
+      "3": "Le second facteur répond à ce risque."
     }
   },
   {
@@ -128,13 +128,13 @@ export const bank: BankItem[] = [
     "p": "Pourquoi un administrateur doit-il avoir un compte séparé pour ses courriels ?",
     "o": [
       "Un piège ouvert n’obtient pas ses privilèges",
-      "Cela double simplement la vitesse de la messagerie",
+      "Cela empêche tout message piégé d’arriver",
       "Cela supprime le besoin de sauvegardes",
       "Cela chiffre tous les messages"
     ],
     "e": "L’activité exposée se fait avec des droits ordinaires. Un compte à privilèges ne sert qu’à administrer.",
     "w": {
-      "1": "La vitesse ne change pas.",
+      "1": "La séparation ne filtre aucun courriel.",
       "2": "Les sauvegardes restent indispensables.",
       "3": "La séparation ne chiffre rien."
     }
@@ -160,15 +160,15 @@ export const bank: BankItem[] = [
     "p": "Budget pour une seule action : accès distant sans second facteur ou fond d’écran de sensibilisation ?",
     "o": [
       "Ajouter le second facteur à l’accès distant",
-      "Déployer partout le fond d’écran de sensibilisation",
+      "Changer le port de l’accès distant",
       "Ne rien faire cette année",
-      "Acheter un nouvel écran"
+      "Imposer un changement de mot de passe mensuel"
     ],
     "e": "La mesure ferme un chemin d’entrée réel et fréquent. Commencez par ce qui ouvre la porte.",
     "w": {
-      "1": "L’effet sur une intrusion est minime.",
+      "1": "Le service reste trouvé par balayage.",
       "2": "Le risque resterait entier.",
-      "3": "Le matériel ne protège pas l’accès."
+      "3": "Un secret volé reste utilisable entre deux changements."
     }
   },
   {
@@ -257,14 +257,14 @@ export const bank: BankItem[] = [
       "L’intégrité des données",
       "Le redémarrage des applications",
       "La durée nécessaire",
-      "La couleur du boîtier",
-      "Le nom du stagiaire"
+      "La taille des fichiers copiés",
+      "La date d’achat du support"
     ],
     "k": 3,
     "e": "Données, fonctionnement et délai disent si les objectifs sont tenus. Notez les résultats et corrigez les écarts.",
     "w": {
-      "3": "Sans effet sur la reprise.",
-      "4": "Cela ne mesure rien."
+      "3": "Elle ne prouve pas que l’on peut reprendre.",
+      "4": "Elle ne dit rien du contenu restauré."
     }
   },
   {
@@ -284,7 +284,7 @@ export const bank: BankItem[] = [
     "e": "L’attaquant retire les moyens de restauration locale juste avant d’agir.",
     "w": {
       "1": "C’est une opération normale.",
-      "2": "Une réunion ne déclenche aucune action sur les machines.",
+      "2": "Imprimer un document ne prépare en rien un chiffrement.",
       "3": "Sans trace technique."
     }
   },
@@ -300,14 +300,14 @@ export const bank: BankItem[] = [
       "De nouveaux comptes privilégiés",
       "La protection des postes désactivée",
       "Un volume sortant anormal",
-      "Un changement de fond d’écran",
-      "Une nouvelle imprimante prévue"
+      "Un redémarrage après mise à jour",
+      "Une connexion aux heures de bureau"
     ],
     "k": 3,
     "e": "Ils traduisent une prise de contrôle et une exfiltration en préparation. Chacun mérite une alerte examinée rapidement.",
     "w": {
-      "3": "Sans valeur de détection.",
-      "4": "C’est un changement attendu."
+      "3": "C’est un comportement attendu et annoncé.",
+      "4": "Isolément, elle n’a rien d’inhabituel."
     }
   },
   {
@@ -399,7 +399,7 @@ export const bank: BankItem[] = [
     "p": "Après restauration, l’attaquant revient en trois jours. Cause la plus probable ?",
     "o": [
       "Secrets et point d’entrée inchangés",
-      "Trop de comptes inutiles ont été désactivés",
+      "Une sauvegarde qui était tout simplement trop récente",
       "Trop de comptes désactivés",
       "Cloisonnement devenu trop strict"
     ],
@@ -422,14 +422,14 @@ export const bank: BankItem[] = [
       "Des contacts externes à jour",
       "Un canal de secours",
       "Les personnes qui décident",
-      "Le menu de la semaine",
-      "La liste des anniversaires"
+      "Le montant à payer décidé d’avance",
+      "La liste des futurs coupables"
     ],
     "k": 3,
     "e": "Contacts, communication et décision évitent d’improviser sous pression.",
     "w": {
-      "3": "Sans utilité en crise.",
-      "4": "Aucune aide pour réagir."
+      "3": "Le paiement est déconseillé et se décide sur les faits.",
+      "4": "La crise demande des rôles, pas des reproches."
     }
   },
   {
@@ -444,13 +444,13 @@ export const bank: BankItem[] = [
       "Révéler les lacunes avant une vraie crise",
       "Remplacer définitivement toutes les sauvegardes",
       "Chiffrer les postes par précaution",
-      "Mesurer la vitesse du réseau"
+      "Vérifier l’intégrité des sauvegardes"
     ],
     "e": "On découvre les contacts manquants et les décisions sans responsable. Refaites-le après chaque changement majeur.",
     "w": {
       "1": "Il ne copie aucune donnée.",
       "2": "Rien n’est modifié sur les machines.",
-      "3": "Autour d’une table, aucune machine n’est sollicitée."
+      "3": "Seule une restauration réelle le vérifie."
     }
   },
   {
@@ -485,7 +485,7 @@ export const bank: BankItem[] = [
       "Cite des signes précurseurs",
       "Relie détection et réduction des dégâts"
     ],
-    "e": "Chaque étape interrompue évite une partie du dommage. Elle permet aussi de justifier les décisions."
+    "e": "Chaque étape interrompue évite une partie du dommage. La vitesse de détection compte donc autant que la prévention."
   },
   {
     "id": "k-ransom-q27",
@@ -502,7 +502,7 @@ export const bank: BankItem[] = [
       "Pour remplacer les sauvegardes",
       "Pour éviter d’informer quiconque"
     ],
-    "e": "Sans savoir comment l’attaquant est entré, il pourra recommencer.",
+    "e": "Sans savoir comment l’attaquant est entré, il pourra recommencer. Elle permet aussi de justifier les décisions.",
     "w": {
       "1": "Cela n’a aucun sens défensif.",
       "2": "Les traces ne restaurent rien.",
@@ -532,13 +532,13 @@ export const bank: BankItem[] = [
     "o": [
       "La fréquence minimale des sauvegardes",
       "Le montant de la rançon que l’on accepterait",
-      "La taille des écrans",
+      "Le délai maximal de redémarrage",
       "Le nombre d’attaquants"
     ],
     "e": "Accepter une heure de perte impose de sauvegarder au moins chaque heure.",
     "w": {
       "1": "La rançon est fixée par l’attaquant.",
-      "2": "Un écran plus grand ne change pas ce que l’on peut perdre.",
+      "2": "C’est l’objectif de reprise, pas la perte de données.",
       "3": "On ne la choisit pas."
     }
   },

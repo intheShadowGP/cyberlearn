@@ -34,7 +34,7 @@ export const corrections: CourseCorrections = {
       "explanation": "These three routes recur and are addressed by known measures.",
       "whyWrong": {
         "a": "It grants no access.",
-        "e": "Flat batteries open nothing."
+        "e": "That is a recovery step, not a way in."
       }
     },
     "k-ransom-q4": {
@@ -47,7 +47,7 @@ export const corrections: CourseCorrections = {
       "correct": "d",
       "explanation": "The password is no longer enough to get in. Prefer phishing-resistant methods.",
       "whyWrong": {
-        "b": "A message stops no logon.",
+        "b": "It can be guessed or stolen like a password.",
         "c": "The service is still found by scanning.",
         "a": "That authenticates nobody."
       }
@@ -59,7 +59,7 @@ export const corrections: CourseCorrections = {
       "whyWrong": {
         "b": "Mail filtering handles that.",
         "d": "No effect on password policy.",
-        "a": "Electricity use does not measure any protection."
+        "a": "The second factor addresses that risk."
       }
     },
     "k-ransom-q7": {
@@ -67,7 +67,7 @@ export const corrections: CourseCorrections = {
       "correct": "a",
       "explanation": "Exposed activity is done with ordinary rights. A privileged account is used only to administer.",
       "whyWrong": {
-        "b": "Speed does not change.",
+        "b": "Separation filters no email.",
         "c": "Backups remain essential.",
         "d": "Separation encrypts nothing."
       }
@@ -82,9 +82,9 @@ export const corrections: CourseCorrections = {
       "correct": "c",
       "explanation": "The measure closes a real and frequent entry path. Start with what opens the door.",
       "whyWrong": {
-        "b": "Its effect on an intrusion is minimal.",
+        "b": "The service is still found by scanning.",
         "a": "The risk would remain whole.",
-        "d": "Hardware does not protect access."
+        "d": "A stolen secret stays usable between changes."
       }
     },
     "k-ransom-q10": {
@@ -131,8 +131,8 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "Data, function and time say whether objectives are met. Record the results and fix the gaps.",
       "whyWrong": {
-        "b": "No effect on recovery.",
-        "a": "That measures nothing."
+        "b": "It does not prove you can resume.",
+        "a": "It says nothing about restored content."
       }
     },
     "k-ransom-q15": {
@@ -141,7 +141,7 @@ export const corrections: CourseCorrections = {
       "explanation": "The attacker removes local recovery means just before acting.",
       "whyWrong": {
         "d": "That is normal operation.",
-        "c": "Calendars and meetings involve no technical action.",
+        "c": "Printing a document prepares no encryption at all.",
         "a": "Leaves no technical sign."
       }
     },
@@ -154,8 +154,8 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "They reflect a takeover and exfiltration in preparation. Each deserves a promptly examined alert.",
       "whyWrong": {
-        "e": "No detection value.",
-        "d": "That is an expected change."
+        "e": "That is expected, announced behaviour.",
+        "d": "On its own there is nothing unusual about it."
       }
     },
     "k-ransom-q17": {
@@ -215,8 +215,8 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "Contacts, communication and decision avoid improvising under pressure.",
       "whyWrong": {
-        "d": "Of no use in a crisis.",
-        "e": "No help responding."
+        "d": "Payment is advised against and depends on facts.",
+        "e": "A crisis needs roles, not blame."
       }
     },
     "k-ransom-q24": {
@@ -226,7 +226,7 @@ export const corrections: CourseCorrections = {
       "whyWrong": {
         "d": "It copies no data.",
         "b": "Nothing changes on machines.",
-        "a": "Around a table no machine is exercised."
+        "a": "Only a real restore checks that."
       }
     },
     "k-ransom-q25": {
@@ -247,12 +247,12 @@ export const corrections: CourseCorrections = {
         "Names early signs",
         "Links detection to reduced damage"
       ],
-      "explanation": "Each interrupted stage avoids part of the damage. It also allows decisions to be justified."
+      "explanation": "Each interrupted stage avoids part of the damage. Speed of detection therefore matters as much as prevention."
     },
     "k-ransom-q27": {
       "type": "single",
       "correct": "d",
-      "explanation": "Without knowing how the attacker got in, they can do it again.",
+      "explanation": "Without knowing how the attacker got in, they can do it again. It also allows decisions to be justified.",
       "whyWrong": {
         "c": "That makes no defensive sense.",
         "b": "Traces restore nothing.",
@@ -270,7 +270,7 @@ export const corrections: CourseCorrections = {
       "explanation": "Accepting one hour of loss requires backing up at least hourly.",
       "whyWrong": {
         "c": "The ransom is set by the attacker.",
-        "b": "A bigger screen does not change what can be lost.",
+        "b": "That is the recovery time, not the data loss.",
         "d": "You do not choose that."
       }
     },

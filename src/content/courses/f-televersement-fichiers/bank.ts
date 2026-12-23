@@ -12,13 +12,13 @@ export const bank: BankItem[] = [
     "o": [
       "L’exécution du fichier par le serveur",
       "Un léger retard d’affichage de la page",
-      "Une police de caractères mal choisie",
+      "Un dépôt refusé à tort à un membre",
       "Un nom de fichier trop long à lire"
     ],
     "e": "Un fichier interprété comme un script donne à son auteur la main sur le serveur.",
     "w": {
       "1": "La gêne reste sans conséquence de sécurité.",
-      "2": "L’apparence ne permet aucune attaque.",
+      "2": "La gêne n’ouvre aucun accès au serveur.",
       "3": "La lisibilité ne compromet rien."
     }
   },
@@ -34,14 +34,14 @@ export const bank: BankItem[] = [
       "Saturation du disque",
       "Script chez un autre utilisateur",
       "Écrasement de fichiers existants",
-      "Usure du clavier du serveur",
-      "Changement du prix de l’électricité"
+      "Expiration du certificat TLS",
+      "Changement de l’adresse DNS du site"
     ],
     "k": 3,
     "e": "Disponibilité, navigateur des victimes et intégrité des fichiers sont concernés.",
     "w": {
-      "3": "Aucun lien avec le fichier reçu.",
-      "4": "Un tarif ne dépend pas d’un dépôt."
+      "3": "Un dépôt n’agit pas sur le certificat.",
+      "4": "Recevoir un fichier ne modifie pas le DNS."
     }
   },
   {
@@ -177,14 +177,14 @@ export const bank: BankItem[] = [
       "Extension autorisée",
       "Signature du contenu",
       "Taille maximale",
-      "Couleur dominante",
-      "Humeur de la personne photographiée"
+      "Nom de fichier d’origine",
+      "Type annoncé par le navigateur"
     ],
     "k": 3,
     "e": "Plusieurs vérifications indépendantes compensent les limites de chacune.",
     "w": {
-      "3": "Elle ne dit rien du danger.",
-      "4": "Aucun programme ne tire un contrôle fiable d’un état d’esprit."
+      "3": "Il est choisi par l’expéditeur et ne prouve rien.",
+      "4": "La valeur est falsifiable par le client."
     }
   },
   {
@@ -697,13 +697,13 @@ export const bank: BankItem[] = [
       "Un retrait rapide, caches compris",
       "Une attente jusqu’au prochain audit",
       "Une suppression de tous les comptes",
-      "Un changement de la charte graphique"
+      "Un simple renommage du fichier"
     ],
     "e": "Des copies peuvent rester en cache : il faut savoir qui agit et comment les purger.",
     "w": {
       "1": "Le fichier resterait diffusé.",
       "2": "La mesure serait sans proportion.",
-      "3": "L’apparence ne retire rien."
+      "3": "Le contenu resterait accessible à sa nouvelle adresse."
     }
   },
   {

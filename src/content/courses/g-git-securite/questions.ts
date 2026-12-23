@@ -504,7 +504,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Aucune couleur dans les journaux"
+        "text": "Aucune pagination des résultats"
       },
       {
         "id": "b",
@@ -540,7 +540,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "La couleur de son logo"
+        "text": "Sa seule place dans les classements"
       },
       {
         "id": "b",
@@ -744,7 +744,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "L’humeur de la personne qui écrit"
+        "text": "Le temps passé à l’écrire"
       },
       {
         "id": "b",
@@ -853,7 +853,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Par une copie de son logo"
+        "text": "Par son numéro de version majeure"
       },
       {
         "id": "b",

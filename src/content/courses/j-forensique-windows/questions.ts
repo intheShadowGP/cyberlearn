@@ -171,19 +171,19 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "5"
+        "text": "Type 5"
       },
       {
         "id": "b",
-        "text": "La connexion de type 2, ouverte au clavier"
+        "text": "Type 2"
       },
       {
         "id": "c",
-        "text": "10"
+        "text": "Type 10"
       },
       {
         "id": "d",
-        "text": "3"
+        "text": "Type 3"
       }
     ]
   },
@@ -440,7 +440,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Celui propre à chaque source, sans rien convertir"
+        "text": "Garder la date qui arrange le scénario"
       },
       {
         "id": "c",
@@ -566,7 +566,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "L’humeur de l’analyste"
+        "text": "La conclusion attendue"
       },
       {
         "id": "c",
@@ -908,7 +908,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "La couleur de son icône"
+        "text": "Son nom affiché uniquement"
       },
       {
         "id": "b",

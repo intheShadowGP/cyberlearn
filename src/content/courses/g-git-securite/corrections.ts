@@ -211,7 +211,7 @@ export const corrections: CourseCorrections = {
       "whyWrong": {
         "c": "Sans effet sur la sécurité.",
         "d": "C’est une question de performance.",
-        "a": "Purement cosmétique pour les journaux."
+        "a": "La pagination ne protège pas la facture d’autrui."
       }
     },
     "g-git-q24": {
@@ -228,7 +228,7 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "Un nom presque identique à une bibliothèque connue est une ruse courante.",
       "whyWrong": {
-        "a": "Ce détail visuel n’indique rien sur la sûreté du code embarqué.",
+        "a": "La popularité ne prouve ni entretien ni innocuité.",
         "d": "Un logo ne dit rien de la sûreté d’une bibliothèque."
       }
     },
@@ -245,7 +245,7 @@ export const corrections: CourseCorrections = {
     "g-git-q27": {
       "type": "single",
       "correct": "c",
-      "explanation": "En cas de fuite, les dégâts sont limités en portée et en durée. C’est pourquoi ces exécutions sont lancées sans secrets sensibles.",
+      "explanation": "En cas de fuite, les dégâts sont limités en portée et en durée. Donnez-lui aussi une date d’expiration aussi courte que possible.",
       "whyWrong": {
         "d": "Une fuite toucherait tout.",
         "a": "Il donnerait accès à tout le compte.",
@@ -255,7 +255,7 @@ export const corrections: CourseCorrections = {
     "g-git-q28": {
       "type": "single",
       "correct": "a",
-      "explanation": "La CI exécute les scripts fournis : avec les secrets, un contributeur malveillant les lit.",
+      "explanation": "La CI exécute les scripts fournis : avec les secrets, un contributeur malveillant les lit. C’est pourquoi ces exécutions sont lancées sans secrets sensibles.",
       "whyWrong": {
         "c": "La durée n’est pas l’enjeu.",
         "d": "Les résultats restent visibles.",
@@ -265,12 +265,12 @@ export const corrections: CourseCorrections = {
     "g-git-q29": {
       "type": "truefalse",
       "correct": true,
-      "explanation": "D’où l’intérêt d’épingler sur un identifiant immuable. La plupart des départs doivent déclencher cette revue sans attendre."
+      "explanation": "D’où l’intérêt d’épingler sur un identifiant immuable. L’empreinte complète d’un commit joue ce rôle d’identifiant fixe."
     },
     "g-git-q30": {
       "type": "single",
       "correct": "d",
-      "explanation": "Un accès inutilisé est un risque sans bénéfice. Elle exécute les étapes décrites dans le dépôt à chaque envoi.",
+      "explanation": "Un accès inutilisé est un risque sans bénéfice. La plupart des départs doivent déclencher cette revue sans attendre.",
       "whyWrong": {
         "b": "Il reste exploitable entre-temps.",
         "a": "Chacun doit avoir ses propres identifiants.",
@@ -282,7 +282,7 @@ export const corrections: CourseCorrections = {
       "accepted": [
         "CI"
       ],
-      "explanation": "CI pour « continuous integration », intégration continue. Le nettoyage de l’historique ne remplace jamais ce changement."
+      "explanation": "CI pour « continuous integration », intégration continue. Elle exécute les étapes décrites dans le dépôt à chaque envoi."
     },
     "g-git-q32": {
       "type": "open",
@@ -292,7 +292,7 @@ export const corrections: CourseCorrections = {
         "Explique que l’historique le conserve",
         "Propose une prévention"
       ],
-      "explanation": "La durée d’exposition courte ne garantit pas l’absence de copie. Des contrôles automatiques aident sans décider à la place du relecteur."
+      "explanation": "La durée d’exposition courte ne garantit pas l’absence de copie. Le nettoyage de l’historique ne remplace jamais ce changement."
     },
     "g-git-q33": {
       "type": "open",
@@ -302,7 +302,7 @@ export const corrections: CourseCorrections = {
         "Relecteur indépendant et points à vérifier",
         "Lien avec les règles de branche ou la CI"
       ],
-      "explanation": "La revue vaut par le temps et l’attention qu’on lui permet. Le temps accordé à la relecture fait partie du travail à planifier."
+      "explanation": "La revue vaut par le temps et l’attention qu’on lui permet. Des contrôles automatiques aident sans décider à la place du relecteur."
     },
     "g-git-q34": {
       "type": "single",
@@ -320,7 +320,7 @@ export const corrections: CourseCorrections = {
       "explanation": "Le détail des lignes figure déjà dans le diff ; la motivation, elle, se perd si on ne l’écrit pas.",
       "whyWrong": {
         "b": "Le diff montre déjà ces détails.",
-        "a": "Cela n’aide pas à comprendre le code.",
+        "a": "La durée n’aide pas à comprendre le changement.",
         "d": "Sans utilité pour la maintenance."
       }
     },
@@ -369,7 +369,7 @@ export const corrections: CourseCorrections = {
       "whyWrong": {
         "d": "Elle suit toute nouvelle version.",
         "c": "La branche avance à chaque commit.",
-        "a": "Une image ne référence aucun code."
+        "a": "Une étiquette de version peut être déplacée."
       }
     }
   },

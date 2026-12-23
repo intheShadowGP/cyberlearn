@@ -171,7 +171,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Les fonds d’écran"
+        "text": "L’historique de navigation de chacun"
       },
       {
         "id": "c",
@@ -179,7 +179,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Le volume des haut-parleurs"
+        "text": "Les documents personnels"
       },
       {
         "id": "e",
@@ -270,7 +270,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "En changeant la couleur de la console"
+        "text": "En supprimant le raccourci du menu"
       },
       {
         "id": "b",
@@ -318,7 +318,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Les frappes de tout le clavier"
+        "text": "Uniquement le nom des scripts lancés"
       }
     ]
   },
@@ -341,7 +341,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Ils ralentissent l’affichage de l’écran de veille"
+        "text": "Ils sont modifiables par tous par défaut"
       },
       {
         "id": "d",
@@ -489,7 +489,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "La suppression des journaux"
+        "text": "La suppression des journaux ensuite"
       },
       {
         "id": "d",

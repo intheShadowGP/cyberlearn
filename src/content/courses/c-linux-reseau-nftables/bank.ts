@@ -65,13 +65,13 @@ export const bank: BankItem[] = [
     "o": [
       "Qui doit joindre quel service et pourquoi",
       "La marque et le modèle de chaque carte réseau",
-      "La liste des fonds d’écran installés",
+      "La liste des paquets logiciels installés",
       "Le prix d’achat de chaque serveur"
     ],
     "e": "Les règles ne font que traduire des besoins de communication identifiés. Elle sert aussi de référence lors des revues.",
     "w": {
       "1": "Le matériel ne dit rien des besoins.",
-      "2": "Aucun intérêt pour le filtrage.",
+      "2": "Un logiciel installé n’exige pas un flux ouvert.",
       "3": "Le coût n’ouvre ni ne ferme un flux."
     }
   },
@@ -484,7 +484,7 @@ export const bank: BankItem[] = [
       "Le noyau interdit tout journal",
       "Les compteurs cesseraient de fonctionner"
     ],
-    "e": "La limite protège le stockage tout en gardant un échantillon utile. Relevez sa valeur avant et après un essai.",
+    "e": "La limite protège le stockage tout en gardant un échantillon utile. Un échantillon limité suffit à voir la tendance des refus.",
     "w": {
       "1": "Elle ne change aucun verdict.",
       "2": "La journalisation est permise.",
@@ -571,13 +571,13 @@ export const bank: BankItem[] = [
       "Les services attendus répondent",
       "Les ports interdits restent fermés",
       "Les règles reviennent au redémarrage",
-      "La couleur de l’invite de commande",
+      "Le fichier de règles a changé de date",
       "Le nom de l’ordinateur du collègue"
     ],
     "k": 3,
     "e": "Fonctionnement, fermeture et persistance couvrent l’essentiel. Ajoutez un essai depuis IPv6 si la machine en a une.",
     "w": {
-      "3": "Sans effet sur le filtrage.",
+      "3": "Une date ne prouve pas l’effet des règles.",
       "4": "N’apporte aucune vérification."
     }
   },

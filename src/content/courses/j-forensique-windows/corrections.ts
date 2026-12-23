@@ -167,7 +167,7 @@ export const corrections: CourseCorrections = {
     "j-win-q18": {
       "type": "single",
       "correct": "b",
-      "explanation": "Sans référence unique, l’ordre des événements devient faux. L’outil se configure avant l’incident, pas après.",
+      "explanation": "Sans référence unique, l’ordre des événements devient faux. Notez dans le rapport le fuseau de référence retenu.",
       "whyWrong": {
         "d": "Les heures ne seraient pas comparables.",
         "c": "Le lecteur ne pourrait pas vérifier.",
@@ -177,7 +177,7 @@ export const corrections: CourseCorrections = {
     "j-win-q19": {
       "type": "single",
       "correct": "c",
-      "explanation": "L’écart est un indice, mais des opérations légitimes peuvent aussi en produire.",
+      "explanation": "L’écart est un indice, mais des opérations légitimes peuvent aussi en produire. On écrit alors les deux valeurs et leur source.",
       "whyWrong": {
         "b": "On fabriquerait une conclusion.",
         "d": "Un élément important serait ignoré.",
@@ -199,7 +199,7 @@ export const corrections: CourseCorrections = {
     "j-win-q22": {
       "type": "single",
       "correct": "b",
-      "explanation": "Il peut venir d’un journal effacé ou d’une source manquante. On écrit alors les deux valeurs et leur source.",
+      "explanation": "Il peut venir d’un journal effacé ou d’une source manquante. Indiquez la période concernée et les sources manquantes.",
       "whyWrong": {
         "a": "L’absence de trace ne prouve rien.",
         "d": "Le lecteur doit connaître la limite.",
@@ -236,7 +236,7 @@ export const corrections: CourseCorrections = {
       "explanation": "La reproductibilité repose sur des informations précises. Joignez-les en annexe du rapport.",
       "whyWrong": {
         "c": "Sans effet sur le résultat.",
-        "b": "Cela ne se reproduit pas."
+        "b": "La connaître d’avance biaiserait l’analyse."
       }
     },
     "j-win-q26": {
@@ -379,7 +379,7 @@ export const corrections: CourseCorrections = {
       "correct": "d",
       "explanation": "Un chemin inhabituel et un compte très privilégié sont des signaux forts.",
       "whyWrong": {
-        "a": "Sans valeur pour l’enquête.",
+        "a": "Un nom s’imite et ne suffit pas à juger.",
         "b": "Un nom ne suffit pas à juger.",
         "c": "Le matériel d’affichage est sans lien."
       }

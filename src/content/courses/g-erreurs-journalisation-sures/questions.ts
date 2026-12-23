@@ -125,7 +125,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Lors du prochain changement de logo"
+        "text": "Lors de la prochaine montée de version"
       }
     ]
   },
@@ -579,7 +579,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Écrire toute l’entrée de l’utilisateur en majuscules"
+        "text": "Tronquer toute entrée à cent caractères"
       },
       {
         "id": "d",
@@ -623,7 +623,7 @@ export const questions: Question[] = [
       },
       {
         "id": "e",
-        "text": "L’écran change de couleur"
+        "text": "Le détail de l’erreur est affiché"
       }
     ]
   },

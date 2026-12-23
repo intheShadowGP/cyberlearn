@@ -35,7 +35,7 @@ export const corrections: CourseCorrections = {
       "explanation": "Rules only express identified communication needs. It also serves as a reference during reviews.",
       "whyWrong": {
         "b": "Hardware says nothing about needs.",
-        "a": "Of no interest for filtering.",
+        "a": "Installed software does not require an open flow.",
         "d": "Cost neither opens nor closes a flow."
       }
     },
@@ -235,7 +235,7 @@ export const corrections: CourseCorrections = {
     "c-nft-q26": {
       "type": "single",
       "correct": "a",
-      "explanation": "The limit protects storage while keeping a useful sample. Read its value before and after a test.",
+      "explanation": "The limit protects storage while keeping a useful sample. A limited sample is enough to see the trend of refusals.",
       "whyWrong": {
         "b": "It changes no verdict.",
         "d": "Logging is allowed.",
@@ -283,7 +283,7 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "Function, closure and persistence cover the essentials. Add a test over IPv6 if the machine has it.",
       "whyWrong": {
-        "d": "No effect on filtering.",
+        "d": "A date does not prove what the rules do.",
         "b": "Verifies nothing."
       }
     },

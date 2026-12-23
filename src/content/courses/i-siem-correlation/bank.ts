@@ -12,13 +12,13 @@ export const bank: BankItem[] = [
     "o": [
       "Par les scénarios que l’on veut détecter",
       "Par la source la plus volumineuse de tout le réseau",
-      "Par la couleur des tableaux de bord",
+      "Par les formats les plus faciles à lire",
       "Par le prix du disque disponible"
     ],
     "e": "Les scénarios redoutés désignent les événements utiles ; le volume seul ne détecte rien.",
     "w": {
       "1": "Le volume ne garantit aucune utilité.",
-      "2": "La présentation vient bien après.",
+      "2": "La facilité d’analyse ne dit pas ce qu’on verra.",
       "3": "Le coût contraint mais ne choisit pas."
     }
   },
@@ -32,13 +32,13 @@ export const bank: BankItem[] = [
     "p": "Quelle source montre le mieux une devinette de mot de passe contre un accès distant ?",
     "o": [
       "Les journaux d’authentification du VPN",
-      "Les journaux internes d’une imprimante de l’étage",
+      "Les journaux d’accès du site public",
       "La température de la salle serveur",
       "Le catalogue des logiciels achetés"
     ],
     "e": "Les échecs et réussites d’authentification y apparaissent avec le compte et l’adresse source.",
     "w": {
-      "1": "Elle ne voit pas les connexions distantes.",
+      "1": "Ils ne voient pas les connexions au VPN.",
       "2": "La température ne dit rien des comptes essayés.",
       "3": "Un catalogue d’achats n’enregistre aucune connexion."
     }
@@ -328,13 +328,13 @@ export const bank: BankItem[] = [
       "La part d’événements non analysés",
       "Le nombre de fenêtres ouvertes sur le poste de l’analyste",
       "La longueur des mots de passe",
-      "Le nombre de badges imprimés"
+      "Le nombre total d’alertes émises"
     ],
     "e": "Une hausse signale un format inconnu ou modifié. Suivez-la source par source après chaque mise à jour.",
     "w": {
       "1": "Le nombre de fenêtres dépend de l’analyste, pas des données.",
       "2": "Il ne concerne pas l’analyse des journaux.",
-      "3": "Les badges imprimés relèvent de l’accueil des visiteurs."
+      "3": "Il dépend des règles, pas de l’analyse des lignes."
     }
   },
   {
@@ -435,13 +435,13 @@ export const bank: BankItem[] = [
     "o": [
       "Un champ commun comme le compte",
       "Une proximité dans le temps",
-      "La même police d’affichage",
+      "Le même niveau de gravité",
       "Un fichier de même taille"
     ],
     "k": 2,
     "e": "Clé commune et fenêtre temporelle sont les deux piliers d’une corrélation.",
     "w": {
-      "2": "L’affichage ne relie aucun fait.",
+      "2": "Deux faits sans rapport peuvent le partager.",
       "3": "La taille n’identifie pas un acteur."
     }
   },
@@ -552,14 +552,14 @@ export const bank: BankItem[] = [
       "Volume d’alertes par jour",
       "Part de faux positifs par règle",
       "Délai de prise en charge",
-      "Marque des claviers",
-      "Couleur des icônes"
+      "Nombre de règles écrites",
+      "Taille totale des journaux"
     ],
     "k": 3,
     "e": "Ces indicateurs montrent la charge, la justesse et la réactivité. Suivez leur évolution d’un mois à l’autre.",
     "w": {
-      "3": "La marque d’un clavier ne change rien aux alertes produites.",
-      "4": "Purement esthétique."
+      "3": "Plus de règles n’est pas un gage de qualité.",
+      "4": "Le volume ne juge pas la justesse d’une règle."
     }
   },
   {
@@ -752,14 +752,14 @@ export const bank: BankItem[] = [
       "Le rôle du compte concerné",
       "La maintenance prévue ce jour-là",
       "Les alertes récentes sur la cible",
-      "La couleur du boîtier du serveur",
-      "Le menu de la cantine"
+      "La version du produit de collecte",
+      "Le nombre total de règles actives"
     ],
     "k": 3,
     "e": "Ces éléments disent si l’activité est attendue et ce que vaut la cible.",
     "w": {
-      "3": "L’apparence du matériel n’explique aucune activité.",
-      "4": "Il n’apporte aucune information sur l’événement."
+      "3": "Elle n’aide pas à juger cette alerte.",
+      "4": "Il ne dit rien de la cible concernée."
     }
   },
   {

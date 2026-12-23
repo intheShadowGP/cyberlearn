@@ -12,13 +12,13 @@ export const bank: BankItem[] = [
     "o": [
       "From the scenarios you want to detect",
       "From the largest source on the whole network",
-      "From the dashboard colours",
+      "By the formats easiest to read",
       "From the price of available disk"
     ],
     "e": "Feared scenarios point to the useful events; volume alone detects nothing.",
     "w": {
       "1": "Volume guarantees no usefulness.",
-      "2": "Presentation comes much later.",
+      "2": "Ease of parsing does not say what will be seen.",
       "3": "Cost constrains but does not choose."
     }
   },
@@ -32,13 +32,13 @@ export const bank: BankItem[] = [
     "p": "Which source best shows password guessing against remote access?",
     "o": [
       "The VPN authentication logs",
-      "The internal logs of a printer on the floor",
+      "The access logs of the public website",
       "The server room temperature",
       "The catalogue of purchased software"
     ],
     "e": "Authentication failures and successes appear there with account and source address.",
     "w": {
-      "1": "It does not see remote logins.",
+      "1": "They do not see VPN connections.",
       "2": "Temperature says nothing about the accounts being tried.",
       "3": "A purchase catalogue records no sign-in at all."
     }
@@ -328,13 +328,13 @@ export const bank: BankItem[] = [
       "The share of unparsed events",
       "The number of windows open on the analyst workstation",
       "The length of passwords",
-      "The number of printed badges"
+      "The total number of alerts raised"
     ],
     "e": "A rise signals an unknown or changed format. Track it source by source after each update.",
     "w": {
       "1": "The window count depends on the analyst, not the data.",
       "2": "It does not concern log parsing.",
-      "3": "Printed badges belong to visitor reception."
+      "3": "It depends on the rules, not on line parsing."
     }
   },
   {
@@ -435,13 +435,13 @@ export const bank: BankItem[] = [
     "o": [
       "A common field such as the account",
       "Closeness in time",
-      "The same display font",
+      "The same severity level",
       "A file of the same size"
     ],
     "k": 2,
     "e": "A shared key and a time window are the two pillars of correlation.",
     "w": {
-      "2": "Display links no facts.",
+      "2": "Two unconnected facts may share it.",
       "3": "Size does not identify an actor."
     }
   },
@@ -552,14 +552,14 @@ export const bank: BankItem[] = [
       "Daily alert volume",
       "False positive share per rule",
       "Time to pick up",
-      "Keyboard brand",
-      "Icon colour"
+      "Number of rules written",
+      "Total size of the logs"
     ],
     "k": 3,
     "e": "These indicators show load, accuracy and responsiveness. Follow how they change from month to month.",
     "w": {
-      "3": "A keyboard brand changes nothing about the alerts produced.",
-      "4": "Purely cosmetic."
+      "3": "More rules is no sign of quality.",
+      "4": "Volume does not judge a rule’s accuracy."
     }
   },
   {
@@ -752,14 +752,14 @@ export const bank: BankItem[] = [
       "The role of the account concerned",
       "Maintenance planned that day",
       "Recent alerts on the target",
-      "The colour of the server case",
-      "The canteen menu"
+      "The version of the collection product",
+      "The total number of active rules"
     ],
     "k": 3,
     "e": "These elements say whether the activity is expected and what the target is worth.",
     "w": {
-      "3": "Hardware appearance explains no activity.",
-      "4": "It brings no information about the event."
+      "3": "It does not help judge this alert.",
+      "4": "It says nothing about the targeted asset."
     }
   },
   {

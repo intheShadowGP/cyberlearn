@@ -75,8 +75,8 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "These three concern rights, persistence and exposure. Record them at a regular frequency.",
       "whyWrong": {
-        "b": "Of no security interest.",
-        "d": "That setting changes no risk."
+        "b": "Intrusive and beyond what an inventory needs.",
+        "d": "Their content is not a system inventory."
       }
     },
     "d-ps-q9": {
@@ -118,7 +118,7 @@ export const corrections: CourseCorrections = {
       "whyWrong": {
         "d": "It is easily bypassed.",
         "b": "The engine remains reachable otherwise.",
-        "a": "Appearance restricts nothing."
+        "a": "The program can still be run otherwise."
       }
     },
     "d-ps-q14": {
@@ -131,7 +131,7 @@ export const corrections: CourseCorrections = {
       "correct": "c",
       "explanation": "Even encoded code appears once decoded for execution. The related event has the number 4104.",
       "whyWrong": {
-        "d": "Keys pressed outside scripts are never recorded.",
+        "d": "It records the code itself, not just its name.",
         "a": "No screen capture.",
         "b": "Updates have their own log."
       }
@@ -141,7 +141,7 @@ export const corrections: CourseCorrections = {
       "correct": "a",
       "explanation": "A password passed in clear in a command appears there. Restrict who is allowed to read them.",
       "whyWrong": {
-        "c": "No effect on the screen.",
+        "c": "The event log restricts who can write to it.",
         "b": "Logging deletes nothing.",
         "d": "It does not touch protection."
       }
@@ -224,7 +224,7 @@ export const corrections: CourseCorrections = {
     "d-ps-q25": {
       "type": "single",
       "correct": "c",
-      "explanation": "Invoke-Command returns objects stating their source machine.",
+      "explanation": "Invoke-Command returns objects stating their source machine. The name is in the PSComputerName property.",
       "whyWrong": {
         "b": "It opens an item with its program.",
         "a": "It starts a program.",
@@ -234,7 +234,7 @@ export const corrections: CourseCorrections = {
     "d-ps-q26": {
       "type": "truefalse",
       "correct": true,
-      "explanation": "This channel also serves an intruder’s lateral movement. The name is in the PSComputerName property."
+      "explanation": "This channel also serves an intruder’s lateral movement. Review those logs regularly and alert on anything unusual."
     },
     "d-ps-q27": {
       "type": "open",
@@ -269,7 +269,7 @@ export const corrections: CourseCorrections = {
     "d-ps-q30": {
       "type": "truefalse",
       "correct": false,
-      "explanation": "The code is recorded as it executes, hence after decoding. Enable logging on the targets as well."
+      "explanation": "The code is recorded as it executes, hence after decoding. Turn this setting on for every computer and server concerned."
     },
     "d-ps-q31": {
       "type": "single",

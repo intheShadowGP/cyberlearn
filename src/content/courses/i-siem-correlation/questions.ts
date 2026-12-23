@@ -14,7 +14,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Par la couleur des tableaux de bord"
+        "text": "Par les formats les plus faciles à lire"
       },
       {
         "id": "b",
@@ -41,7 +41,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Les journaux internes d’une imprimante de l’étage"
+        "text": "Les journaux d’accès du site public"
       },
       {
         "id": "b",
@@ -401,7 +401,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Le nombre de badges imprimés"
+        "text": "Le nombre total d’alertes émises"
       },
       {
         "id": "d",
@@ -531,7 +531,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "La même police d’affichage"
+        "text": "Le même niveau de gravité"
       }
     ]
   },
@@ -663,7 +663,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Couleur des icônes"
+        "text": "Taille totale des journaux"
       },
       {
         "id": "b",
@@ -671,7 +671,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Marque des claviers"
+        "text": "Nombre de règles écrites"
       },
       {
         "id": "d",
@@ -882,7 +882,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "La couleur du boîtier du serveur"
+        "text": "La version du produit de collecte"
       },
       {
         "id": "b",
@@ -894,7 +894,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Le menu de la cantine"
+        "text": "Le nombre total de règles actives"
       },
       {
         "id": "e",

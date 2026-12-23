@@ -107,13 +107,13 @@ export const bank: BankItem[] = [
     "p": "Qu’est-ce qui rend un constat vérifiable ?",
     "o": [
       "Des étapes de reproduction et une preuve",
-      "Un titre écrit entièrement en lettres majuscules",
+      "Un long rappel théorique sur la faille",
       "Le nom de l’outil employé seul",
       "Une note de gravité maximale"
     ],
     "e": "Une autre personne peut refaire la manipulation et observer le même résultat.",
     "w": {
-      "1": "La mise en forme ne prouve rien.",
+      "1": "La théorie ne montre pas que le site est touché.",
       "2": "Un outil peut se tromper.",
       "3": "La note n’apporte aucune preuve."
     }
@@ -249,13 +249,13 @@ export const bank: BankItem[] = [
     "p": "Deux failles ont le même score ; l’une est sur une page publique avec des données de santé, l’autre sur un outil interne sans donnée. Que faire ?",
     "o": [
       "Prioriser la première et dire pourquoi",
-      "Les traiter au hasard selon l’humeur du jour",
+      "Les traiter dans l’ordre de découverte",
       "Traiter l’interne car elle est cachée",
       "Attendre que le score change"
     ],
     "e": "Exposition et sensibilité des données augmentent l’impact réel. Écrivez cette raison à côté de la note.",
     "w": {
-      "1": "La priorisation doit être raisonnée.",
+      "1": "La date de découverte ne mesure aucun risque.",
       "2": "Être caché ne la rend pas plus grave.",
       "3": "Le score de base ne bougera pas."
     }
@@ -468,13 +468,13 @@ export const bank: BankItem[] = [
       "Un responsable",
       "Une échéance",
       "Un état d’avancement",
-      "Une couleur préférée",
+      "La durée des essais",
       "Un slogan commercial"
     ],
     "k": 3,
     "e": "Sans responsable ni date, un constat n’avance pas. Le tableau de suivi devient alors lisible par tous.",
     "w": {
-      "3": "Sans intérêt pour le pilotage.",
+      "3": "Elle n’aide pas à suivre la correction.",
       "4": "N’aide à rien suivre."
     }
   },

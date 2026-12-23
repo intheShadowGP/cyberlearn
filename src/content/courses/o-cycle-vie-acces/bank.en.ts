@@ -87,13 +87,13 @@ export const bank: BankItem[] = [
       "Their access keys and tokens",
       "Shared secrets they knew",
       "Scheduled jobs in their name",
-      "Their desktop wallpaper",
+      "Emails already read and archived",
       "The weather history"
     ],
     "k": 3,
     "e": "Keys, known secrets and jobs remain active or needed after the account is disabled.",
     "w": {
-      "3": "No effect on access.",
+      "3": "They open no access that needs cutting.",
       "4": "Nothing to do with a person leaving."
     }
   },
@@ -280,7 +280,7 @@ export const bank: BankItem[] = [
     ],
     "p": "A right that is no longer needed is a risk even if its holder never uses it.",
     "v": true,
-    "e": "An attacker taking over the account gets all its rights, used or not."
+    "e": "An attacker taking over the account gets all its rights, used or not. Removing an unneeded right limits what an intrusion can do."
   },
   {
     "id": "o-life-q17",
@@ -296,7 +296,7 @@ export const bank: BankItem[] = [
       "The requester’s manager",
       "A named deputy"
     ],
-    "e": "Approving oneself removes any control. Removing an unneeded right limits what an intrusion can do.",
+    "e": "Approving oneself removes any control. Approval must come from someone other than the requester.",
     "w": {
       "1": "They are well placed to do it.",
       "2": "They confirm the need.",
@@ -334,13 +334,13 @@ export const bank: BankItem[] = [
     "p": "A three-person non-profit cannot separate accounting duties. Which measure compensates best?",
     "o": [
       "A regular check by another person",
-      "Having two different screens to perform the very same task",
+      "A written pledge of trust between members",
       "Removing operation logs",
       "A longer password for everyone"
     ],
     "e": "After-the-fact review on tamper-proof traces makes anomalies detectable.",
     "w": {
-      "1": "Attribution would disappear.",
+      "1": "A promise detects no anomaly.",
       "2": "The means of checking would be lost.",
       "3": "Password length does not check operations."
     }
@@ -358,13 +358,13 @@ export const bank: BankItem[] = [
       "The requested scope",
       "The wanted duration",
       "The current password",
-      "The favourite colour"
+      "The person’s length of service"
     ],
     "k": 3,
     "e": "Need, scope and duration allow judgement and scheduled removal.",
     "w": {
       "3": "A password is never communicated.",
-      "4": "Of no use for deciding."
+      "4": "Seniority justifies no access right."
     }
   },
   {
@@ -541,13 +541,13 @@ export const bank: BankItem[] = [
     "o": [
       "Confirming each right is still needed",
       "Changing all the users’ passwords at once",
-      "Measuring network speed",
+      "Granting everyone the same rights",
       "Replacing backups"
     ],
     "e": "Owners confirm or remove existing access. The review is about legitimacy, not technique.",
     "w": {
       "1": "The review concerns granted rights, not passwords.",
-      "2": "Network performance is a different topic.",
+      "2": "That widens access instead of checking it.",
       "3": "Backups are another control."
     }
   },
@@ -615,15 +615,15 @@ export const bank: BankItem[] = [
     "p": "Which element is most often missing from review evidence?",
     "o": [
       "The check that removals actually happened",
-      "The company logo placed at the top of the review spreadsheet",
-      "The department’s printer list",
-      "The electricity supplier’s name"
+      "The complete list of applications",
+      "The planned date of the next review",
+      "The name of the person running the review"
     ],
     "e": "The decision is recorded; its application must be too. Otherwise the review remains a statement of intent with no effect.",
     "w": {
-      "1": "No evidential value.",
-      "2": "Outside an access review’s scope.",
-      "3": "Adds nothing to the evidence."
+      "1": "It frames the review without proving its effects.",
+      "2": "It attests no removal actually done.",
+      "3": "It is usually known and recorded."
     }
   },
   {
@@ -640,7 +640,7 @@ export const bank: BankItem[] = [
       "The average meeting length",
       "The size of the directory database"
     ],
-    "e": "That delay directly measures the window in which access is wrongly left open.",
+    "e": "That delay directly measures the window in which access is wrongly left open. Track it over time and compare it across departments.",
     "w": {
       "1": "It does not measure access.",
       "2": "Meeting length measures nothing about cutting off access.",
@@ -662,7 +662,7 @@ export const bank: BankItem[] = [
       "Relies on the new role and an approval",
       "Handles transition or conflicts"
     ],
-    "e": "A move is leaving one role as much as joining another. Track it over time and compare it across departments."
+    "e": "A move is leaving one role as much as joining another. The former support rights are removed at the same time."
   },
   {
     "id": "o-life-q37",

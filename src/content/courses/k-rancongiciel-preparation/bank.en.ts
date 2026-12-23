@@ -56,13 +56,13 @@ export const bank: BankItem[] = [
       "Phishing",
       "Unpatched exposed service",
       "A badly set screen",
-      "A flat wireless keyboard"
+      "Restored backup"
     ],
     "k": 3,
     "e": "These three routes recur and are addressed by known measures.",
     "w": {
       "3": "It grants no access.",
-      "4": "Flat batteries open nothing."
+      "4": "That is a recovery step, not a way in."
     }
   },
   {
@@ -86,13 +86,13 @@ export const bank: BankItem[] = [
     "p": "Which measure best protects remote access against a stolen password?",
     "o": [
       "Multi-factor authentication",
-      "A wallpaper displaying a warning",
+      "An extra secret question",
       "A port change alone",
       "A longer site address"
     ],
     "e": "The password is no longer enough to get in. Prefer phishing-resistant methods.",
     "w": {
-      "1": "A message stops no logon.",
+      "1": "It can be guessed or stolen like a password.",
       "2": "The service is still found by scanning.",
       "3": "That authenticates nobody."
     }
@@ -107,15 +107,15 @@ export const bank: BankItem[] = [
     "p": "What does network segmentation mainly limit?",
     "o": [
       "Spread between machines",
-      "The creation of passwords by staff",
+      "Fraudulent email arriving from the outside world",
       "Creation of passwords",
-      "Electricity consumption"
+      "The use of a stolen password"
     ],
     "e": "A compromised computer only reaches what its zone allows. Define the flows allowed between zones.",
     "w": {
       "1": "Mail filtering handles that.",
       "2": "No effect on password policy.",
-      "3": "Electricity use does not measure any protection."
+      "3": "The second factor addresses that risk."
     }
   },
   {
@@ -128,13 +128,13 @@ export const bank: BankItem[] = [
     "p": "Why should an administrator use a separate account for email?",
     "o": [
       "An opened trap does not gain their privileges",
-      "It simply doubles the speed of email",
+      "It stops any trapped message from arriving",
       "It removes any further need for making backups",
       "It encrypts all messages"
     ],
     "e": "Exposed activity is done with ordinary rights. A privileged account is used only to administer.",
     "w": {
-      "1": "Speed does not change.",
+      "1": "Separation filters no email.",
       "2": "Backups remain essential.",
       "3": "Separation encrypts nothing."
     }
@@ -160,15 +160,15 @@ export const bank: BankItem[] = [
     "p": "Budget for one action: remote access without a second factor, or an awareness wallpaper?",
     "o": [
       "Add the second factor to remote access",
-      "Deploy the awareness wallpaper everywhere",
+      "Change the remote access port",
       "Change nothing at all during this year",
-      "Buy a new screen"
+      "Force a monthly password change"
     ],
     "e": "The measure closes a real and frequent entry path. Start with what opens the door.",
     "w": {
-      "1": "Its effect on an intrusion is minimal.",
+      "1": "The service is still found by scanning.",
       "2": "The risk would remain whole.",
-      "3": "Hardware does not protect access."
+      "3": "A stolen secret stays usable between changes."
     }
   },
   {
@@ -257,14 +257,14 @@ export const bank: BankItem[] = [
       "Data integrity",
       "Applications restarting",
       "The time required",
-      "The case colour",
-      "The intern’s name"
+      "The size of the copied files",
+      "The purchase date of the media"
     ],
     "k": 3,
     "e": "Data, function and time say whether objectives are met. Record the results and fix the gaps.",
     "w": {
-      "3": "No effect on recovery.",
-      "4": "That measures nothing."
+      "3": "It does not prove you can resume.",
+      "4": "It says nothing about restored content."
     }
   },
   {
@@ -284,7 +284,7 @@ export const bank: BankItem[] = [
     "e": "The attacker removes local recovery means just before acting.",
     "w": {
       "1": "That is normal operation.",
-      "2": "Calendars and meetings involve no technical action.",
+      "2": "Printing a document prepares no encryption at all.",
       "3": "Leaves no technical sign."
     }
   },
@@ -300,14 +300,14 @@ export const bank: BankItem[] = [
       "New privileged accounts",
       "Endpoint protection disabled",
       "Abnormal outbound volume",
-      "A wallpaper change",
-      "A planned new printer"
+      "A reboot after an update",
+      "A logon during office hours"
     ],
     "k": 3,
     "e": "They reflect a takeover and exfiltration in preparation. Each deserves a promptly examined alert.",
     "w": {
-      "3": "No detection value.",
-      "4": "That is an expected change."
+      "3": "That is expected, announced behaviour.",
+      "4": "On its own there is nothing unusual about it."
     }
   },
   {
@@ -398,7 +398,7 @@ export const bank: BankItem[] = [
     "p": "After restoring, the attacker returns within three days. Most likely cause?",
     "o": [
       "Secrets and entry point unchanged",
-      "Too many unused accounts were disabled",
+      "A backup that was simply far too recent",
       "Too many disabled accounts",
       "Segmentation too strict"
     ],
@@ -421,14 +421,14 @@ export const bank: BankItem[] = [
       "Up-to-date external contacts",
       "A backup channel",
       "The decision makers",
-      "The weekly menu",
-      "The list of birthdays"
+      "A ransom amount agreed in advance",
+      "A list of people to blame"
     ],
     "k": 3,
     "e": "Contacts, communication and decision avoid improvising under pressure.",
     "w": {
-      "3": "Of no use in a crisis.",
-      "4": "No help responding."
+      "3": "Payment is advised against and depends on facts.",
+      "4": "A crisis needs roles, not blame."
     }
   },
   {
@@ -443,13 +443,13 @@ export const bank: BankItem[] = [
       "Revealing gaps before a real crisis",
       "Permanently replacing every backup",
       "Encrypting computers as a precaution",
-      "Measuring network speed"
+      "Checking the integrity of backups"
     ],
     "e": "Missing contacts and ownerless decisions are discovered. Repeat it after every major change.",
     "w": {
       "1": "It copies no data.",
       "2": "Nothing changes on machines.",
-      "3": "Around a table no machine is exercised."
+      "3": "Only a real restore checks that."
     }
   },
   {
@@ -484,7 +484,7 @@ export const bank: BankItem[] = [
       "Names early signs",
       "Links detection to reduced damage"
     ],
-    "e": "Each interrupted stage avoids part of the damage. It also allows decisions to be justified."
+    "e": "Each interrupted stage avoids part of the damage. Speed of detection therefore matters as much as prevention."
   },
   {
     "id": "k-ransom-q27",
@@ -501,7 +501,7 @@ export const bank: BankItem[] = [
       "To do away with the backups entirely",
       "To avoid informing anyone"
     ],
-    "e": "Without knowing how the attacker got in, they can do it again.",
+    "e": "Without knowing how the attacker got in, they can do it again. It also allows decisions to be justified.",
     "w": {
       "1": "That makes no defensive sense.",
       "2": "Traces restore nothing.",
@@ -531,13 +531,13 @@ export const bank: BankItem[] = [
     "o": [
       "The minimum backup frequency",
       "The ransom amount one would accept",
-      "The size of the screens",
+      "The longest acceptable restart delay",
       "The number of attackers"
     ],
     "e": "Accepting one hour of loss requires backing up at least hourly.",
     "w": {
       "1": "The ransom is set by the attacker.",
-      "2": "A bigger screen does not change what can be lost.",
+      "2": "That is the recovery time, not the data loss.",
       "3": "You do not choose that."
     }
   },

@@ -185,7 +185,7 @@ export const bank: BankItem[] = [
       "Par ordre alphabétique des serveurs",
       "Seule la première ligne compte"
     ],
-    "e": "Chaque relais ajoute sa ligne au-dessus des précédentes. L’écriture est courante dans les rapports.",
+    "e": "Chaque relais ajoute sa ligne au-dessus des précédentes. Les dates de chaque ligne aident à vérifier cet ordre.",
     "w": {
       "1": "La ligne du haut est la plus récente.",
       "2": "L’ordre reflète le trajet, pas les noms.",
@@ -268,15 +268,15 @@ export const bank: BankItem[] = [
     "p": "Après un signalement, pourquoi chercher d’autres destinataires ?",
     "o": [
       "La campagne vise souvent plusieurs personnes",
-      "Pour supprimer ensuite les comptes de ces personnes",
+      "Pour compter précisément les boîtes aux lettres pleines",
       "Pour supprimer leurs comptes",
-      "Pour mesurer la vitesse du réseau"
+      "Pour désigner la personne fautive"
     ],
     "e": "D’autres ont pu cliquer sans rien dire. Interrogez les journaux dès le premier signalement.",
     "w": {
       "1": "La capacité des boîtes n’est pas en jeu.",
       "2": "Recevoir un message n’est pas une faute.",
-      "3": "Le débit n’a rien à voir."
+      "3": "Chercher un coupable freine les signalements."
     }
   },
   {
@@ -289,16 +289,16 @@ export const bank: BankItem[] = [
     "p": "Où chercher les victimes d’une campagne ? (plusieurs réponses)",
     "o": [
       "Journaux de messagerie",
-      "Le registre des clés de bureau",
+      "Journaux proxy et DNS",
       "Connexions dans l’annuaire",
       "Registre des clés de bureau",
-      "Planning de la cantine"
+      "Journaux de l’imprimante réseau"
     ],
     "k": 3,
     "e": "Ils montrent qui a reçu, visité et ce qui s’est passé ensuite sur les comptes.",
     "w": {
       "3": "Il ne trace aucun message.",
-      "4": "Sans information sur la campagne."
+      "4": "Ils ne tracent ni messages ni clics."
     }
   },
   {
@@ -313,13 +313,13 @@ export const bank: BankItem[] = [
       "Le domaine du faux site",
       "L’inquiétude de la personne",
       "La longueur de la réunion",
-      "La couleur du bouton d’alerte"
+      "Le ton urgent du message"
     ],
     "e": "Il permet de chercher la même menace dans d’autres journaux et de la bloquer.",
     "w": {
       "1": "Elle ne se cherche pas dans des journaux.",
       "2": "Elle n’identifie aucune menace.",
-      "3": "Elle appartient à vos propres outils."
+      "3": "Trop général pour rechercher automatiquement."
     }
   },
   {
@@ -374,16 +374,16 @@ export const bank: BankItem[] = [
     "p": "Que vérifier sur un compte compromis ? (plusieurs réponses)",
     "o": [
       "Les règles de transfert du courrier",
-      "Changer seulement la signature automatique",
+      "Les méthodes d’authentification ajoutées",
       "Les applications autorisées",
-      "La police des courriels",
-      "Le fond d’écran du poste"
+      "La taille totale de la boîte",
+      "La signature en bas des messages"
     ],
     "k": 3,
     "e": "Ces trois éléments permettent à un attaquant de revenir après le changement de mot de passe.",
     "w": {
-      "3": "Aucun rôle dans un accès persistant.",
-      "4": "Il ne donne accès à rien."
+      "3": "Elle ne révèle aucun accès persistant.",
+      "4": "Elle ne donne aucun accès à l’attaquant."
     }
   },
   {
@@ -519,7 +519,7 @@ export const bank: BankItem[] = [
       "phishing",
       "hameconnage"
     ],
-    "e": "L’hameçonnage imite un interlocuteur de confiance pour obtenir une action. Elle complète les protections techniques."
+    "e": "L’hameçonnage imite un interlocuteur de confiance pour obtenir une action. Elle reste la porte d’entrée la plus courante."
   },
   {
     "id": "i-phish-q29",
@@ -532,7 +532,7 @@ export const bank: BankItem[] = [
     "p": "Un domaine « entrepríse.invalid » avec un accent imite le vôtre. Quelle mesure en plus du blocage ?",
     "o": [
       "Chercher dans les journaux qui l’a contacté",
-      "Désactiver toute la messagerie de l’entreprise",
+      "Changer sans attendre le nom de toute votre entreprise",
       "Désactiver toute la messagerie",
       "Publier un mot de passe commun"
     ],
@@ -565,14 +565,14 @@ export const bank: BankItem[] = [
     "p": "Quel délai mesure la qualité de votre réaction ?",
     "o": [
       "Entre le signalement et le confinement",
-      "Entre deux mises à jour du logo",
-      "Entre l’achat et la livraison d’un écran",
+      "Entre l’envoi du piège et sa rédaction",
+      "Entre deux campagnes de sensibilisation",
       "Entre deux pauses déjeuner"
     ],
     "e": "C’est la période pendant laquelle l’attaquant peut continuer d’agir. Suivez ce chiffre d’un incident à l’autre.",
     "w": {
-      "1": "Sans effet sur la sécurité.",
-      "2": "Il concerne les achats.",
+      "1": "Ce délai ne dépend pas de votre équipe.",
+      "2": "Il mesure un calendrier, pas une réaction.",
       "3": "La pause déjeuner ne borne aucune action de l’attaquant."
     }
   },
@@ -673,13 +673,13 @@ export const bank: BankItem[] = [
     "p": "Le texte du lien affiche l’adresse de l’intranet. Que vérifier ?",
     "o": [
       "La destination réelle sans cliquer",
-      "La couleur du texte du lien",
+      "La mise en forme du lien",
       "La taille du message reçu",
       "Le nombre de destinataires visibles"
     ],
     "e": "Le texte est libre : seule la destination dit où l’on irait.",
     "w": {
-      "1": "La couleur ne dit rien de la destination.",
+      "1": "L’apparence d’un lien s’imite facilement.",
       "2": "Le poids ne révèle pas le lien.",
       "3": "Cela n’indique pas où mène le lien."
     }

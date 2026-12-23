@@ -57,7 +57,7 @@ export const corrections: CourseCorrections = {
       "correct": "c",
       "explanation": "Une autre personne peut refaire la manipulation et observer le même résultat.",
       "whyWrong": {
-        "d": "La mise en forme ne prouve rien.",
+        "d": "La théorie ne montre pas que le site est touché.",
         "b": "Un outil peut se tromper.",
         "a": "La note n’apporte aucune preuve."
       }
@@ -128,7 +128,7 @@ export const corrections: CourseCorrections = {
       "correct": "d",
       "explanation": "Exposition et sensibilité des données augmentent l’impact réel. Écrivez cette raison à côté de la note.",
       "whyWrong": {
-        "a": "La priorisation doit être raisonnée.",
+        "a": "La date de découverte ne mesure aucun risque.",
         "c": "Être caché ne la rend pas plus grave.",
         "b": "Le score de base ne bougera pas."
       }
@@ -237,7 +237,7 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "Sans responsable ni date, un constat n’avance pas. Le tableau de suivi devient alors lisible par tous.",
       "whyWrong": {
-        "b": "Sans intérêt pour le pilotage.",
+        "b": "Elle n’aide pas à suivre la correction.",
         "a": "N’aide à rien suivre."
       }
     },

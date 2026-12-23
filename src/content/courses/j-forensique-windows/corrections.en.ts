@@ -75,7 +75,7 @@ export const corrections: CourseCorrections = {
       "explanation": "Type 10 is a remote interactive session. Also read the event’s source address.",
       "whyWrong": {
         "b": "Type 2 is a keyboard logon.",
-        "d": "Type 3 is network access.",
+        "d": "Type 3 is a network logon.",
         "a": "Type 5 concerns a service."
       }
     },
@@ -167,7 +167,7 @@ export const corrections: CourseCorrections = {
     "j-win-q18": {
       "type": "single",
       "correct": "b",
-      "explanation": "Without a single reference the order of events becomes wrong. The tool is configured before an incident, not after.",
+      "explanation": "Without a single reference the order of events becomes wrong. State in the report which reference time zone was chosen.",
       "whyWrong": {
         "d": "Times would not be comparable.",
         "c": "The reader could not check.",
@@ -177,7 +177,7 @@ export const corrections: CourseCorrections = {
     "j-win-q19": {
       "type": "single",
       "correct": "c",
-      "explanation": "The mismatch is a clue, though legitimate operations can also cause one.",
+      "explanation": "The mismatch is a clue, though legitimate operations can also cause one. Then write both values and their source.",
       "whyWrong": {
         "b": "That would manufacture a conclusion.",
         "d": "An important item would be ignored.",
@@ -199,7 +199,7 @@ export const corrections: CourseCorrections = {
     "j-win-q22": {
       "type": "single",
       "correct": "b",
-      "explanation": "It may come from a cleared log or a missing source. Then write both values and their source.",
+      "explanation": "It may come from a cleared log or a missing source. State the period concerned and which sources are missing.",
       "whyWrong": {
         "a": "Missing traces prove nothing.",
         "d": "The reader must know the limitation.",
@@ -236,7 +236,7 @@ export const corrections: CourseCorrections = {
       "explanation": "Reproducibility rests on precise information. Attach them as an appendix to the report.",
       "whyWrong": {
         "c": "No effect on results.",
-        "b": "That cannot be reproduced."
+        "b": "Knowing it beforehand would bias the analysis."
       }
     },
     "j-win-q26": {
@@ -379,7 +379,7 @@ export const corrections: CourseCorrections = {
       "correct": "d",
       "explanation": "An unusual path and a highly privileged account are strong signals.",
       "whyWrong": {
-        "a": "Of no investigative value.",
+        "a": "A name can be imitated and is not enough.",
         "b": "A name is not enough to judge.",
         "c": "Display hardware is unrelated."
       }

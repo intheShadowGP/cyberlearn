@@ -421,13 +421,13 @@ export const bank: BankItem[] = [
       "No ownership check",
       "No comment above it",
       "No caching of the result",
-      "No colour in the logs"
+      "No pagination of the results"
     ],
     "e": "Changing the identifier would give access to other people’s invoices.",
     "w": {
       "1": "No security effect.",
       "2": "That is a performance matter.",
-      "3": "Purely cosmetic for logs."
+      "3": "Pagination does not protect someone else’s invoice."
     }
   },
   {
@@ -453,13 +453,13 @@ export const bank: BankItem[] = [
       "Its real usefulness",
       "Its exact name and origin",
       "Its maintenance and advisories",
-      "The colour of its logo",
+      "Its position in popularity rankings only",
       "The number of letters in its name"
     ],
     "k": 3,
     "e": "A name almost identical to a well-known library is a common trick.",
     "w": {
-      "3": "This visual detail says nothing about the safety of the shipped code.",
+      "3": "Popularity proves neither upkeep nor safety.",
       "4": "A logo tells nothing about a library’s safety."
     }
   },
@@ -498,7 +498,7 @@ export const bank: BankItem[] = [
       "The account’s main password",
       "A value written into the script"
     ],
-    "e": "On a leak, damage is limited in scope and time. This is why such runs are started without sensitive secrets.",
+    "e": "On a leak, damage is limited in scope and time. Also give it an expiry date that is as short as possible.",
     "w": {
       "1": "A leak would reach everything.",
       "2": "It would open the whole account.",
@@ -519,7 +519,7 @@ export const bank: BankItem[] = [
       "The tests could no longer be displayed",
       "The project licence always forbids it"
     ],
-    "e": "CI runs the provided scripts: with secrets present, a malicious contributor reads them.",
+    "e": "CI runs the provided scripts: with secrets present, a malicious contributor reads them. This is why such runs are started without sensitive secrets.",
     "w": {
       "1": "Duration is not the issue.",
       "2": "Results remain visible.",
@@ -535,7 +535,7 @@ export const bank: BankItem[] = [
     ],
     "p": "A third-party version tag can be redirected to other content without your repository changing.",
     "v": true,
-    "e": "Hence the value of pinning to an immutable identifier. Every departure should trigger this review without delay."
+    "e": "Hence the value of pinning to an immutable identifier. The full hash of a commit plays that role of fixed identifier."
   },
   {
     "id": "g-git-q30",
@@ -551,7 +551,7 @@ export const bank: BankItem[] = [
       "Hand it over to their replacement",
       "Make it public to the team"
     ],
-    "e": "Unused access is risk with no benefit. It runs the steps described in the repository on every push.",
+    "e": "Unused access is risk with no benefit. Every departure should trigger this review without delay.",
     "w": {
       "1": "It remains usable meanwhile.",
       "2": "Each person needs their own credentials.",
@@ -569,7 +569,7 @@ export const bank: BankItem[] = [
     "a": [
       "CI"
     ],
-    "e": "CI stands for continuous integration. Cleaning the history never replaces that change."
+    "e": "CI stands for continuous integration. It runs the steps described in the repository on every push."
   },
   {
     "id": "g-git-q32",
@@ -585,7 +585,7 @@ export const bank: BankItem[] = [
       "Explains history keeps it",
       "Proposes prevention"
     ],
-    "e": "A short exposure does not guarantee nobody copied it. Automated checks help without deciding in the reviewer’s place."
+    "e": "A short exposure does not guarantee nobody copied it. Cleaning the history never replaces that change."
   },
   {
     "id": "g-git-q33",
@@ -602,7 +602,7 @@ export const bank: BankItem[] = [
       "Independent reviewer and checklist",
       "Link with branch rules or CI"
     ],
-    "e": "Review is worth the time and attention it is allowed. Time for review is part of the work to be planned."
+    "e": "Review is worth the time and attention it is allowed. Automated checks help without deciding in the reviewer’s place."
   },
   {
     "id": "g-git-q34",
@@ -637,13 +637,13 @@ export const bank: BankItem[] = [
     "o": [
       "The reason for the change",
       "Every single character changed",
-      "The writer’s mood",
+      "The time spent writing it",
       "The model of computer used"
     ],
     "e": "Line details are already in the diff; the motivation is lost if not written down.",
     "w": {
       "1": "The diff already shows those details.",
-      "2": "It does not help understand the code.",
+      "2": "Duration does not help understand the change.",
       "3": "Of no use for maintenance."
     }
   },
@@ -738,13 +738,13 @@ export const bank: BankItem[] = [
       "By the full commit identifier",
       "By a “latest” tag",
       "By its main branch name",
-      "By a copy of its logo"
+      "By its major version number"
     ],
     "e": "A commit identifier designates precise content, unlike a movable tag.",
     "w": {
       "1": "It follows every new release.",
       "2": "The branch advances with each commit.",
-      "3": "An image references no code."
+      "3": "A version tag can be moved."
     }
   }
 ];

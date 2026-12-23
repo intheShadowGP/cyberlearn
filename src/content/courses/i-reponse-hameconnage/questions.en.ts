@@ -328,7 +328,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "To measure network speed"
+        "text": "To single out the person at fault"
       },
       {
         "id": "c",
@@ -336,7 +336,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "To then delete those people’s accounts"
+        "text": "To count precisely which mailboxes are full"
       }
     ]
   },
@@ -355,7 +355,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Canteen schedule"
+        "text": "Logs of the network printer"
       },
       {
         "id": "c",
@@ -363,7 +363,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "The office key register"
+        "text": "Proxy and DNS logs"
       },
       {
         "id": "e",
@@ -390,7 +390,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "The colour of the report button"
+        "text": "The urgent tone of the message"
       },
       {
         "id": "d",
@@ -463,11 +463,11 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Only change the automatic signature"
+        "text": "Added authentication methods"
       },
       {
         "id": "b",
-        "text": "The desktop wallpaper"
+        "text": "The signature at the bottom of messages"
       },
       {
         "id": "c",
@@ -479,7 +479,7 @@ export const questions: Question[] = [
       },
       {
         "id": "e",
-        "text": "The email font"
+        "text": "The total size of the mailbox"
       }
     ]
   },
@@ -624,7 +624,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Disable all of the company email"
+        "text": "Change your whole company’s name without delay"
       },
       {
         "id": "b",
@@ -665,11 +665,11 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Between buying and receiving a screen"
+        "text": "Between two awareness campaigns"
       },
       {
         "id": "c",
-        "text": "Between two logo updates"
+        "text": "Between writing the trap and sending it"
       },
       {
         "id": "d",
@@ -793,7 +793,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "The colour of the link text"
+        "text": "The formatting of the link"
       },
       {
         "id": "c",

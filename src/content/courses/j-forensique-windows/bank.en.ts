@@ -140,15 +140,15 @@ export const bank: BankItem[] = [
     ],
     "p": "Which logon type denotes Remote Desktop in a 4624?",
     "o": [
-      "10",
-      "Logon type 2, opened at the keyboard",
-      "3",
-      "5"
+      "Type 10",
+      "Type 2",
+      "Type 3",
+      "Type 5"
     ],
     "e": "Type 10 is a remote interactive session. Also read the event’s source address.",
     "w": {
       "1": "Type 2 is a keyboard logon.",
-      "2": "Type 3 is network access.",
+      "2": "Type 3 is a network logon.",
       "3": "Type 5 concerns a service."
     }
   },
@@ -336,7 +336,7 @@ export const bank: BankItem[] = [
       "The analyst’s, without saying so",
       "None, only dates matter"
     ],
-    "e": "Without a single reference the order of events becomes wrong. The tool is configured before an incident, not after.",
+    "e": "Without a single reference the order of events becomes wrong. State in the report which reference time zone was chosen.",
     "w": {
       "1": "Times would not be comparable.",
       "2": "The reader could not check.",
@@ -353,11 +353,11 @@ export const bank: BankItem[] = [
     "p": "Two sets of dates for a file in the MFT clearly contradict. What should you do?",
     "o": [
       "Examine possible forgery and cross-check",
-      "Each source’s own zone, with nothing converted",
+      "Keep the date that suits the scenario",
       "Drop the file from the analysis",
       "Conclude the disk is faulty"
     ],
-    "e": "The mismatch is a clue, though legitimate operations can also cause one.",
+    "e": "The mismatch is a clue, though legitimate operations can also cause one. Then write both values and their source.",
     "w": {
       "1": "That would manufacture a conclusion.",
       "2": "An important item would be ignored.",
@@ -402,7 +402,7 @@ export const bank: BankItem[] = [
       "An error to hide in the report",
       "The certain end of the intrusion"
     ],
-    "e": "It may come from a cleared log or a missing source. Then write both values and their source.",
+    "e": "It may come from a cleared log or a missing source. State the period concerned and which sources are missing.",
     "w": {
       "1": "Missing traces prove nothing.",
       "2": "The reader must know the limitation.",
@@ -464,13 +464,13 @@ export const bank: BankItem[] = [
       "Tools and their versions",
       "Filters used",
       "The office furniture",
-      "The analyst’s mood"
+      "The expected conclusion"
     ],
     "k": 3,
     "e": "Reproducibility rests on precise information. Attach them as an appendix to the report.",
     "w": {
       "3": "No effect on results.",
-      "4": "That cannot be reproduced."
+      "4": "Knowing it beforehand would bias the analysis."
     }
   },
   {
@@ -768,13 +768,13 @@ export const bank: BankItem[] = [
     "p": "What do you look at to judge a newly installed service?",
     "o": [
       "Its path, account and date",
-      "The colour of its icon",
+      "Its display name only",
       "The length of its name only",
       "The number of screens"
     ],
     "e": "An unusual path and a highly privileged account are strong signals.",
     "w": {
-      "1": "Of no investigative value.",
+      "1": "A name can be imitated and is not enough.",
       "2": "A name is not enough to judge.",
       "3": "Display hardware is unrelated."
     }

@@ -56,13 +56,13 @@ export const bank: BankItem[] = [
       "The testing hours",
       "The stop conditions",
       "The tester’s favourite recipe",
-      "The colour of the final report"
+      "The expected score of the flaws"
     ],
     "k": 3,
     "e": "Scope, hours and stop conditions frame the work and protect both parties.",
     "w": {
       "3": "Of no use to frame a test.",
-      "4": "Presentation sets no limit."
+      "4": "A result is not set before testing."
     }
   },
   {
@@ -326,13 +326,13 @@ export const bank: BankItem[] = [
       "Information describing the file",
       "The main text as it shows on the screen",
       "The encryption applied to the disk",
-      "The list of network printers"
+      "The network checksum of the packets"
     ],
     "e": "Author, software or dates may reveal internal details. They can be viewed in the file properties.",
     "w": {
       "1": "That is the content itself.",
       "2": "It does not describe a file.",
-      "3": "It is not part of the document."
+      "3": "It concerns transmission, not the document."
     }
   },
   {
@@ -349,7 +349,7 @@ export const bank: BankItem[] = [
       "Keep it for a later engagement",
       "Copy it in clear into the report"
     ],
-    "e": "An exposed secret is compromised; trying it would be unauthorised access without a mandate.",
+    "e": "An exposed secret is compromised; trying it would be unauthorised access without a mandate. Warn the agreed contact without waiting.",
     "w": {
       "1": "That uses access without consent.",
       "2": "No purpose justifies it.",
@@ -365,7 +365,7 @@ export const bank: BankItem[] = [
     ],
     "p": "A job advert may reveal the technologies an organisation uses.",
     "v": true,
-    "e": "Requested skills often indicate products and versions. Warn the agreed contact without waiting."
+    "e": "Requested skills often indicate products and versions. Review job adverts before publication to limit the details."
   },
   {
     "id": "h-osint-q21",
@@ -532,13 +532,13 @@ export const bank: BankItem[] = [
       "The source",
       "The observation date",
       "The confidence level",
-      "The typeface",
+      "A guessed password",
       "The energy supplier’s name"
     ],
     "k": 3,
     "e": "Source, date and confidence allow verification and decision.",
     "w": {
-      "3": "No effect on reliability.",
+      "3": "Guessing a secret is outside reconnaissance.",
       "4": "Information foreign to the finding."
     }
   },
@@ -778,13 +778,13 @@ export const bank: BankItem[] = [
       "Clean metadata before publishing",
       "Review published images and screenshots",
       "Make files larger",
-      "Change the logo colour"
+      "Turn every document into a picture"
     ],
     "k": 2,
     "e": "What is removed before going online can never be collected by an outsider.",
     "w": {
       "2": "Size removes no information.",
-      "3": "A logo does not hold those details."
+      "3": "A picture can keep metadata and visible details."
     }
   }
 ];

@@ -48,7 +48,7 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "Clés, secrets connus et tâches restent actifs ou nécessaires après la désactivation du compte.",
       "whyWrong": {
-        "e": "Aucune incidence sur les accès.",
+        "e": "Ils n’ouvrent aucun accès à couper.",
         "a": "Sans rapport avec le départ d’une personne."
       }
     },
@@ -139,12 +139,12 @@ export const corrections: CourseCorrections = {
     "o-life-q16": {
       "type": "truefalse",
       "correct": true,
-      "explanation": "Un attaquant qui prend le compte dispose de tous ses droits, utilisés ou non."
+      "explanation": "Un attaquant qui prend le compte dispose de tous ses droits, utilisés ou non. Retirer un droit inutile réduit ce qu’une intrusion peut faire."
     },
     "o-life-q17": {
       "type": "single",
       "correct": "c",
-      "explanation": "S’approuver soi-même supprime tout contrôle. Retirer un droit inutile réduit ce qu’une intrusion peut faire.",
+      "explanation": "S’approuver soi-même supprime tout contrôle. L’approbation doit venir d’une autre personne que le demandeur.",
       "whyWrong": {
         "d": "Il est au contraire bien placé.",
         "a": "Il confirme le besoin.",
@@ -166,7 +166,7 @@ export const corrections: CourseCorrections = {
       "correct": "d",
       "explanation": "Le contrôle a posteriori, sur des traces non modifiables, rend une anomalie détectable.",
       "whyWrong": {
-        "c": "L’attribution disparaîtrait.",
+        "c": "Une promesse ne détecte aucune anomalie.",
         "b": "On perdrait le moyen de contrôler.",
         "a": "La longueur du mot de passe ne contrôle pas les opérations."
       }
@@ -181,7 +181,7 @@ export const corrections: CourseCorrections = {
       "explanation": "Besoin, périmètre et durée permettent de juger et de programmer le retrait.",
       "whyWrong": {
         "d": "Un mot de passe ne se communique jamais.",
-        "e": "Aucune utilité pour décider."
+        "e": "L’ancienneté ne justifie aucun droit."
       }
     },
     "o-life-q21": {
@@ -271,7 +271,7 @@ export const corrections: CourseCorrections = {
       "explanation": "Les responsables valident ou retirent les accès existants. La revue porte sur la légitimité, pas sur la technique.",
       "whyWrong": {
         "a": "La revue porte sur les droits accordés et non sur les mots de passe.",
-        "b": "Sans rapport avec les performances du réseau.",
+        "b": "Cela élargit les accès au lieu de les vérifier.",
         "d": "Les sauvegardes sont un autre contrôle."
       }
     },
@@ -308,15 +308,15 @@ export const corrections: CourseCorrections = {
       "correct": "d",
       "explanation": "La décision est consignée ; son application doit l’être aussi. Sinon la revue reste une déclaration d’intention sans effet.",
       "whyWrong": {
-        "b": "Sans valeur probante.",
-        "a": "Hors du périmètre d’une revue d’accès.",
-        "c": "N’apporte rien à la preuve."
+        "b": "Elle cadre la revue sans prouver ses effets.",
+        "a": "Elle n’atteste aucun retrait effectué.",
+        "c": "Il est généralement connu et noté."
       }
     },
     "o-life-q35": {
       "type": "single",
       "correct": "b",
-      "explanation": "Ce délai mesure directement la fenêtre pendant laquelle un accès reste ouvert à tort.",
+      "explanation": "Ce délai mesure directement la fenêtre pendant laquelle un accès reste ouvert à tort. Il se suit dans le temps et se compare entre services.",
       "whyWrong": {
         "c": "Il ne mesure pas les accès.",
         "a": "La durée des réunions ne mesure en rien la coupure des accès.",
@@ -331,7 +331,7 @@ export const corrections: CourseCorrections = {
         "S’appuie sur le nouveau rôle et une approbation",
         "Traite la transition ou les conflits"
       ],
-      "explanation": "La mutation est un départ d’un rôle autant qu’une arrivée dans un autre. Il se suit dans le temps et se compare entre services."
+      "explanation": "La mutation est un départ d’un rôle autant qu’une arrivée dans un autre. Les anciens droits du support se retirent en même temps."
     },
     "o-life-q37": {
       "type": "open",

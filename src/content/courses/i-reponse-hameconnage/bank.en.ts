@@ -185,7 +185,7 @@ export const bank: BankItem[] = [
       "In alphabetical server order",
       "Only the first line matters"
     ],
-    "e": "Each relay adds its line above the previous ones. This spelling is common in reports.",
+    "e": "Each relay adds its line above the previous ones. The dates on each line help check that order.",
     "w": {
       "1": "The top line is the most recent.",
       "2": "Order reflects the route, not names.",
@@ -268,15 +268,15 @@ export const bank: BankItem[] = [
     "p": "After a report, why look for other recipients?",
     "o": [
       "A campaign often targets several people",
-      "To then delete those people’s accounts",
+      "To count precisely which mailboxes are full",
       "To delete their accounts",
-      "To measure network speed"
+      "To single out the person at fault"
     ],
     "e": "Others may have clicked without saying anything. Query the logs from the very first report.",
     "w": {
       "1": "Mailbox capacity is not at stake.",
       "2": "Receiving a message is no fault.",
-      "3": "Throughput is irrelevant."
+      "3": "Hunting for a culprit discourages reporting."
     }
   },
   {
@@ -289,16 +289,16 @@ export const bank: BankItem[] = [
     "p": "Where should you look for a campaign’s victims? (several answers)",
     "o": [
       "Mail logs",
-      "The office key register",
+      "Proxy and DNS logs",
       "Directory sign-ins",
       "Office key register",
-      "Canteen schedule"
+      "Logs of the network printer"
     ],
     "k": 3,
     "e": "They show who received, visited and what then happened on accounts.",
     "w": {
       "3": "It traces no message.",
-      "4": "Holds nothing about the campaign."
+      "4": "They record neither messages nor clicks."
     }
   },
   {
@@ -313,13 +313,13 @@ export const bank: BankItem[] = [
       "The fake site’s domain",
       "The person’s worry",
       "The length of the meeting",
-      "The colour of the report button"
+      "The urgent tone of the message"
     ],
     "e": "It lets you search other logs for the same threat and block it.",
     "w": {
       "1": "It cannot be searched for in logs.",
       "2": "It identifies no threat.",
-      "3": "It belongs to your own tools."
+      "3": "Too general to search for automatically."
     }
   },
   {
@@ -374,16 +374,16 @@ export const bank: BankItem[] = [
     "p": "What should be checked on a compromised account? (several answers)",
     "o": [
       "Mail forwarding rules",
-      "Only change the automatic signature",
+      "Added authentication methods",
       "Authorised applications",
-      "The email font",
-      "The desktop wallpaper"
+      "The total size of the mailbox",
+      "The signature at the bottom of messages"
     ],
     "k": 3,
     "e": "These three let an attacker come back after a password change.",
     "w": {
-      "3": "Plays no part in persistent access.",
-      "4": "It grants access to nothing."
+      "3": "It reveals no persistent access.",
+      "4": "It gives the attacker no access."
     }
   },
   {
@@ -517,7 +517,7 @@ export const bank: BankItem[] = [
     "a": [
       "phishing"
     ],
-    "e": "Phishing imitates a trusted contact to obtain an action. It complements technical protections."
+    "e": "Phishing imitates a trusted contact to obtain an action. It remains one of the most common ways into an organisation."
   },
   {
     "id": "i-phish-q29",
@@ -530,7 +530,7 @@ export const bank: BankItem[] = [
     "p": "A domain “entrepríse.invalid” with an accent imitates yours. Which measure beyond blocking?",
     "o": [
       "Search logs for who contacted it",
-      "Disable all of the company email",
+      "Change your whole company’s name without delay",
       "Disable all email",
       "Publish a shared password"
     ],
@@ -563,14 +563,14 @@ export const bank: BankItem[] = [
     "p": "Which delay measures the quality of your reaction?",
     "o": [
       "Between report and containment",
-      "Between two logo updates",
-      "Between buying and receiving a screen",
+      "Between writing the trap and sending it",
+      "Between two awareness campaigns",
       "Between two lunch breaks"
     ],
     "e": "It is the period during which the attacker can keep acting. Track this figure from one incident to the next.",
     "w": {
-      "1": "No effect on security.",
-      "2": "It concerns purchasing.",
+      "1": "That delay does not depend on your team.",
+      "2": "It measures a schedule, not a response.",
       "3": "A lunch break limits nothing the attacker does."
     }
   },
@@ -671,13 +671,13 @@ export const bank: BankItem[] = [
     "p": "The link text shows the intranet address. What should be checked?",
     "o": [
       "The real destination without clicking",
-      "The colour of the link text",
+      "The formatting of the link",
       "The size of the received message",
       "The number of visible recipients"
     ],
     "e": "The text is free-form: only the destination says where you would go.",
     "w": {
-      "1": "Colour says nothing about destination.",
+      "1": "A link’s appearance is easily imitated.",
       "2": "Size does not reveal the link.",
       "3": "That does not show where the link leads."
     }

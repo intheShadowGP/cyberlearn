@@ -171,19 +171,19 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "5"
+        "text": "Type 5"
       },
       {
         "id": "b",
-        "text": "Logon type 2, opened at the keyboard"
+        "text": "Type 2"
       },
       {
         "id": "c",
-        "text": "10"
+        "text": "Type 10"
       },
       {
         "id": "d",
-        "text": "3"
+        "text": "Type 3"
       }
     ]
   },
@@ -440,7 +440,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Each source’s own zone, with nothing converted"
+        "text": "Keep the date that suits the scenario"
       },
       {
         "id": "c",
@@ -566,7 +566,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "The analyst’s mood"
+        "text": "The expected conclusion"
       },
       {
         "id": "c",
@@ -908,7 +908,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "The colour of its icon"
+        "text": "Its display name only"
       },
       {
         "id": "b",

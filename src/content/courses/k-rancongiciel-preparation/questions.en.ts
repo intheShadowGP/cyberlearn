@@ -84,7 +84,7 @@ export const questions: Question[] = [
       },
       {
         "id": "e",
-        "text": "A flat wireless keyboard"
+        "text": "Restored backup"
       }
     ]
   },
@@ -112,7 +112,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "A wallpaper displaying a warning"
+        "text": "An extra secret question"
       },
       {
         "id": "c",
@@ -135,11 +135,11 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Electricity consumption"
+        "text": "The use of a stolen password"
       },
       {
         "id": "b",
-        "text": "The creation of passwords by staff"
+        "text": "Fraudulent email arriving from the outside world"
       },
       {
         "id": "c",
@@ -166,7 +166,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "It simply doubles the speed of email"
+        "text": "It stops any trapped message from arriving"
       },
       {
         "id": "c",
@@ -202,7 +202,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Deploy the awareness wallpaper everywhere"
+        "text": "Change the remote access port"
       },
       {
         "id": "c",
@@ -210,7 +210,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Buy a new screen"
+        "text": "Force a monthly password change"
       }
     ]
   },
@@ -315,11 +315,11 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "The intern’s name"
+        "text": "The purchase date of the media"
       },
       {
         "id": "b",
-        "text": "The case colour"
+        "text": "The size of the copied files"
       },
       {
         "id": "c",
@@ -385,11 +385,11 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "A planned new printer"
+        "text": "A logon during office hours"
       },
       {
         "id": "e",
-        "text": "A wallpaper change"
+        "text": "A reboot after an update"
       }
     ]
   },
@@ -485,7 +485,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Too many unused accounts were disabled"
+        "text": "A backup that was simply far too recent"
       },
       {
         "id": "b",
@@ -524,11 +524,11 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "The weekly menu"
+        "text": "A ransom amount agreed in advance"
       },
       {
         "id": "e",
-        "text": "The list of birthdays"
+        "text": "A list of people to blame"
       }
     ]
   },
@@ -543,7 +543,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Measuring network speed"
+        "text": "Checking the integrity of backups"
       },
       {
         "id": "b",
@@ -632,7 +632,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "The size of the screens"
+        "text": "The longest acceptable restart delay"
       },
       {
         "id": "c",

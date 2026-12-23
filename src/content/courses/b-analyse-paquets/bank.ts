@@ -87,13 +87,13 @@ export const bank: BankItem[] = [
       "Le point où elle a été prise",
       "L’heure et le filtre employé",
       "La marque de l’écran de l’analyste",
-      "La couleur du câble raccordé"
+      "Le débit annoncé par le fournisseur"
     ],
     "k": 2,
     "e": "Sans le lieu, l’heure et le filtre, on ne sait ni ce que la capture pouvait voir ni à quels événements la rapprocher.",
     "w": {
       "2": "Sans effet sur l’interprétation.",
-      "3": "N’apporte aucune information sur le trafic."
+      "3": "Un débit commercial ne décrit pas la capture."
     }
   },
   {

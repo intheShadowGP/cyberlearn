@@ -87,13 +87,13 @@ export const bank: BankItem[] = [
       "The point where it was taken",
       "The time and the filter used",
       "The brand of the analyst’s screen",
-      "The colour of the connected cable"
+      "The bandwidth advertised by the provider"
     ],
     "k": 2,
     "e": "Without place, time and filter you know neither what the capture could see nor which events to relate it to.",
     "w": {
       "2": "No effect on interpretation.",
-      "3": "Says nothing about the traffic."
+      "3": "A sales figure does not describe the capture."
     }
   },
   {

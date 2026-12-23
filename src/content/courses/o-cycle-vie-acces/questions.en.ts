@@ -120,7 +120,7 @@ export const questions: Question[] = [
       },
       {
         "id": "e",
-        "text": "Their desktop wallpaper"
+        "text": "Emails already read and archived"
       }
     ]
   },
@@ -404,7 +404,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Having two different screens to perform the very same task"
+        "text": "A written pledge of trust between members"
       },
       {
         "id": "d",
@@ -439,7 +439,7 @@ export const questions: Question[] = [
       },
       {
         "id": "e",
-        "text": "The favourite colour"
+        "text": "The person’s length of service"
       }
     ]
   },
@@ -651,7 +651,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Measuring network speed"
+        "text": "Granting everyone the same rights"
       },
       {
         "id": "c",
@@ -741,15 +741,15 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "The department’s printer list"
+        "text": "The planned date of the next review"
       },
       {
         "id": "b",
-        "text": "The company logo placed at the top of the review spreadsheet"
+        "text": "The complete list of applications"
       },
       {
         "id": "c",
-        "text": "The electricity supplier’s name"
+        "text": "The name of the person running the review"
       },
       {
         "id": "d",

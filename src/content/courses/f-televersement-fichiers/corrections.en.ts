@@ -10,7 +10,7 @@ export const corrections: CourseCorrections = {
       "explanation": "A file interpreted as a script hands its author control of the server.",
       "whyWrong": {
         "c": "The annoyance has no security consequence.",
-        "b": "Appearance enables no attack at all.",
+        "b": "The annoyance opens no access to the server.",
         "d": "Readability compromises nothing."
       }
     },
@@ -23,8 +23,8 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "Availability, victims’ browsers and file integrity are all at stake.",
       "whyWrong": {
-        "e": "No relation to the received file.",
-        "c": "A tariff does not depend on uploads."
+        "e": "An upload does not act on the certificate.",
+        "c": "Receiving a file does not change DNS."
       }
     },
     "f-upload-q3": {
@@ -94,8 +94,8 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "Several independent checks make up for the limits of each one.",
       "whyWrong": {
-        "c": "It says nothing about danger.",
-        "a": "No program can derive a reliable check from a state of mind."
+        "c": "The sender chooses it, so it proves nothing.",
+        "a": "The client can forge that value."
       }
     },
     "f-upload-q11": {
@@ -343,7 +343,7 @@ export const corrections: CourseCorrections = {
       "whyWrong": {
         "b": "The file would stay available.",
         "d": "The measure would be disproportionate.",
-        "c": "Appearance removes nothing."
+        "c": "The content would stay reachable at its new address."
       }
     },
     "f-upload-q39": {

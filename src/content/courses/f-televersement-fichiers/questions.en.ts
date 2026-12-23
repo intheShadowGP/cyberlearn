@@ -18,7 +18,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "A badly chosen font in the interface"
+        "text": "An upload wrongly refused to a member"
       },
       {
         "id": "c",
@@ -49,7 +49,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "A change in electricity prices"
+        "text": "A change of the site’s DNS record"
       },
       {
         "id": "d",
@@ -57,7 +57,7 @@ export const questions: Question[] = [
       },
       {
         "id": "e",
-        "text": "Wear of the server keyboard"
+        "text": "Expiry of the TLS certificate"
       }
     ]
   },
@@ -208,7 +208,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Mood of the person pictured"
+        "text": "Type announced by the browser"
       },
       {
         "id": "b",
@@ -216,7 +216,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Dominant colour"
+        "text": "Original file name"
       },
       {
         "id": "d",
@@ -813,7 +813,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "A change of the visual identity"
+        "text": "Simply renaming the file"
       },
       {
         "id": "d",

@@ -14,7 +14,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "From the dashboard colours"
+        "text": "By the formats easiest to read"
       },
       {
         "id": "b",
@@ -41,7 +41,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "The internal logs of a printer on the floor"
+        "text": "The access logs of the public website"
       },
       {
         "id": "b",
@@ -401,7 +401,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "The number of printed badges"
+        "text": "The total number of alerts raised"
       },
       {
         "id": "d",
@@ -531,7 +531,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "The same display font"
+        "text": "The same severity level"
       }
     ]
   },
@@ -663,7 +663,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Icon colour"
+        "text": "Total size of the logs"
       },
       {
         "id": "b",
@@ -671,7 +671,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Keyboard brand"
+        "text": "Number of rules written"
       },
       {
         "id": "d",
@@ -882,7 +882,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "The colour of the server case"
+        "text": "The version of the collection product"
       },
       {
         "id": "b",
@@ -894,7 +894,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "The canteen menu"
+        "text": "The total number of active rules"
       },
       {
         "id": "e",

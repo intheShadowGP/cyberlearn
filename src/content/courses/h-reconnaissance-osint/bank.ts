@@ -56,13 +56,13 @@ export const bank: BankItem[] = [
       "Les horaires des essais",
       "Les conditions d’arrêt",
       "La recette préférée du testeur",
-      "La couleur du rapport final"
+      "Le score attendu des failles"
     ],
     "k": 3,
     "e": "Périmètre, horaires et arrêt encadrent l’intervention et protègent les deux parties.",
     "w": {
       "3": "Aucun intérêt pour encadrer un test.",
-      "4": "La présentation ne fixe aucune limite."
+      "4": "On ne fixe pas un résultat avant l’essai."
     }
   },
   {
@@ -326,13 +326,13 @@ export const bank: BankItem[] = [
       "Des informations qui décrivent le fichier",
       "Le texte principal tel qu’il s’affiche à l’écran",
       "Le chiffrement appliqué au disque",
-      "La liste des imprimantes du réseau"
+      "La somme de contrôle du réseau"
     ],
     "e": "Auteur, logiciel ou dates peuvent révéler des détails internes. On les consulte dans les propriétés du fichier.",
     "w": {
       "1": "C’est le contenu lui-même.",
       "2": "Il ne décrit pas un fichier.",
-      "3": "Elle ne fait pas partie du document."
+      "3": "Elle concerne la transmission, pas le document."
     }
   },
   {
@@ -349,7 +349,7 @@ export const bank: BankItem[] = [
       "La conserver pour une prochaine mission",
       "La recopier dans le rapport en clair"
     ],
-    "e": "Un secret exposé est compromis ; l’essayer serait un accès non autorisé sans mandat.",
+    "e": "Un secret exposé est compromis ; l’essayer serait un accès non autorisé sans mandat. Prévenez le contact prévu sans attendre.",
     "w": {
       "1": "Cela utilise un accès sans accord.",
       "2": "Aucune finalité ne le justifie.",
@@ -365,7 +365,7 @@ export const bank: BankItem[] = [
     ],
     "p": "Une offre d’emploi peut révéler les technologies utilisées par une organisation.",
     "v": true,
-    "e": "Les compétences demandées indiquent souvent produits et versions. Prévenez le contact prévu sans attendre."
+    "e": "Les compétences demandées indiquent souvent produits et versions. Relisez les annonces avant publication pour limiter les détails."
   },
   {
     "id": "h-osint-q21",
@@ -533,13 +533,13 @@ export const bank: BankItem[] = [
       "La source",
       "La date d’observation",
       "Le degré de confiance",
-      "La police de caractères",
+      "Le mot de passe supposé",
       "Le nom du fournisseur d’énergie"
     ],
     "k": 3,
     "e": "Source, date et confiance permettent de vérifier et de décider.",
     "w": {
-      "3": "Sans effet sur la fiabilité.",
+      "3": "Deviner un secret sort de la reconnaissance.",
       "4": "Information étrangère au constat."
     }
   },
@@ -779,13 +779,13 @@ export const bank: BankItem[] = [
       "Nettoyer les métadonnées avant publication",
       "Relire les images et captures publiées",
       "Augmenter la taille des fichiers",
-      "Changer la couleur du logo"
+      "Convertir tout document en image"
     ],
     "k": 2,
     "e": "Ce qui est retiré avant la mise en ligne ne pourra jamais être collecté par un tiers.",
     "w": {
       "2": "La taille ne retire aucune information.",
-      "3": "Un logo ne contient pas ces détails."
+      "3": "Une image peut garder métadonnées et détails visibles."
     }
   }
 ];

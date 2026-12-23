@@ -18,7 +18,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Une police de caractères mal choisie"
+        "text": "Un dépôt refusé à tort à un membre"
       },
       {
         "id": "c",
@@ -49,7 +49,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Changement du prix de l’électricité"
+        "text": "Changement de l’adresse DNS du site"
       },
       {
         "id": "d",
@@ -57,7 +57,7 @@ export const questions: Question[] = [
       },
       {
         "id": "e",
-        "text": "Usure du clavier du serveur"
+        "text": "Expiration du certificat TLS"
       }
     ]
   },
@@ -208,7 +208,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Humeur de la personne photographiée"
+        "text": "Type annoncé par le navigateur"
       },
       {
         "id": "b",
@@ -216,7 +216,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Couleur dominante"
+        "text": "Nom de fichier d’origine"
       },
       {
         "id": "d",
@@ -813,7 +813,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Un changement de la charte graphique"
+        "text": "Un simple renommage du fichier"
       },
       {
         "id": "d",

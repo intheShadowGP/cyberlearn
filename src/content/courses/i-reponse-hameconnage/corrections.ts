@@ -90,7 +90,7 @@ export const corrections: CourseCorrections = {
     "i-phish-q10": {
       "type": "single",
       "correct": "a",
-      "explanation": "Chaque relais ajoute sa ligne au-dessus des précédentes. L’écriture est courante dans les rapports.",
+      "explanation": "Chaque relais ajoute sa ligne au-dessus des précédentes. Les dates de chaque ligne aident à vérifier cet ordre.",
       "whyWrong": {
         "d": "La ligne du haut est la plus récente.",
         "c": "L’ordre reflète le trajet, pas les noms.",
@@ -136,7 +136,7 @@ export const corrections: CourseCorrections = {
       "whyWrong": {
         "d": "La capacité des boîtes n’est pas en jeu.",
         "a": "Recevoir un message n’est pas une faute.",
-        "b": "Le débit n’a rien à voir."
+        "b": "Chercher un coupable freine les signalements."
       }
     },
     "i-phish-q16": {
@@ -149,7 +149,7 @@ export const corrections: CourseCorrections = {
       "explanation": "Ils montrent qui a reçu, visité et ce qui s’est passé ensuite sur les comptes.",
       "whyWrong": {
         "c": "Il ne trace aucun message.",
-        "b": "Sans information sur la campagne."
+        "b": "Ils ne tracent ni messages ni clics."
       }
     },
     "i-phish-q17": {
@@ -159,7 +159,7 @@ export const corrections: CourseCorrections = {
       "whyWrong": {
         "d": "Elle ne se cherche pas dans des journaux.",
         "b": "Elle n’identifie aucune menace.",
-        "c": "Elle appartient à vos propres outils."
+        "c": "Trop général pour rechercher automatiquement."
       }
     },
     "i-phish-q18": {
@@ -191,8 +191,8 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "Ces trois éléments permettent à un attaquant de revenir après le changement de mot de passe.",
       "whyWrong": {
-        "e": "Aucun rôle dans un accès persistant.",
-        "b": "Il ne donne accès à rien."
+        "e": "Elle ne révèle aucun accès persistant.",
+        "b": "Elle ne donne aucun accès à l’attaquant."
       }
     },
     "i-phish-q21": {
@@ -262,7 +262,7 @@ export const corrections: CourseCorrections = {
         "phishing",
         "hameconnage"
       ],
-      "explanation": "L’hameçonnage imite un interlocuteur de confiance pour obtenir une action. Elle complète les protections techniques."
+      "explanation": "L’hameçonnage imite un interlocuteur de confiance pour obtenir une action. Elle reste la porte d’entrée la plus courante."
     },
     "i-phish-q29": {
       "type": "single",
@@ -284,8 +284,8 @@ export const corrections: CourseCorrections = {
       "correct": "a",
       "explanation": "C’est la période pendant laquelle l’attaquant peut continuer d’agir. Suivez ce chiffre d’un incident à l’autre.",
       "whyWrong": {
-        "c": "Sans effet sur la sécurité.",
-        "b": "Il concerne les achats.",
+        "c": "Ce délai ne dépend pas de votre équipe.",
+        "b": "Il mesure un calendrier, pas une réaction.",
         "d": "La pause déjeuner ne borne aucune action de l’attaquant."
       }
     },
@@ -334,7 +334,7 @@ export const corrections: CourseCorrections = {
       "correct": "d",
       "explanation": "Le texte est libre : seule la destination dit où l’on irait.",
       "whyWrong": {
-        "b": "La couleur ne dit rien de la destination.",
+        "b": "L’apparence d’un lien s’imite facilement.",
         "a": "Le poids ne révèle pas le lien.",
         "c": "Cela n’indique pas où mène le lien."
       }

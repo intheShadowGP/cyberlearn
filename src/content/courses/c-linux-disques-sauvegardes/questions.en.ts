@@ -639,7 +639,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "The colour of the disk labels"
+        "text": "The make and model of the disks"
       },
       {
         "id": "b",

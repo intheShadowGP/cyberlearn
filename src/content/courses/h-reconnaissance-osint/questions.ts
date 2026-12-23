@@ -84,7 +84,7 @@ export const questions: Question[] = [
       },
       {
         "id": "e",
-        "text": "La couleur du rapport final"
+        "text": "Le score attendu des failles"
       }
     ]
   },
@@ -393,7 +393,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "La liste des imprimantes du réseau"
+        "text": "La somme de contrôle du réseau"
       },
       {
         "id": "b",
@@ -657,7 +657,7 @@ export const questions: Question[] = [
       },
       {
         "id": "e",
-        "text": "La police de caractères"
+        "text": "Le mot de passe supposé"
       }
     ]
   },
@@ -930,7 +930,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Changer la couleur du logo"
+        "text": "Convertir tout document en image"
       }
     ]
   }

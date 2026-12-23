@@ -48,7 +48,7 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "Keys, known secrets and jobs remain active or needed after the account is disabled.",
       "whyWrong": {
-        "e": "No effect on access.",
+        "e": "They open no access that needs cutting.",
         "a": "Nothing to do with a person leaving."
       }
     },
@@ -139,12 +139,12 @@ export const corrections: CourseCorrections = {
     "o-life-q16": {
       "type": "truefalse",
       "correct": true,
-      "explanation": "An attacker taking over the account gets all its rights, used or not."
+      "explanation": "An attacker taking over the account gets all its rights, used or not. Removing an unneeded right limits what an intrusion can do."
     },
     "o-life-q17": {
       "type": "single",
       "correct": "c",
-      "explanation": "Approving oneself removes any control. Removing an unneeded right limits what an intrusion can do.",
+      "explanation": "Approving oneself removes any control. Approval must come from someone other than the requester.",
       "whyWrong": {
         "d": "They are well placed to do it.",
         "a": "They confirm the need.",
@@ -166,7 +166,7 @@ export const corrections: CourseCorrections = {
       "correct": "d",
       "explanation": "After-the-fact review on tamper-proof traces makes anomalies detectable.",
       "whyWrong": {
-        "c": "Attribution would disappear.",
+        "c": "A promise detects no anomaly.",
         "b": "The means of checking would be lost.",
         "a": "Password length does not check operations."
       }
@@ -181,7 +181,7 @@ export const corrections: CourseCorrections = {
       "explanation": "Need, scope and duration allow judgement and scheduled removal.",
       "whyWrong": {
         "d": "A password is never communicated.",
-        "e": "Of no use for deciding."
+        "e": "Seniority justifies no access right."
       }
     },
     "o-life-q21": {
@@ -271,7 +271,7 @@ export const corrections: CourseCorrections = {
       "explanation": "Owners confirm or remove existing access. The review is about legitimacy, not technique.",
       "whyWrong": {
         "a": "The review concerns granted rights, not passwords.",
-        "b": "Network performance is a different topic.",
+        "b": "That widens access instead of checking it.",
         "d": "Backups are another control."
       }
     },
@@ -308,15 +308,15 @@ export const corrections: CourseCorrections = {
       "correct": "d",
       "explanation": "The decision is recorded; its application must be too. Otherwise the review remains a statement of intent with no effect.",
       "whyWrong": {
-        "b": "No evidential value.",
-        "a": "Outside an access review’s scope.",
-        "c": "Adds nothing to the evidence."
+        "b": "It frames the review without proving its effects.",
+        "a": "It attests no removal actually done.",
+        "c": "It is usually known and recorded."
       }
     },
     "o-life-q35": {
       "type": "single",
       "correct": "b",
-      "explanation": "That delay directly measures the window in which access is wrongly left open.",
+      "explanation": "That delay directly measures the window in which access is wrongly left open. Track it over time and compare it across departments.",
       "whyWrong": {
         "c": "It does not measure access.",
         "a": "Meeting length measures nothing about cutting off access.",
@@ -331,7 +331,7 @@ export const corrections: CourseCorrections = {
         "Relies on the new role and an approval",
         "Handles transition or conflicts"
       ],
-      "explanation": "A move is leaving one role as much as joining another. Track it over time and compare it across departments."
+      "explanation": "A move is leaving one role as much as joining another. The former support rights are removed at the same time."
     },
     "o-life-q37": {
       "type": "open",

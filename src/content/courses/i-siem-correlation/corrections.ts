@@ -10,7 +10,7 @@ export const corrections: CourseCorrections = {
       "explanation": "Les scénarios redoutés désignent les événements utiles ; le volume seul ne détecte rien.",
       "whyWrong": {
         "d": "Le volume ne garantit aucune utilité.",
-        "a": "La présentation vient bien après.",
+        "a": "La facilité d’analyse ne dit pas ce qu’on verra.",
         "c": "Le coût contraint mais ne choisit pas."
       }
     },
@@ -19,7 +19,7 @@ export const corrections: CourseCorrections = {
       "correct": "c",
       "explanation": "Les échecs et réussites d’authentification y apparaissent avec le compte et l’adresse source.",
       "whyWrong": {
-        "a": "Elle ne voit pas les connexions distantes.",
+        "a": "Ils ne voient pas les connexions au VPN.",
         "d": "La température ne dit rien des comptes essayés.",
         "b": "Un catalogue d’achats n’enregistre aucune connexion."
       }
@@ -166,7 +166,7 @@ export const corrections: CourseCorrections = {
       "whyWrong": {
         "d": "Le nombre de fenêtres dépend de l’analyste, pas des données.",
         "a": "Il ne concerne pas l’analyse des journaux.",
-        "c": "Les badges imprimés relèvent de l’accueil des visiteurs."
+        "c": "Il dépend des règles, pas de l’analyse des lignes."
       }
     },
     "i-siem-q19": {
@@ -219,7 +219,7 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "Clé commune et fenêtre temporelle sont les deux piliers d’une corrélation.",
       "whyWrong": {
-        "d": "L’affichage ne relie aucun fait.",
+        "d": "Deux faits sans rapport peuvent le partager.",
         "c": "La taille n’identifie pas un acteur."
       }
     },
@@ -277,8 +277,8 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "Ces indicateurs montrent la charge, la justesse et la réactivité. Suivez leur évolution d’un mois à l’autre.",
       "whyWrong": {
-        "c": "La marque d’un clavier ne change rien aux alertes produites.",
-        "a": "Purement esthétique."
+        "c": "Plus de règles n’est pas un gage de qualité.",
+        "a": "Le volume ne juge pas la justesse d’une règle."
       }
     },
     "i-siem-q31": {
@@ -375,8 +375,8 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "Ces éléments disent si l’activité est attendue et ce que vaut la cible.",
       "whyWrong": {
-        "a": "L’apparence du matériel n’explique aucune activité.",
-        "d": "Il n’apporte aucune information sur l’événement."
+        "a": "Elle n’aide pas à juger cette alerte.",
+        "d": "Il ne dit rien de la cible concernée."
       }
     },
     "i-siem-q42": {

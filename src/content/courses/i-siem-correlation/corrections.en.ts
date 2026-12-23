@@ -10,7 +10,7 @@ export const corrections: CourseCorrections = {
       "explanation": "Feared scenarios point to the useful events; volume alone detects nothing.",
       "whyWrong": {
         "d": "Volume guarantees no usefulness.",
-        "a": "Presentation comes much later.",
+        "a": "Ease of parsing does not say what will be seen.",
         "c": "Cost constrains but does not choose."
       }
     },
@@ -19,7 +19,7 @@ export const corrections: CourseCorrections = {
       "correct": "c",
       "explanation": "Authentication failures and successes appear there with account and source address.",
       "whyWrong": {
-        "a": "It does not see remote logins.",
+        "a": "They do not see VPN connections.",
         "d": "Temperature says nothing about the accounts being tried.",
         "b": "A purchase catalogue records no sign-in at all."
       }
@@ -166,7 +166,7 @@ export const corrections: CourseCorrections = {
       "whyWrong": {
         "d": "The window count depends on the analyst, not the data.",
         "a": "It does not concern log parsing.",
-        "c": "Printed badges belong to visitor reception."
+        "c": "It depends on the rules, not on line parsing."
       }
     },
     "i-siem-q19": {
@@ -219,7 +219,7 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "A shared key and a time window are the two pillars of correlation.",
       "whyWrong": {
-        "d": "Display links no facts.",
+        "d": "Two unconnected facts may share it.",
         "c": "Size does not identify an actor."
       }
     },
@@ -277,8 +277,8 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "These indicators show load, accuracy and responsiveness. Follow how they change from month to month.",
       "whyWrong": {
-        "c": "A keyboard brand changes nothing about the alerts produced.",
-        "a": "Purely cosmetic."
+        "c": "More rules is no sign of quality.",
+        "a": "Volume does not judge a rule’s accuracy."
       }
     },
     "i-siem-q31": {
@@ -375,8 +375,8 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "These elements say whether the activity is expected and what the target is worth.",
       "whyWrong": {
-        "a": "Hardware appearance explains no activity.",
-        "d": "It brings no information about the event."
+        "a": "It does not help judge this alert.",
+        "d": "It says nothing about the targeted asset."
       }
     },
     "i-siem-q42": {

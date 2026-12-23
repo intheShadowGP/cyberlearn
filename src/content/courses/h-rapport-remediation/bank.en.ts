@@ -107,13 +107,13 @@ export const bank: BankItem[] = [
     "p": "What makes a finding verifiable?",
     "o": [
       "Reproduction steps and evidence",
-      "A title written entirely in capitals",
+      "A long theoretical reminder about the flaw",
       "Only the name of the tool used",
       "A maximum severity rating"
     ],
     "e": "Another person can redo the steps and observe the same result.",
     "w": {
-      "1": "Formatting proves nothing.",
+      "1": "Theory does not show the site is affected.",
       "2": "A tool can be wrong.",
       "3": "A rating provides no evidence."
     }
@@ -249,13 +249,13 @@ export const bank: BankItem[] = [
     "p": "Two flaws share a score; one is on a public page with health data, the other on an internal tool with no data. What to do?",
     "o": [
       "Prioritise the first and say why",
-      "Handle them at random as the mood takes you",
+      "Handle them in order of discovery",
       "Handle the internal one as it is hidden",
       "Wait for the score to change"
     ],
     "e": "Exposure and data sensitivity raise real impact. Write that reason next to the rating.",
     "w": {
-      "1": "Prioritisation must be reasoned.",
+      "1": "Discovery date measures no risk.",
       "2": "Being hidden does not make it worse.",
       "3": "The base score will not move."
     }
@@ -468,13 +468,13 @@ export const bank: BankItem[] = [
       "An owner",
       "A due date",
       "A progress status",
-      "A favourite colour",
+      "The time spent testing",
       "A marketing slogan"
     ],
     "k": 3,
     "e": "Without owner or date, a finding does not move. The tracking table then becomes readable by all.",
     "w": {
-      "3": "Of no use for steering.",
+      "3": "It does not help track the fix.",
       "4": "Helps track nothing."
     }
   },

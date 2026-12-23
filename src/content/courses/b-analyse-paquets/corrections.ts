@@ -48,7 +48,7 @@ export const corrections: CourseCorrections = {
       "explanation": "Sans le lieu, l’heure et le filtre, on ne sait ni ce que la capture pouvait voir ni à quels événements la rapprocher.",
       "whyWrong": {
         "d": "Sans effet sur l’interprétation.",
-        "c": "N’apporte aucune information sur le trafic."
+        "c": "Un débit commercial ne décrit pas la capture."
       }
     },
     "b-pkt-q6": {

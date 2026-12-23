@@ -421,13 +421,13 @@ export const bank: BankItem[] = [
       "Aucune vérification du propriétaire",
       "Aucun commentaire au-dessus",
       "Aucune mise en cache du résultat",
-      "Aucune couleur dans les journaux"
+      "Aucune pagination des résultats"
     ],
     "e": "Changer l’identifiant donnerait accès aux factures d’autrui.",
     "w": {
       "1": "Sans effet sur la sécurité.",
       "2": "C’est une question de performance.",
-      "3": "Purement cosmétique pour les journaux."
+      "3": "La pagination ne protège pas la facture d’autrui."
     }
   },
   {
@@ -453,13 +453,13 @@ export const bank: BankItem[] = [
       "Son utilité réelle",
       "Son nom exact et son origine",
       "Son entretien et ses alertes",
-      "La couleur de son logo",
+      "Sa seule place dans les classements",
       "Le nombre de lettres du nom"
     ],
     "k": 3,
     "e": "Un nom presque identique à une bibliothèque connue est une ruse courante.",
     "w": {
-      "3": "Ce détail visuel n’indique rien sur la sûreté du code embarqué.",
+      "3": "La popularité ne prouve ni entretien ni innocuité.",
       "4": "Un logo ne dit rien de la sûreté d’une bibliothèque."
     }
   },
@@ -498,7 +498,7 @@ export const bank: BankItem[] = [
       "Le mot de passe principal du compte",
       "Une valeur écrite dans le script"
     ],
-    "e": "En cas de fuite, les dégâts sont limités en portée et en durée. C’est pourquoi ces exécutions sont lancées sans secrets sensibles.",
+    "e": "En cas de fuite, les dégâts sont limités en portée et en durée. Donnez-lui aussi une date d’expiration aussi courte que possible.",
     "w": {
       "1": "Une fuite toucherait tout.",
       "2": "Il donnerait accès à tout le compte.",
@@ -519,7 +519,7 @@ export const bank: BankItem[] = [
       "Les tests ne pourraient plus s’afficher",
       "La licence du projet l’interdit toujours"
     ],
-    "e": "La CI exécute les scripts fournis : avec les secrets, un contributeur malveillant les lit.",
+    "e": "La CI exécute les scripts fournis : avec les secrets, un contributeur malveillant les lit. C’est pourquoi ces exécutions sont lancées sans secrets sensibles.",
     "w": {
       "1": "La durée n’est pas l’enjeu.",
       "2": "Les résultats restent visibles.",
@@ -535,7 +535,7 @@ export const bank: BankItem[] = [
     ],
     "p": "Une étiquette de version tierce peut être redirigée vers un autre contenu sans modifier votre dépôt.",
     "v": true,
-    "e": "D’où l’intérêt d’épingler sur un identifiant immuable. La plupart des départs doivent déclencher cette revue sans attendre."
+    "e": "D’où l’intérêt d’épingler sur un identifiant immuable. L’empreinte complète d’un commit joue ce rôle d’identifiant fixe."
   },
   {
     "id": "g-git-q30",
@@ -551,7 +551,7 @@ export const bank: BankItem[] = [
       "Les transmettre à son remplaçant",
       "Les rendre publics pour l’équipe"
     ],
-    "e": "Un accès inutilisé est un risque sans bénéfice. Elle exécute les étapes décrites dans le dépôt à chaque envoi.",
+    "e": "Un accès inutilisé est un risque sans bénéfice. La plupart des départs doivent déclencher cette revue sans attendre.",
     "w": {
       "1": "Il reste exploitable entre-temps.",
       "2": "Chacun doit avoir ses propres identifiants.",
@@ -569,7 +569,7 @@ export const bank: BankItem[] = [
     "a": [
       "CI"
     ],
-    "e": "CI pour « continuous integration », intégration continue. Le nettoyage de l’historique ne remplace jamais ce changement."
+    "e": "CI pour « continuous integration », intégration continue. Elle exécute les étapes décrites dans le dépôt à chaque envoi."
   },
   {
     "id": "g-git-q32",
@@ -585,7 +585,7 @@ export const bank: BankItem[] = [
       "Explique que l’historique le conserve",
       "Propose une prévention"
     ],
-    "e": "La durée d’exposition courte ne garantit pas l’absence de copie. Des contrôles automatiques aident sans décider à la place du relecteur."
+    "e": "La durée d’exposition courte ne garantit pas l’absence de copie. Le nettoyage de l’historique ne remplace jamais ce changement."
   },
   {
     "id": "g-git-q33",
@@ -602,7 +602,7 @@ export const bank: BankItem[] = [
       "Relecteur indépendant et points à vérifier",
       "Lien avec les règles de branche ou la CI"
     ],
-    "e": "La revue vaut par le temps et l’attention qu’on lui permet. Le temps accordé à la relecture fait partie du travail à planifier."
+    "e": "La revue vaut par le temps et l’attention qu’on lui permet. Des contrôles automatiques aident sans décider à la place du relecteur."
   },
   {
     "id": "g-git-q34",
@@ -637,13 +637,13 @@ export const bank: BankItem[] = [
     "o": [
       "La raison du changement",
       "La liste de chaque caractère modifié",
-      "L’humeur de la personne qui écrit",
+      "Le temps passé à l’écrire",
       "Le modèle de l’ordinateur utilisé"
     ],
     "e": "Le détail des lignes figure déjà dans le diff ; la motivation, elle, se perd si on ne l’écrit pas.",
     "w": {
       "1": "Le diff montre déjà ces détails.",
-      "2": "Cela n’aide pas à comprendre le code.",
+      "2": "La durée n’aide pas à comprendre le changement.",
       "3": "Sans utilité pour la maintenance."
     }
   },
@@ -738,13 +738,13 @@ export const bank: BankItem[] = [
       "Par l’identifiant complet du commit",
       "Par une étiquette « latest »",
       "Par le nom de sa branche principale",
-      "Par une copie de son logo"
+      "Par son numéro de version majeure"
     ],
     "e": "L’identifiant d’un commit désigne un contenu précis, contrairement à une étiquette mobile.",
     "w": {
       "1": "Elle suit toute nouvelle version.",
       "2": "La branche avance à chaque commit.",
-      "3": "Une image ne référence aucun code."
+      "3": "Une étiquette de version peut être déplacée."
     }
   }
 ];

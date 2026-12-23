@@ -51,7 +51,7 @@ export const corrections: CourseCorrections = {
       "whyWrong": {
         "a": "La précipitation pousse à tout ouvrir.",
         "c": "Le dommage serait déjà fait.",
-        "d": "Cet événement ne concerne pas le code."
+        "d": "La panne peut survenir bien avant."
       }
     },
     "g-err-q7": {
@@ -238,7 +238,7 @@ export const corrections: CourseCorrections = {
       "correct": "b",
       "explanation": "Un formateur structuré échappe les retours à la ligne et garde la donnée dans son champ.",
       "whyWrong": {
-        "c": "Le retour à la ligne resterait.",
+        "c": "Un retour à la ligne tient dans les cent premiers.",
         "d": "Cela ne neutralise rien.",
         "a": "L’information utile serait perdue."
       }
@@ -257,7 +257,7 @@ export const corrections: CourseCorrections = {
       ],
       "explanation": "Refus, discrétion et trace sont les trois effets attendus. Automatisez ce contrôle dans la chaîne de tests.",
       "whyWrong": {
-        "e": "Effet sans rapport avec la sécurité.",
+        "e": "Ce serait une fuite d’informations internes.",
         "b": "Une panne gérée n’exige pas de redémarrage."
       }
     },

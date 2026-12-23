@@ -87,13 +87,13 @@ export const bank: BankItem[] = [
       "Ses clés et jetons d’accès",
       "Les secrets partagés qu’il connaissait",
       "Les tâches planifiées à son nom",
-      "Le fond d’écran de son poste",
+      "Ses courriels déjà lus et archivés",
       "L’historique de la météo"
     ],
     "k": 3,
     "e": "Clés, secrets connus et tâches restent actifs ou nécessaires après la désactivation du compte.",
     "w": {
-      "3": "Aucune incidence sur les accès.",
+      "3": "Ils n’ouvrent aucun accès à couper.",
       "4": "Sans rapport avec le départ d’une personne."
     }
   },
@@ -280,7 +280,7 @@ export const bank: BankItem[] = [
     ],
     "p": "Un droit devenu inutile présente un risque même s’il n’est jamais utilisé par son titulaire.",
     "v": true,
-    "e": "Un attaquant qui prend le compte dispose de tous ses droits, utilisés ou non."
+    "e": "Un attaquant qui prend le compte dispose de tous ses droits, utilisés ou non. Retirer un droit inutile réduit ce qu’une intrusion peut faire."
   },
   {
     "id": "o-life-q17",
@@ -296,7 +296,7 @@ export const bank: BankItem[] = [
       "Le responsable du demandeur",
       "Un suppléant désigné"
     ],
-    "e": "S’approuver soi-même supprime tout contrôle. Retirer un droit inutile réduit ce qu’une intrusion peut faire.",
+    "e": "S’approuver soi-même supprime tout contrôle. L’approbation doit venir d’une autre personne que le demandeur.",
     "w": {
       "1": "Il est au contraire bien placé.",
       "2": "Il confirme le besoin.",
@@ -334,13 +334,13 @@ export const bank: BankItem[] = [
     "p": "Une association de trois personnes ne peut pas séparer les tâches comptables. Quelle mesure compense le mieux ?",
     "o": [
       "Une vérification régulière par une autre personne",
-      "Avoir deux écrans différents pour effectuer la même tâche",
+      "Une confiance écrite entre les membres",
       "La suppression des journaux d’opérations",
       "Un mot de passe plus long pour tous"
     ],
     "e": "Le contrôle a posteriori, sur des traces non modifiables, rend une anomalie détectable.",
     "w": {
-      "1": "L’attribution disparaîtrait.",
+      "1": "Une promesse ne détecte aucune anomalie.",
       "2": "On perdrait le moyen de contrôler.",
       "3": "La longueur du mot de passe ne contrôle pas les opérations."
     }
@@ -358,13 +358,13 @@ export const bank: BankItem[] = [
       "Le périmètre demandé",
       "La durée souhaitée",
       "Le mot de passe actuel",
-      "La couleur préférée"
+      "L’ancienneté de la personne"
     ],
     "k": 3,
     "e": "Besoin, périmètre et durée permettent de juger et de programmer le retrait.",
     "w": {
       "3": "Un mot de passe ne se communique jamais.",
-      "4": "Aucune utilité pour décider."
+      "4": "L’ancienneté ne justifie aucun droit."
     }
   },
   {
@@ -541,13 +541,13 @@ export const bank: BankItem[] = [
     "o": [
       "Confirmer que chaque droit reste nécessaire",
       "Changer en une fois tous les mots de passe des utilisateurs",
-      "Mesurer la vitesse du réseau",
+      "Accorder à tous les mêmes droits",
       "Remplacer les sauvegardes"
     ],
     "e": "Les responsables valident ou retirent les accès existants. La revue porte sur la légitimité, pas sur la technique.",
     "w": {
       "1": "La revue porte sur les droits accordés et non sur les mots de passe.",
-      "2": "Sans rapport avec les performances du réseau.",
+      "2": "Cela élargit les accès au lieu de les vérifier.",
       "3": "Les sauvegardes sont un autre contrôle."
     }
   },
@@ -615,15 +615,15 @@ export const bank: BankItem[] = [
     "p": "Quel élément manque le plus souvent à la preuve d’une revue ?",
     "o": [
       "La vérification que les retraits ont eu lieu",
-      "Le logo de l’entreprise placé en tête du tableau de revue",
-      "La liste des imprimantes du service",
-      "Le nom du fournisseur d’électricité"
+      "La liste complète des applications",
+      "La date prévue de la prochaine revue",
+      "Le nom du responsable de la revue"
     ],
     "e": "La décision est consignée ; son application doit l’être aussi. Sinon la revue reste une déclaration d’intention sans effet.",
     "w": {
-      "1": "Sans valeur probante.",
-      "2": "Hors du périmètre d’une revue d’accès.",
-      "3": "N’apporte rien à la preuve."
+      "1": "Elle cadre la revue sans prouver ses effets.",
+      "2": "Elle n’atteste aucun retrait effectué.",
+      "3": "Il est généralement connu et noté."
     }
   },
   {
@@ -640,7 +640,7 @@ export const bank: BankItem[] = [
       "La durée moyenne des réunions",
       "Le poids de la base d’annuaire"
     ],
-    "e": "Ce délai mesure directement la fenêtre pendant laquelle un accès reste ouvert à tort.",
+    "e": "Ce délai mesure directement la fenêtre pendant laquelle un accès reste ouvert à tort. Il se suit dans le temps et se compare entre services.",
     "w": {
       "1": "Il ne mesure pas les accès.",
       "2": "La durée des réunions ne mesure en rien la coupure des accès.",
@@ -662,7 +662,7 @@ export const bank: BankItem[] = [
       "S’appuie sur le nouveau rôle et une approbation",
       "Traite la transition ou les conflits"
     ],
-    "e": "La mutation est un départ d’un rôle autant qu’une arrivée dans un autre. Il se suit dans le temps et se compare entre services."
+    "e": "La mutation est un départ d’un rôle autant qu’une arrivée dans un autre. Les anciens droits du support se retirent en même temps."
   },
   {
     "id": "o-life-q37",

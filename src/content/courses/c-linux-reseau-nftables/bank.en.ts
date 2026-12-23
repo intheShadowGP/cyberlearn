@@ -65,13 +65,13 @@ export const bank: BankItem[] = [
     "o": [
       "Who must reach which service and why",
       "The brand and model of every network card",
-      "The list of installed wallpapers",
+      "The list of installed software packages",
       "The purchase price of each server"
     ],
     "e": "Rules only express identified communication needs. It also serves as a reference during reviews.",
     "w": {
       "1": "Hardware says nothing about needs.",
-      "2": "Of no interest for filtering.",
+      "2": "Installed software does not require an open flow.",
       "3": "Cost neither opens nor closes a flow."
     }
   },
@@ -484,7 +484,7 @@ export const bank: BankItem[] = [
       "The kernel forbids any log",
       "Counters would stop working"
     ],
-    "e": "The limit protects storage while keeping a useful sample. Read its value before and after a test.",
+    "e": "The limit protects storage while keeping a useful sample. A limited sample is enough to see the trend of refusals.",
     "w": {
       "1": "It changes no verdict.",
       "2": "Logging is allowed.",
@@ -571,13 +571,13 @@ export const bank: BankItem[] = [
       "Expected services answer",
       "Forbidden ports stay closed",
       "Rules come back after reboot",
-      "The prompt colour",
+      "The rules file has a new date",
       "A colleague’s computer name"
     ],
     "k": 3,
     "e": "Function, closure and persistence cover the essentials. Add a test over IPv6 if the machine has it.",
     "w": {
-      "3": "No effect on filtering.",
+      "3": "A date does not prove what the rules do.",
       "4": "Verifies nothing."
     }
   },

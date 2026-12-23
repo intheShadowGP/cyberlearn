@@ -328,7 +328,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Pour mesurer la vitesse du réseau"
+        "text": "Pour désigner la personne fautive"
       },
       {
         "id": "c",
@@ -336,7 +336,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Pour supprimer ensuite les comptes de ces personnes"
+        "text": "Pour compter précisément les boîtes aux lettres pleines"
       }
     ]
   },
@@ -355,7 +355,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Planning de la cantine"
+        "text": "Journaux de l’imprimante réseau"
       },
       {
         "id": "c",
@@ -363,7 +363,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Le registre des clés de bureau"
+        "text": "Journaux proxy et DNS"
       },
       {
         "id": "e",
@@ -390,7 +390,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "La couleur du bouton d’alerte"
+        "text": "Le ton urgent du message"
       },
       {
         "id": "d",
@@ -463,11 +463,11 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Changer seulement la signature automatique"
+        "text": "Les méthodes d’authentification ajoutées"
       },
       {
         "id": "b",
-        "text": "Le fond d’écran du poste"
+        "text": "La signature en bas des messages"
       },
       {
         "id": "c",
@@ -479,7 +479,7 @@ export const questions: Question[] = [
       },
       {
         "id": "e",
-        "text": "La police des courriels"
+        "text": "La taille totale de la boîte"
       }
     ]
   },
@@ -624,7 +624,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Désactiver toute la messagerie de l’entreprise"
+        "text": "Changer sans attendre le nom de toute votre entreprise"
       },
       {
         "id": "b",
@@ -665,11 +665,11 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Entre l’achat et la livraison d’un écran"
+        "text": "Entre deux campagnes de sensibilisation"
       },
       {
         "id": "c",
-        "text": "Entre deux mises à jour du logo"
+        "text": "Entre l’envoi du piège et sa rédaction"
       },
       {
         "id": "d",
@@ -793,7 +793,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "La couleur du texte du lien"
+        "text": "La mise en forme du lien"
       },
       {
         "id": "c",
