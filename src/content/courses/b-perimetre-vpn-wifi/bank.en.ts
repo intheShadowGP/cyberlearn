@@ -105,7 +105,7 @@ export const bank: BankItem[] = [
   { id: 'pvw-q28', t: 'truefalse', d: 2, s: ['b-vpn-wifi'], p: 'A VPN protects the user’s host against any malware it may already host.', v: false,
     e: 'A VPN encrypts the transport between the host and the gateway. It does not clean the host: an infected host that connects to the VPN can even spread the threat in the company network.' },
   { id: 'pvw-q29', t: 'single', d: 3, s: ['b-vpn-wifi', 'b-archi-reseau'], p: 'What particular risk does a split-tunnel VPN present?',
-    o: ['A compromised host, linked to the Internet and the company, can serve as a bridge', 'Traffic to the company travels in clear over the user’s network', 'The VPN gateway can no longer authenticate the connecting users', 'The host’s system updates stop being downloaded'],
+    o: ['A compromised host, linked to the Internet and the company, can serve as a bridge', 'All traffic to the company travels in clear text across the user’s own local network', 'The VPN gateway can no longer authenticate the connecting users', 'The host’s system updates stop being downloaded'],
     e: 'In split tunnel, the host talks at the same time to the Internet, with no company control, and to the internal network through the tunnel. If it is compromised, an attacker can go through it to reach the inside.',
     w: { 1: 'Traffic to the company remains encrypted in the tunnel.', 2: 'Authentication is not affected by the choice of tunnel mode.', 3: 'Split tunneling does not interrupt the workstation’s updates.' } },
   { id: 'pvw-q30', t: 'short', d: 2, s: ['b-vpn-wifi'], p: 'Which recent VPN, with a small code base and imposed cryptography, relies on short public keys?', a: ['WireGuard', 'wireguard'], ph: 'name',

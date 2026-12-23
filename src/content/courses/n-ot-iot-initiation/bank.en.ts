@@ -16,7 +16,7 @@ export const bank: BankItem[] = [
     e: 'A PLC reads sensors, runs a program and commands actuators (motors, valves) in real time, reliably and continuously.',
     w: { 1: 'It runs no machine.', 2: 'It runs no machine.', 3: 'It runs no machine.' } },
   { id: 'noi-q3', t: 'single', d: 2, s: ['n-ini-notions'], p: 'What is a supervision system (SCADA) used for?',
-    o: ['Monitoring and commanding remotely', 'Sending electronic mail', 'Retouching images', 'Backing up the staff’s photos'],
+    o: ['Monitoring and commanding remotely', 'Sending electronic mail', 'Retouching images', 'Backing up the photos of the staff members'],
     e: 'The supervision system collects measurements from the PLCs, displays them to operators and allows sending setpoints remotely.',
     w: { 1: 'Sending emails is messaging, not supervision.', 2: 'Retouching images is graphics software.', 3: 'Backing up photos is not a supervision system’s role.' } },
   { id: 'noi-q4', t: 'single', d: 2, s: ['n-ini-notions'], p: 'Which of these installations is typically run by PLCs?',
@@ -72,7 +72,7 @@ export const bank: BankItem[] = [
     e: 'Any device that reaches the PLC can send it commands. Protection relies on network separation and filtering.',
     w: { 1: 'It does not encrypt.', 2: 'It works over Ethernet.', 3: 'Modbus TCP is not reserved to phones: it runs on industrial networks.' } },
   { id: 'noi-q18', t: 'single', d: 2, s: ['n-ini-reseaux'], p: 'What is an intermediate zone (DMZ) between the office network and the plant used for?',
-    o: ['Exchanging data with no direct link', 'Storing the staff’s passwords', 'Speeding up the PLCs', 'Replacing all firewalls'],
+    o: ['Exchanging data with no direct link', 'Storing the passwords of all the staff', 'Speeding up the PLCs', 'Replacing all firewalls'],
     e: 'The intermediate zone receives a copy of production data that the office network consults, without ever directly linking the two networks.',
     w: { 1: 'The intermediate zone does not store staff passwords.', 2: 'It does not speed up the controllers.', 3: 'It does not replace firewalls: it complements them.' } },
   { id: 'noi-q19', t: 'truefalse', d: 1, s: ['n-ini-reseaux'], p: 'A permanent remote access left to a supplier is a significant risk.', v: true,
@@ -110,7 +110,7 @@ export const bank: BankItem[] = [
 
   // --- Protecting ---
   { id: 'noi-q29', t: 'single', d: 1, s: ['n-ini-protection'], p: 'What should be done first to protect industrial equipment that cannot be updated?',
-    o: ['Isolate it from the rest of the network', 'Switch it off for good', 'Connect it directly to the Internet', 'Change its display name'],
+    o: ['Isolate it from the rest of the network', 'Switch it off for good', 'Connect it directly to the public Internet', 'Change its display name'],
     e: 'When you cannot fix, you reduce exposure: isolation, filtering, monitoring. This is the logic of compensating measures.',
     w: { 1: 'It would stop the process.', 2: 'It would expose it.', 3: 'No effect.' } },
   { id: 'noi-q30', t: 'single', d: 2, s: ['n-ini-protection'], p: 'Why take an inventory of the equipment of an industrial site?',

@@ -142,7 +142,7 @@ export const bank: BankItem[] = [
   { id: 'aiml-q38', t: 'truefalse', d: 2, s: ['q-ml-soc'], p: 'Une IA peut décider seule d’isoler un serveur de production sans validation ni trace.', v: false,
     e: 'Une action à fort impact exige une validation humaine et une trace des raisons : l’humain dans la boucle rattrape les erreurs du modèle.' },
   { id: 'aiml-q39', t: 'single', d: 2, s: ['q-ml-robustesse'], p: 'Quelle technique ajoute un bruit calibré pour limiter les fuites sur les individus ?',
-    o: ['La confidentialité différentielle appliquée', 'La compression sans perte', 'La redirection de port', 'La mise en cache des requêtes'],
+    o: ['La confidentialité différentielle appliquée', 'La compression sans perte', 'La redirection de port', 'La mise en cache des requêtes les plus fréquentes'],
     e: 'Le bruit calibré fait que la présence ou l’absence d’une personne dans les données change très peu le résultat, au prix d’une légère perte de précision.',
     w: { 1: 'La compression sans perte ne protège pas les individus.', 2: 'Une redirection de port n’ajoute aucun bruit calibré.', 3: 'La mise en cache n’a aucun effet sur la confidentialité des individus.' } },
   { id: 'aiml-q40', t: 'multi', d: 3, s: ['q-ml-robustesse'], p: 'Quelles défenses réduisent l’efficacité de l’évasion ?', k: 3,

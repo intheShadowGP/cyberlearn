@@ -42,7 +42,7 @@ export const bank: BankItem[] = [
     e: 'Checking the change plan (Terraform, deployment template) in CI prevents the creation of non-compliant resources. Continuous control complements it for manual changes.',
     w: { 1: 'Too late to prevent.', 2: 'Too late and too rare.', 3: 'After the fact.' } },
   { id: 'cav-q10', t: 'single', d: 2, s: ['l-adv-policy'], p: 'What is configuration drift?',
-    o: ['The gap between the infrastructure and its code', 'The performance loss of a server', 'A change of cloud provider', 'A power outage in a data center'],
+    o: ['The gap between the infrastructure and its code', 'The performance loss observed on a server over time', 'A change of cloud provider', 'A power outage in a data center'],
     e: 'A manual change in the console creates drift: the infrastructure no longer matches the code. It is detected by regular comparison and corrected in the code.',
     w: { 1: 'A server’s performance loss is a capacity issue, not drift from the code.', 2: 'Changing provider is not configuration drift.', 3: 'A power failure is an incident, not drift.' } },
   { id: 'cav-q11', t: 'truefalse', d: 2, s: ['l-adv-policy'], p: 'A purely detective control is enough to prevent the creation of public storage.', v: false,
@@ -134,7 +134,7 @@ export const bank: BankItem[] = [
 
   // --- Resilience and response ---
   { id: 'cav-q35', t: 'single', d: 2, s: ['l-adv-resilience'], p: 'Why store an immutable backup in a separate account?',
-    o: ['An attacker of the account cannot delete it', 'It restores much faster', 'It requires no restoration test', 'It replaces the account’s logging'],
+    o: ['An attacker of the account cannot delete it', 'It restores much faster', 'It requires no restoration test', 'It completely replaces the logging of the account'],
     e: 'An attacker or ransomware that takes the main account also looks for the backups. An immutable copy in an isolated account withstands this scenario.',
     w: { 1: 'Restore speed is not the point of a separate immutable backup.', 2: 'A test remains necessary.', 3: 'A backup does not replace the account’s logging.' } },
   { id: 'cav-q36', t: 'single', d: 3, s: ['l-adv-resilience'], p: 'How can a compromised cloud account be isolated quickly without destroying it?',

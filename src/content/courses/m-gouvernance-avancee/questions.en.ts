@@ -453,7 +453,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Auditing only once every three years"
+        "text": "Carrying out an audit only once every three years"
       },
       {
         "id": "c",
@@ -749,7 +749,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Delete the existing recovery plan"
+        "text": "Delete the existing disaster recovery plan"
       },
       {
         "id": "b",

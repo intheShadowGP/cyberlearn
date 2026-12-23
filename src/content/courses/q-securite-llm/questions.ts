@@ -857,7 +857,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Parce que les modèles produisent toujours des commandes erronées"
+        "text": "Parce que les modèles de langage produisent systématiquement des commandes erronées, quelle que soit la demande"
       },
       {
         "id": "c",
@@ -884,7 +884,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Demander au modèle de ne pas répéter les documents confidentiels"
+        "text": "Demander simplement au modèle, dans ses consignes, de ne jamais répéter les documents confidentiels"
       },
       {
         "id": "c",
@@ -919,7 +919,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Pour entraîner le modèle sans demander l’avis des utilisateurs"
+        "text": "Pour réentraîner ensuite le modèle sur ces échanges sans jamais demander l’avis des utilisateurs"
       }
     ]
   }

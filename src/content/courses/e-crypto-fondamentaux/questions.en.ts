@@ -509,7 +509,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "The HMAC encrypts the data whereas the SHA-256 hash leaves it readable"
+        "text": "The HMAC encrypts the data itself, whereas the SHA-256 hash leaves it fully readable"
       },
       {
         "id": "c",

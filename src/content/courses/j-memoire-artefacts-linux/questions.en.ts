@@ -558,7 +558,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "In `/usr/share/doc`"
+        "text": "In `/usr/share/doc/docker`"
       }
     ]
   },
@@ -577,7 +577,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Reinstall the container engine"
+        "text": "Reinstall the whole container engine first"
       },
       {
         "id": "c",
@@ -768,7 +768,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "To compress recent files"
+        "text": "To compress the files that changed recently"
       },
       {
         "id": "c",

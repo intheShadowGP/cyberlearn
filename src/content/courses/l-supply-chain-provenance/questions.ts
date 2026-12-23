@@ -404,7 +404,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "PDF et JPEG"
+        "text": "PDF accompagné de JPEG"
       }
     ]
   },

@@ -290,7 +290,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "The complete content of the packets exchanged during the flow"
+        "text": "The complete content of every packet exchanged during the flow, payload included"
       },
       {
         "id": "c",

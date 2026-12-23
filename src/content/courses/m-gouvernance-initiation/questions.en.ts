@@ -49,7 +49,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Authentication, invoicing, archiving"
+        "text": "Authentication, invoicing and archiving"
       },
       {
         "id": "d",
@@ -599,7 +599,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "A severed network cable"
+        "text": "A network cable that has been severed"
       },
       {
         "id": "c",
@@ -622,7 +622,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Reply with your credentials to confirm"
+        "text": "Reply by email with your credentials to confirm it"
       },
       {
         "id": "b",

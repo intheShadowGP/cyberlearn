@@ -160,7 +160,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Making the password reversible for support in case of loss"
+        "text": "Making the password reversible so support can read it back when it is lost"
       },
       {
         "id": "d",

@@ -638,7 +638,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Link-local with no DHCP"
+        "text": "Link-local addressing used with no DHCP"
       },
       {
         "id": "d",
@@ -706,7 +706,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "It blocks all traffic coming from the network"
+        "text": "It blocks all the traffic coming from that network, internal hosts included"
       }
     ]
   },

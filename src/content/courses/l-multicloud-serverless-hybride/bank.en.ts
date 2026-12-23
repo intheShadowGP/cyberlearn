@@ -70,7 +70,7 @@ export const bank: BankItem[] = [
     e: 'A rule open to the world, an unnecessary public address and anonymous access are frequent exposures, detectable by a posture tool.',
     w: { 3: 'A private subnet with no public address is on the contrary good practice.' } },
   { id: 'mch-q37', t: 'single', d: 2, s: ['l-reseau-cloud'], p: 'How can you administer remotely a machine in a private subnet without exposing it to the Internet?',
-    o: ['Through a bastion or a private endpoint', 'By opening SSH to 0.0.0.0/0', 'By giving it a public address', 'By disabling the security groups'],
+    o: ['Through a bastion or a private endpoint', 'By opening SSH to 0.0.0.0/0', 'By giving it a public address', 'By disabling every one of the security groups'],
     e: 'A single, authenticated and logged entry point (bastion, provider private access, VPN) avoids exposing each machine.',
     w: { 1: 'It exposes the machine to the whole world.', 2: 'It would become reachable from the Internet.', 3: 'All network protection would be removed.' } },
 
@@ -130,7 +130,7 @@ export const bank: BankItem[] = [
 
   // --- Data, keys and sovereignty ---
   { id: 'mch-q24', t: 'single', d: 1, s: ['l-mc-donnees'], p: 'Which service creates, stores and controls the use of encryption keys in the cloud?',
-    o: ['A key management service (KMS)', 'A messaging service', 'A load balancer', 'A printing service'],
+    o: ['A key management service (KMS)', 'An electronic messaging service', 'A load balancer', 'A printing service'],
     e: 'Key management services (KMS, Key Vault, Cloud KMS) create and hold keys, control who can use them and log each use.',
     w: { 1: 'A messaging service does not manage encryption keys.', 2: 'It distributes traffic.', 3: 'A print service does not manage encryption keys.' } },
   { id: 'mch-q25', t: 'single', d: 2, s: ['l-mc-donnees'], p: 'What does a customer-managed key bring compared with a provider-managed key?',

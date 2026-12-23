@@ -812,7 +812,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "To forbid the service from writing to the system logs at all"
+        "text": "To forbid the service and its child processes from writing anything at all to the system logs"
       },
       {
         "id": "d",
@@ -839,7 +839,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "journalctl shows only the last twenty-four hours by design"
+        "text": "journalctl is designed to show only the last twenty-four hours, whatever range is requested"
       },
       {
         "id": "d",
@@ -870,7 +870,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "A package installed from the distribution’s official repository"
+        "text": "A package installed some months ago from the official repository of the distribution"
       }
     ]
   }

@@ -886,7 +886,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "L’appareil devient plus lent à démarrer"
+        "text": "L’appareil devient sensiblement plus lent au démarrage pour l’utilisateur"
       },
       {
         "id": "d",

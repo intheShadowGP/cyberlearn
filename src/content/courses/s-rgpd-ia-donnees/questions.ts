@@ -589,7 +589,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Elle remplace le contrat de sous-traitance"
+        "text": "Elle remplace entièrement le contrat de sous-traitance"
       },
       {
         "id": "d",

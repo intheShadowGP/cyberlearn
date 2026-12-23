@@ -556,7 +556,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Une image intégrée au document"
+        "text": "Une image simplement intégrée dans le document"
       }
     ]
   },

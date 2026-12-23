@@ -104,11 +104,11 @@ export const bank: BankItem[] = [
 
   // --- Containers and cloud ---
   { id: 'jfm-q17', t: 'single', d: 2, s: ['j-conteneurs-cloud'], p: 'Where, on the host, are the layers and logs of a Docker container engine found by default?',
-    o: ['In `/var/lib/docker`', 'In `/usr/share/doc`', 'In `/etc/passwd`', 'In `/boot`'],
+    o: ['In `/var/lib/docker`', 'In `/usr/share/doc/docker`', 'In `/etc/passwd`', 'In `/boot`'],
     e: 'The `/var/lib/docker` directory contains images, layers (overlay2), volumes and, by default, each container’s JSON logs. It is acquired to investigate.',
     w: { 1: 'This directory contains documentation.', 2: '`/etc/passwd` is the list of local accounts.', 3: '`/boot` contains the kernel and the bootloader.' } },
   { id: 'jfm-q18', t: 'single', d: 3, s: ['j-conteneurs-cloud'], p: 'A suspicious container is still running. What is the right first action?',
-    o: ['Capture its state before stopping it', 'Delete it right away', 'Reboot the host', 'Reinstall the container engine'],
+    o: ['Capture its state before stopping it', 'Delete it right away', 'Reboot the host', 'Reinstall the whole container engine first'],
     e: 'We preserve what may disappear: `docker inspect`, logs, process list, file-system copy, possibly memory. Only then do we isolate or stop.',
     w: { 1: 'Deletion erases the container’s layers and logs.', 2: 'A reboot destroys all running containers and memory.', 3: 'A reinstall destroys evidence.' } },
   { id: 'jfm-q19', t: 'truefalse', d: 2, s: ['j-conteneurs-cloud'], p: 'A container’s logs may disappear with it if they are not sent to an external system.', v: true,
@@ -140,7 +140,7 @@ export const bank: BankItem[] = [
   { id: 'jfm-q26', t: 'truefalse', d: 2, s: ['j-integrite-linux'], p: 'An unknown executable with the SUID bit in `/tmp` is normal behavior.', v: false,
     e: 'A SUID executable runs with the rights of its owner. It is legitimate for a few system binaries, but very suspect in a writable temporary directory.' },
   { id: 'jfm-q27', t: 'single', d: 2, s: ['j-integrite-linux', 'j-chronologie'], p: 'Why search for files modified over a date window, for example with `find -newermt`?',
-    o: ['To limit the examination to the incident', 'To delete old files', 'To compress recent files', 'To change their rights'],
+    o: ['To limit the examination to the incident', 'To delete old files', 'To compress the files that changed recently', 'To change their rights'],
     e: 'Once the incident window is known, we list the files modified, created or changed in that interval. This narrows the analysis and reveals the binaries, scripts and configurations touched.',
     w: { 1: 'The search deletes nothing.', 2: 'It compresses nothing.', 3: 'It changes no rights.' } },
   { id: 'jfm-q28', t: 'multi', d: 3, s: ['j-integrite-linux'], p: 'Which findings suggest a persistent compromise of a Linux system?', k: 3,

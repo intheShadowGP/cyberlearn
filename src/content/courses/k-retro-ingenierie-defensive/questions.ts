@@ -104,7 +104,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Un fichier de configuration"
+        "text": "Un fichier de configuration du programme"
       },
       {
         "id": "b",
@@ -574,7 +574,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Un document bureautique"
+        "text": "Un document bureautique joint"
       },
       {
         "id": "c",
@@ -682,7 +682,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Pour accélérer le maliciel"
+        "text": "Pour accélérer l’exécution du maliciel"
       }
     ]
   },

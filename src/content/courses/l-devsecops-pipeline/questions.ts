@@ -890,7 +890,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Le nombre d’exécutions simultanées du workflow"
+        "text": "Le nombre maximal d’exécutions simultanées autorisées pour le workflow"
       }
     ]
   },

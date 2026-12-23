@@ -350,7 +350,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "They always contain the sanctions applicable to breaches"
+        "text": "They always list every one of the sanctions applicable to the possible breaches"
       }
     ]
   },
@@ -558,7 +558,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "A European regulation directly applicable in France"
+        "text": "A European regulation that is directly applicable to everyone in France"
       },
       {
         "id": "c",

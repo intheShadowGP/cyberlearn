@@ -634,7 +634,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Paste it in a public site with the company’s data"
+        "text": "Paste it into a public online decoder together with the company’s data"
       },
       {
         "id": "b",
@@ -788,7 +788,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "To avoid handing in the report"
+        "text": "To avoid ever handing in the final report"
       },
       {
         "id": "b",

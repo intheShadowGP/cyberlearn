@@ -288,7 +288,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "The first technician reachable by phone"
+        "text": "The first technician who can be reached by phone that day"
       },
       {
         "id": "c",
@@ -396,7 +396,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "None, a backup is always clean"
+        "text": "None at all, since a backup is always clean by nature"
       },
       {
         "id": "c",
@@ -419,7 +419,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "The company’s showcase website"
+        "text": "The public showcase website of the company"
       },
       {
         "id": "b",

@@ -865,7 +865,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Pour rendre les journaux illisibles par un attaquant"
+        "text": "Pour rendre les journaux illisibles par un attaquant qui accéderait au serveur"
       },
       {
         "id": "d",
@@ -896,7 +896,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "« L’attaquant a déposé le fichier à 02:14:08. »"
+        "text": "« L’attaquant a sans aucun doute déposé lui-même ce fichier sur le serveur à 02:14:08 précises. »"
       }
     ]
   },

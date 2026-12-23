@@ -682,7 +682,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "An integrity check of the firewall"
+        "text": "A scheduled integrity check of the host firewall"
       }
     ]
   },
@@ -803,7 +803,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "A failure, as no incident was discovered"
+        "text": "A failure, since no security incident was discovered in the end"
       },
       {
         "id": "c",
@@ -839,7 +839,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Disabling the SIEM during the test"
+        "text": "Disabling the whole SIEM while testing the rule"
       }
     ]
   }

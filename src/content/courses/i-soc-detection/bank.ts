@@ -96,11 +96,11 @@ export const bank: BankItem[] = [
 
   // --- Ingénierie de détection et indicateurs ---
   { id: 'soc-q24', t: 'single', d: 1, s: ['i-ingenierie'], p: 'Quelle est la première étape pour écrire une nouvelle règle de détection ?',
-    o: ['Formuler l’hypothèse : technique visée et trace attendue', 'Choisir le niveau de gravité du futur incident', 'Déployer la règle en production', 'Désactiver les règles voisines'],
+    o: ['Formuler l’hypothèse : technique visée et trace attendue', 'Choisir dès maintenant le niveau de gravité du futur incident', 'Déployer la règle en production', 'Désactiver les règles voisines'],
     e: 'Une bonne règle part d’une hypothèse précise (quelle technique, quelle trace dans quelle source). On vérifie ensuite que la donnée existe, puis on écrit, teste, règle et déploie.',
     w: { 1: 'La gravité se décide une fois la règle comprise et testée.', 2: 'Déployer sans test produit du bruit ou des angles morts.', 3: 'Les règles voisines peuvent être complémentaires : on ne les désactive pas par principe.' } },
   { id: 'soc-q25', t: 'single', d: 2, s: ['i-ingenierie'], p: 'Pourquoi tester une règle avant de la déployer ?',
-    o: ['Pour vérifier qu’elle alerte et mesurer son bruit', 'Pour supprimer les journaux anciens', 'Pour éviter de documenter la règle', 'Pour remplacer le travail des analystes'],
+    o: ['Pour vérifier qu’elle alerte et mesurer son bruit', 'Pour supprimer les journaux anciens', 'Pour éviter de documenter la règle', 'Pour remplacer entièrement le travail des analystes'],
     e: 'On rejoue l’activité visée pour vérifier que la règle se déclenche, puis on l’applique à des données historiques pour estimer les faux positifs. Cela évite les alertes inutiles et les angles morts.',
     w: { 1: 'Le test ne touche pas aux journaux conservés.', 2: 'La documentation reste nécessaire pour la revue et le réglage.', 3: 'Une règle aide les analystes, elle ne les remplace pas.' } },
   { id: 'soc-q26', t: 'truefalse', d: 2, s: ['i-ingenierie'], p: 'Déployer d’abord une nouvelle règle en mode observation permet de mesurer son bruit avant d’alerter les analystes.', v: true,
@@ -116,7 +116,7 @@ export const bank: BankItem[] = [
   { id: 'soc-q29', t: 'short', d: 3, s: ['i-ingenierie'], p: 'Quel terme désigne la liste d’exceptions documentée appliquée à une règle pour écarter une activité légitime connue ?', a: ['liste d’exclusion', 'liste d’exclusions', 'liste blanche', 'allowlist', 'whitelist', 'exclusion', 'exclusions', 'liste d’autorisation', 'liste d’exceptions'], ph: 'un terme',
     e: 'Une liste d’exclusions (ou liste d’autorisation) retire du bruit une activité légitime connue. Elle doit être documentée, datée et réexaminée : une exclusion trop large crée un angle mort.' },
   { id: 'soc-q30', t: 'single', d: 3, s: ['i-ingenierie'], p: 'Pourquoi une exclusion trop large dans une règle est-elle dangereuse ?',
-    o: ['Elle crée un angle mort qu’un attaquant peut exploiter', 'Elle fait augmenter le nombre de faux positifs', 'Elle rend la règle illisible pour le SIEM', 'Elle supprime les journaux concernés'],
+    o: ['Elle crée un angle mort qu’un attaquant peut exploiter', 'Elle fait fortement augmenter le nombre de faux positifs', 'Elle rend la règle illisible pour le SIEM', 'Elle supprime les journaux concernés'],
     e: 'Si l’exclusion couvre plus que l’activité légitime visée (par exemple tout un répertoire ou tout un compte), un attaquant peut s’y glisser sans déclencher d’alerte. On documente, on date et on réexamine.',
     w: { 1: 'C’est l’inverse : moins d’alertes, donc plus de risque de faux négatifs.', 2: 'Le SIEM applique l’exclusion sans difficulté ; le risque est fonctionnel.', 3: 'Les journaux restent collectés, mais l’alerte n’est plus déclenchée.' } },
 

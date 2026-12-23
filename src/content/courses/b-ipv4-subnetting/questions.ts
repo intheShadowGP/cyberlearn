@@ -638,7 +638,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Au lien local sans DHCP"
+        "text": "Au lien local, attribué en l’absence de DHCP"
       },
       {
         "id": "d",

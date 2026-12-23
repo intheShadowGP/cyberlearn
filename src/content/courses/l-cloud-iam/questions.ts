@@ -862,7 +862,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "La politique est refusée par le fournisseur"
+        "text": "La politique est aussitôt refusée en bloc par le fournisseur"
       },
       {
         "id": "d",

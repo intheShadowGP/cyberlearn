@@ -34,7 +34,7 @@ export const bank: BankItem[] = [
 
   // --- Les journaux ---
   { id: 'isi-q8', t: 'single', d: 1, s: ['i-ini-journaux'], p: 'Qu’est-ce qu’un journal (log) ?',
-    o: ['Un enregistrement d’événements d’un système', 'Un mot de passe généré automatiquement', 'Un type de virus connu', 'Une copie complète d’un disque'],
+    o: ['Un enregistrement d’événements d’un système', 'Un mot de passe généré automatiquement par le système', 'Un type de virus connu', 'Une copie complète d’un disque'],
     e: 'Un journal enregistre des événements : connexion, échec d’authentification, fichier créé. Il sert à détecter et à comprendre ce qui s’est passé.',
     w: { 1: 'Un journal ne contient pas de mot de passe généré.', 2: 'Un journal n’est pas un logiciel malveillant.', 3: 'Une copie de disque est une image, pas un journal.' } },
   { id: 'isi-q9', t: 'single', d: 1, s: ['i-ini-journaux'], p: 'Dans la ligne « Failed password for admin from 203.0.113.50 », d’où vient la tentative ?',
@@ -44,7 +44,7 @@ export const bank: BankItem[] = [
   { id: 'isi-q10', t: 'truefalse', d: 2, s: ['i-ini-journaux'], p: 'Un journal sans horodatage fiable est tout aussi utile pour reconstituer une chronologie.', v: false,
     e: 'Sans heure fiable, on ne peut pas ordonner les événements ni les croiser entre plusieurs systèmes. Les horloges doivent être synchronisées.' },
   { id: 'isi-q11', t: 'single', d: 2, s: ['i-ini-journaux'], p: 'Pourquoi envoie-t-on aussi les journaux vers un autre système ?',
-    o: ['Pour que l’attaquant n’efface pas ses traces', 'Pour accélérer la machine surveillée', 'Pour réduire le nombre de comptes', 'Pour éviter de les lire'],
+    o: ['Pour que l’attaquant n’efface pas ses traces', 'Pour accélérer le fonctionnement de la machine surveillée', 'Pour réduire le nombre de comptes', 'Pour éviter de les lire'],
     e: 'Un attaquant qui prend la main sur une machine peut effacer ses journaux. Une copie envoyée ailleurs reste intacte et sert à l’enquête.',
     w: { 1: 'L’envoi n’accélère pas la machine.', 2: 'Cela ne change pas le nombre de comptes.', 3: 'L’envoi sert au contraire à les analyser.' } },
   { id: 'isi-q12', t: 'multi', d: 2, s: ['i-ini-journaux'], p: 'Quelles sources produisent des journaux utiles à la sécurité ?', k: 3,
@@ -106,7 +106,7 @@ export const bank: BankItem[] = [
     e: 'Savoir qui, sur quelle machine et d’où vient l’activité aide à décider. Un fond d’écran ne dit rien de la sécurité.',
     w: { 3: 'Cette information n’a aucun lien avec l’alerte.' } },
   { id: 'isi-q28', t: 'single', d: 3, s: ['i-ini-alerte', 'i-ini-outils'], p: 'Une règle génère chaque jour de nombreux faux positifs pour un même usage légitime. Que faut-il faire ?',
-    o: ['La régler avec une exclusion documentée', 'La supprimer sans autre examen', 'Ignorer toutes les alertes de ce type', 'Désactiver le SIEM'],
+    o: ['La régler avec une exclusion documentée', 'La supprimer sans autre examen', 'Ignorer désormais toutes les alertes de ce type', 'Désactiver le SIEM'],
     e: 'Une règle bruyante fatigue les analystes, mais elle peut protéger contre de vraies menaces. On ajuste le seuil ou on ajoute une exclusion justifiée et datée.',
     w: { 1: 'Supprimer crée un angle mort.', 2: 'Ignorer les alertes fait manquer les vraies.', 3: 'Désactiver le SIEM supprime toute visibilité.' } },
 

@@ -72,7 +72,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "The color of the interface buttons"
+        "text": "The colour and layout of the buttons shown in the assistant interface"
       },
       {
         "id": "c",

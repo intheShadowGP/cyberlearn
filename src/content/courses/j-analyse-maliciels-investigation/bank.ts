@@ -105,7 +105,7 @@ export const bank: BankItem[] = [
 
   // --- Documents piégés et scripts ---
   { id: 'ami-q17', t: 'single', d: 1, s: ['j-mw-documents'], p: 'Qu’est-ce qu’une macro dans un document bureautique ?',
-    o: ['Des instructions exécutées par le document', 'Une image intégrée au document', 'Un style de police', 'Un mot de passe du document'],
+    o: ['Des instructions exécutées par le document', 'Une image simplement intégrée dans le document', 'Un style de police', 'Un mot de passe du document'],
     e: 'Une macro est un petit programme intégré au document. Légitime pour automatiser des tâches, elle est aussi un vecteur classique de maliciels si l’utilisateur l’active sans précaution.',
     w: { 1: 'Une image n’exécute rien.', 2: 'Une police est un style d’affichage.', 3: 'Un mot de passe protège l’ouverture, pas l’exécution.' } },
   { id: 'ami-q18', t: 'single', d: 2, s: ['j-mw-documents'], p: 'Quel est le bon réflexe face à un document bureautique suspect avec macros ?',

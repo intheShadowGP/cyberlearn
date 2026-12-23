@@ -59,7 +59,7 @@ export const bank: BankItem[] = [
 
   /* ---- Visibility over encrypted traffic ---- */
   { id: 'bdef-q15', t: 'single', d: 1, s: ['b-visibilite-chiffre'], p: 'What does a NetFlow or IPFIX flow record contain?',
-    o: ['The addresses, ports, volumes and duration of an exchange, without its content', 'The complete content of the packets exchanged during the flow', 'The list of files transferred and the names of their owners', 'The passwords typed by users into web applications'],
+    o: ['The addresses, ports, volumes and duration of an exchange, without its content', 'The complete content of every packet exchanged during the flow, payload included', 'The list of files transferred and the names of their owners', 'The passwords typed by users into web applications'],
     e: 'A flow record summarizes an exchange: source and destination addresses and ports, protocol, bytes, packets, timestamp and duration. It does not contain the content, which makes it light and keepable for a long time.',
     w: { 1: 'The complete content belongs to full capture, not to flows.', 3: 'Flows ignore credentials and application content.', 2: 'A flow record does not describe files or their owners.' } },
   { id: 'bdef-q16', t: 'single', d: 2, s: ['b-visibilite-chiffre'], p: 'What advantage do flows have over full packet capture?',

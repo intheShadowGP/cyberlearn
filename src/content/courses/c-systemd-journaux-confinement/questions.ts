@@ -812,7 +812,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Pour interdire au service toute écriture dans les journaux système"
+        "text": "Pour interdire au service et à ses processus enfants toute écriture dans les journaux du système"
       },
       {
         "id": "d",
@@ -839,7 +839,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "journalctl n’affiche que les dernières vingt-quatre heures par conception"
+        "text": "journalctl est conçu pour n’afficher que les dernières vingt-quatre heures, quelle que soit la demande"
       },
       {
         "id": "d",
@@ -862,7 +862,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Un service ssh actif depuis plusieurs mois sur le port habituel"
+        "text": "Un service ssh actif sans interruption depuis plusieurs mois sur son port d’écoute habituel"
       },
       {
         "id": "c",

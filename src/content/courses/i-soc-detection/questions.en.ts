@@ -511,7 +511,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "To avoid documenting the rule"
+        "text": "To avoid having to document the rule at all"
       },
       {
         "id": "c",
@@ -764,7 +764,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "The IP address of the infrastructure"
+        "text": "The IP address of the attack infrastructure"
       }
     ]
   },
@@ -798,7 +798,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "It cannot be converted to a SIEM"
+        "text": "It cannot be converted into any SIEM query language"
       },
       {
         "id": "d",

@@ -203,7 +203,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Technological"
+        "text": "Technological only"
       },
       {
         "id": "b",
@@ -377,7 +377,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "The CNIL"
+        "text": "The CNIL authority"
       }
     ]
   },

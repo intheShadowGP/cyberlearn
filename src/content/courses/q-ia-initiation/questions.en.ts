@@ -755,7 +755,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "A cable plugged into the model’s server"
+        "text": "A network cable plugged into the back of the model’s server"
       },
       {
         "id": "d",

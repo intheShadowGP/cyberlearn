@@ -371,7 +371,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "By disabling the security groups"
+        "text": "By disabling every one of the security groups"
       },
       {
         "id": "b",
@@ -704,7 +704,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "A messaging service"
+        "text": "An electronic messaging service"
       },
       {
         "id": "c",

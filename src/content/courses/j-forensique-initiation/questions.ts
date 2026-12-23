@@ -380,7 +380,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Les mots de passe des enquêteurs"
+        "text": "Les mots de passe personnels des enquêteurs"
       }
     ]
   },
@@ -403,7 +403,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "À écrire plus vite sur le support"
+        "text": "À écrire beaucoup plus vite sur le support"
       },
       {
         "id": "d",
@@ -539,7 +539,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Le contenu entier et complet du fichier"
+        "text": "Le contenu entier et complet du fichier lui-même"
       },
       {
         "id": "b",
@@ -802,7 +802,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Supprimer les fichiers étranges"
+        "text": "Supprimer tout de suite les fichiers étranges"
       },
       {
         "id": "d",

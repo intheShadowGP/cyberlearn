@@ -480,7 +480,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Choisir le niveau de gravité du futur incident"
+        "text": "Choisir dès maintenant le niveau de gravité du futur incident"
       },
       {
         "id": "b",
@@ -507,7 +507,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Pour remplacer le travail des analystes"
+        "text": "Pour remplacer entièrement le travail des analystes"
       },
       {
         "id": "b",
@@ -608,7 +608,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Elle fait augmenter le nombre de faux positifs"
+        "text": "Elle fait fortement augmenter le nombre de faux positifs"
       },
       {
         "id": "b",

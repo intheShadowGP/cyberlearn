@@ -122,7 +122,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Dix ans, sans audit intermédiaire"
+        "text": "Dix ans, sans aucun audit intermédiaire"
       },
       {
         "id": "b",
@@ -257,7 +257,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Elle ne demande aucune appréciation des risques"
+        "text": "Elle ne demande strictement aucune appréciation préalable des risques"
       },
       {
         "id": "b",
@@ -323,7 +323,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "La durée maximale d’interruption admissible"
+        "text": "La durée maximale admissible de l’interruption d’un service"
       }
     ]
   },

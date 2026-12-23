@@ -280,7 +280,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "The configuration encrypts the events before they are written to the log"
+        "text": "The configuration encrypts every event before it is written to the local log of the workstation"
       },
       {
         "id": "b",

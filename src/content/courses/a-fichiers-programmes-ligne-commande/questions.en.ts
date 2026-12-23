@@ -316,7 +316,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Direct compilation to machine code, with no virtual machine"
+        "text": "Direct compilation to native machine code, with no virtual machine involved"
       }
     ]
   },
@@ -517,7 +517,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "A hardware component that speeds up graphics computations"
+        "text": "A hardware component that speeds up the graphics computations of a program"
       }
     ]
   },
@@ -675,7 +675,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "A condition"
+        "text": "A logical condition"
       },
       {
         "id": "c",

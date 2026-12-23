@@ -589,7 +589,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "To remove the need for code review"
+        "text": "To remove once and for all the need for any code review"
       },
       {
         "id": "d",

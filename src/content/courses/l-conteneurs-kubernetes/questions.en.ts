@@ -100,7 +100,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "It is not dangerous"
+        "text": "It carries no danger at all"
       }
     ]
   },
@@ -156,7 +156,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Nothing, a container is enough"
+        "text": "Nothing more, a container is always enough"
       },
       {
         "id": "c",
@@ -646,7 +646,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Do nothing so as not to alert"
+        "text": "Do nothing at all so as not to alert anyone"
       },
       {
         "id": "c",
@@ -727,7 +727,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Making it smaller"
+        "text": "Making the image smaller"
       },
       {
         "id": "c",
@@ -786,7 +786,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "It encrypts images"
+        "text": "It encrypts all the images"
       },
       {
         "id": "b",

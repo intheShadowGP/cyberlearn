@@ -606,7 +606,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "An automatic update of the word processor"
+        "text": "An automatic background update of the installed word processor"
       },
       {
         "id": "b",
@@ -831,7 +831,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "A plain text document in ASCII characters"
+        "text": "A plain text document containing only ASCII characters"
       },
       {
         "id": "d",

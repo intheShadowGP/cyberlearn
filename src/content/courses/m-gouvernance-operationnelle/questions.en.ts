@@ -114,7 +114,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Internal"
+        "text": "Internal use"
       },
       {
         "id": "b",

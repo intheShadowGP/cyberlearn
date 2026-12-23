@@ -68,7 +68,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "A firewall rule applied to the network"
+        "text": "A firewall rule applied at the edge of the network"
       },
       {
         "id": "b",

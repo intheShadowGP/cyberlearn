@@ -338,7 +338,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "A programming language dedicated to testing"
+        "text": "A programming language dedicated to writing tests"
       },
       {
         "id": "b",
@@ -531,7 +531,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Perform the penetration tests itself"
+        "text": "Personally carry out all of the penetration tests"
       },
       {
         "id": "c",

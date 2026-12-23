@@ -132,7 +132,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "It encrypts the whole account"
+        "text": "It encrypts the whole user account"
       },
       {
         "id": "d",
@@ -313,7 +313,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "To choose the token’s lifetime"
+        "text": "To choose how long the token will stay valid"
       }
     ]
   },
@@ -739,7 +739,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Remove the need for MFA"
+        "text": "Remove any need for MFA at all"
       }
     ]
   },

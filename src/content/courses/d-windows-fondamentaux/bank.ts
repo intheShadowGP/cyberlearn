@@ -29,7 +29,7 @@ export const bank: BankItem[] = [
 
   /* ---- Comptes, groupes et authentification ---- */
   { id: 'dwf-q8', t: 'single', d: 1, s: ['d-base-comptes'], p: 'Que désigne le SID d’un compte Windows ?',
-    o: ['Un identifiant de sécurité unique attribué à un compte ou à un groupe', 'Le mot de passe du compte, converti en une empreinte', 'Le nom affiché dans l’écran de connexion du poste', 'La date jusqu’à laquelle le compte reste valide'],
+    o: ['Un identifiant de sécurité unique attribué à un compte ou à un groupe', 'Le mot de passe du compte, converti en une empreinte stockée par le système', 'Le nom affiché dans l’écran de connexion du poste', 'La date jusqu’à laquelle le compte reste valide'],
     e: 'Le SID est l’identifiant interne d’un compte ou d’un groupe, unique et immuable. Les permissions et les jetons s’appuient sur lui : renommer un compte ne modifie donc pas ses droits, et recréer un compte du même nom ne restitue pas ceux de l’ancien.',
     w: { 1: 'Le mot de passe est stocké à part, sous forme d’empreinte.', 2: 'Le nom affiché est modifiable ; le SID ne change pas.', 3: 'La validité d’un compte est une autre propriété : le SID est un identifiant.' } },
   { id: 'dwf-q9', t: 'single', d: 2, s: ['d-base-comptes'], p: 'Quelle différence y a-t-il entre un compte local et un compte de domaine ?',
@@ -135,7 +135,7 @@ export const bank: BankItem[] = [
   { id: 'dwf-q37', t: 'truefalse', d: 2, s: ['d-base-observation'], p: 'Par défaut, la taille d’un journal Windows est limitée et les entrées les plus anciennes finissent par être écrasées.', v: true,
     e: 'Un journal a une taille maximale : une fois pleine, les anciennes entrées sont remplacées. Pour qu’un journal serve en enquête, on augmente sa taille et on envoie les événements vers un serveur de collecte, hors de portée d’un attaquant qui les effacerait.' },
   { id: 'dwf-q38', t: 'single', d: 2, s: ['d-base-observation', 'd-base-protections'], p: 'À quoi sert l’Historique des fichiers de Windows ?',
-    o: ['À sauvegarder régulièrement les fichiers personnels, pour retrouver d’anciennes versions', 'À enregistrer la liste des sites web consultés par l’utilisateur', 'À consigner les tentatives de connexion échouées sur le poste', 'À chiffrer les fichiers de l’utilisateur avec la clé du TPM'],
+    o: ['À sauvegarder régulièrement les fichiers personnels, pour retrouver d’anciennes versions', 'À enregistrer la liste complète des sites web consultés par l’utilisateur du poste', 'À consigner les tentatives de connexion échouées sur le poste', 'À chiffrer les fichiers de l’utilisateur avec la clé du TPM'],
     e: 'L’Historique des fichiers copie régulièrement les dossiers personnels vers un autre disque et conserve plusieurs versions. Il protège d’une suppression ou d’une corruption, et, s’il est sur un disque débranché, d’un rançongiciel. Il ne remplace pas une sauvegarde hors site testée.',
     w: { 1: 'Il ne concerne pas la navigation web.', 2: 'Les connexions sont consignées dans le journal de sécurité.', 3: 'Le chiffrement relève de BitLocker.' } },
   { id: 'dwf-q39', t: 'single', d: 2, s: ['d-base-observation'], p: 'Un poste devient très lent. Quel premier réflexe d’observation est le plus utile ?',

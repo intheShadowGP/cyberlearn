@@ -92,7 +92,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Cela supprime les journaux"
+        "text": "Cela supprime tous les journaux"
       },
       {
         "id": "c",
@@ -133,7 +133,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Il désactive les cgroups"
+        "text": "Il désactive entièrement les cgroups"
       },
       {
         "id": "d",
@@ -156,7 +156,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Rien, un conteneur suffit"
+        "text": "Rien de plus, un conteneur suffit toujours"
       },
       {
         "id": "c",
@@ -456,7 +456,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "À mettre à jour les nœuds"
+        "text": "À mettre à jour tous les nœuds"
       },
       {
         "id": "c",
@@ -673,7 +673,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "À chiffrer ses disques"
+        "text": "À chiffrer tous ses disques"
       },
       {
         "id": "c",
@@ -794,7 +794,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Il sauvegarde les pods"
+        "text": "Il sauvegarde tous les pods"
       },
       {
         "id": "d",

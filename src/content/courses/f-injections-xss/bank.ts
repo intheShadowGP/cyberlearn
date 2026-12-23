@@ -57,7 +57,7 @@ export const bank: BankItem[] = [
     c: ['Le mode Report-Only est utilisé avant l’application.', 'Les scripts inline sont externalisés ou protégés par nonce ou empreinte.', 'Le passage en mode bloquant est progressif et surveillé.'],
     e: 'Une CSP appliquée brutalement casse souvent l’application et finit désactivée. Le mode Report-Only permet un déploiement sans risque.' },
   { id: 'web-q16', t: 'single', d: 2, s: ['f-csp', 'f-xss'], p: 'Quelle directive CSP protège contre le détournement de clic (clickjacking) ?',
-    o: ['`frame-ancestors`', '`script-src`', '`img-src`', '`connect-src`'],
+    o: ['`frame-ancestors`', '`script-src`', '`img-src`', '`connect-src https:`'],
     e: "`frame-ancestors` indique quels sites peuvent intégrer la page dans un cadre (iframe). `frame-ancestors 'none'` empêche toute intégration, et donc le détournement de clic. Il remplace l’ancien en-tête X-Frame-Options.",
     w: { 1: '`script-src` contrôle les sources de scripts, pas l’intégration dans un cadre.', 2: '`img-src` contrôle les sources d’images.', 3: '`connect-src` contrôle les destinations des requêtes du script.' } },
 

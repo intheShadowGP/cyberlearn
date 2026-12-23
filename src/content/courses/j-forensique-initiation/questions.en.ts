@@ -859,7 +859,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Switch it off immediately to freeze its state"
+        "text": "Switch it off immediately by pulling the plug, to freeze its state"
       },
       {
         "id": "d",

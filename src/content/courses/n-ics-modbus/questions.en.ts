@@ -77,7 +77,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Heartbleed"
+        "text": "Heartbleed (OpenSSL)"
       },
       {
         "id": "b",
@@ -724,7 +724,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "It restarts faulty equipment"
+        "text": "It restarts the faulty equipment by itself"
       },
       {
         "id": "b",
@@ -905,7 +905,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "A program download from another network"
+        "text": "A program download sent to the controller from another network"
       },
       {
         "id": "b",

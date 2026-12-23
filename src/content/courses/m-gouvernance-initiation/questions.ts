@@ -49,7 +49,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Authentification, facturation, archivage"
+        "text": "Authentification, facturation et archivage"
       },
       {
         "id": "d",
@@ -888,7 +888,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Un mois après la clôture de l’incident"
+        "text": "Un mois entier après la clôture de l’incident"
       }
     ]
   },

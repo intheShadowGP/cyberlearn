@@ -130,7 +130,7 @@ export const bank: BankItem[] = [
 
   // --- Données, clés et souveraineté ---
   { id: 'mch-q24', t: 'single', d: 1, s: ['l-mc-donnees'], p: 'Quel service permet de créer, stocker et contrôler l’usage des clés de chiffrement dans le cloud ?',
-    o: ['Un service de gestion de clés (KMS)', 'Un service de messagerie', 'Un répartiteur de charge', 'Un service d’impression'],
+    o: ['Un service de gestion de clés (KMS)', 'Un service de messagerie électronique', 'Un répartiteur de charge', 'Un service d’impression'],
     e: 'Les services de gestion de clés (KMS, Key Vault, Cloud KMS) créent et conservent les clés, contrôlent qui peut les utiliser et journalisent chaque usage.',
     w: { 1: 'Un service de messagerie ne gère pas les clés de chiffrement.', 2: 'Il répartit le trafic.', 3: 'Un service d’impression ne gère pas les clés de chiffrement.' } },
   { id: 'mch-q25', t: 'single', d: 2, s: ['l-mc-donnees'], p: 'Qu’apporte une clé gérée par le client par rapport à une clé gérée par le fournisseur ?',

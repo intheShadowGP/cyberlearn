@@ -340,7 +340,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Encrypt all the files of the workstation"
+        "text": "Encrypt every one of the files stored on the workstation"
       },
       {
         "id": "d",
@@ -359,7 +359,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "It costs more with each sign-in"
+        "text": "It costs a little more with each new sign-in"
       },
       {
         "id": "b",
@@ -884,7 +884,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "The provider alone, who manages everything"
+        "text": "The provider alone, who manages absolutely everything"
       },
       {
         "id": "d",

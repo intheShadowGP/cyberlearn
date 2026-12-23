@@ -112,7 +112,7 @@ export const bank: BankItem[] = [
     e: 'The attacker relays the exchanges between the key (far from the vehicle) and the vehicle, which believes the key is nearby. Countermeasures: key motion sensing, distance measurement, key sleep mode.',
     w: { 1: 'Copying a logo does not open a vehicle.', 2: 'It is not this type of attack.', 3: 'Changing tires has nothing to do with keyless entry.' } },
   { id: 'apf-q19', t: 'single', d: 2, s: ['n-auto-comm'], p: 'What does V2X designate?',
-    o: ['The vehicle’s communications', 'A type of hybrid engine', 'A road map format', 'A model of winter tire'],
+    o: ['The vehicle’s communications', 'A particular type of hybrid engine', 'A road map format', 'A model of winter tire'],
     e: 'V2X groups the communications between vehicles, infrastructure, pedestrians and network. These exchanges must be authenticated so that falsified messages do not cause a dangerous reaction.',
     w: { 1: 'V2X is not an engine: it is a set of communications.', 2: 'It does not designate a road map format.', 3: 'A winter tire model is not a communication mode.' } },
   { id: 'apf-q20', t: 'single', d: 3, s: ['n-auto-comm'], p: 'Why must a diagnostic tool plugged into the vehicle be controlled?',

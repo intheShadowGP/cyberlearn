@@ -234,7 +234,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "It is inferred from the person’s silence"
+        "text": "It is simply inferred from the silence kept by the person"
       },
       {
         "id": "c",

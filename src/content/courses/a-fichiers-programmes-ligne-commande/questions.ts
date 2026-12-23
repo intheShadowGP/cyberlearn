@@ -385,7 +385,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Une attaque par force brute sur un mot de passe"
+        "text": "Une attaque par force brute menée contre le mot de passe d’un compte"
       },
       {
         "id": "d",
@@ -675,7 +675,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Une condition"
+        "text": "Une condition logique"
       },
       {
         "id": "c",

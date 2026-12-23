@@ -865,7 +865,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Because it uses too much memory on the server"
+        "text": "To hide the testing method from the client"
       }
     ]
   },
@@ -888,7 +888,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Hide only the list of sources in the displayed answer"
+        "text": "Hide only the list of the sources from the answer that is finally displayed to the user"
       },
       {
         "id": "d",
@@ -919,7 +919,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "To train the model without asking the users’ opinion"
+        "text": "To retrain the model on those exchanges without ever asking the users for their opinion"
       }
     ]
   }

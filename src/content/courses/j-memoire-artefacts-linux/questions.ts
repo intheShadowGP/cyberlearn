@@ -577,7 +577,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Réinstaller le moteur de conteneurs"
+        "text": "Réinstaller entièrement le moteur de conteneurs"
       },
       {
         "id": "c",
@@ -704,7 +704,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "À installer de nouveaux paquets"
+        "text": "À installer de nouveaux paquets sur le système"
       },
       {
         "id": "c",

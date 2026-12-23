@@ -116,7 +116,7 @@ export const bank: BankItem[] = [
     e: 'An attacker who takes control of a server can erase its local logs. A centralized copy makes it possible to detect and reconstruct the incident.',
     w: { 1: 'Centralizing logs does not reduce the number of users.', 2: 'It does not remove passwords.', 3: 'It does not speed up the directory.' } },
   { id: 'pam-q20', t: 'single', d: 3, s: ['o-priv-detection'], p: 'What should be done first after the compromise of an administration account?',
-    o: ['Disable the account and revoke sessions', 'Wait for the end of the investigation', 'Only change the account name', 'Delete the sign-in logs'],
+    o: ['Disable the account and revoke sessions', 'Wait until the investigation is completely over', 'Only change the account name', 'Delete the sign-in logs'],
     e: 'You cut access, invalidate sessions and tokens, then replace the accessible secrets. The logs are kept to understand the extent.',
     w: { 1: 'Waiting lets the attacker act.', 2: 'It changes nothing.', 3: 'It destroys evidence.' } },
   { id: 'pam-q21', t: 'truefalse', d: 2, s: ['o-priv-detection'], p: 'The use of an emergency account must trigger an immediate alert.', v: true,

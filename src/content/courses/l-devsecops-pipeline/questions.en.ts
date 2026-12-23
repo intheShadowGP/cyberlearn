@@ -128,7 +128,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Only in the latest version of the files"
+        "text": "Only in the most recent version of the project files"
       }
     ]
   },
@@ -890,7 +890,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "The number of simultaneous workflow runs"
+        "text": "The maximum number of simultaneous runs allowed for the workflow"
       }
     ]
   },

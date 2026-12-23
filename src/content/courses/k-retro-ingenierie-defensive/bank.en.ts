@@ -73,7 +73,7 @@ export const bank: BankItem[] = [
 
   // --- Stealthy families ---
   { id: 'rid-q12', t: 'single', d: 3, s: ['k-familles'], p: 'Why is a bootkit hard to detect with classic tools?',
-    o: ['It runs before the operating system', 'It is written in a secret language', 'It is too bulky', 'It never runs'],
+    o: ['It runs before the operating system', 'It is written in a completely secret language', 'It is too bulky', 'It never runs'],
     e: 'A bootkit runs very early, before the operating system, and can therefore hide its presence from tools that start afterward. Hence the use of a hardware root of trust that verifies integrity beforehand.',
     w: { 1: 'The language is not the reason.', 2: 'Size has nothing to do with it.', 3: 'It runs, before everything else.' } },
   { id: 'rid-q13', t: 'single', d: 2, s: ['k-familles'], p: 'Which hardware measure helps most against a bootkit?',
@@ -105,7 +105,7 @@ export const bank: BankItem[] = [
 
   // --- Obfuscation and unpacked code ---
   { id: 'rid-q17', t: 'single', d: 1, s: ['k-obfuscation'], p: 'What is the obfuscation of a program?',
-    o: ['Scrambling its code', 'Making it faster', 'Backing it up', 'Signing it'],
+    o: ['Scrambling its code', 'Making it run much faster', 'Backing it up', 'Signing it'],
     e: 'Obfuscation scrambles the code (encrypted strings, complicated control flow, unreadable names) to hinder analysis. It is legitimate for protecting software, but also used by malware.',
     w: { 1: 'It does not aim at performance.', 2: 'Backing up a program is not obfuscating it.', 3: 'Signing a program is not obfuscating it.' } },
   { id: 'rid-q18', t: 'single', d: 2, s: ['k-obfuscation'], p: 'A binary contains almost no readable string. What can be suspected?',

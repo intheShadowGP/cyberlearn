@@ -323,7 +323,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Le droit de sous-traiter librement et sans le dire"
+        "text": "Le droit de sous-traiter librement et sans jamais en informer le client"
       }
     ]
   },
@@ -458,7 +458,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Un trop grand nombre de fournisseurs de papier"
+        "text": "Un nombre beaucoup trop grand de fournisseurs de papier"
       }
     ]
   },
@@ -508,7 +508,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Le nombre de pages de contrats archivés"
+        "text": "Le nombre total de pages des contrats archivés"
       },
       {
         "id": "d",
@@ -562,7 +562,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Ignorer les écarts du contrat"
+        "text": "Ignorer purement et simplement les écarts relevés dans le contrat"
       },
       {
         "id": "d",
@@ -620,7 +620,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "La date de rédaction des plans"
+        "text": "La seule date de rédaction indiquée sur les plans"
       }
     ]
   },

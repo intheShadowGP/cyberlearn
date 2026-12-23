@@ -72,7 +72,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "La couleur des boutons de l’interface"
+        "text": "La couleur et la disposition des boutons de l’interface de l’assistant"
       },
       {
         "id": "c",
@@ -581,7 +581,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Pour supprimer les constats de gravité faible"
+        "text": "Pour supprimer du rapport les constats de faible gravité"
       },
       {
         "id": "b",

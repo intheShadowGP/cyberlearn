@@ -391,7 +391,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "It is written in a secret language"
+        "text": "It is written in a completely secret language"
       }
     ]
   },
@@ -547,7 +547,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Making it faster"
+        "text": "Making it run much faster"
       },
       {
         "id": "c",

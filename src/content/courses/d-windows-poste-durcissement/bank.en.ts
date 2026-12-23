@@ -55,7 +55,7 @@ export const bank: BankItem[] = [
     c: ['Process logging with command line (4688 or Sysmon 1) is planned.', 'PowerShell logging (4104) is planned.', 'Centralized collection is planned.', 'At least two detectable behaviors are cited.'],
     e: 'Useful logging is a compromise: enough events to reconstruct an attack, enough filtering for the SOC to be able to read them.' },
   { id: 'wpo-q16', t: 'single', d: 2, s: ['d-win-journaux'], p: 'Why is a filtering configuration needed for Sysmon?',
-    o: ['Without filtering, the volume of events becomes unmanageable and drowns the useful signals', 'Sysmon refuses to start as long as no configuration file is provided', 'The configuration encrypts the events before they are written to the log', 'It replaces the antivirus by blocking malicious programs at launch'],
+    o: ['Without filtering, the volume of events becomes unmanageable and drowns the useful signals', 'Sysmon refuses to start as long as no configuration file is provided', 'The configuration encrypts every event before it is written to the local log of the workstation', 'It replaces the antivirus by blocking malicious programs at launch'],
     e: 'Sysmon can record every DLL load, every connection and every registry access. Without exclusions, the volume saturates storage and the SIEM; a maintained configuration keeps the significant events.',
     w: { 1: 'Sysmon starts with a very verbose default configuration.', 3: 'Sysmon logs: it blocks nothing and does not replace antivirus protection.', 2: 'Sysmon’s configuration filters events; it does not encrypt them.' } },
   /* ---- Accounts, tokens and permissions ---- */

@@ -84,7 +84,7 @@ export const bank: BankItem[] = [
 
   // --- Evidence and audit ---
   { id: 'mga-q21', t: 'single', d: 2, s: ['m-adv-preuve'], p: 'What is continuous monitoring of controls?',
-    o: ['Automatically measuring their effectiveness', 'Auditing only once every three years', 'Watching employees all the time', 'Archiving reports on paper'],
+    o: ['Automatically measuring their effectiveness', 'Carrying out an audit only once every three years', 'Watching employees all the time', 'Archiving reports on paper'],
     e: 'Automatic measures (share of patched workstations, accounts without a second factor) feed dashboards and provide regular evidence, rather than a one-off check.',
     w: { 1: 'It is a one-off check.', 2: 'Continuous control monitoring is not meant to monitor employees.', 3: 'Archiving on paper is not continuous monitoring.' } },
   { id: 'mga-q22', t: 'single', d: 3, s: ['m-adv-preuve'], p: 'What is a representative sample in an audit?',
@@ -138,7 +138,7 @@ export const bank: BankItem[] = [
     e: 'The severe but plausible scenario (major cyberattack, loss of a provider) pushes the organization beyond its everyday incidents, without being unrealistic.',
     w: { 1: 'It must remain credible.', 2: 'It must be demanding.', 3: 'An objective is necessary.' } },
   { id: 'mga-q36', t: 'single', d: 3, s: ['m-adv-resilience'], p: 'Why test recovery on an environment that does not depend on the main site?',
-    o: ['Avoid dependence on the disaster site', 'Save software licenses', 'Avoid having to make backups', 'Delete the existing recovery plan'],
+    o: ['Avoid dependence on the disaster site', 'Save software licenses', 'Avoid having to make backups', 'Delete the existing disaster recovery plan'],
     e: 'A recovery plan that depends on elements located on the disaster site (directory, documentation, access) fails on the day. The test reveals these hidden dependencies.',
     w: { 1: 'Testing recovery is not meant to save licenses.', 2: 'It does not avoid making backups.', 3: 'It does not remove the recovery plan: it validates it.' } },
   { id: 'mga-q37', t: 'single', d: 3, s: ['m-adv-resilience'], p: 'What is the impact tolerance of a critical activity?',

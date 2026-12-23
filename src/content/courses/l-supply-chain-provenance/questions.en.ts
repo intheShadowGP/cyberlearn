@@ -153,7 +153,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "A developer forgets their usual password"
+        "text": "A developer forgets their usual password for the registry"
       },
       {
         "id": "c",
@@ -404,7 +404,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "PDF and JPEG"
+        "text": "PDF together with JPEG"
       }
     ]
   },

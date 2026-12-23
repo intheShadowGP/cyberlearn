@@ -859,7 +859,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Appliquer l’instruction seulement si elle est polie"
+        "text": "Appliquer l’instruction seulement si elle est formulée poliment"
       }
     ]
   },

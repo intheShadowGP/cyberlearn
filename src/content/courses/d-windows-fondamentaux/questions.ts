@@ -145,7 +145,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Le mot de passe du compte, converti en une empreinte"
+        "text": "Le mot de passe du compte, converti en une empreinte stockée par le système"
       }
     ]
   },
@@ -735,7 +735,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "À enregistrer la liste des sites web consultés par l’utilisateur"
+        "text": "À enregistrer la liste complète des sites web consultés par l’utilisateur du poste"
       },
       {
         "id": "b",

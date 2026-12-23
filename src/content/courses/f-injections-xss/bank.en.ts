@@ -57,7 +57,7 @@ export const bank: BankItem[] = [
     c: ['Report-Only mode is used before enforcement.', 'Inline scripts are externalized or protected by a nonce or hash.', 'The switch to blocking mode is gradual and monitored.'],
     e: 'A CSP applied abruptly often breaks the application and ends up disabled. Report-Only mode allows a risk-free deployment.' },
   { id: 'web-q16', t: 'single', d: 2, s: ['f-csp', 'f-xss'], p: 'Which CSP directive protects against clickjacking?',
-    o: ['`frame-ancestors`', '`script-src`', '`img-src`', '`connect-src`'],
+    o: ['`frame-ancestors`', '`script-src`', '`img-src`', '`connect-src https:`'],
     e: "`frame-ancestors` indicates which sites may embed the page in a frame (iframe). `frame-ancestors 'none'` prevents any embedding, hence clickjacking. It replaces the old X-Frame-Options header.",
     w: { 1: '`script-src` controls script sources, not embedding in a frame.', 2: '`img-src` controls image sources.', 3: '`connect-src` controls the destinations of the script’s requests.' } },
 
@@ -77,7 +77,7 @@ export const bank: BankItem[] = [
     e: 'UNION SELECT appends to the legitimate result that of a query chosen by the attacker: reading other tables or the engine version, provided the number and type of columns are aligned.',
     w: { 1: 'The goal is to read data, not to stop the server.', 2: 'The attacker does not seek to duplicate, but to add different data.', 3: 'UNION decrypts nothing: it reads what the application account can read.' } },
   { id: 'web-q21', t: 'single', d: 3, s: ['f-sqli'], p: 'A page shows “Welcome” if an injected condition is true and “Not found” otherwise, without ever showing data. Which technique is used?',
-    o: ['A boolean blind injection', 'A UNION injection', 'A reflected XSS', 'An error-based injection'],
+    o: ['A boolean blind injection', 'A UNION injection', 'A reflected XSS', 'An error-based SQL injection'],
     e: 'The attacker deduces the value of a piece of data by asking true/false questions whose answer changes the display. Each answer reveals one bit; the process can be automated but is slow.',
     w: { 1: 'UNION assumes that injected data appears in the page.', 2: 'An XSS runs in the victim’s browser.', 3: 'No error message is exploited here.' } },
   { id: 'web-q22', t: 'multi', d: 2, s: ['f-sqli'], p: 'Which measures actually fix a SQL injection?', k: 2,

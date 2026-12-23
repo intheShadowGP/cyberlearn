@@ -759,7 +759,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Une sauvegarde de l’historique des conversations"
+        "text": "Une sauvegarde complète de l’historique des conversations passées"
       }
     ]
   },

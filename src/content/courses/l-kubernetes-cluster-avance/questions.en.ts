@@ -207,7 +207,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "A single administrator account for all"
+        "text": "A single shared administrator account for every application"
       },
       {
         "id": "c",
@@ -265,7 +265,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "The colour of the administration interface"
+        "text": "The colour chosen for the web administration interface"
       },
       {
         "id": "d",
@@ -350,7 +350,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Automatically encrypting secrets"
+        "text": "Automatically encrypting every secret of the cluster"
       }
     ]
   },
@@ -419,7 +419,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "The number of employees of the vendor"
+        "text": "The total number of employees of the vendor"
       },
       {
         "id": "b",
@@ -450,7 +450,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "On an administrator’s personal workstation"
+        "text": "On the personal workstation of one of the cluster administrators"
       },
       {
         "id": "c",

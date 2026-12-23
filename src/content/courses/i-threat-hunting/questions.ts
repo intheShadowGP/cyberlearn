@@ -583,7 +583,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Une connexion réseau à un partage"
+        "text": "Une connexion réseau à un partage de fichiers"
       },
       {
         "id": "c",
@@ -674,7 +674,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Une sauvegarde planifiée des fichiers"
+        "text": "Une sauvegarde planifiée des fichiers du serveur"
       },
       {
         "id": "c",
@@ -799,7 +799,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Un succès seulement si un incident est ouvert"
+        "text": "Un succès uniquement si un incident est ouvert à la fin"
       },
       {
         "id": "b",
@@ -839,7 +839,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Une désactivation du SIEM le temps du test"
+        "text": "Une désactivation complète du SIEM le temps du test"
       }
     ]
   }

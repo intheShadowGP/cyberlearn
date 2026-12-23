@@ -299,7 +299,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "`connect-src`"
+        "text": "`connect-src https:`"
       },
       {
         "id": "b",
@@ -399,7 +399,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "An error-based injection"
+        "text": "An error-based SQL injection"
       },
       {
         "id": "b",

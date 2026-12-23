@@ -137,7 +137,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "The name displayed on the workstation’s logon screen"
+        "text": "The full name displayed for the account on the logon screen of the workstation"
       },
       {
         "id": "c",
@@ -743,7 +743,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Logging the failed logon attempts on the workstation"
+        "text": "Recording every failed logon attempt made on the workstation by any account"
       },
       {
         "id": "d",

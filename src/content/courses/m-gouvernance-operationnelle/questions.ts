@@ -572,7 +572,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Que les mots de passe sont affichés"
+        "text": "Que les mots de passe sont affichés en clair à l’écran"
       },
       {
         "id": "c",
@@ -784,7 +784,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Remplacer la supervision de sécurité"
+        "text": "Remplacer entièrement la supervision de la sécurité"
       },
       {
         "id": "d",

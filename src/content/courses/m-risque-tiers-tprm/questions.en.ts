@@ -508,7 +508,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "The number of pages of archived contracts"
+        "text": "The total number of pages found in all the archived contracts"
       },
       {
         "id": "d",
@@ -612,7 +612,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "The total number of plans that were archived"
+        "text": "The total number of continuity plans that were archived"
       },
       {
         "id": "c",

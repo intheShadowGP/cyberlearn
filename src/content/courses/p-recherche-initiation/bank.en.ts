@@ -15,7 +15,7 @@ export const bank: BankItem[] = [
     e: 'A vulnerability is a defect that an attacker can use to harm confidentiality, integrity or availability.',
     w: { 1: 'An update fixes things.', 2: 'A password’s length is not a software vulnerability.', 3: 'An old backup is not a defect usable against security.' } },
   { id: 'pri-q3', t: 'single', d: 2, s: ['p-ini-panorama'], p: 'What is an exploit?',
-    o: ['A concrete means of using a vulnerability', 'An automatic code performance test', 'A firewall rule applied to the network', 'A test coverage report'],
+    o: ['A concrete means of using a vulnerability', 'An automatic code performance test', 'A firewall rule applied at the edge of the network', 'A test coverage report'],
     e: 'The exploit is the concrete means (booby-trapped file, request, sequence of actions) that takes advantage of a vulnerability. The vulnerability exists before it.',
     w: { 1: 'A performance test measures speed; it exploits no flaw.', 2: 'A firewall rule is a defense, not a means of exploitation.', 3: 'A coverage report measures tests; it exploits nothing.' } },
   { id: 'pri-q4', t: 'single', d: 2, s: ['p-ini-panorama'], p: 'What is a CVE identifier used for?',

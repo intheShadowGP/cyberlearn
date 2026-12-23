@@ -95,7 +95,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Un protocole de chiffrement des courriels"
+        "text": "Un protocole de chiffrement de bout en bout des courriels"
       },
       {
         "id": "b",

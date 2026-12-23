@@ -602,7 +602,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "A type of hybrid engine"
+        "text": "A particular type of hybrid engine"
       },
       {
         "id": "d",

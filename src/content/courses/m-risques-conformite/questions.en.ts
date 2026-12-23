@@ -473,7 +473,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "The DORA regulation"
+        "text": "Only the DORA regulation"
       },
       {
         "id": "d",
@@ -881,7 +881,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Both designate the maximum cost of an incident"
+        "text": "Both of them designate the maximum total cost that a single incident may reach"
       },
       {
         "id": "b",
@@ -920,7 +920,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "To avoid ever having to apply the described measures"
+        "text": "To avoid ever having to actually apply the measures that are described in them"
       }
     ]
   }

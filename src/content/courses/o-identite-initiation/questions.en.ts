@@ -494,7 +494,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "To change their sign-in identifier"
+        "text": "To force a change of their sign-in identifier"
       },
       {
         "id": "d",
@@ -888,7 +888,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Ignore it, it is probably a service error"
+        "text": "Ignore it and do nothing, it is probably just a service error"
       }
     ]
   },

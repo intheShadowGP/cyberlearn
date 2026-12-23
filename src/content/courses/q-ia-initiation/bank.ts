@@ -136,7 +136,7 @@ export const bank: BankItem[] = [
     e: 'On rappelle la personne sur un numéro connu et on suit la procédure de validation des paiements.',
     w: { 1: 'C’est ce que veut l’attaquant.', 2: 'Le canal peut être contrôlé par l’attaquant.', 3: 'Cela propage la fraude.' } },
   { id: 'qii-q36', t: 'single', d: 3, s: ['q-ini-menaces'], p: 'En termes simples, qu’est-ce qu’une injection de prompt ?',
-    o: ['Un texte glissé pour détourner les consignes d’un assistant', 'Un câble branché sur le serveur du modèle', 'Une mise à jour programmée du système', 'Une sauvegarde de l’historique des conversations'],
+    o: ['Un texte glissé pour détourner les consignes d’un assistant', 'Un câble branché sur le serveur du modèle', 'Une mise à jour programmée du système', 'Une sauvegarde complète de l’historique des conversations passées'],
     e: 'Un texte caché dans une page, un courriel ou un document peut pousser un assistant à faire autre chose que ce que veut l’utilisateur.',
     w: { 1: 'Un câble branché n’est pas une injection de texte.', 2: 'Une mise à jour programmée ne détourne pas de consignes.', 3: 'Une sauvegarde d’historique ne modifie pas le comportement de l’assistant.' } },
   { id: 'qii-q37', t: 'truefalse', d: 2, s: ['q-ini-menaces'], p: 'Un message bien rédigé et sans faute est forcément légitime.', v: false,

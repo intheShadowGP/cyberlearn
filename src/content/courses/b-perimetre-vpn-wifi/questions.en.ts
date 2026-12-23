@@ -570,7 +570,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Traffic to the company travels in clear over the user’s network"
+        "text": "All traffic to the company travels in clear text across the user’s own local network"
       },
       {
         "id": "d",

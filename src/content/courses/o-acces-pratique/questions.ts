@@ -886,7 +886,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Le démarrage d’un service sous ce compte"
+        "text": "Le démarrage planifié d’un service Windows sous ce compte"
       }
     ]
   },

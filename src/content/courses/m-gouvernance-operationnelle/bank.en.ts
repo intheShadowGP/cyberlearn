@@ -24,7 +24,7 @@ export const bank: BankItem[] = [
     e: 'A declarative inventory ages quickly. Automatic discovery (network, agents, cloud console) keeps it up to date and reveals gaps with the declarations.',
     w: { 1: 'It quickly becomes obsolete.', 2: 'Too rare and declarative.', 3: 'Produces no data.' } },
   { id: 'gop-q32', t: 'single', d: 2, s: ['m-actifs'], p: 'In a four-level scheme, which level corresponds to payroll data?',
-    o: ['Confidential', 'Public', 'Internal', 'No level'],
+    o: ['Confidential', 'Public', 'Internal use', 'No level'],
     e: 'Payroll data is personal and financial data: it falls under the confidential level, with need-to-know access and encryption.',
     w: { 1: 'It cannot be published.', 2: 'The internal level is insufficient.', 3: 'All data is classified.' } },
   { id: 'gop-q40', t: 'short', d: 2, s: ['m-pilotage'], p: 'Which US body publishes the SP 800 series, including the SP 800-53 catalog of controls? (acronym)', a: ['nist', 'the nist'], ph: 'acronym',

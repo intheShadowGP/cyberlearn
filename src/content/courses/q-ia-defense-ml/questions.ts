@@ -799,7 +799,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "La mise en cache des requêtes"
+        "text": "La mise en cache des requêtes les plus fréquentes"
       },
       {
         "id": "c",

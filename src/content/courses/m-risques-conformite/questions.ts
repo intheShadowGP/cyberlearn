@@ -473,7 +473,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Le règlement DORA"
+        "text": "Le seul règlement DORA"
       },
       {
         "id": "d",
@@ -889,7 +889,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Le RTO mesure la perte de données, le RPO la durée de reprise"
+        "text": "Le RTO mesure la quantité de données perdues, tandis que le RPO mesure la durée nécessaire à la reprise"
       },
       {
         "id": "d",
@@ -920,7 +920,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Pour éviter de devoir un jour appliquer les mesures décrites"
+        "text": "Pour éviter d’avoir un jour à appliquer réellement les mesures qui y sont décrites"
       }
     ]
   }

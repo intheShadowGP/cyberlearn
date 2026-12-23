@@ -634,7 +634,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Wait for the end of the investigation"
+        "text": "Wait until the investigation is completely over"
       }
     ]
   },

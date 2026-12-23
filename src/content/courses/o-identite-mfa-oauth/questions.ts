@@ -854,7 +854,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Le `code_verifier` lui-même, en clair"
+        "text": "Le `code_verifier` lui-même, transmis tel quel en clair"
       },
       {
         "id": "b",
@@ -885,7 +885,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Parce que le navigateur l’exige pour afficher la page"
+        "text": "Parce que le navigateur de l’utilisateur l’exige pour pouvoir afficher la page de connexion"
       },
       {
         "id": "c",

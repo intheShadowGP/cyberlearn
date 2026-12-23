@@ -12,7 +12,7 @@ export const bank: BankItem[] = [
     e: 'Governance means deciding, in a reasoned way, where to invest and which rules to apply, then checking over time that the decisions are applied.',
     w: { 1: 'Tools are not enough without decisions.', 2: 'It concerns the whole organization.', 3: 'Banning the Internet is not governing: it is a restriction without steering.' } },
   { id: 'mgi-q2', t: 'single', d: 1, s: ['m-ini-notions'], p: 'What are the three classic objectives of information security?',
-    o: ['Confidentiality, integrity, availability', 'Speed, cost, color', 'Antivirus, firewall, backup', 'Authentication, invoicing, archiving'],
+    o: ['Confidentiality, integrity, availability', 'Speed, cost, color', 'Antivirus, firewall, backup', 'Authentication, invoicing and archiving'],
     e: 'Confidentiality reserves information for authorized people, integrity guarantees it is not altered, availability that it is accessible when needed.',
     w: { 1: 'Those are not security objectives.', 2: 'Those are tools, not objectives.', 3: 'Those are not the three objectives.' } },
   { id: 'mgi-q3', t: 'single', d: 2, s: ['m-ini-notions'], p: 'A failure makes a service unreachable for a day. Which objective is affected?',
@@ -110,11 +110,11 @@ export const bank: BankItem[] = [
 
   // --- Human factor ---
   { id: 'mgi-q29', t: 'single', d: 1, s: ['m-ini-humain'], p: 'What is one of the most frequent entry points of attacks?',
-    o: ['A message that pushes you to act', 'A severed network cable', 'A local power outage', 'A badly adjusted screen'],
+    o: ['A message that pushes you to act', 'A network cable that has been severed', 'A local power outage', 'A badly adjusted screen'],
     e: 'Phishing exploits trust and urgency to push you to click, open a file or give a password. People are the target, hence the importance of awareness.',
     w: { 1: 'A cut cable is a failure, not an attack entry point.', 2: 'A power cut is an availability incident.', 3: 'A badly adjusted screen is not an entry point.' } },
   { id: 'mgi-q30', t: 'single', d: 2, s: ['m-ini-humain'], p: 'An unexpected email asks for an urgent transfer. What should you do?',
-    o: ['Verify through another channel before acting', 'Pay quickly to avoid a delay', 'Reply with your credentials to confirm', 'Forward it to all your colleagues'],
+    o: ['Verify through another channel before acting', 'Pay quickly to avoid a delay', 'Reply by email with your credentials to confirm it', 'Forward it to all your colleagues'],
     e: 'Urgency is a warning sign. The request is verified through another known channel (call the usual number), never through the message’s details.',
     w: { 1: 'That is the fraud’s trap.', 2: 'It would give the attacker access.', 3: 'You would spread the trap.' } },
   { id: 'mgi-q31', t: 'single', d: 2, s: ['m-ini-humain'], p: 'Why must awareness actions be regular?',

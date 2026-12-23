@@ -94,7 +94,7 @@ export const bank: BankItem[] = [
   { id: 'cfd-q26', t: 'truefalse', d: 2, s: ['e-base-hash-signature'], p: 'From a file’s hash, you can recover the original file by applying the inverse function.', v: false,
     e: 'A hash function is one-way: the hash does not contain enough information to rebuild the data, which may be much larger. It serves to compare, not to restore.' },
   { id: 'cfd-q27', t: 'single', d: 3, s: ['e-base-hash-signature'], p: 'What is the difference between a plain SHA-256 hash and an HMAC authentication code?',
-    o: ['The HMAC depends on a secret key, so only its holders can produce or verify it', 'The HMAC is a shorter hash, used to save space', 'The HMAC encrypts the data whereas the SHA-256 hash leaves it readable', 'The HMAC is computed with a public key that everyone can know'],
+    o: ['The HMAC depends on a secret key, so only its holders can produce or verify it', 'The HMAC is a shorter hash, used to save space', 'The HMAC encrypts the data itself, whereas the SHA-256 hash leaves it fully readable', 'The HMAC is computed with a public key that everyone can know'],
     e: 'A plain hash can be recomputed by anyone, including an attacker who modified the file. The HMAC mixes a secret key into the hash: it proves integrity and origin between two parties sharing that key.',
     w: { 1: 'Size is not what sets them apart: an HMAC-SHA-256 is also 256 bits.', 2: 'The HMAC encrypts nothing, it authenticates.', 3: 'An HMAC key is secret, shared between the two parties.' } },
   { id: 'cfd-q28', t: 'single', d: 2, s: ['e-base-hash-signature'], p: 'What is a digital certificate for?',

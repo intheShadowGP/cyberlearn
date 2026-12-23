@@ -149,7 +149,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Prohibited on the Union market"
+        "text": "Prohibited altogether on the Union market"
       },
       {
         "id": "b",
@@ -531,7 +531,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "It only concerns brand-new electric cars"
+        "text": "It only concerns brand-new electric cars sold in the Union"
       },
       {
         "id": "c",

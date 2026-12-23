@@ -29,7 +29,7 @@ export const bank: BankItem[] = [
   { id: 'hash-q7', t: 'truefalse', d: 2, s: ['e-hash-vs', 'e-crypto-errors'], p: 'The construction `SHA-256(key || message)` is equivalent to an HMAC and can replace it without risk.', v: false,
     e: 'With SHA-256 (Merkle-Damgård construction), `SHA-256(key || message)` is vulnerable to length extension: the attacker can append data and compute a valid fingerprint without the key. HMAC is designed to avoid this problem.' },
   { id: 'hash-q8', t: 'single', d: 2, s: ['e-pwd-storage'], p: 'What is the main role of the salt in password storage?',
-    o: ['Making each fingerprint unique and invalidating precomputed tables', 'Making the password reversible for support in case of loss', 'Replacing the hash function with a faster operation', 'Encrypting the whole database of users'],
+    o: ['Making each fingerprint unique and invalidating precomputed tables', 'Making the password reversible so support can read it back when it is lost', 'Replacing the hash function with a faster operation', 'Encrypting the whole database of users'],
     e: 'With a salt unique to each user, two identical passwords have different fingerprints and precomputed tables become useless: the attacker must attack each account separately.',
     w: { 1: 'The salt makes nothing reversible.', 2: 'The salt is added to the hash function, it does not replace it.', 3: 'The salt encrypts nothing.' } },
   { id: 'hash-q9', t: 'truefalse', d: 2, s: ['e-pwd-storage'], p: 'The salt must remain secret and never be stored in the same database as the fingerprint.', v: false,

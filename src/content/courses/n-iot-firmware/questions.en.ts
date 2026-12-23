@@ -636,7 +636,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "It automatically encrypts its data"
+        "text": "It automatically encrypts all of its data"
       }
     ]
   },
@@ -890,7 +890,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Only the analyzed device is concerned"
+        "text": "Only the single device that was analysed is concerned by the discovery"
       }
     ]
   },

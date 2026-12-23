@@ -77,7 +77,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Heartbleed"
+        "text": "Heartbleed (OpenSSL)"
       },
       {
         "id": "b",
@@ -309,7 +309,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Indiquer la date de l’émission"
+        "text": "Indiquer la date et l’heure d’émission"
       },
       {
         "id": "c",

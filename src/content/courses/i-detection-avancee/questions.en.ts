@@ -26,7 +26,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "To collect the maximum possible volume"
+        "text": "To collect the maximum possible volume of every log"
       }
     ]
   },
@@ -122,7 +122,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "All data on a single disk"
+        "text": "All the data kept on one single disk"
       },
       {
         "id": "d",
@@ -232,7 +232,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "To keep it hidden from auditors"
+        "text": "To keep the rule hidden from internal auditors"
       },
       {
         "id": "b",
@@ -786,7 +786,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Replacing analysts with a tool"
+        "text": "Replacing all the analysts with one tool"
       },
       {
         "id": "d",

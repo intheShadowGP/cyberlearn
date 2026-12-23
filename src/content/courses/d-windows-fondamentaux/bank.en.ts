@@ -29,7 +29,7 @@ export const bank: BankItem[] = [
 
   /* ---- Accounts, groups and authentication ---- */
   { id: 'dwf-q8', t: 'single', d: 1, s: ['d-base-comptes'], p: 'What does the SID of a Windows account designate?',
-    o: ['A unique security identifier assigned to an account or a group', 'The account’s password, converted into a hash', 'The name displayed on the workstation’s logon screen', 'The date until which the account remains valid'],
+    o: ['A unique security identifier assigned to an account or a group', 'The account’s password, converted into a hash', 'The full name displayed for the account on the logon screen of the workstation', 'The date until which the account remains valid'],
     e: 'The SID is the internal identifier of an account or group, unique and immutable. Permissions and tokens rely on it: renaming an account therefore does not change its rights, and recreating an account with the same name does not give back those of the old one.',
     w: { 1: 'The password is stored separately, as a hash.', 2: 'The displayed name can be changed; the SID does not change.', 3: 'An account’s validity is another property: the SID is an identifier.' } },
   { id: 'dwf-q9', t: 'single', d: 2, s: ['d-base-comptes'], p: 'What is the difference between a local account and a domain account?',
@@ -135,7 +135,7 @@ export const bank: BankItem[] = [
   { id: 'dwf-q37', t: 'truefalse', d: 2, s: ['d-base-observation'], p: 'By default, a Windows log’s size is limited and the oldest entries end up being overwritten.', v: true,
     e: 'A log has a maximum size: once full, old entries are replaced. For a log to serve in an investigation, its size is increased and events are sent to a collection server, out of the reach of an attacker who would erase them.' },
   { id: 'dwf-q38', t: 'single', d: 2, s: ['d-base-observation', 'd-base-protections'], p: 'What is Windows File History for?',
-    o: ['Backing up personal files regularly, to retrieve earlier versions', 'Recording the list of websites visited by the user', 'Logging the failed logon attempts on the workstation', 'Encrypting the user’s files with the TPM’s key'],
+    o: ['Backing up personal files regularly, to retrieve earlier versions', 'Recording the list of websites visited by the user', 'Recording every failed logon attempt made on the workstation by any account', 'Encrypting the user’s files with the TPM’s key'],
     e: 'File History regularly copies personal folders to another disk and keeps several versions. It protects against deletion or corruption and, if on a disconnected disk, against ransomware. It does not replace a tested offsite backup.',
     w: { 1: 'It does not concern web browsing.', 2: 'Logons are logged in the security log.', 3: 'Encryption is BitLocker’s job.' } },
   { id: 'dwf-q39', t: 'single', d: 2, s: ['d-base-observation'], p: 'A workstation becomes very slow. Which first observation reflex is the most useful?',

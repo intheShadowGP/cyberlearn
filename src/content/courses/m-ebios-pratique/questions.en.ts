@@ -903,7 +903,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "The sum of the costs of the selected security measures"
+        "text": "The sum of the costs of all the security measures selected for the whole project"
       },
       {
         "id": "b",

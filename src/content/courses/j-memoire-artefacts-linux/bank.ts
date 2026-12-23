@@ -108,7 +108,7 @@ export const bank: BankItem[] = [
     e: 'Le répertoire `/var/lib/docker` contient les images, les couches (overlay2), les volumes et, par défaut, les journaux JSON de chaque conteneur. On l’acquiert pour investiguer.',
     w: { 1: 'Ce répertoire contient de la documentation.', 2: '`/etc/passwd` est la liste des comptes locaux.', 3: '`/boot` contient le noyau et le chargeur d’amorçage.' } },
   { id: 'jfm-q18', t: 'single', d: 3, s: ['j-conteneurs-cloud'], p: 'Un conteneur suspect tourne encore. Quelle est la bonne première action ?',
-    o: ['Capturer son état avant de l’arrêter', 'Le supprimer aussitôt', 'Redémarrer l’hôte', 'Réinstaller le moteur de conteneurs'],
+    o: ['Capturer son état avant de l’arrêter', 'Le supprimer aussitôt', 'Redémarrer l’hôte', 'Réinstaller entièrement le moteur de conteneurs'],
     e: 'On préserve ce qui peut disparaître : `docker inspect`, journaux, liste des processus, copie du système de fichiers, éventuellement la mémoire. Ensuite seulement on isole ou arrête.',
     w: { 1: 'La suppression efface couches et journaux du conteneur.', 2: 'Un redémarrage détruit tous les conteneurs en cours et la mémoire.', 3: 'Une réinstallation détruit des preuves.' } },
   { id: 'jfm-q19', t: 'truefalse', d: 2, s: ['j-conteneurs-cloud'], p: 'Les journaux d’un conteneur peuvent disparaître avec lui s’ils ne sont pas envoyés vers un système externe.', v: true,
@@ -130,7 +130,7 @@ export const bank: BankItem[] = [
 
   // --- Intégrité du système Linux ---
   { id: 'jfm-q24', t: 'single', d: 1, s: ['j-integrite-linux'], p: 'À quoi sert une commande comme `debsums` ou `rpm -Va` ?',
-    o: ['À vérifier l’intégrité des fichiers', 'À installer de nouveaux paquets', 'À chiffrer le disque', 'À supprimer les journaux'],
+    o: ['À vérifier l’intégrité des fichiers', 'À installer de nouveaux paquets sur le système', 'À chiffrer le disque', 'À supprimer les journaux'],
     e: 'Ces commandes comparent les fichiers du système aux empreintes des paquets officiels. Un binaire modifié ou remplacé est signalé : indice d’une compromission.',
     w: { 1: 'Elles ne font que vérifier.', 2: 'Elles ne chiffrent rien.', 3: 'Elles ne touchent pas aux journaux.' } },
   { id: 'jfm-q25', t: 'single', d: 2, s: ['j-integrite-linux'], p: 'L’empreinte d’un binaire système diffère de celle du paquet officiel. Que cela signifie-t-il ?',

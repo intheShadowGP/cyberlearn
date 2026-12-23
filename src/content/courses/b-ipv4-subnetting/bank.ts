@@ -107,7 +107,7 @@ export const bank: BankItem[] = [
     e: '192.0.2.0/24, 198.51.100.0/24 et 203.0.113.0/24 sont réservées à la documentation : on les utilise dans les exemples pour ne jamais citer d’adresses réelles.',
     w: { 1: '10.0.0.0/8 est une plage privée (RFC 1918), utilisable sur les réseaux réels.', 2: '192.168.0.0/16 est une plage privée (RFC 1918), pas une plage de documentation.', 3: '169.254.0.0/16 est la plage lien-local, pas une plage de documentation.' } },
   { id: 'ipv4-q31', t: 'single', d: 2, s: ['b-ipv4-struct'], p: 'À quoi sert la plage `100.64.0.0/10` ?',
-    o: ['Au NAT des opérateurs (CGNAT)', 'Au lien local sans DHCP', 'À la multidiffusion', 'À la boucle locale'],
+    o: ['Au NAT des opérateurs (CGNAT)', 'Au lien local, attribué en l’absence de DHCP', 'À la multidiffusion', 'À la boucle locale'],
     e: 'La RFC 6598 réserve 100.64.0.0/10 aux opérateurs qui partagent des adresses publiques entre clients (CGNAT). Cette plage n’est ni privée au sens de la RFC 1918, ni publique.',
     w: { 1: 'Le lien local sans DHCP utilise 169.254.0.0/16.', 2: 'La multidiffusion utilise 224.0.0.0/4.', 3: 'La boucle locale utilise 127.0.0.0/8.' } },
   { id: 'ipv4-q32', t: 'truefalse', d: 1, s: ['b-ipv4-struct'], p: 'Les adresses de `224.0.0.0` à `239.255.255.255` sont réservées à la multidiffusion.', v: true,

@@ -626,7 +626,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Le site crée un compte sans vous le dire"
+        "text": "Le site crée discrètement un compte sans vous le dire"
       },
       {
         "id": "c",
@@ -857,7 +857,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Un code d’application saisi à la main"
+        "text": "Un code d’application recopié à la main par vous"
       },
       {
         "id": "d",
@@ -888,7 +888,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "L’ignorer, c’est probablement une erreur du service"
+        "text": "L’ignorer sans rien faire, c’est probablement une simple erreur du service"
       }
     ]
   },

@@ -205,7 +205,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "The performance loss of a server"
+        "text": "The performance loss observed on a server over time"
       },
       {
         "id": "b",
@@ -726,7 +726,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "It replaces the account’s logging"
+        "text": "It completely replaces the logging of the account"
       },
       {
         "id": "c",

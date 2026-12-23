@@ -149,7 +149,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Il existe des règles de refus prioritaires"
+        "text": "Il existe des règles de refus qui sont toujours prioritaires"
       },
       {
         "id": "b",
@@ -265,7 +265,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "De la couleur de l’interface d’administration"
+        "text": "De la couleur choisie pour l’interface web d’administration"
       },
       {
         "id": "d",
@@ -346,7 +346,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Supprimer les besoins de journalisation"
+        "text": "Supprimer d’un coup tous les besoins de journalisation"
       },
       {
         "id": "d",

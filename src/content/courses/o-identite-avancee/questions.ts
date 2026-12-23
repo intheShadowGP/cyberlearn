@@ -860,7 +860,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Le fait que l’utilisateur ait un long nom de compte"
+        "text": "Le fait que l’utilisateur possède un nom de compte particulièrement long"
       }
     ]
   },
@@ -887,7 +887,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Elle permet de partager un même compte entre toutes les applications"
+        "text": "Elle permet de partager un seul et même compte entre toutes les applications de l’organisation"
       }
     ]
   },
@@ -910,7 +910,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Il est utilisé au quotidien pour les tâches d’administration courantes"
+        "text": "Il est utilisé chaque jour pour les tâches d’administration courantes de tout l’annuaire de l’entreprise"
       },
       {
         "id": "d",

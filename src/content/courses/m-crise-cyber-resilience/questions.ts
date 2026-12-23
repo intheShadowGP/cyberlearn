@@ -269,7 +269,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Pendant la crise, à la dernière minute"
+        "text": "Pendant la crise elle-même, à la toute dernière minute"
       }
     ]
   },
@@ -450,7 +450,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Pendant la crise, à la place de la cellule"
+        "text": "Pendant la crise, à la place des réunions de la cellule"
       },
       {
         "id": "c",

@@ -884,7 +884,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Parce que cette étape est facultative et peut être omise sans conséquence"
+        "text": "Parce que cette étape reste entièrement facultative et peut être omise sans la moindre conséquence"
       },
       {
         "id": "d",
@@ -911,7 +911,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Un risque supprimé définitivement par les mesures adoptées"
+        "text": "Un risque supprimé de façon définitive et totale par les mesures de sécurité adoptées"
       },
       {
         "id": "d",

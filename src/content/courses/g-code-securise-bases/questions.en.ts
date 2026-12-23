@@ -849,7 +849,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Convert the input to lowercase before using it"
+        "text": "Convert the whole input to lowercase letters before passing it on"
       },
       {
         "id": "b",

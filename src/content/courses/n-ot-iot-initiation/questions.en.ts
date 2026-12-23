@@ -76,7 +76,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Backing up the staff’s photos"
+        "text": "Backing up the photos of the staff members"
       },
       {
         "id": "d",
@@ -398,7 +398,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Storing the staff’s passwords"
+        "text": "Storing the passwords of all the staff"
       }
     ]
   },
@@ -603,7 +603,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Connect it directly to the Internet"
+        "text": "Connect it directly to the public Internet"
       },
       {
         "id": "d",

@@ -168,7 +168,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Un mot de passe généré automatiquement"
+        "text": "Un mot de passe généré automatiquement par le système"
       },
       {
         "id": "b",
@@ -235,7 +235,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Pour accélérer la machine surveillée"
+        "text": "Pour accélérer le fonctionnement de la machine surveillée"
       },
       {
         "id": "c",
@@ -604,7 +604,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Ignorer toutes les alertes de ce type"
+        "text": "Ignorer désormais toutes les alertes de ce type"
       },
       {
         "id": "b",

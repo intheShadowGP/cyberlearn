@@ -8,7 +8,7 @@ import type { BankItem } from '../../bank';
 export const bank: BankItem[] = [
   // --- Running an investigation ---
   { id: 'jfa-q1', t: 'single', d: 1, s: ['j-fav-strategie'], p: 'Which cognitive risk does formulating competing hypotheses reduce?',
-    o: ['Confirmation bias', 'Eye fatigue', 'License costs', 'Log size'],
+    o: ['Confirmation bias', 'Eye fatigue', 'Software license costs', 'Log size'],
     e: 'We tend to look for what confirms the starting hypothesis. Posing several scenarios and looking for what tells them apart protects against this bias.',
     w: { 1: 'Eye strain is not a cognitive risk reduced by competing hypotheses.', 2: 'License cost is not a cognitive risk.', 3: 'Log size is a technical issue.' } },
   { id: 'jfa-q2', t: 'single', d: 2, s: ['j-fav-strategie'], p: 'In what order are the sources of a broad investigation generally collected?',
@@ -38,7 +38,7 @@ export const bank: BankItem[] = [
     e: 'Logs that are not enabled or are kept too briefly cannot be reconstructed. Logging and retention are decided in advance.',
     w: { 1: 'The interface color allows no investigation.', 2: 'Names are not enough to investigate.', 3: 'The team’s lunch hour has no link with investigation.' } },
   { id: 'jfa-q9', t: 'single', d: 2, s: ['j-fav-cloud'], p: 'A cloud virtual machine is compromised. What should be favored before deleting it?',
-    o: ['Isolate it and take a snapshot', 'Delete it right away', 'Leave it unchanged', 'Only reset its name'],
+    o: ['Isolate it and take a snapshot', 'Delete the instance right away', 'Leave it unchanged', 'Only reset its name'],
     e: 'Isolating through network rules stops the spread while keeping the resource; the snapshot preserves the disk. Deleting destroys evidence.',
     w: { 1: 'Deletion destroys evidence.', 2: 'The attack could continue.', 3: 'This neither contains nor preserves anything.' } },
   { id: 'jfa-q10', t: 'truefalse', d: 2, s: ['j-fav-cloud'], p: 'A cloud disk snapshot also contains the virtual machine’s memory.', v: false,
@@ -66,7 +66,7 @@ export const bank: BankItem[] = [
   { id: 'jfa-q16', t: 'truefalse', d: 2, s: ['j-fav-flash'], p: 'On an SSD, the impossibility of recovering a deleted file proves that it never existed.', v: false,
     e: 'Erasure by the controller can make the file unrecoverable. The absence of a trace does not prove the absence of action: we corroborate with logs and backups.' },
   { id: 'jfa-q17', t: 'single', d: 3, s: ['j-fav-flash'], p: 'A running workstation has an encrypted disk. What precaution before powering it off?',
-    o: ['Acquire the memory and the key', 'Power it off right away', 'Restart it', 'Delete the recovery key'],
+    o: ['Acquire the memory and the key', 'Power the machine off right away', 'Restart it', 'Delete the recovery key'],
     e: 'The key is in memory or in the directory. We acquire it before power-off, which would make the volume unreadable without it.',
     w: { 1: 'Power-off may make the volume unreadable.', 2: 'A restart erases memory.', 3: 'Deleting the key would destroy access.' } },
   { id: 'jfa-q18', t: 'multi', d: 3, s: ['j-fav-flash'], p: 'What can be done to compensate for the limits of a flash medium?', k: 3,
@@ -104,7 +104,7 @@ export const bank: BankItem[] = [
 
   // --- Expertise ---
   { id: 'jfa-q27', t: 'single', d: 2, s: ['j-fav-expertise'], p: 'What does the expert’s independence guarantee?',
-    o: ['That they do not assess themselves', 'That they never write a report', 'That they ignore the client', 'That they use no tool'],
+    o: ['That they do not assess themselves', 'That they never write any report down', 'That they ignore the client', 'That they use no tool'],
     e: 'The expert declares any ties and does not assess their own productions. This protects the impartiality of their conclusions.',
     w: { 1: 'They must, on the contrary, write a report.', 2: 'They know the context of the mission.', 3: 'They use validated tools.' } },
   { id: 'jfa-q28', t: 'single', d: 2, s: ['j-fav-expertise'], p: 'Why must an expert report be reproducible?',

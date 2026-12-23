@@ -887,7 +887,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "It lets all applications share a single account"
+        "text": "It lets every application of the organisation share one single account"
       }
     ]
   },
@@ -906,7 +906,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Its password is freely shared among all administrators"
+        "text": "Its password is freely shared among all the administrators so that anyone can use it"
       },
       {
         "id": "c",

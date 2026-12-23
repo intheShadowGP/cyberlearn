@@ -854,7 +854,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "The application can no longer do anything"
+        "text": "The application can then no longer do anything at all on the account"
       },
       {
         "id": "b",

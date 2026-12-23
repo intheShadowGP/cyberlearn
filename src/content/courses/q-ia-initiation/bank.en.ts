@@ -135,7 +135,7 @@ export const bank: BankItem[] = [
     e: 'You call the person back on a known number and follow the payment validation procedure.',
     w: { 1: 'That is what the attacker wants.', 2: 'The channel may be controlled by the attacker.', 3: 'That spreads the fraud.' } },
   { id: 'qii-q36', t: 'single', d: 3, s: ['q-ini-menaces'], p: 'In simple terms, what is a prompt injection?',
-    o: ['Text slipped in to hijack an assistant’s instructions', 'A cable plugged into the model’s server', 'A scheduled update of the system', 'A backup of the conversation history'],
+    o: ['Text slipped in to hijack an assistant’s instructions', 'A network cable plugged into the back of the model’s server', 'A scheduled update of the system', 'A backup of the conversation history'],
     e: 'Text hidden in a page, an email or a document can push an assistant to do something other than what the user wants.',
     w: { 1: 'A plugged cable is not a text injection.', 2: 'A scheduled update does not hijack instructions.', 3: 'A history backup does not change the assistant’s behavior.' } },
   { id: 'qii-q37', t: 'truefalse', d: 2, s: ['q-ini-menaces'], p: 'A well-written, error-free message is necessarily legitimate.', v: false,

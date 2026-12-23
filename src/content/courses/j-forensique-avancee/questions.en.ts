@@ -26,7 +26,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "License costs"
+        "text": "Software license costs"
       }
     ]
   },
@@ -199,7 +199,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Delete it right away"
+        "text": "Delete the instance right away"
       },
       {
         "id": "c",
@@ -366,7 +366,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Power it off right away"
+        "text": "Power the machine off right away"
       },
       {
         "id": "d",
@@ -580,7 +580,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "That they never write a report"
+        "text": "That they never write any report down"
       },
       {
         "id": "c",

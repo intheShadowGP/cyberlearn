@@ -503,7 +503,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Le fournisseur le supprime aussitôt"
+        "text": "Le fournisseur le supprime automatiquement aussitôt"
       },
       {
         "id": "d",
@@ -861,7 +861,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Supprimer l’espace sans consulter les journaux"
+        "text": "Supprimer immédiatement l’espace sans consulter aucun journal"
       }
     ]
   },
@@ -884,7 +884,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Le fournisseur seul, qui gère tout"
+        "text": "Le fournisseur seul, qui gère absolument tout"
       },
       {
         "id": "d",

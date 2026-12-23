@@ -78,7 +78,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Digital evidence never leaves traces"
+        "text": "Digital evidence never leaves any traces behind"
       },
       {
         "id": "d",
@@ -555,7 +555,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "A normal system process"
+        "text": "A perfectly normal system process"
       },
       {
         "id": "b",
@@ -591,7 +591,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Normal: Word always launches PowerShell"
+        "text": "Normal: Word always launches PowerShell at startup"
       },
       {
         "id": "d",
@@ -684,7 +684,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Working hours from public holidays"
+        "text": "Working hours as opposed to public holidays"
       },
       {
         "id": "b",
@@ -715,7 +715,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "To hide the limits of the analysis"
+        "text": "To hide the limits reached by the analysis"
       },
       {
         "id": "c",
@@ -834,7 +834,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "It is kept indefinitely with no rule"
+        "text": "It is kept indefinitely, with no rule of any kind"
       },
       {
         "id": "c",
@@ -865,7 +865,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "To make the logs unreadable to an attacker"
+        "text": "To make the logs unreadable to any attacker who reaches the server"
       },
       {
         "id": "d",
@@ -896,7 +896,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "“The attacker dropped the file at 02:14:08.”"
+        "text": "“The attacker without any doubt dropped this file on the server at exactly 02:14:08.”"
       }
     ]
   },
