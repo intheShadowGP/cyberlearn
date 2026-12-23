@@ -184,6 +184,73 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "Quand les nouvelles recherches ne changent plus les décisions à prendre, l’inventaire est suffisant : rédigez et proposez les actions."
           }
         ]
+      },
+      {
+        "id": "sources-fiabilite",
+        "title": "Recouper et noter la fiabilité",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Une information trouvée en ligne n’est pas un fait. Elle peut être ancienne, recopiée d’une source erronée, ou placée volontairement. L’analyste distingue ce qu’il a **observé** (une réponse DNS obtenue aujourd’hui) de ce qu’il a **lu** (une page annonçant qu’un serveur existe) et de ce qu’il **déduit** (le format probable des adresses électroniques)."
+          },
+          {
+            "t": "p",
+            "text": "Chaque élément reçoit une source, une date de consultation et un degré de confiance. Deux sites qui reprennent la même base ne constituent pas deux confirmations. Avant de rattacher une adresse ou un domaine à l’organisation, on vérifie qu’il lui appartient bien : un prestataire, un ancien propriétaire ou un homonyme produisent des faux positifs, et un test lancé sur un tiers sort du mandat."
+          },
+          {
+            "t": "def",
+            "term": "Surface d’attaque externe",
+            "text": "ensemble des éléments d’une organisation atteignables ou exploitables depuis l’extérieur : services, domaines, comptes, informations publiées."
+          }
+        ]
+      },
+      {
+        "id": "scenario-inventaire",
+        "title": "Mise en situation : cartographier une petite organisation",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Une association mandate par écrit un inventaire passif de son exposition, limité à son domaine et à des sources publiques. Aucune connexion aux services découverts n’est prévue. Le livrable attendu n’est pas une liste de tout ce qui a été trouvé, mais les points à traiter en priorité."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "Relever les enregistrements DNS publics : adresses, serveurs de messagerie, politiques SPF et DMARC.",
+              "Consulter les journaux de transparence des certificats pour découvrir des sous-domaines.",
+              "Rechercher les documents publiés et les métadonnées qu’ils contiennent.",
+              "Vérifier l’ancienneté et l’appartenance de chaque élément.",
+              "Classer : à retirer, à protéger, à surveiller."
+            ]
+          },
+          {
+            "t": "code",
+            "lang": "bash",
+            "code": "dig +short MX exemple.org\ndig +short TXT exemple.org\ndig +short TXT _dmarc.exemple.org"
+          },
+          {
+            "t": "p",
+            "text": "Un sous-domaine `ancien-intranet` pointant vers un hébergement résilié mérite une action immédiate : un tiers pourrait parfois réclamer la ressource abandonnée et publier sous le nom de l’organisation. Une liste de noms de collaborateurs, elle, appelle plutôt une sensibilisation à l’hameçonnage."
+          }
+        ]
+      },
+      {
+        "id": "ethique-personnes",
+        "title": "Les personnes ne sont pas des cibles",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Les informations sur des individus sont des **données personnelles** : leur collecte est encadrée même lorsqu’elles sont publiques. On ne relève que ce qui sert la question posée, par exemple la fonction exposée à la fraude, sans constituer de dossier sur la vie privée, la famille ou les opinions."
+          },
+          {
+            "t": "p",
+            "text": "Des identifiants trouvés dans une fuite ne se **testent jamais** : les essayer serait un accès non autorisé. On signale au commanditaire que des comptes du domaine apparaissent dans une fuite, on recommande leur réinitialisation et un second facteur, et l’on ne recopie pas les mots de passe dans le rapport."
+          },
+          {
+            "t": "p",
+            "text": "Le rapport lui-même est sensible, puisqu’il rassemble en un seul document ce qu’un attaquant mettrait du temps à réunir. On le transmet par un canal protégé, à un nombre limité de personnes, et l’on détruit les données de collecte à l’échéance prévue au mandat."
+          }
+        ]
       }
     ],
     "useCases": [

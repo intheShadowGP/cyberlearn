@@ -184,6 +184,73 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "When further searching no longer changes the decisions to take, the inventory is sufficient: write up and propose actions."
           }
         ]
+      },
+      {
+        "id": "sources-fiabilite",
+        "title": "Cross-checking and rating reliability",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A piece of information found online is not a fact. It may be old, copied from a wrong source, or planted on purpose. The analyst separates what was **observed** (a DNS answer obtained today) from what was **read** (a page announcing that a server exists) and from what is **inferred** (the likely email address format)."
+          },
+          {
+            "t": "p",
+            "text": "Each item gets a source, a consultation date and a confidence level. Two sites reusing the same database are not two confirmations. Before attaching an address or domain to the organisation, check that it really owns it: a provider, a former owner or a namesake produce false positives, and testing a third party is outside the mandate."
+          },
+          {
+            "t": "def",
+            "term": "External attack surface",
+            "text": "the set of an organisation’s elements reachable or exploitable from outside: services, domains, accounts, published information."
+          }
+        ]
+      },
+      {
+        "id": "scenario-inventaire",
+        "title": "Scenario: mapping a small organisation",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "An association gives a written mandate for a passive inventory of its exposure, limited to its domain and public sources. No connection to discovered services is planned. The expected deliverable is not a list of everything found, but the priority points to address."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "Collect public DNS records: addresses, mail servers, SPF and DMARC policies.",
+              "Search certificate transparency logs to discover subdomains.",
+              "Look for published documents and the metadata they contain.",
+              "Check the age and ownership of each item.",
+              "Classify: remove, protect, monitor."
+            ]
+          },
+          {
+            "t": "code",
+            "lang": "bash",
+            "code": "dig +short MX exemple.org\ndig +short TXT exemple.org\ndig +short TXT _dmarc.exemple.org"
+          },
+          {
+            "t": "p",
+            "text": "An `old-intranet` subdomain pointing to a cancelled hosting deserves immediate action: a third party may sometimes claim the abandoned resource and publish under the organisation’s name. A list of staff names calls rather for phishing awareness."
+          }
+        ]
+      },
+      {
+        "id": "ethique-personnes",
+        "title": "People are not targets",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Information about individuals is **personal data**: collecting it is regulated even when it is public. Record only what serves the question asked, for example the function exposed to fraud, without building a file on private life, family or opinions."
+          },
+          {
+            "t": "p",
+            "text": "Credentials found in a leak are **never tried**: doing so would be unauthorised access. Report to the sponsor that domain accounts appear in a leak, recommend resetting them and adding a second factor, and do not copy passwords into the report."
+          },
+          {
+            "t": "p",
+            "text": "The report itself is sensitive, since it gathers in one document what an attacker would take time to assemble. Send it through a protected channel to a limited number of people, and destroy the collected data at the date set in the mandate."
+          }
+        ]
       }
     ],
     "useCases": [

@@ -189,6 +189,78 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "Finally, local filtering replaces neither updates nor strong authentication: an allowed port is still a door, and what listens behind it must be sound."
           }
         ]
+      },
+      {
+        "id": "paquet-chemin",
+        "title": "The path of a packet and netfilter hooks",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "nftables is the tool that configures **netfilter**, the kernel’s filtering mechanism. A “base” chain hooks into a precise point of a packet’s journey, and that point determines what it sees. A packet addressed to the machine goes through `prerouting` then `input`; a packet sent by the machine goes through `output` then `postrouting`; a packet merely relayed goes through `prerouting`, `forward` and `postrouting`."
+          },
+          {
+            "t": "def",
+            "term": "Priority",
+            "text": "a number ordering several chains attached to the same hook; the lowest value is evaluated first."
+          },
+          {
+            "t": "p",
+            "text": "One consequence often traps beginners: an `accept` in one chain does not stop the evaluation of other chains on the same hook. The packet must still pass the later chains, and a `drop` in any of them is final. When another tool (distribution firewall, container engine) adds its own rules, read the whole set with `nft list ruleset` before concluding."
+          },
+          {
+            "t": "p",
+            "text": "Containers illustrate this well. Traffic to a port published by a container engine is often translated in `prerouting` then goes through `forward`, not `input`. A strict `input` policy therefore does not block it, and the administrator believes a service is closed while it is reachable from the network. Verification is always done with a test from another machine."
+          }
+        ]
+      },
+      {
+        "id": "ensembles",
+        "title": "Sets, counters and rate limiting",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Repeating one rule per address makes a ruleset unreadable. A **named set** groups values that can be changed without touching the rules, and a single rule refers to it with `@name`. Counters show how many packets each rule handled, which tells whether a rule is still in use."
+          },
+          {
+            "t": "code",
+            "lang": "bash",
+            "code": "table inet filter {\n  set admins { type ipv4_addr; flags interval; elements = { 10.0.99.0/24 } }\n  chain input {\n    type filter hook input priority 0; policy drop;\n    ct state established,related accept\n    iif \"lo\" accept\n    meta l4proto ipv6-icmp accept\n    tcp dport 22 ip saddr @admins counter accept\n    tcp dport 443 ct state new limit rate 200/second counter accept\n    limit rate 5/minute log prefix \"nft-refus: \"\n  }\n}"
+          },
+          {
+            "t": "p",
+            "text": "Rate limiting protects a modest service against a burst, but here it applies globally: one noisy client can consume everyone’s quota. It complements the service’s protections, it replaces neither a load balancer nor an upstream anti-denial-of-service system. Rate-limited logging, for its part, keeps a scan from filling the disk."
+          },
+          {
+            "t": "callout",
+            "kind": "tip",
+            "title": "Persistence",
+            "text": "a ruleset loaded by hand disappears at reboot. Keep it in the file your distribution reads at startup, version it, and check after a reboot that the rules are present."
+          }
+        ]
+      },
+      {
+        "id": "sortie",
+        "title": "Filtering outbound connections too",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "People readily filter inbound and leave outbound open. Yet malware or a compromised service needs to get **out**: download a tool, reach a command server, send data. A restrictive outbound policy on a server, whose needs are few and known, strongly reduces that freedom."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "Observe for several days the destinations actually contacted, without blocking anything.",
+              "List the needs: resolver, clock, update repositories, monitoring, backup.",
+              "Allow those flows, then log the rest before refusing it.",
+              "Review the list when the application changes."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "The difficulty comes from destinations designated by name: the kernel filters addresses, and those of a hosted service change. An outbound proxy allowing domain names is then more suitable, the local firewall allowing only that proxy. On a workstation this model is usually too constraining: the choice depends on the machine’s role."
+          }
+        ]
       }
     ],
     "useCases": [

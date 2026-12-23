@@ -195,6 +195,68 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "Une approbation inattendue se refuse et se signale : elle indique souvent que le mot de passe est déjà connu de quelqu’un d’autre."
           }
         ]
+      },
+      {
+        "id": "authentification-mail",
+        "title": "SPF, DKIM, DMARC : ce que chacun prouve",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Le courrier électronique n’authentifie pas son expéditeur par défaut. Trois mécanismes publiés dans le DNS réduisent l’usurpation d’un domaine. **SPF** liste les serveurs autorisés à émettre pour le domaine d’enveloppe. **DKIM** fait signer le message par le domaine signataire, et la signature permet de détecter une modification des parties signées. **DMARC** exige que l’un des deux réussisse avec un domaine **aligné** sur l’adresse affichée, et indique que faire sinon."
+          },
+          {
+            "t": "def",
+            "term": "Alignement",
+            "text": "concordance entre le domaine validé par SPF ou DKIM et celui de l’en-tête From que lit l’utilisateur."
+          },
+          {
+            "t": "p",
+            "text": "Aucun de ces contrôles ne dit que le message est bienveillant. Un domaine ressemblant, enregistré par l’attaquant, peut réussir les trois. Un compte légitime compromis envoie lui aussi des messages parfaitement authentifiés. Un transfert ou une liste de diffusion peut au contraire faire échouer SPF sur un message honnête."
+          },
+          {
+            "t": "p",
+            "text": "La politique DMARC se déploie progressivement : `p=none` pour recevoir des rapports et recenser les émetteurs légitimes, puis `quarantine`, puis `reject` lorsque les rapports ne montrent plus d’envois oubliés."
+          }
+        ]
+      },
+      {
+        "id": "compte-compromis",
+        "title": "Quand quelqu’un a cliqué ou saisi son mot de passe",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "La première chose à obtenir est un récit sans reproche : qu’a-t-on ouvert, saisi, validé, et à quelle heure. La suite dépend de la réponse. Un mot de passe saisi sur une fausse page impose de le changer, mais cela ne suffit pas toujours : un jeton de session volé reste valable tant qu’il n’est pas révoqué."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "Révoquer les sessions et les jetons du compte.",
+              "Réinitialiser le mot de passe et vérifier les méthodes de second facteur, dont celles récemment ajoutées.",
+              "Chercher les règles de transfert ou de suppression automatique créées dans la boîte.",
+              "Examiner les autorisations accordées à des applications tierces.",
+              "Vérifier les messages envoyés depuis le compte et prévenir leurs destinataires."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "Si une pièce jointe a été exécutée, le traitement change de nature : on isole le poste et l’on engage la réponse à incident sur la machine. Si un paiement est parti, la banque doit être contactée sans attendre, car les chances de rappel diminuent avec le temps."
+          }
+        ]
+      },
+      {
+        "id": "mesurer",
+        "title": "Suivre ce qui améliore vraiment",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Le taux de clic d’une campagne d’exercice varie fortement avec le piège choisi ; le publier seul encourage à choisir des pièges faciles. Des indicateurs plus utiles mesurent la capacité à réagir : part des destinataires qui signalent, délai avant le premier signalement, délai entre ce signalement et le retrait du message des boîtes."
+          },
+          {
+            "t": "p",
+            "text": "Les campagnes d’entraînement s’annoncent dans leur principe, respectent les personnes et n’exploitent pas de thèmes blessants. Leur but est d’apprendre et de tester la chaîne de réponse, pas de désigner des fautifs : une personne qui craint la sanction tarde à signaler, et ce retard coûte bien plus que le clic. Les protections techniques, filtrage et authentification résistante à l’hameçonnage, restent nécessaires quel que soit le niveau de vigilance."
+          }
+        ]
       }
     ],
     "useCases": [

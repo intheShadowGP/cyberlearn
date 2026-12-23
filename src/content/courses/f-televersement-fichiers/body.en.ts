@@ -185,6 +185,82 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "Finally, plan how to remove a reported file: who decides, how fast, and how copies in caches or delivery networks are found."
           }
         ]
+      },
+      {
+        "id": "formats",
+        "title": "Deceptive formats: images, archives, documents",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The first bytes of a file, its “signature”, help recognise its format, but a file can respect an image signature and also contain something else: this is a **polyglot** file. Checking the signature rules out crude mistakes, it does not prove harmlessness."
+          },
+          {
+            "t": "p",
+            "text": "For an image, the safest processing is to **decode then re-encode** it with an up-to-date library: only pixels are kept, and metadata, including geolocation, disappears. Decoding itself must be bounded, because a small image can declare huge dimensions and exhaust memory."
+          },
+          {
+            "t": "p",
+            "text": "An **archive** raises two problems. Its entries carry names that may contain `../` and write outside the intended directory. And its decompressed size can bear no relation to the received size. Check every resolved path, limit the number of entries, total size and nesting depth, and stop as soon as a limit is crossed."
+          },
+          {
+            "t": "def",
+            "term": "Decompression bomb",
+            "text": "a small file designed to produce an enormous volume once decompressed."
+          }
+        ]
+      },
+      {
+        "id": "architecture",
+        "title": "An architecture that holds even if a check fails",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "No content check is perfect. The design must therefore limit the consequences of an accepted malicious file. The principle is never to let a received file become code, neither on the server nor in the browser."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "Receive into a quarantine area, outside the web root and with no execute right.",
+              "Analyse and transform in an isolated process, with no access to the internal network.",
+              "Publish the transformed version under a generated name, in object storage.",
+              "Serve from a separate domain, with restrictive headers."
+            ]
+          },
+          {
+            "t": "code",
+            "lang": "text",
+            "code": "Content-Type: application/octet-stream\nContent-Disposition: attachment; filename=\"document-8f2c.pdf\"\nX-Content-Type-Options: nosniff\nContent-Security-Policy: default-src 'none'; sandbox"
+          },
+          {
+            "t": "p",
+            "text": "`nosniff` forbids the browser from guessing a type other than the declared one, and `attachment` avoids direct display. Access remains subject to an authorisation check: a hard-to-guess name does not replace a control. Temporary signed links let the storage serve files without making it public."
+          }
+        ]
+      },
+      {
+        "id": "verifier-envoi",
+        "title": "Testing the feature like an adversary, safely",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Tests are run on a test environment you are responsible for, with harmless files that reveal behaviour without causing damage. The EICAR test file checks that antivirus scanning is wired up without handling real malware."
+          },
+          {
+            "t": "list",
+            "items": [
+              "Forbidden extension, double extension and unusual case.",
+              "Declared type differing from content.",
+              "Name containing path separators or very long.",
+              "Oversized file, and repeated uploads up to the quota.",
+              "Access to another account’s file through its address."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "Each test expects a precise refusal and a log entry, without revealing technical details to the user. Keep these tests in the automated suite: a library or configuration change can reopen a flaw already fixed."
+          }
+        ]
       }
     ],
     "useCases": [

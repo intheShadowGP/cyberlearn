@@ -191,6 +191,77 @@ const content: Omit<CourseBody, 'questions'> = {
             ]
           }
         ]
+      },
+      {
+        "id": "synthese",
+        "title": "Writing the summary for decision makers",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The summary is often the only part management reads. It answers four questions in one page: what is at risk, how badly, what to do first, and what the test did not cover. It speaks of consequences for the business, not vulnerability names."
+          },
+          {
+            "t": "example",
+            "title": "Two wordings",
+            "blocks": [
+              {
+                "t": "p",
+                "text": "“An IDOR is present on the billing API.”"
+              },
+              {
+                "t": "p",
+                "text": "“Any logged-in customer can view other customers’ invoices, including their bank details; the fix is a server-side check, to be handled this week.”"
+              }
+            ]
+          },
+          {
+            "t": "p",
+            "text": "**Limits** must be written plainly: tested scope, duration, accounts provided, exclusions. A report without a serious finding does not prove that a system is secure; it says what was not found, under those conditions."
+          }
+        ]
+      },
+      {
+        "id": "cvss-contexte",
+        "title": "From score to priority",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "**CVSS** describes the technical characteristics of a vulnerability: attack vector, complexity, privileges and interaction required, impacts on confidentiality, integrity and availability. It does not know your organisation. Two flaws with the same score can have opposite urgency."
+          },
+          {
+            "t": "p",
+            "text": "Priority adds context: is the service exposed to the Internet, is exploitation observed in the wild, is the affected data sensitive, is there a verified compensating protection? Lists of actively exploited vulnerabilities, such as CISA’s KEV catalogue, and probability estimates such as EPSS give complementary clues, without replacing judgement."
+          },
+          {
+            "t": "callout",
+            "kind": "warn",
+            "title": "A score alone cannot be discussed",
+            "text": "keep the full vector and explain any gap between technical severity and chosen priority, so a reader can challenge the reasoning."
+          }
+        ]
+      },
+      {
+        "id": "plan-remediation",
+        "title": "Building a tracked remediation plan",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A finding without owner or date stays open. The plan attaches to each one an action, an owner, a deadline tied to priority, and a **verification criterion**. Distinguish the immediate fix, which reduces risk (disable a feature, filter), from the root fix, which removes the cause."
+          },
+          {
+            "t": "list",
+            "items": [
+              "Group findings sharing a cause: a missing authorisation library often explains several.",
+              "Look for the same defect elsewhere, beyond the cases the test found.",
+              "Add an automated test that fails if the defect returns.",
+              "Have any unfixed risk accepted in writing, with a review date."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "The retest replays the original demonstration and a few variants. Blocking only the request quoted in the report is not a fix. The status then becomes “fixed and verified”, “partially fixed” or “open”, with matching evidence."
+          }
+        ]
       }
     ],
     "useCases": [

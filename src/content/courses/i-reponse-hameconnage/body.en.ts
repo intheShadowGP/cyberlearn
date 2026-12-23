@@ -195,6 +195,68 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "An unexpected approval request is refused and reported: it often means someone else already knows the password."
           }
         ]
+      },
+      {
+        "id": "authentification-mail",
+        "title": "SPF, DKIM, DMARC: what each one proves",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Email does not authenticate its sender by default. Three mechanisms published in DNS reduce domain spoofing. **SPF** lists the servers allowed to send for the envelope domain. **DKIM** has the signing domain sign the message, and the signature reveals changes to the signed parts. **DMARC** requires one of the two to pass with a domain **aligned** with the displayed address, and says what to do otherwise."
+          },
+          {
+            "t": "def",
+            "term": "Alignment",
+            "text": "the match between the domain validated by SPF or DKIM and that of the From header the user reads."
+          },
+          {
+            "t": "p",
+            "text": "None of these checks says the message is well-intentioned. A look-alike domain registered by the attacker can pass all three. A compromised legitimate account also sends perfectly authenticated messages. Conversely, forwarding or a mailing list can make SPF fail on an honest message."
+          },
+          {
+            "t": "p",
+            "text": "DMARC policy is rolled out gradually: `p=none` to receive reports and list legitimate senders, then `quarantine`, then `reject` once reports show no more forgotten senders."
+          }
+        ]
+      },
+      {
+        "id": "compte-compromis",
+        "title": "When someone clicked or typed their password",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The first thing to obtain is a blame-free account: what was opened, typed, approved, and at what time. What follows depends on the answer. A password typed on a fake page must be changed, but that is not always enough: a stolen session token stays valid until revoked."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "Revoke the account’s sessions and tokens.",
+              "Reset the password and check second-factor methods, including recently added ones.",
+              "Look for automatic forwarding or deletion rules created in the mailbox.",
+              "Review authorisations granted to third-party applications.",
+              "Check messages sent from the account and warn their recipients."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "If an attachment was executed, the handling changes nature: isolate the workstation and start incident response on the machine. If a payment was sent, contact the bank without delay, as the chance of recall drops with time."
+          }
+        ]
+      },
+      {
+        "id": "mesurer",
+        "title": "Tracking what really improves things",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The click rate of an exercise campaign varies greatly with the lure chosen; publishing it alone encourages picking easy lures. More useful indicators measure the ability to react: share of recipients who report, time to the first report, time between that report and removal of the message from mailboxes."
+          },
+          {
+            "t": "p",
+            "text": "Training campaigns are announced in principle, respect people and avoid hurtful themes. Their aim is to learn and to test the response chain, not to single out culprits: someone fearing punishment reports late, and that delay costs far more than the click. Technical protections, filtering and phishing-resistant authentication, remain necessary whatever the level of vigilance."
+          }
+        ]
       }
     ],
     "useCases": [

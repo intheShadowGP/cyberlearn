@@ -199,6 +199,68 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "Protégez ce que vous avez rassemblé. Une collecte contient des mots de passe en mémoire, des courriers et des documents personnels : accès limité, stockage chiffré, durée définie et destruction consignée. N’examinez que ce que la mission demande."
           }
         ]
+      },
+      {
+        "id": "artefacts-execution",
+        "title": "Lire les artefacts d’exécution sans les confondre",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Plusieurs artefacts parlent de programmes, mais ne prouvent pas la même chose. Un fichier **Prefetch** est créé au lancement et conserve un nom, une empreinte de chemin, un compteur et des dates d’exécution ; il peut être désactivé, notamment sur des serveurs. **Amcache** et **ShimCache** enregistrent des informations sur des exécutables rencontrés par le système, sans que leur présence suffise à établir une exécution."
+          },
+          {
+            "t": "def",
+            "term": "Artefact",
+            "text": "trace laissée par le système ou une application, que l’on interprète selon les conditions dans lesquelles elle est produite."
+          },
+          {
+            "t": "p",
+            "text": "L’interprétation dépend de la version de Windows et de la configuration. Avant d’écrire « le programme a été exécuté », on cherche deux traces indépendantes, par exemple un Prefetch et un événement de création de processus. L’événement 4688 n’existe que si l’audit correspondant est activé, et la ligne de commande demande un réglage supplémentaire ; Sysmon, s’il est déployé, enregistre ces créations avec davantage de détails."
+          }
+        ]
+      },
+      {
+        "id": "persistance-emplacements",
+        "title": "Les emplacements de persistance à vérifier",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Un attaquant veut survivre au redémarrage. Les emplacements les plus fréquents sont les clés de registre `Run` et `RunOnce`, les services, les tâches planifiées, le dossier de démarrage et les abonnements WMI. Aucun n’est suspect en soi : la plupart servent à des logiciels légitimes."
+          },
+          {
+            "t": "p",
+            "text": "Ce qui attire l’attention est la combinaison : un chemin inscriptible par l’utilisateur, un nom imitant un composant du système, une date de création proche de l’incident, l’absence de signature, un éditeur inconnu. On compare avec un poste de référence du même modèle, ce qui élimine rapidement le bruit."
+          },
+          {
+            "t": "code",
+            "lang": "powershell",
+            "code": "Get-ScheduledTask | Where-Object State -ne 'Disabled' | Select-Object TaskPath, TaskName\nGet-CimInstance Win32_Service | Where-Object PathName -notmatch 'System32' | Select-Object Name, PathName, StartMode\nGet-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Run'"
+          },
+          {
+            "t": "p",
+            "text": "Ces commandes s’exécutent sur une machine de test ou dans le cadre d’une collecte décidée : toute action sur le système examiné modifie des traces et doit être consignée."
+          }
+        ]
+      },
+      {
+        "id": "anti-forensique",
+        "title": "Traces effacées, horloges et pièges",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "L’absence de trace est une information ambiguë. Le journal de sécurité effacé produit l’événement 1102, mais des journaux peuvent aussi avoir été écrasés par rotation, ou n’avoir jamais été configurés. On vérifie la plus ancienne entrée disponible avant d’affirmer qu’il ne s’est rien passé."
+          },
+          {
+            "t": "p",
+            "text": "Les horodatages NTFS peuvent être modifiés par un outil. Un fichier dont la date de création semble très ancienne alors qu’il apparaît dans un dossier récent mérite comparaison entre les attributs `$STANDARD_INFORMATION` et `$FILE_NAME` de la table de fichiers, sans conclure sur ce seul écart, car des opérations normales en produisent aussi."
+          },
+          {
+            "t": "callout",
+            "kind": "key",
+            "title": "Méthode",
+            "text": "convertir toutes les heures en UTC, noter la dérive de l’horloge de la machine, et conserver pour chaque ligne de la chronologie l’artefact qui la justifie."
+          }
+        ]
       }
     ],
     "useCases": [

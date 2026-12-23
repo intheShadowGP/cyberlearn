@@ -217,6 +217,78 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "Gardez enfin vos scripts d’enquête dans un dépôt avec un historique : on sait alors quelle version a produit un relevé, qui l’a modifiée et pourquoi. Un collègue peut les relire avant qu’ils ne tournent sur cent machines, et une erreur se corrige une seule fois."
           }
         ]
+      },
+      {
+        "id": "remoting",
+        "title": "Administrer à distance sans ouvrir en grand",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "L’exécution à distance, ou **PowerShell Remoting**, repose sur le protocole WinRM : on envoie des commandes à une machine et l’on reçoit des objets en retour. C’est un outil d’administration puissant, et donc aussi un moyen de déplacement pour un attaquant qui dispose d’identifiants valides."
+          },
+          {
+            "t": "code",
+            "lang": "powershell",
+            "code": "Invoke-Command -ComputerName SRV-TEST-01 -ScriptBlock { Get-Service -Name W32Time }\n$s = New-PSSession -ComputerName SRV-TEST-01\nInvoke-Command -Session $s -ScriptBlock { Get-HotFix | Select-Object -Last 5 }\nRemove-PSSession $s"
+          },
+          {
+            "t": "p",
+            "text": "Dans un domaine, l’authentification Kerberos évite de transmettre le mot de passe à la machine distante. On restreint l’accès aux seuls administrateurs concernés, on limite les adresses sources par le pare-feu, et l’on journalise sur la cible. Ajouter des machines à la liste des hôtes de confiance pour « faire marcher » une connexion hors domaine affaiblit la vérification du serveur : préférez HTTPS avec un certificat."
+          },
+          {
+            "t": "def",
+            "term": "JEA (Just Enough Administration)",
+            "text": "configuration de session qui limite un utilisateur à une liste de commandes et de paramètres, exécutées avec un compte disposant des droits nécessaires."
+          },
+          {
+            "t": "p",
+            "text": "JEA répond à un besoin courant : un technicien doit redémarrer un service sans devenir administrateur du serveur. La liste des commandes autorisées doit être étroite, car une commande acceptant un chemin ou un bloc de script arbitraire redonne tous les privilèges."
+          }
+        ]
+      },
+      {
+        "id": "ampleur",
+        "title": "Interroger un parc et comparer à une référence",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "La force du pipeline d’objets apparaît à l’échelle : la même requête s’applique à cent machines, et le résultat se trie, se filtre et s’exporte. La détection devient alors comparative : ce qui diffère du reste mérite un regard. Un service, une tâche planifiée ou un membre du groupe Administrateurs présent sur un seul poste est un bon candidat."
+          },
+          {
+            "t": "code",
+            "lang": "powershell",
+            "code": "$admins = Invoke-Command -ComputerName (Get-Content .\\postes.txt) -ScriptBlock {\n    Get-LocalGroupMember -SID 'S-1-5-32-544' | Select-Object Name, ObjectClass\n}\n$admins | Group-Object Name | Sort-Object Count | Select-Object Count, Name"
+          },
+          {
+            "t": "p",
+            "text": "Deux précautions s’imposent. D’abord, utiliser l’identifiant de sécurité `S-1-5-32-544` plutôt que le nom du groupe, qui change avec la langue du système. Ensuite, traiter les erreurs : une machine éteinte ne renvoie rien, et une absence de résultat n’est pas un résultat propre. On tient la liste des machines qui n’ont pas répondu."
+          }
+        ]
+      },
+      {
+        "id": "investiguer",
+        "title": "Relire ce qui a été exécuté",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Trois sources se complètent. La journalisation des **blocs de script** (événement 4104) conserve le code réellement exécuté, y compris après décodage d’un contenu obscurci. La journalisation des **modules** enregistre les appels de commandes. La **transcription** produit un fichier texte de la session, utile à la relecture mais modifiable si son emplacement n’est pas protégé."
+          },
+          {
+            "t": "code",
+            "lang": "powershell",
+            "code": "Get-WinEvent -FilterHashtable @{ LogName = 'Microsoft-Windows-PowerShell/Operational'; Id = 4104 } -MaxEvents 50 |\n    Where-Object Message -Match 'DownloadString|FromBase64String|-EncodedCommand' |\n    Select-Object TimeCreated, Message"
+          },
+          {
+            "t": "p",
+            "text": "Une recherche par mots-clés est un point de départ, pas un verdict : des outils légitimes utilisent aussi ces fonctions, et un attaquant peut écrire autrement. On examine le compte, l’heure, le processus parent et ce qui a suivi. L’interface AMSI permet par ailleurs à l’antivirus d’inspecter le code au moment de son exécution."
+          },
+          {
+            "t": "callout",
+            "kind": "key",
+            "title": "Journaliser est inutile si personne ne lit",
+            "text": "centralisez ces événements, dimensionnez le journal pour qu’il ne s’écrase pas en quelques heures, et testez la collecte avec une commande témoin."
+          }
+        ]
       }
     ],
     "useCases": [

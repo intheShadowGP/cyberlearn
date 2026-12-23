@@ -219,6 +219,94 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "Run the analysis on an up-to-date machine: protocol analysers have themselves had vulnerabilities triggered by malicious packets. Do not open an untrusted capture with administrator rights."
           }
         ]
+      },
+      {
+        "id": "volumes-temps",
+        "title": "Measuring: response time, loss and segment size",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A capture also answers “why is it slow?”. The key is to split the delay into pieces that can be attributed. Between SYN and SYN-ACK elapses roughly one **network round trip** (RTT). Between the complete request and the first byte of the response elapses mostly the **server processing time**. Then comes the **transfer duration**, which depends on the response size, the TCP window and losses."
+          },
+          {
+            "t": "def",
+            "term": "RTT (round-trip time)",
+            "text": "the duration of a round trip between both ends, as perceived by the capture point."
+          },
+          {
+            "t": "p",
+            "text": "The capture point changes the measurement. Captured on the client side, the SYN / SYN-ACK gap represents the whole network; captured on the server side it is nearly zero, and the SYN-ACK / ACK gap represents the round trip. Comparing two captures without accounting for this leads to blaming the wrong team."
+          },
+          {
+            "t": "p",
+            "text": "Loss shows indirectly: the same sequence number reappears (**retransmission**), or the receiver acknowledges the same byte several times (**duplicate ACKs**), a sign that one segment is missing while later ones arrive. A few retransmissions are normal; a high proportion on one path points to saturation, a faulty link or a device dropping packets."
+          },
+          {
+            "t": "p",
+            "text": "The **maximum segment size** (MSS) announced in the SYNs derives from the MTU. A VPN tunnel adds headers and reduces the room available: if ICMP “fragmentation needed” messages are filtered, small exchanges get through but large responses hang. That symptom, “the login page shows but not the list”, points to an MTU problem."
+          },
+          {
+            "t": "callout",
+            "kind": "tip",
+            "title": "Wireshark landmarks",
+            "text": "the filters `tcp.analysis.retransmission` and `tcp.analysis.duplicate_ack` isolate these signs, and the time / sequence graph shows the plateaus of a stalling transfer."
+          }
+        ]
+      },
+      {
+        "id": "methode-cas",
+        "title": "Case study: “the business application is slow in the morning”",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Users in a branch complain that an application is slow between 8 and 9 a.m. Before capturing, state measurable hypotheses: the branch link is saturated, the server is overloaded at opening time, or name resolution drags. Each hypothesis leaves a different trace."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "Capture on a branch workstation, filtered on the server and the resolver, for five minutes while the problem occurs.",
+              "Take the same capture at 2 p.m. to get a baseline.",
+              "Compare DNS delay, RTT, time to first byte and retransmission rate.",
+              "Change only one thing, then measure again."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "If the RTT rises from 20 to 300 ms with retransmissions, the path is at fault: look at link load. If the RTT stays stable but the first byte takes several seconds, the server or its database is slow, and the capture should give way to application logs. Without the afternoon baseline, none of these values would support a conclusion."
+          },
+          {
+            "t": "callout",
+            "kind": "warn",
+            "title": "Limits of a capture",
+            "text": "it shows neither the internal work of a server nor what travels by another path. The absence of a packet at your listening point does not prove it was never sent."
+          }
+        ]
+      },
+      {
+        "id": "automatiser",
+        "title": "Extracting and sharing without exposing",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Reading thousands of packets on screen does not scale. **tshark**, Wireshark’s command-line analyser, extracts specific fields from a file, which makes counting, sorting and comparing possible. You then share the aggregated result rather than the full capture, which often holds sensitive data."
+          },
+          {
+            "t": "code",
+            "lang": "bash",
+            "code": "tshark -r essai.pcap -q -z conv,tcp                    # conversations TCP\ntshark -r essai.pcap -Y dns -T fields -e dns.qry.name  # noms demandés\neditcap -s 96 essai.pcap tronque.pcap                  # ne garder que le début des trames"
+          },
+          {
+            "t": "p",
+            "text": "Truncation usually keeps the headers and removes most of the content, but it is not anonymisation: addresses, DNS names and server names remain visible. Before sending anything to a third party, check what the file still contains and get the data owner’s agreement."
+          },
+          {
+            "t": "callout",
+            "kind": "key",
+            "title": "Remember",
+            "text": "measure before interpreting, compare with a baseline, and share as little data as possible."
+          }
+        ]
       }
     ],
     "useCases": [

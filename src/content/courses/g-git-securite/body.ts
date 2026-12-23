@@ -213,6 +213,74 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "Pour annuler un changement déjà partagé, préférez `git revert`, qui crée un nouveau commit inverse : l’historique reste intact et chacun voit ce qui a été retiré et pourquoi. Réécrire l’historique se réserve aux cas exceptionnels, décidés ensemble et annoncés à tous ceux qui ont une copie du dépôt, car chacun devra ensuite repartir de la nouvelle version sans réintroduire l’ancienne par une fusion maladroite."
           }
         ]
+      },
+      {
+        "id": "objets",
+        "title": "Pourquoi l’historique n’oublie pas",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Git ne stocke pas des différences à appliquer mais des **objets** identifiés par une empreinte de leur contenu : les fichiers (blobs), les arborescences et les commits. Un commit désigne une arborescence complète et son ou ses parents. Supprimer un fichier crée un nouvel état sans lui ; les états précédents restent intacts et atteignables."
+          },
+          {
+            "t": "def",
+            "term": "Référence",
+            "text": "nom lisible (branche, étiquette) qui pointe vers un commit et le rend atteignable."
+          },
+          {
+            "t": "p",
+            "text": "Même après une réécriture, les anciens objets peuvent subsister : dans le journal des références local, dans les clones des collègues, dans les bifurcations et dans les caches du serveur. C’est pourquoi un secret poussé doit être **révoqué**, et la réécriture n’est qu’un nettoyage complémentaire, coordonné avec toute l’équipe."
+          },
+          {
+            "t": "code",
+            "lang": "bash",
+            "code": "git log --all --oneline -- config.env        # quels commits ont touché ce fichier ?\ngit log -S \"API_TOKEN=\" --all --oneline      # quand cette chaîne est-elle apparue ou disparue ?\ngit show 41be770:config.env                  # contenu du fichier à ce commit"
+          }
+        ]
+      },
+      {
+        "id": "hooks-ci",
+        "title": "Contrôles automatiques : sur le poste et sur le serveur",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Un **hook** est un script que Git lance à un moment précis. Un contrôle avant commit ou avant envoi détecte tôt un secret ou un fichier interdit, mais il s’exécute sur le poste : il n’est pas installé automatiquement par un clonage et peut être contourné. Il rend service au développeur, il ne constitue pas une barrière."
+          },
+          {
+            "t": "p",
+            "text": "La barrière se place sur le serveur : règles de protection de branche, vérifications obligatoires avant fusion, refus des secrets reconnus à l’envoi. Attention aux chaînes d’intégration déclenchées par une contribution extérieure : le code proposé y est exécuté. Ces exécutions ne doivent disposer ni des secrets de production ni d’un droit d’écriture sur le dépôt."
+          },
+          {
+            "t": "callout",
+            "kind": "warn",
+            "title": "Dépendre d’une action tierce",
+            "text": "une étiquette comme `v4` peut être déplacée par son auteur. Désigner une action par l’empreinte complète d’un commit fige le code exécuté, au prix d’une mise à jour à suivre."
+          }
+        ]
+      },
+      {
+        "id": "identite-signature",
+        "title": "Qui a vraiment écrit ce commit ?",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Le nom et l’adresse inscrits dans un commit sont déclaratifs : n’importe qui peut les choisir dans sa configuration. Ils ne prouvent rien. La **signature** d’un commit ou d’une étiquette, avec une clé GPG, SSH ou un certificat, permet de vérifier que le détenteur d’une clé connue a produit cet objet."
+          },
+          {
+            "t": "p",
+            "text": "La signature atteste l’origine, pas la qualité : un commit signé peut introduire une faille, et un poste compromis signe au nom de son propriétaire. Elle se combine donc avec la revue, l’authentification forte des comptes et la limitation des droits. Exiger des signatures suppose aussi de gérer les clés perdues et les départs."
+          },
+          {
+            "t": "example",
+            "title": "Cas pratique",
+            "blocks": [
+              {
+                "t": "p",
+                "text": "Un commit attribué à une collègue en congé apparaît sur une branche de travail. Sans signature, l’auteur affiché ne permet pas de conclure. On consulte le journal d’audit de la plateforme, qui indique quel compte a réellement envoyé le commit, depuis où et avec quel jeton, puis on révoque ce jeton si l’envoi n’est pas expliqué."
+              }
+            ]
+          }
+        ]
       }
     ],
     "useCases": [

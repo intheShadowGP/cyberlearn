@@ -184,6 +184,88 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "Finally, tell the people who work with you: recognising a trapped message and knowing whom to report it to costs little and prevents much. An IT provider must also know their role: who steps in, how fast and with which access, itself protected. These points are settled by contract in calm times, not during the crisis, when every hour of discussion is another hour without business and pressure pushes people to accept anything. Also ask the provider how they would warn you if they were attacked themselves: their remote support tools have direct access to your machines, and compromising them would hit all their customers at once. Check that those tools require a second factor and that you can cut access quickly on your side, without waiting for them to answer your call or message during the crisis."
           }
         ]
+      },
+      {
+        "id": "double-extorsion",
+        "title": "Data theft and extortion: backups are no longer enough",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Many groups copy data before encrypting, then threaten to publish it. A perfect backup lets you resume business but does not take back data that left. Preparation must therefore also limit what can be stolen and make it possible to know what was."
+          },
+          {
+            "t": "def",
+            "term": "Double extortion",
+            "text": "the combination of encrypting data and threatening to disclose it."
+          },
+          {
+            "t": "list",
+            "items": [
+              "Delete or archive offline data that is no longer used.",
+              "Restrict access to sensitive shares and review rights.",
+              "Watch for unusual outbound volumes and unexpected transfer tools.",
+              "Keep enough logs to reconstruct what was accessed."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "When personal data is involved, a breach may have to be notified to the supervisory authority, in principle within seventy-two hours of becoming aware of it under the GDPR, and individuals informed if the risk is high. Legal counsel and the data protection officer are part of the response team from the start."
+          }
+        ]
+      },
+      {
+        "id": "ordre-reprise",
+        "title": "Deciding the restart order in advance",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "During the crisis, everything seems urgent. The restart order is decided beforehand, with the business, taking dependencies into account: without the directory, no authentication; without DNS, no services; without a backup of the backup server, no catalogue to restore from."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "Set up an isolated rebuild network and clean administration workstations.",
+              "Restore identity: directory, emergency accounts, second factor.",
+              "Restore basic services: DNS, time, logging, backup.",
+              "Restore applications by business priority.",
+              "Reconnect gradually, watching for the return of malicious activity."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "The required documents, contacts, procedures and diagrams, must be reachable **outside** the information system: a plan stored on the encrypted server no longer exists. Plan degraded mode too: how to keep serving customers, on paper if need be, for several days."
+          }
+        ]
+      },
+      {
+        "id": "exercice-table",
+        "title": "Rehearsing: the tabletop exercise",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A plan never played contains false assumptions. A tabletop exercise gathers management, IT, communications and legal around a scenario unfolded in stages. Nobody touches the systems: you decide, and discover what is missing."
+          },
+          {
+            "t": "example",
+            "title": "Three injects for a one-hour session",
+            "blocks": [
+              {
+                "t": "list",
+                "ordered": true,
+                "items": [
+                  "Monday 6 a.m.: files on the file server are unreadable. Who is called, and who can decide to isolate?",
+                  "9 a.m.: online backups are also hit. Which copy remains, and when was it tested?",
+                  "2 p.m.: a message announces data publication in five days. Who speaks to customers, and with what certainty?"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "p",
+            "text": "Each exercise produces a short list of actions with owner and date. The payment question is addressed calmly there: paying guarantees neither decryption nor non-publication, authorities advise against it, and it may raise legal issues."
+          }
+        ]
       }
     ],
     "useCases": [

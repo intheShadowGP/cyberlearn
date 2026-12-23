@@ -184,6 +184,88 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "Prévenez enfin les personnes qui travaillent avec vous : reconnaître un message piégé et savoir à qui le signaler coûte peu et évite beaucoup. Un prestataire informatique doit aussi connaître son rôle : qui intervient, dans quel délai, et avec quels accès, eux-mêmes protégés. Ces points se règlent par contrat, au calme, et non pendant la crise, quand chaque heure de discussion est une heure de plus sans activité et que la pression pousse à accepter n’importe quoi. Demandez aussi au prestataire comment il vous préviendrait si lui-même était attaqué : ses outils de prise en main à distance ont un accès direct à vos machines, et leur compromission toucherait tous ses clients à la fois. Vérifiez qu’ils exigent un second facteur et qu’un accès peut être coupé rapidement de votre côté, sans devoir attendre qu’il réponde à votre appel ou à votre message pendant la crise."
           }
         ]
+      },
+      {
+        "id": "double-extorsion",
+        "title": "Vol de données et extorsion : la sauvegarde ne suffit plus",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "De nombreux groupes copient des données avant de chiffrer, puis menacent de les publier. Une sauvegarde parfaite permet de reprendre l’activité, mais ne reprend pas les données sorties. La préparation doit donc aussi limiter ce qui peut être volé et permettre de savoir ce qui l’a été."
+          },
+          {
+            "t": "def",
+            "term": "Double extorsion",
+            "text": "combinaison du chiffrement des données et de la menace de leur divulgation."
+          },
+          {
+            "t": "list",
+            "items": [
+              "Supprimer ou archiver hors ligne les données qui ne servent plus.",
+              "Restreindre les accès aux partages sensibles et revoir les droits.",
+              "Surveiller les volumes sortants inhabituels et les outils de transfert inattendus.",
+              "Conserver assez de journaux pour reconstituer ce qui a été consulté."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "Lorsque des données personnelles sont concernées, une violation peut devoir être notifiée à l’autorité de contrôle, en principe dans les soixante-douze heures suivant sa connaissance au titre du RGPD, et les personnes informées si le risque est élevé. Le juriste et le délégué à la protection des données font partie de la cellule dès le début."
+          }
+        ]
+      },
+      {
+        "id": "ordre-reprise",
+        "title": "Décider à l’avance l’ordre de reprise",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Au moment de la crise, tout semble urgent. L’ordre de reprise se décide avant, avec les métiers, en tenant compte des dépendances : sans annuaire, pas d’authentification ; sans DNS, pas de services ; sans sauvegarde du serveur de sauvegarde, pas de catalogue pour restaurer."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "Établir un réseau de reconstruction isolé et des postes d’administration propres.",
+              "Rétablir l’identité : annuaire, comptes d’urgence, second facteur.",
+              "Rétablir les services de base : DNS, horloge, journalisation, sauvegarde.",
+              "Restaurer les applications selon leur priorité métier.",
+              "Reconnecter progressivement, en surveillant le retour d’une activité malveillante."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "Les documents nécessaires, contacts, procédures, schémas, doivent être accessibles **hors** du système d’information : un plan stocké sur le serveur chiffré n’existe plus. On prévoit aussi le mode dégradé : comment continuer à servir les clients, sur papier s’il le faut, pendant plusieurs jours."
+          }
+        ]
+      },
+      {
+        "id": "exercice-table",
+        "title": "Répéter : l’exercice sur table",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Un plan jamais joué comporte des hypothèses fausses. L’exercice sur table réunit direction, informatique, communication et juridique autour d’un scénario déroulé par étapes. Personne ne touche aux systèmes : on décide, et l’on découvre ce qui manque."
+          },
+          {
+            "t": "example",
+            "title": "Trois injections pour une séance d’une heure",
+            "blocks": [
+              {
+                "t": "list",
+                "ordered": true,
+                "items": [
+                  "Lundi 6 h : les fichiers du serveur de fichiers sont illisibles. Qui est appelé, et qui peut décider d’isoler ?",
+                  "9 h : les sauvegardes en ligne sont aussi touchées. Quelle copie reste, et quand a-t-elle été testée ?",
+                  "14 h : un message annonce la publication de données dans cinq jours. Qui parle aux clients, et avec quelles certitudes ?"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "p",
+            "text": "Chaque exercice produit une courte liste d’actions avec responsable et date. La question du paiement y est abordée calmement : il ne garantit ni le déchiffrement ni la non-publication, les autorités le déconseillent, et il peut soulever des questions juridiques."
+          }
+        ]
       }
     ],
     "useCases": [

@@ -189,6 +189,78 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "Enfin, le filtrage local ne remplace ni les mises à jour ni l’authentification forte : un port autorisé reste une porte, et ce qui écoute derrière doit être solide."
           }
         ]
+      },
+      {
+        "id": "paquet-chemin",
+        "title": "Le chemin d’un paquet et les accroches de netfilter",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "nftables est l’outil qui configure **netfilter**, le mécanisme de filtrage du noyau. Une chaîne « de base » s’accroche à un point précis du trajet d’un paquet, et ce point détermine ce qu’elle voit. Un paquet destiné à la machine traverse `prerouting` puis `input` ; un paquet émis par la machine traverse `output` puis `postrouting` ; un paquet seulement relayé traverse `prerouting`, `forward` et `postrouting`."
+          },
+          {
+            "t": "def",
+            "term": "Priorité",
+            "text": "nombre qui ordonne plusieurs chaînes attachées à la même accroche ; la plus petite valeur est évaluée en premier."
+          },
+          {
+            "t": "p",
+            "text": "Une conséquence piège souvent les débutants : un `accept` dans une chaîne n’arrête pas l’évaluation des autres chaînes de la même accroche. Le paquet doit encore passer les chaînes de priorité supérieure, et un `drop` dans n’importe laquelle est définitif. Lorsqu’un autre outil (pare-feu de distribution, moteur de conteneurs) ajoute ses propres règles, il faut lire l’ensemble avec `nft list ruleset` avant de conclure."
+          },
+          {
+            "t": "p",
+            "text": "Les conteneurs illustrent bien ce point. Le trafic vers un port publié par un moteur de conteneurs est souvent traduit en `prerouting` puis passe par `forward`, pas par `input`. Une politique stricte sur `input` ne le bloque donc pas, et l’administrateur croit fermé un service accessible depuis le réseau. La vérification se fait toujours par un essai depuis une autre machine."
+          }
+        ]
+      },
+      {
+        "id": "ensembles",
+        "title": "Ensembles, compteurs et limitation de débit",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Répéter une règle par adresse rend un jeu illisible. Un **ensemble nommé** regroupe des valeurs que l’on modifie sans toucher aux règles, et une règle unique s’y réfère avec `@nom`. Les compteurs indiquent combien de paquets chaque règle a traités, ce qui permet de savoir si une règle sert encore."
+          },
+          {
+            "t": "code",
+            "lang": "bash",
+            "code": "table inet filter {\n  set admins { type ipv4_addr; flags interval; elements = { 10.0.99.0/24 } }\n  chain input {\n    type filter hook input priority 0; policy drop;\n    ct state established,related accept\n    iif \"lo\" accept\n    meta l4proto ipv6-icmp accept\n    tcp dport 22 ip saddr @admins counter accept\n    tcp dport 443 ct state new limit rate 200/second counter accept\n    limit rate 5/minute log prefix \"nft-refus: \"\n  }\n}"
+          },
+          {
+            "t": "p",
+            "text": "La limitation de débit protège un service modeste contre une rafale, mais elle s’applique ici globalement : un seul client bruyant peut consommer le quota de tous. Elle complète les protections du service, elle ne remplace ni un répartiteur ni un dispositif anti-déni de service en amont. La journalisation limitée évite, elle, qu’un balayage remplisse le disque."
+          },
+          {
+            "t": "callout",
+            "kind": "tip",
+            "title": "Persistance",
+            "text": "un jeu chargé à la main disparaît au redémarrage. Conservez-le dans le fichier lu au démarrage par votre distribution, versionnez-le, et vérifiez après un redémarrage que les règles sont bien présentes."
+          }
+        ]
+      },
+      {
+        "id": "sortie",
+        "title": "Filtrer aussi les connexions sortantes",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "On filtre volontiers l’entrée et on laisse la sortie ouverte. Or un programme malveillant ou un service compromis a besoin de **sortir** : télécharger un outil, contacter un serveur de commande, envoyer des données. Une politique de sortie restrictive sur un serveur, dont les besoins sont connus et peu nombreux, réduit fortement cette liberté."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "Observer pendant plusieurs jours les destinations réellement contactées, sans rien bloquer.",
+              "Lister les besoins : résolveur, horloge, dépôts de mises à jour, supervision, sauvegarde.",
+              "Autoriser ces flux, puis journaliser le reste avant de le refuser.",
+              "Revoir la liste quand l’application change."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "La difficulté vient des destinations désignées par un nom : le noyau filtre des adresses, et celles d’un service hébergé changent. Un mandataire sortant autorisant des noms de domaine est alors plus adapté, le pare-feu local n’autorisant que ce mandataire. Sur un poste de travail, ce modèle est généralement trop contraignant : le choix dépend du rôle de la machine."
+          }
+        ]
       }
     ],
     "useCases": [

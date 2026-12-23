@@ -187,6 +187,78 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "Un outil d’analyse statique peut repérer certains de ces motifs automatiquement. Il ne connaît pas l’enjeu de chaque fonction : la décision de refuser ou de dégrader reste humaine. Gardez cette liste à côté de la revue et complétez-la après chaque incident : un défaut rencontré une fois mérite d’être cherché partout ailleurs dans le code, puis couvert par un test."
           }
         ]
+      },
+      {
+        "id": "structurer",
+        "title": "Des événements structurés et corrélables",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Une phrase libre comme « problème avec l’utilisateur » est inexploitable. Un événement **structuré** est un ensemble de champs nommés : horodatage en UTC, niveau, type d’événement, identifiant du compte, résultat, identifiant de corrélation. Il se filtre, se compte et s’agrège sans expressions fragiles, et les valeurs saisies restent enfermées dans leur champ."
+          },
+          {
+            "t": "code",
+            "lang": "json",
+            "code": "{\"ts\":\"2026-03-04T10:22:31Z\",\"level\":\"WARN\",\"event\":\"authz.denied\",\n \"user_id\":\"u-4821\",\"action\":\"invoice.read\",\"resource\":\"inv-1043\",\n \"reason\":\"not_owner\",\"request_id\":\"7f3c9a12\"}"
+          },
+          {
+            "t": "def",
+            "term": "Identifiant de corrélation",
+            "text": "valeur unique attribuée à une requête et recopiée dans tous les journaux et la réponse d’erreur, pour reconstituer son parcours."
+          },
+          {
+            "t": "p",
+            "text": "Cet identifiant réconcilie les deux besoins : l’utilisateur ne voit qu’un message neutre et une référence, et l’équipe retrouve grâce à elle le détail complet. On le génère côté serveur ; une valeur fournie par le client peut être conservée à part, mais ne doit pas être crue."
+          }
+        ]
+      },
+      {
+        "id": "quoi-journaliser",
+        "title": "Décider quoi journaliser, et pour quelle question",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Journaliser tout coûte cher, noie les signaux et multiplie les données sensibles. On part des questions auxquelles il faudra répondre : qui s’est connecté, qui a tenté d’accéder à ce qu’il ne devait pas, qui a modifié un droit ou un paramètre, quelle opération financière a échoué."
+          },
+          {
+            "t": "list",
+            "items": [
+              "Authentifications réussies et échouées, changements de mot de passe et de second facteur.",
+              "Refus d’autorisation et validations d’entrée rejetées.",
+              "Actions d’administration et exports de données.",
+              "Démarrages, arrêts et changements de configuration du service."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "On exclut les mots de passe, jetons, clés, cookies de session et numéros de carte, y compris lorsqu’ils se cachent dans une adresse ou un corps de requête recopié en entier. La meilleure protection est une liste des champs autorisés plutôt qu’une liste des champs à masquer. Les journaux contiennent souvent des données personnelles : leur durée de conservation et leurs accès se décident à l’avance."
+          }
+        ]
+      },
+      {
+        "id": "tester-echecs",
+        "title": "Provoquer la panne avant qu’elle arrive",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Le code de traitement d’erreur est rarement exécuté, donc rarement correct. On le teste en simulant les pannes : base de données injoignable, réponse trop lente, disque plein, message malformé, service d’autorisation muet. Chaque test affirme trois choses : la décision prise, ce que l’appelant reçoit, et ce qui est journalisé."
+          },
+          {
+            "t": "code",
+            "lang": "python",
+            "code": "def test_annuaire_en_panne_refuse(client, annuaire):\n    annuaire.check.side_effect = ConnectionError(\"ldap\")\n    r = client.get(\"/factures/1043\")\n    assert r.status_code == 503\n    assert \"ldap\" not in r.text\n    assert client.logs.last[\"event\"] == \"authz.unavailable\""
+          },
+          {
+            "t": "p",
+            "text": "Échouer fermé a un coût : une panne de l’autorisation interrompt le service. Ce choix se discute explicitement, fonction par fonction. Pour l’affichage d’une bannière, un mode dégradé est acceptable ; pour un paiement ou un accès à des données, le refus reste la règle."
+          },
+          {
+            "t": "callout",
+            "kind": "key",
+            "title": "Règle",
+            "text": "une erreur imprévue ne doit jamais accorder plus de droits que le fonctionnement normal."
+          }
+        ]
       }
     ],
     "useCases": [

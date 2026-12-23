@@ -9,10 +9,10 @@
 | --- | --- |
 | Cours | 121 |
 | Mots de leçon, médiane (FR) | 1743 |
-| Mots de leçon, minimum / maximum (FR) | 1001 / 2613 |
-| Cours de moins de 1 500 mots (FR) | 15 |
+| Mots de leçon, minimum / maximum (FR) | 1389 / 2613 |
+| Cours de moins de 1 500 mots (FR) | 8 |
 | Rapport mots EN / FR, minimum – maximum | 0.79 – 0.94 |
-| Cours avec au moins un exercice lié à un laboratoire | 36 |
+| Cours avec au moins un exercice lié à un laboratoire | 59 |
 | Cours sans aucune ressource externe HTTPS | 0 |
 | Questions à choix avec « pourquoi c’est faux » (moyenne des cours) | 100 % |
 | Explications de mauvaises réponses creuses (« Sans rapport. », « Ce n’est pas son rôle. »), sur le total (FR) | 0 sur 8854 |
@@ -29,62 +29,62 @@
 | `a-isolation-confiance-plateforme` | A | 4 | 6 | 1734 | 1527 | 2 | 0 | 4 | 4 | 42 | U24 M5 VF7 C3 O3 | 100 % | 5 |
 | `b-osi-tcpip` | B | 1 | 7 | 1644 | 1540 | 2 | 0 | 4 | 4 | 46 | U25 C6 VF8 M5 O2 | 100 % | 5 |
 | `b-ipv4-subnetting` | B | 2 | 8 | 1891 | 1740 | 3 | 1 | 4 | 3 | 46 | U25 C7 M4 VF7 O3 | 100 % | 5 |
-| `b-analyse-paquets` | B | 2 | 5 | 1081 | 954 | 2 | 0 | 4 | 4 | 41 | U27 VF6 M3 C3 O2 | 100 % | 5 |
-| `b-commutation-vlan-ipv6` | B | 2 | 5 | 1722 | 1525 | 2 | 0 | 5 | 5 | 42 | U24 VF8 C4 M4 O2 | 100 % | 5 |
+| `b-analyse-paquets` | B | 2 | 8 | 1718 | 1503 | 3 | 1 | 4 | 4 | 41 | U27 VF6 M3 C3 O2 | 100 % | 5 |
+| `b-commutation-vlan-ipv6` | B | 2 | 5 | 1722 | 1525 | 3 | 1 | 5 | 5 | 42 | U24 VF8 C4 M4 O2 | 100 % | 5 |
 | `b-routage-dns-dhcp-nat` | B | 2 | 6 | 2331 | 2112 | 3 | 1 | 5 | 5 | 42 | U18 C6 VF9 M6 O3 | 100 % | 5 |
 | `b-perimetre-vpn-wifi` | B | 3 | 5 | 2033 | 1826 | 3 | 1 | 5 | 5 | 42 | U18 VF10 M6 C5 O3 | 100 % | 5 |
 | `b-defense-reseau-avancee` | B | 4 | 6 | 2454 | 2152 | 3 | 0 | 5 | 5 | 42 | U19 VF8 C5 M6 O4 | 100 % | 6 |
-| `c-shell-paquets-automatisation` | C | 1 | 6 | 1997 | 1782 | 3 | 0 | 5 | 5 | 42 | U20 C6 VF8 O3 M5 | 100 % | 5 |
-| `c-linux-reseau-nftables` | C | 2 | 6 | 1058 | 889 | 2 | 0 | 4 | 4 | 42 | U26 VF9 M3 C2 O2 | 100 % | 5 |
-| `c-linux-disques-sauvegardes` | C | 2 | 6 | 1106 | 1005 | 2 | 0 | 4 | 4 | 40 | U25 VF6 C3 M4 O2 | 100 % | 5 |
+| `c-shell-paquets-automatisation` | C | 1 | 6 | 1997 | 1782 | 4 | 1 | 5 | 5 | 42 | U20 C6 VF8 O3 M5 | 100 % | 5 |
+| `c-linux-reseau-nftables` | C | 2 | 9 | 1572 | 1354 | 3 | 1 | 4 | 4 | 42 | U26 VF9 M3 C2 O2 | 100 % | 5 |
+| `c-linux-disques-sauvegardes` | C | 2 | 9 | 1571 | 1415 | 3 | 1 | 4 | 4 | 40 | U25 VF6 C3 M4 O2 | 100 % | 5 |
 | `c-linux-permissions` | C | 2 | 8 | 1643 | 1491 | 3 | 1 | 4 | 4 | 46 | C7 U22 VF8 M5 O4 | 100 % | 5 |
-| `c-systemd-journaux-confinement` | C | 3 | 8 | 1756 | 1591 | 3 | 0 | 5 | 5 | 45 | U22 VF8 M5 C6 O4 | 100 % | 5 |
+| `c-systemd-journaux-confinement` | C | 3 | 8 | 1756 | 1591 | 4 | 1 | 5 | 5 | 45 | U22 VF8 M5 C6 O4 | 100 % | 5 |
 | `c-linux-securite-avancee` | C | 4 | 6 | 2503 | 2240 | 3 | 1 | 7 | 7 | 42 | U19 C5 VF8 M6 O4 | 100 % | 6 |
 | `d-windows-fondamentaux` | D | 1 | 6 | 1736 | 1547 | 3 | 1 | 5 | 5 | 42 | U19 VF9 C7 M5 O2 | 100 % | 6 |
-| `d-powershell-defense` | D | 2 | 7 | 1024 | 865 | 2 | 0 | 4 | 4 | 40 | U23 VF8 C4 M3 O2 | 100 % | 5 |
+| `d-powershell-defense` | D | 2 | 10 | 1465 | 1231 | 3 | 1 | 4 | 4 | 40 | U23 VF8 C4 M3 O2 | 100 % | 5 |
 | `d-windows-poste-durcissement` | D | 2 | 6 | 2054 | 1809 | 3 | 1 | 7 | 7 | 42 | U18 VF8 C6 M6 O4 | 100 % | 5 |
 | `d-ad-authentification` | D | 3 | 6 | 2006 | 1742 | 3 | 1 | 5 | 5 | 42 | U19 VF8 C7 M5 O3 | 100 % | 5 |
-| `d-windows-server-pki-durcissement` | D | 3 | 6 | 2189 | 1880 | 3 | 0 | 6 | 6 | 42 | U17 VF10 M7 C5 O3 | 100 % | 5 |
+| `d-windows-server-pki-durcissement` | D | 3 | 6 | 2189 | 1880 | 4 | 1 | 6 | 6 | 42 | U17 VF10 M7 C5 O3 | 100 % | 5 |
 | `d-windows-defense-avancee` | D | 4 | 6 | 2490 | 2219 | 3 | 0 | 6 | 6 | 42 | U19 VF8 C6 M6 O3 | 100 % | 6 |
 | `e-crypto-fondamentaux` | E | 1 | 6 | 1839 | 1646 | 3 | 1 | 4 | 4 | 42 | U21 VF10 C6 M3 O2 | 100 % | 6 |
-| `e-certificats-exploitation` | E | 2 | 6 | 1063 | 961 | 2 | 0 | 4 | 4 | 41 | U27 VF7 C3 M2 O2 | 100 % | 5 |
+| `e-certificats-exploitation` | E | 2 | 9 | 1551 | 1394 | 3 | 1 | 4 | 4 | 41 | U27 VF7 C3 M2 O2 | 100 % | 5 |
 | `e-hachage-mots-de-passe` | E | 2 | 6 | 1985 | 1725 | 3 | 1 | 7 | 7 | 42 | U18 VF9 M6 C6 O3 | 100 % | 6 |
 | `e-chiffrement-tls-pki` | E | 3 | 6 | 2375 | 2138 | 3 | 1 | 7 | 7 | 42 | U17 VF9 M6 C7 O3 | 100 % | 6 |
 | `e-crypto-appliquee-avancee` | E | 4 | 6 | 2613 | 2344 | 3 | 0 | 6 | 6 | 42 | U20 VF8 M5 C6 O3 | 100 % | 6 |
 | `e-post-quantique-migration` | E | 4 | 6 | 1723 | 1457 | 3 | 0 | 3 | 3 | 42 | U23 M5 VF8 C4 O2 | 100 % | 6 |
 | `f-web-fondamentaux` | F | 1 | 6 | 1636 | 1470 | 3 | 1 | 5 | 5 | 42 | U21 C5 VF8 M6 O2 | 100 % | 6 |
 | `f-injections-xss` | F | 2 | 8 | 1601 | 1444 | 3 | 1 | 4 | 4 | 46 | U23 VF8 M6 C6 O3 | 100 % | 6 |
-| `f-televersement-fichiers` | F | 3 | 7 | 1068 | 909 | 2 | 0 | 4 | 4 | 40 | U23 M3 VF8 C4 O2 | 100 % | 5 |
+| `f-televersement-fichiers` | F | 3 | 10 | 1507 | 1296 | 3 | 1 | 4 | 4 | 40 | U23 M3 VF8 C4 O2 | 100 % | 5 |
 | `f-acces-sessions-ssrf` | F | 3 | 7 | 1903 | 1656 | 3 | 0 | 6 | 6 | 42 | U17 VF9 M8 O3 C5 | 100 % | 7 |
-| `f-xxe-rfi-clickjacking-race` | F | 3 | 7 | 1818 | 1594 | 3 | 0 | 5 | 5 | 42 | U18 M6 VF9 C6 O3 | 100 % | 6 |
+| `f-xxe-rfi-clickjacking-race` | F | 3 | 7 | 1818 | 1594 | 4 | 1 | 5 | 5 | 42 | U18 M6 VF9 C6 O3 | 100 % | 6 |
 | `f-web-defense-avancee` | F | 4 | 6 | 1977 | 1771 | 3 | 0 | 7 | 7 | 42 | U21 VF8 M6 C5 O2 | 100 % | 6 |
-| `g-git-securite` | G | 1 | 6 | 1013 | 868 | 2 | 0 | 4 | 4 | 41 | U24 VF8 C4 M3 O2 | 100 % | 5 |
+| `g-git-securite` | G | 1 | 9 | 1450 | 1241 | 3 | 1 | 4 | 4 | 41 | U24 VF8 C4 M3 O2 | 100 % | 5 |
 | `g-code-securise-bases` | G | 1 | 8 | 1740 | 1518 | 3 | 2 | 5 | 5 | 45 | U23 VF8 C6 M6 O2 | 100 % | 6 |
 | `g-code-sur-langages` | G | 2 | 7 | 1746 | 1542 | 3 | 0 | 5 | 5 | 42 | VF8 U19 M6 C6 O3 | 100 % | 6 |
-| `g-erreurs-journalisation-sures` | G | 3 | 6 | 1005 | 866 | 2 | 0 | 5 | 5 | 42 | U25 VF9 C2 M4 O2 | 100 % | 5 |
+| `g-erreurs-journalisation-sures` | G | 3 | 9 | 1393 | 1193 | 3 | 1 | 5 | 5 | 42 | U25 VF9 C2 M4 O2 | 100 % | 5 |
 | `g-vulnerabilites-memoire` | G | 3 | 7 | 1528 | 1377 | 3 | 1 | 4 | 4 | 42 | U19 VF8 C6 M6 O3 | 100 % | 6 |
 | `g-code-securise-avance` | G | 4 | 6 | 1862 | 1627 | 3 | 0 | 7 | 7 | 42 | U22 VF7 C5 M5 O3 | 100 % | 6 |
 | `h-pentest-initiation` | H | 1 | 6 | 1563 | 1379 | 3 | 0 | 6 | 6 | 42 | U22 VF8 C5 M5 O2 | 100 % | 6 |
-| `h-reconnaissance-osint` | H | 2 | 6 | 1013 | 851 | 2 | 0 | 4 | 4 | 42 | U24 M5 VF9 C2 O2 | 100 % | 5 |
-| `h-rapport-remediation` | H | 2 | 6 | 1003 | 871 | 2 | 0 | 3 | 3 | 42 | U25 VF9 M3 C3 O2 | 100 % | 5 |
+| `h-reconnaissance-osint` | H | 2 | 9 | 1451 | 1223 | 2 | 0 | 4 | 4 | 42 | U24 M5 VF9 C2 O2 | 100 % | 5 |
+| `h-rapport-remediation` | H | 2 | 9 | 1403 | 1216 | 3 | 1 | 3 | 3 | 42 | U25 VF9 M3 C3 O2 | 100 % | 5 |
 | `h-pentest-methodologie` | H | 2 | 9 | 1904 | 1773 | 3 | 1 | 4 | 4 | 45 | U22 VF8 M5 C7 O3 | 100 % | 6 |
 | `h-execution-outils-equipes` | H | 3 | 7 | 2005 | 1825 | 3 | 0 | 5 | 5 | 42 | U21 VF8 M6 O3 C4 | 100 % | 6 |
 | `h-pentest-avance` | H | 4 | 6 | 1868 | 1649 | 3 | 0 | 5 | 5 | 42 | U21 VF8 C5 M6 O2 | 100 % | 6 |
 | `i-soc-initiation` | I | 1 | 8 | 1694 | 1535 | 3 | 0 | 4 | 4 | 46 | U25 VF8 C6 M5 O2 | 100 % | 6 |
-| `i-reponse-hameconnage` | I | 1 | 7 | 1046 | 893 | 2 | 0 | 4 | 4 | 41 | U25 M3 VF9 C2 O2 | 100 % | 5 |
-| `i-siem-correlation` | I | 2 | 6 | 1001 | 834 | 2 | 0 | 4 | 4 | 42 | U24 VF8 M5 C3 O2 | 100 % | 5 |
+| `i-reponse-hameconnage` | I | 1 | 10 | 1512 | 1287 | 3 | 1 | 4 | 4 | 41 | U25 M3 VF9 C2 O2 | 100 % | 5 |
+| `i-siem-correlation` | I | 2 | 9 | 1389 | 1156 | 3 | 1 | 4 | 4 | 42 | U24 VF8 M5 C3 O2 | 100 % | 5 |
 | `i-soc-detection` | I | 2 | 6 | 1766 | 1586 | 3 | 1 | 4 | 4 | 42 | U22 M6 C5 VF7 O2 | 100 % | 6 |
 | `i-threat-hunting` | I | 3 | 7 | 1817 | 1584 | 3 | 0 | 5 | 5 | 42 | U21 VF8 C5 M6 O2 | 100 % | 6 |
-| `i-detection-avancee` | I | 4 | 6 | 1682 | 1489 | 3 | 1 | 5 | 5 | 42 | U21 VF8 C5 M6 O2 | 100 % | 6 |
+| `i-detection-avancee` | I | 4 | 6 | 1682 | 1489 | 4 | 2 | 5 | 5 | 42 | U21 VF8 C5 M6 O2 | 100 % | 6 |
 | `j-forensique-initiation` | J | 1 | 8 | 1649 | 1503 | 3 | 2 | 4 | 4 | 46 | U25 VF8 C6 M5 O2 | 100 % | 6 |
 | `j-forensique-principes` | J | 2 | 9 | 1839 | 1670 | 3 | 1 | 4 | 4 | 45 | U23 VF8 C6 O2 M6 | 100 % | 6 |
 | `j-analyse-maliciels-investigation` | J | 3 | 7 | 1854 | 1683 | 3 | 0 | 5 | 5 | 42 | U21 VF8 M6 C5 O2 | 100 % | 6 |
 | `j-memoire-artefacts-linux` | J | 3 | 7 | 1642 | 1460 | 3 | 0 | 5 | 5 | 42 | U21 C5 VF8 M6 O2 | 100 % | 6 |
-| `j-forensique-windows` | J | 3 | 6 | 1027 | 833 | 2 | 0 | 4 | 4 | 42 | U25 VF9 M4 C2 O2 | 100 % | 5 |
+| `j-forensique-windows` | J | 3 | 9 | 1440 | 1178 | 3 | 1 | 4 | 4 | 42 | U25 VF9 M4 C2 O2 | 100 % | 5 |
 | `j-forensique-avancee` | J | 4 | 6 | 1896 | 1690 | 3 | 0 | 5 | 5 | 42 | U22 VF7 C5 M6 O2 | 100 % | 6 |
 | `k-malware-initiation` | K | 1 | 8 | 1633 | 1416 | 3 | 1 | 4 | 4 | 46 | U25 VF8 C6 M5 O2 | 100 % | 6 |
 | `k-malware-analyse` | K | 2 | 9 | 1726 | 1526 | 3 | 1 | 4 | 4 | 45 | U23 VF8 C6 M6 O2 | 100 % | 6 |
-| `k-rancongiciel-preparation` | K | 2 | 6 | 1002 | 864 | 2 | 0 | 4 | 4 | 41 | U22 M4 VF10 C3 O2 | 100 % | 5 |
+| `k-rancongiciel-preparation` | K | 2 | 9 | 1439 | 1249 | 3 | 1 | 4 | 4 | 41 | U22 M4 VF10 C3 O2 | 100 % | 5 |
 | `k-retro-ingenierie-defensive` | K | 3 | 7 | 1905 | 1695 | 3 | 0 | 5 | 5 | 42 | U21 VF8 M6 C5 O2 | 100 % | 6 |
 | `k-malware-avance` | K | 4 | 6 | 1724 | 1500 | 3 | 0 | 5 | 5 | 42 | U21 VF8 C5 M6 O2 | 100 % | 6 |
 | `l-cloud-initiation` | L | 1 | 8 | 1829 | 1595 | 3 | 1 | 3 | 3 | 45 | U23 VF8 C6 M6 O2 | 100 % | 6 |
@@ -110,9 +110,9 @@
 | `n-automobile-profinet` | N | 3 | 7 | 1747 | 1498 | 3 | 0 | 5 | 5 | 42 | U21 VF8 M6 O2 C5 | 100 % | 6 |
 | `n-ot-securite-avancee` | N | 4 | 6 | 1517 | 1325 | 3 | 0 | 4 | 4 | 42 | U21 VF8 M6 C5 O2 | 100 % | 6 |
 | `o-identite-initiation` | O | 1 | 8 | 1654 | 1414 | 3 | 1 | 3 | 3 | 46 | U24 VF8 C6 M6 O2 | 100 % | 6 |
-| `o-cycle-vie-acces` | O | 2 | 7 | 1129 | 967 | 2 | 0 | 3 | 3 | 42 | U24 VF9 M4 C3 O2 | 100 % | 5 |
-| `o-acces-pratique` | O | 2 | 8 | 1769 | 1536 | 3 | 0 | 3 | 3 | 45 | U23 VF8 C6 M6 O2 | 100 % | 6 |
-| `o-comptes-privileges-pam` | O | 3 | 7 | 1678 | 1434 | 3 | 0 | 4 | 4 | 42 | M6 U21 VF8 C5 O2 | 100 % | 6 |
+| `o-cycle-vie-acces` | O | 2 | 10 | 1592 | 1352 | 3 | 1 | 3 | 3 | 42 | U24 VF9 M4 C3 O2 | 100 % | 5 |
+| `o-acces-pratique` | O | 2 | 8 | 1769 | 1536 | 4 | 1 | 3 | 3 | 45 | U23 VF8 C6 M6 O2 | 100 % | 6 |
+| `o-comptes-privileges-pam` | O | 3 | 7 | 1678 | 1434 | 4 | 1 | 4 | 4 | 42 | M6 U21 VF8 C5 O2 | 100 % | 6 |
 | `o-identite-mfa-oauth` | O | 3 | 8 | 1812 | 1575 | 3 | 1 | 4 | 4 | 45 | U23 M6 VF8 C6 O2 | 100 % | 5 |
 | `o-identite-avancee` | O | 4 | 8 | 1799 | 1581 | 3 | 1 | 3 | 3 | 45 | U24 VF8 C5 M6 O2 | 100 % | 6 |
 | `p-recherche-initiation` | P | 1 | 7 | 1645 | 1459 | 3 | 0 | 3 | 3 | 42 | U21 VF8 C5 M6 O2 | 100 % | 5 |
@@ -123,12 +123,12 @@
 | `q-ia-initiation` | Q | 1 | 7 | 1570 | 1378 | 3 | 1 | 3 | 3 | 46 | U24 VF8 C6 M6 O2 | 100 % | 5 |
 | `q-ia-pratique` | Q | 2 | 7 | 1626 | 1453 | 3 | 1 | 3 | 3 | 45 | U23 VF8 C6 M6 O2 | 100 % | 5 |
 | `q-ia-defense-ml` | Q | 3 | 7 | 1669 | 1432 | 3 | 0 | 4 | 4 | 42 | U21 VF8 C5 M6 O2 | 100 % | 6 |
-| `q-llm-rag-architecture` | Q | 3 | 8 | 2231 | 1895 | 3 | 0 | 3 | 3 | 42 | U23 M5 VF8 C4 O2 | 100 % | 7 |
+| `q-llm-rag-architecture` | Q | 3 | 8 | 2231 | 1895 | 4 | 1 | 3 | 3 | 42 | U23 M5 VF8 C4 O2 | 100 % | 7 |
 | `q-securite-llm` | Q | 3 | 8 | 1785 | 1535 | 3 | 0 | 4 | 4 | 45 | U24 VF8 C5 M6 O2 | 100 % | 5 |
 | `q-gouvernance-audit-ia` | Q | 4 | 7 | 1870 | 1541 | 3 | 0 | 3 | 3 | 42 | U23 M5 VF8 C4 O2 | 100 % | 7 |
 | `q-red-teaming-methodologie` | Q | 4 | 7 | 1810 | 1572 | 3 | 0 | 3 | 3 | 42 | U23 M5 VF8 C4 O2 | 100 % | 7 |
 | `q-securite-ia-avancee` | Q | 4 | 7 | 1743 | 1519 | 3 | 0 | 4 | 4 | 42 | U22 VF8 C4 M6 O2 | 100 % | 5 |
-| `q-agents-mcp-securite` | Q | 4 | 8 | 2096 | 1774 | 3 | 0 | 3 | 3 | 42 | U23 M5 VF8 C4 O2 | 100 % | 7 |
+| `q-agents-mcp-securite` | Q | 4 | 8 | 2096 | 1774 | 4 | 1 | 3 | 3 | 42 | U23 M5 VF8 C4 O2 | 100 % | 7 |
 | `r-certifications-preparation` | R | 1 | 7 | 1686 | 1512 | 2 | 0 | 4 | 4 | 48 | U22 VF11 M7 C5 O3 | 100 % | 4 |
 | `r-preparation-fondamentaux` | R | 2 | 8 | 1643 | 1490 | 3 | 1 | 3 | 3 | 42 | U21 VF8 C5 M6 O2 | 100 % | 5 |
 | `r-preparation-pratique` | R | 3 | 8 | 1758 | 1545 | 3 | 0 | 3 | 3 | 42 | U22 VF8 C5 M5 O2 | 100 % | 5 |

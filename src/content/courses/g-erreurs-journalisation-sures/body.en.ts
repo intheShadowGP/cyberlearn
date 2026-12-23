@@ -187,6 +187,78 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "A static analysis tool can spot some of these patterns automatically. It does not know what is at stake in each function: the decision to refuse or degrade remains human. Keep this list next to the review and extend it after each incident: a defect met once deserves to be searched for everywhere else in the code, then covered by a test."
           }
         ]
+      },
+      {
+        "id": "structurer",
+        "title": "Structured, correlatable events",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A free sentence such as “problem with the user” cannot be exploited. A **structured** event is a set of named fields: UTC timestamp, level, event type, account identifier, outcome, correlation identifier. It can be filtered, counted and aggregated without fragile expressions, and user input stays locked inside its field."
+          },
+          {
+            "t": "code",
+            "lang": "json",
+            "code": "{\"ts\":\"2026-03-04T10:22:31Z\",\"level\":\"WARN\",\"event\":\"authz.denied\",\n \"user_id\":\"u-4821\",\"action\":\"invoice.read\",\"resource\":\"inv-1043\",\n \"reason\":\"not_owner\",\"request_id\":\"7f3c9a12\"}"
+          },
+          {
+            "t": "def",
+            "term": "Correlation identifier",
+            "text": "a unique value given to a request and copied into every log and into the error response, to reconstruct its path."
+          },
+          {
+            "t": "p",
+            "text": "This identifier reconciles both needs: the user sees only a neutral message and a reference, and the team uses it to find the full detail. Generate it on the server; a value supplied by the client may be kept separately but must not be trusted."
+          }
+        ]
+      },
+      {
+        "id": "quoi-journaliser",
+        "title": "Deciding what to log, and for which question",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Logging everything is expensive, drowns signals and multiplies sensitive data. Start from the questions that will need answers: who logged on, who tried to access what they should not, who changed a right or a setting, which financial operation failed."
+          },
+          {
+            "t": "list",
+            "items": [
+              "Successful and failed authentications, password and second-factor changes.",
+              "Authorisation refusals and rejected input validations.",
+              "Administrative actions and data exports.",
+              "Service starts, stops and configuration changes."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "Exclude passwords, tokens, keys, session cookies and card numbers, including when they hide in an address or in a request body copied whole. The best protection is a list of allowed fields rather than a list of fields to mask. Logs often contain personal data: their retention period and access are decided in advance."
+          }
+        ]
+      },
+      {
+        "id": "tester-echecs",
+        "title": "Provoking the failure before it happens",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Error handling code rarely runs, and is therefore rarely correct. Test it by simulating failures: unreachable database, too slow a response, full disk, malformed message, silent authorisation service. Each test asserts three things: the decision taken, what the caller receives, and what is logged."
+          },
+          {
+            "t": "code",
+            "lang": "python",
+            "code": "def test_annuaire_en_panne_refuse(client, annuaire):\n    annuaire.check.side_effect = ConnectionError(\"ldap\")\n    r = client.get(\"/factures/1043\")\n    assert r.status_code == 503\n    assert \"ldap\" not in r.text\n    assert client.logs.last[\"event\"] == \"authz.unavailable\""
+          },
+          {
+            "t": "p",
+            "text": "Failing closed has a cost: an authorisation outage interrupts the service. That choice is discussed explicitly, function by function. For displaying a banner, degraded mode is acceptable; for a payment or data access, refusal remains the rule."
+          },
+          {
+            "t": "callout",
+            "kind": "key",
+            "title": "Rule",
+            "text": "an unexpected error must never grant more rights than normal operation."
+          }
+        ]
       }
     ],
     "useCases": [

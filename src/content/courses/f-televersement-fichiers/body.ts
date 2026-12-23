@@ -185,6 +185,82 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "Prévoyez enfin comment retirer un fichier signalé : qui décide, en combien de temps, et comment on retrouve les copies dans le cache ou le réseau de diffusion."
           }
         ]
+      },
+      {
+        "id": "formats",
+        "title": "Les formats qui trompent : images, archives, documents",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Les premiers octets d’un fichier, sa « signature », aident à reconnaître son format, mais un fichier peut respecter la signature d’une image et contenir aussi autre chose : on parle de fichier **polyglotte**. La vérification de signature écarte les erreurs grossières, elle ne prouve pas l’innocuité."
+          },
+          {
+            "t": "p",
+            "text": "Pour une image, le traitement le plus sûr consiste à la **décoder puis la réencoder** avec une bibliothèque à jour : on ne conserve que des pixels, et les métadonnées, dont la géolocalisation, disparaissent. Le décodage lui-même doit être borné, car une petite image peut annoncer des dimensions immenses et épuiser la mémoire."
+          },
+          {
+            "t": "p",
+            "text": "Une **archive** pose deux problèmes. Ses entrées portent des noms qui peuvent contenir `../` et écrire hors du répertoire prévu. Et sa taille décompressée peut être sans commune mesure avec sa taille reçue. On vérifie chaque chemin résolu, on limite le nombre d’entrées, la taille totale et la profondeur d’imbrication, et l’on interrompt dès qu’une limite est franchie."
+          },
+          {
+            "t": "def",
+            "term": "Bombe de décompression",
+            "text": "fichier de petite taille conçu pour produire un volume énorme une fois décompressé."
+          }
+        ]
+      },
+      {
+        "id": "architecture",
+        "title": "Une architecture qui tient même si un contrôle échoue",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Aucun contrôle de contenu n’est parfait. La conception doit donc limiter les conséquences d’un fichier malveillant accepté. Le principe est de ne jamais laisser un fichier reçu devenir du code, ni côté serveur ni dans le navigateur."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "Recevoir dans une zone de quarantaine, hors de la racine web et sans droit d’exécution.",
+              "Analyser et transformer dans un processus isolé, sans accès au réseau interne.",
+              "Publier la version transformée sous un nom généré, dans un stockage objet.",
+              "Servir depuis un domaine distinct, avec des en-têtes restrictifs."
+            ]
+          },
+          {
+            "t": "code",
+            "lang": "text",
+            "code": "Content-Type: application/octet-stream\nContent-Disposition: attachment; filename=\"document-8f2c.pdf\"\nX-Content-Type-Options: nosniff\nContent-Security-Policy: default-src 'none'; sandbox"
+          },
+          {
+            "t": "p",
+            "text": "`nosniff` interdit au navigateur de deviner un autre type que celui annoncé, et `attachment` évite l’affichage direct. L’accès reste soumis à une vérification d’autorisation : un nom difficile à deviner ne remplace pas un contrôle. Les liens temporaires signés permettent de déléguer la diffusion au stockage sans le rendre public."
+          }
+        ]
+      },
+      {
+        "id": "verifier-envoi",
+        "title": "Tester la fonction comme un adversaire, sans danger",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Les essais se mènent sur un environnement de test dont vous avez la responsabilité, avec des fichiers inoffensifs qui révèlent un comportement sans causer de dommage. Le fichier de test EICAR vérifie que l’analyse antivirale est branchée sans manipuler de véritable maliciel."
+          },
+          {
+            "t": "list",
+            "items": [
+              "Extension interdite, double extension et casse inhabituelle.",
+              "Type annoncé différent du contenu.",
+              "Nom contenant des séparateurs de chemin ou très long.",
+              "Fichier dépassant la taille, et envois répétés jusqu’au quota.",
+              "Accès au fichier d’un autre compte par son adresse."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "Chaque essai attend un refus précis et une trace dans le journal, sans révéler de détail technique à l’utilisateur. Conservez ces essais dans la suite automatisée : une évolution de bibliothèque ou de configuration peut réouvrir une faille déjà corrigée."
+          }
+        ]
       }
     ],
     "useCases": [

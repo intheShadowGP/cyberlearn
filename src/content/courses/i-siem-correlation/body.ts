@@ -201,6 +201,68 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "La conservation se décide aussi à l’avance. Une intrusion est parfois découverte des mois après son début : des journaux gardés quelques jours ne permettent plus de la reconstituer, tandis qu’une conservation illimitée coûte cher et expose des données personnelles. On distingue souvent une période courte de recherche rapide et une archive plus longue, moins coûteuse à conserver."
           }
         ]
+      },
+      {
+        "id": "normalisation",
+        "title": "Normaliser : un même fait, un même nom",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Chaque produit nomme différemment l’adresse source, le compte ou le résultat. Sans normalisation, une règle doit être réécrite pour chaque source, et un champ oublié crée un angle mort silencieux. On associe donc chaque champ brut à un schéma commun : `source.ip`, `user.name`, `event.outcome`, par exemple."
+          },
+          {
+            "t": "p",
+            "text": "Normaliser, c’est aussi unifier les valeurs. Un échec peut s’écrire `failure`, `Failed`, `4625` ou `0x1`. Une erreur d’analyse ne provoque généralement aucune alarme : l’événement arrive, mais le champ reste vide et la règle ne correspond plus."
+          },
+          {
+            "t": "def",
+            "term": "Taux d’analyse",
+            "text": "part des événements reçus dont les champs attendus sont correctement extraits."
+          },
+          {
+            "t": "p",
+            "text": "On surveille ce taux par source, ainsi que le volume et le retard d’arrivée. Une mise à jour d’un équipement peut changer le format du jour au lendemain. Conserver l’événement brut à côté des champs extraits permet de réanalyser et de prouver ce qui a été reçu."
+          }
+        ]
+      },
+      {
+        "id": "ecrire-regle",
+        "title": "Écrire une corrélation, puis la documenter",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Une corrélation relie plusieurs événements par une clé commune dans une fenêtre de temps. La clé choisie détermine ce qu’on voit : grouper par compte révèle un acharnement, grouper par source révèle une pulvérisation sur de nombreux comptes. Le format **Sigma** permet d’exprimer une détection indépendamment du produit, puis de la convertir."
+          },
+          {
+            "t": "code",
+            "lang": "yaml",
+            "code": "title: Echecs puis succes depuis la meme source\ndetection:\n  echecs:  { event.action: logon, event.outcome: failure }\n  succes:  { event.action: logon, event.outcome: success }\ncorrelation: group_by source.ip ; 5 echecs puis 1 succes en 10 minutes\nfalsepositives: [ poste avec mot de passe expire, outil de supervision ]\nlevel: high"
+          },
+          {
+            "t": "p",
+            "text": "L’extrait ci-dessus est volontairement simplifié : il décrit l’intention, la syntaxe exacte des corrélations dépend de la version de la spécification et de l’outil. Chaque règle porte en outre son objectif, les sources requises, des cas de test, les faux positifs connus, la marche à suivre et un propriétaire."
+          }
+        ]
+      },
+      {
+        "id": "cout-retention",
+        "title": "Arbitrer volume, coût et conservation",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Un SIEM facture souvent au volume, et toutes les données ne se valent pas. On distingue ce qui sert la détection en temps réel, ce qui sert seulement à l’enquête après coup, et ce qui ne sert à rien. Les premières sont indexées, les secondes archivées à moindre coût, les dernières écartées après décision documentée."
+          },
+          {
+            "t": "p",
+            "text": "La durée de conservation doit couvrir le temps qui s’écoule souvent entre une intrusion et sa découverte, qui peut se compter en semaines ou en mois, tout en respectant les obligations applicables aux données personnelles. Les accès aux journaux sont eux-mêmes tracés, et les archives protégées contre la modification."
+          },
+          {
+            "t": "callout",
+            "kind": "tip",
+            "title": "Partir des menaces",
+            "text": "listez les quelques scénarios qui comptent, déduisez les journaux nécessaires, puis seulement choisissez ce qui est collecté. L’inverse remplit le stockage sans améliorer la détection."
+          }
+        ]
       }
     ],
     "useCases": [

@@ -201,6 +201,68 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "Retention is also decided in advance. An intrusion is sometimes discovered months after it began: logs kept a few days can no longer reconstruct it, while unlimited retention is costly and exposes personal data. A short period of fast search and a longer, cheaper archive are often distinguished."
           }
         ]
+      },
+      {
+        "id": "normalisation",
+        "title": "Normalising: one fact, one name",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Each product names the source address, account or outcome differently. Without normalisation, a rule must be rewritten for every source, and a forgotten field creates a silent blind spot. So map each raw field to a common schema: `source.ip`, `user.name`, `event.outcome`, for example."
+          },
+          {
+            "t": "p",
+            "text": "Normalising also means unifying values. A failure may read `failure`, `Failed`, `4625` or `0x1`. A parsing error usually raises no alarm: the event arrives, but the field stays empty and the rule no longer matches."
+          },
+          {
+            "t": "def",
+            "term": "Parsing rate",
+            "text": "share of received events whose expected fields are correctly extracted."
+          },
+          {
+            "t": "p",
+            "text": "Monitor that rate per source, along with volume and arrival delay. An equipment update can change the format overnight. Keeping the raw event beside the extracted fields allows re-parsing and proves what was received."
+          }
+        ]
+      },
+      {
+        "id": "ecrire-regle",
+        "title": "Writing a correlation, then documenting it",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A correlation links several events by a common key within a time window. The chosen key determines what you see: grouping by account reveals persistence on one target, grouping by source reveals spraying across many accounts. The **Sigma** format expresses a detection independently of the product, then converts it."
+          },
+          {
+            "t": "code",
+            "lang": "yaml",
+            "code": "title: Echecs puis succes depuis la meme source\ndetection:\n  echecs:  { event.action: logon, event.outcome: failure }\n  succes:  { event.action: logon, event.outcome: success }\ncorrelation: group_by source.ip ; 5 echecs puis 1 succes en 10 minutes\nfalsepositives: [ poste avec mot de passe expire, outil de supervision ]\nlevel: high"
+          },
+          {
+            "t": "p",
+            "text": "The extract above is deliberately simplified: it describes intent, and the exact correlation syntax depends on the specification version and the tool. Each rule also carries its objective, required sources, test cases, known false positives, response steps and an owner."
+          }
+        ]
+      },
+      {
+        "id": "cout-retention",
+        "title": "Trading off volume, cost and retention",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A SIEM often bills by volume, and not all data is equal. Separate what serves real-time detection, what only serves later investigation, and what serves nothing. The first is indexed, the second archived more cheaply, the last discarded after a documented decision."
+          },
+          {
+            "t": "p",
+            "text": "Retention must cover the time that often elapses between an intrusion and its discovery, which can be weeks or months, while respecting the obligations applying to personal data. Access to logs is itself recorded, and archives are protected against modification."
+          },
+          {
+            "t": "callout",
+            "kind": "tip",
+            "title": "Start from threats",
+            "text": "list the few scenarios that matter, derive the logs needed, and only then choose what is collected. The reverse fills storage without improving detection."
+          }
+        ]
       }
     ],
     "useCases": [

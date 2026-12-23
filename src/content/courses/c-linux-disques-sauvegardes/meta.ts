@@ -50,7 +50,7 @@ export const meta: CourseMeta = {
       "level": 2
     }
   ],
-  "sectionCount": 6,
+  "sectionCount": 9,
   "questionCount": 40,
   "quizSize": 10
 };

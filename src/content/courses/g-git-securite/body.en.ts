@@ -213,6 +213,74 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "To undo an already shared change, prefer `git revert`, which creates a new inverse commit: history stays intact and everyone sees what was removed and why. Rewriting history is reserved for exceptional cases, decided together and announced to everyone holding a copy of the repository, since each must then restart from the new version without reintroducing the old one through a careless merge."
           }
         ]
+      },
+      {
+        "id": "objets",
+        "title": "Why history does not forget",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Git does not store differences to apply but **objects** identified by a hash of their content: files (blobs), trees and commits. A commit points to a complete tree and to its parent or parents. Deleting a file creates a new state without it; previous states remain intact and reachable."
+          },
+          {
+            "t": "def",
+            "term": "Reference",
+            "text": "a readable name (branch, tag) pointing to a commit and making it reachable."
+          },
+          {
+            "t": "p",
+            "text": "Even after a rewrite, old objects may survive: in the local reference log, in colleagues’ clones, in forks and in server caches. That is why a pushed secret must be **revoked**, and rewriting is only a complementary clean-up, coordinated with the whole team."
+          },
+          {
+            "t": "code",
+            "lang": "bash",
+            "code": "git log --all --oneline -- config.env        # quels commits ont touché ce fichier ?\ngit log -S \"API_TOKEN=\" --all --oneline      # quand cette chaîne est-elle apparue ou disparue ?\ngit show 41be770:config.env                  # contenu du fichier à ce commit"
+          }
+        ]
+      },
+      {
+        "id": "hooks-ci",
+        "title": "Automated checks: on the workstation and on the server",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A **hook** is a script Git runs at a precise moment. A pre-commit or pre-push check catches a secret or forbidden file early, but it runs on the workstation: cloning does not install it automatically and it can be bypassed. It helps the developer, it is not a barrier."
+          },
+          {
+            "t": "p",
+            "text": "The barrier sits on the server: branch protection rules, mandatory checks before merge, rejection of recognised secrets at push time. Beware of pipelines triggered by an outside contribution: the proposed code runs there. Those runs must hold neither production secrets nor write access to the repository."
+          },
+          {
+            "t": "callout",
+            "kind": "warn",
+            "title": "Depending on a third-party action",
+            "text": "a tag such as `v4` can be moved by its author. Referring to an action by a full commit hash freezes the code executed, at the price of updates to follow."
+          }
+        ]
+      },
+      {
+        "id": "identite-signature",
+        "title": "Who really wrote this commit?",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The name and address written in a commit are declarative: anyone can choose them in their configuration. They prove nothing. **Signing** a commit or tag, with a GPG or SSH key or a certificate, lets you verify that the holder of a known key produced that object."
+          },
+          {
+            "t": "p",
+            "text": "A signature attests origin, not quality: a signed commit can introduce a flaw, and a compromised workstation signs on behalf of its owner. So it combines with review, strong account authentication and limited rights. Requiring signatures also means handling lost keys and departures."
+          },
+          {
+            "t": "example",
+            "title": "Practical case",
+            "blocks": [
+              {
+                "t": "p",
+                "text": "A commit attributed to a colleague on leave appears on a working branch. Without a signature, the displayed author settles nothing. Check the platform audit log, which shows which account actually pushed the commit, from where and with which token, then revoke that token if the push is unexplained."
+              }
+            ]
+          }
+        ]
       }
     ],
     "useCases": [

@@ -220,6 +220,78 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "These records hold data about people: set a retention period, restrict who reads them and explain their purpose. Tracing for security does not permit unlimited monitoring."
           }
         ]
+      },
+      {
+        "id": "source-autorite",
+        "title": "A source of authority and automated provisioning",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Accounts should not be born from an informal email request. A **source of authority**, most often the HR system for employees, declares who is present, in which department and until when. The directory and the applications derive accounts from it."
+          },
+          {
+            "t": "def",
+            "term": "Provisioning",
+            "text": "automated creation, change and deactivation of accounts and rights in applications from a reference system."
+          },
+          {
+            "t": "p",
+            "text": "Standards such as **SCIM** let an identity provider create and deactivate accounts in online services. Exceptions remain: contractors, interns, partner accounts, which do not always appear in HR. Give them an internal sponsor and a **mandatory end date**, explicitly extended if needed."
+          },
+          {
+            "t": "p",
+            "text": "Automation is only reliable if verified. Regularly reconcile the accounts existing in each application with the source: every unmatched account is examined, and a failing provisioning flow raises an alert rather than staying silent."
+          }
+        ]
+      },
+      {
+        "id": "desactiver-vraiment",
+        "title": "Disabling does not always cut access",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Disabling the account in the central directory prevents new sign-ins, but several accesses can survive. An open web session or a refresh token sometimes stays valid; an application with its own account database ignores the directory; an API key or personal SSH key depends on no password."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "Disable the account and revoke sessions and tokens.",
+              "Remove SSH keys, API keys and personal certificates.",
+              "Handle applications outside single sign-on one by one.",
+              "Change shared secrets the person knew.",
+              "Recover equipment and wipe work data from personal devices according to the agreed rules."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "Permanent deletion comes later: first keep the disabled account as long as needed for data handover and traceability obligations, then delete it. An identifier must not be reassigned to another person, or logs become confused."
+          }
+        ]
+      },
+      {
+        "id": "mesurer-revue",
+        "title": "Measuring the quality of the lifecycle",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A few simple measures tell whether the process works: time between departure and effective deactivation, number of ownerless accounts, share of accesses removed during reviews, number of accounts inactive for ninety days. A review that never removes anything usually signals a rubber stamp."
+          },
+          {
+            "t": "p",
+            "text": "To help reviewers, present rights in understandable terms, highlight what is unusual compared with colleagues in the same function, and require a decision access by access. The most sensitive accesses are reviewed more often than the others."
+          },
+          {
+            "t": "example",
+            "title": "A badly handled transfer",
+            "blocks": [
+              {
+                "t": "p",
+                "text": "A buyer joins accounting and receives new rights without losing the old ones. She can now create a supplier and pay its invoice. A transfer should be treated as a departure followed by an arrival, with a short, explicitly dated overlap if the handover requires it."
+              }
+            ]
+          }
+        ]
       }
     ],
     "useCases": [

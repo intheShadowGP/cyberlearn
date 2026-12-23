@@ -217,6 +217,78 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "Finally, keep your investigation scripts in a repository with history: you then know which version produced a record, who changed it and why. A colleague can review them before they run on a hundred machines, and a mistake gets fixed just once."
           }
         ]
+      },
+      {
+        "id": "remoting",
+        "title": "Administering remotely without opening everything",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Remote execution, or **PowerShell Remoting**, relies on the WinRM protocol: you send commands to a machine and receive objects back. It is a powerful administration tool, and therefore also a means of movement for an attacker holding valid credentials."
+          },
+          {
+            "t": "code",
+            "lang": "powershell",
+            "code": "Invoke-Command -ComputerName SRV-TEST-01 -ScriptBlock { Get-Service -Name W32Time }\n$s = New-PSSession -ComputerName SRV-TEST-01\nInvoke-Command -Session $s -ScriptBlock { Get-HotFix | Select-Object -Last 5 }\nRemove-PSSession $s"
+          },
+          {
+            "t": "p",
+            "text": "In a domain, Kerberos authentication avoids sending the password to the remote machine. Restrict access to the administrators concerned, limit source addresses with the firewall, and log on the target. Adding machines to the trusted hosts list to “make it work” outside a domain weakens server verification: prefer HTTPS with a certificate."
+          },
+          {
+            "t": "def",
+            "term": "JEA (Just Enough Administration)",
+            "text": "a session configuration limiting a user to a list of commands and parameters, run by an account holding the required rights."
+          },
+          {
+            "t": "p",
+            "text": "JEA answers a common need: a technician must restart a service without becoming server administrator. The list of allowed commands must be narrow, because a command accepting an arbitrary path or script block gives back every privilege."
+          }
+        ]
+      },
+      {
+        "id": "ampleur",
+        "title": "Querying a fleet and comparing with a baseline",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The strength of the object pipeline shows at scale: the same query applies to a hundred machines, and the result can be sorted, filtered and exported. Detection then becomes comparative: what differs from the rest deserves a look. A service, scheduled task or Administrators group member present on a single workstation is a good candidate."
+          },
+          {
+            "t": "code",
+            "lang": "powershell",
+            "code": "$admins = Invoke-Command -ComputerName (Get-Content .\\postes.txt) -ScriptBlock {\n    Get-LocalGroupMember -SID 'S-1-5-32-544' | Select-Object Name, ObjectClass\n}\n$admins | Group-Object Name | Sort-Object Count | Select-Object Count, Name"
+          },
+          {
+            "t": "p",
+            "text": "Two precautions apply. First, use the security identifier `S-1-5-32-544` rather than the group name, which changes with the system language. Second, handle errors: a powered-off machine returns nothing, and no result is not a clean result. Keep the list of machines that did not answer."
+          }
+        ]
+      },
+      {
+        "id": "investiguer",
+        "title": "Reading back what was executed",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Three sources complement each other. **Script block** logging (event 4104) keeps the code actually executed, including after decoding obfuscated content. **Module** logging records command calls. **Transcription** produces a text file of the session, useful for review but modifiable if its location is not protected."
+          },
+          {
+            "t": "code",
+            "lang": "powershell",
+            "code": "Get-WinEvent -FilterHashtable @{ LogName = 'Microsoft-Windows-PowerShell/Operational'; Id = 4104 } -MaxEvents 50 |\n    Where-Object Message -Match 'DownloadString|FromBase64String|-EncodedCommand' |\n    Select-Object TimeCreated, Message"
+          },
+          {
+            "t": "p",
+            "text": "A keyword search is a starting point, not a verdict: legitimate tools use these functions too, and an attacker can write things differently. Examine the account, the time, the parent process and what followed. The AMSI interface also lets the antivirus inspect code at the moment it runs."
+          },
+          {
+            "t": "callout",
+            "kind": "key",
+            "title": "Logging is useless if nobody reads",
+            "text": "centralise these events, size the log so it is not overwritten within hours, and test collection with a marker command."
+          }
+        ]
       }
     ],
     "useCases": [

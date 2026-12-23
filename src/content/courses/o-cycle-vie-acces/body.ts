@@ -220,6 +220,78 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "Ces enregistrements contiennent des données sur des personnes : fixez une durée de conservation, limitez qui les consulte et expliquez leur finalité. Tracer pour sécuriser n’autorise pas à surveiller sans limite."
           }
         ]
+      },
+      {
+        "id": "source-autorite",
+        "title": "Une source d’autorité et un provisionnement automatique",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Les comptes ne devraient pas naître d’une demande informelle par courriel. Une **source d’autorité**, le plus souvent le système des ressources humaines pour les salariés, déclare qui est présent, dans quel service et jusqu’à quand. L’annuaire et les applications en dérivent les comptes."
+          },
+          {
+            "t": "def",
+            "term": "Provisionnement",
+            "text": "création, modification et désactivation automatisées des comptes et des droits dans les applications à partir d’un référentiel."
+          },
+          {
+            "t": "p",
+            "text": "Des standards comme **SCIM** permettent à un fournisseur d’identité de créer et de désactiver des comptes dans des services en ligne. Il reste des exceptions : prestataires, stagiaires, comptes partenaires, qui n’apparaissent pas toujours aux ressources humaines. On leur donne un responsable interne et une **date de fin obligatoire**, prolongée explicitement si nécessaire."
+          },
+          {
+            "t": "p",
+            "text": "L’automatisation n’est fiable que si elle est vérifiée. On rapproche régulièrement les comptes existants dans chaque application avec la source : tout compte sans correspondance est examiné, et un flux de provisionnement en erreur déclenche une alerte plutôt que de rester silencieux."
+          }
+        ]
+      },
+      {
+        "id": "desactiver-vraiment",
+        "title": "Désactiver ne coupe pas toujours l’accès",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Désactiver le compte dans l’annuaire central empêche les nouvelles connexions, mais plusieurs accès peuvent survivre. Une session web ouverte ou un jeton de rafraîchissement reste parfois valide ; une application avec sa propre base de comptes ignore l’annuaire ; une clé d’API ou une clé SSH personnelle ne dépend d’aucun mot de passe."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "Désactiver le compte et révoquer les sessions et jetons.",
+              "Retirer les clés SSH, clés d’API et certificats personnels.",
+              "Traiter les applications hors authentification unique, une par une.",
+              "Changer les secrets partagés que la personne connaissait.",
+              "Récupérer les matériels et effacer les données professionnelles des appareils personnels selon les règles prévues."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "La suppression définitive vient plus tard : on conserve d’abord le compte désactivé le temps nécessaire au transfert des données et aux obligations de traçabilité, puis on le supprime. Un identifiant ne doit pas être réattribué à une autre personne, sous peine de brouiller les journaux."
+          }
+        ]
+      },
+      {
+        "id": "mesurer-revue",
+        "title": "Mesurer la qualité du cycle",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Quelques mesures simples disent si le processus fonctionne : délai entre le départ et la désactivation effective, nombre de comptes sans propriétaire, part des accès retirés lors des revues, nombre de comptes inactifs depuis quatre-vingt-dix jours. Une revue qui ne retire jamais rien signale généralement une validation de pure forme."
+          },
+          {
+            "t": "p",
+            "text": "Pour aider les valideurs, on présente les droits en termes compréhensibles, on met en évidence ce qui est inhabituel par rapport aux collègues de même fonction, et l’on demande une décision accès par accès. Les accès les plus sensibles sont revus plus souvent que les autres."
+          },
+          {
+            "t": "example",
+            "title": "Mutation mal gérée",
+            "blocks": [
+              {
+                "t": "p",
+                "text": "Une acheteuse rejoint la comptabilité et reçoit ses nouveaux droits sans perdre les anciens. Elle peut désormais créer un fournisseur et payer sa facture. La mutation doit être traitée comme un départ suivi d’une arrivée, avec une courte période de recouvrement explicitement datée si le passage de relais l’exige."
+              }
+            ]
+          }
+        ]
       }
     ],
     "useCases": [

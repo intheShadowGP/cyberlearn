@@ -191,6 +191,77 @@ const content: Omit<CourseBody, 'questions'> = {
             ]
           }
         ]
+      },
+      {
+        "id": "synthese",
+        "title": "Écrire la synthèse pour les décideurs",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "La synthèse est souvent la seule partie lue par la direction. Elle répond en une page à quatre questions : que risque-t-on, à quel point, que faut-il faire d’abord, et qu’est-ce que le test n’a pas couvert. Elle parle de conséquences sur l’activité, pas de noms de vulnérabilités."
+          },
+          {
+            "t": "example",
+            "title": "Deux formulations",
+            "blocks": [
+              {
+                "t": "p",
+                "text": "« Présence d’une IDOR sur l’API de facturation. »"
+              },
+              {
+                "t": "p",
+                "text": "« Tout client connecté peut consulter les factures des autres clients, y compris leurs coordonnées bancaires ; la correction tient à un contrôle côté serveur, à traiter cette semaine. »"
+              }
+            ]
+          },
+          {
+            "t": "p",
+            "text": "Les **limites** doivent être écrites sans détour : périmètre testé, durée, comptes fournis, éléments exclus. Un rapport sans constat grave ne prouve pas qu’un système est sûr ; il indique ce qui n’a pas été trouvé, dans ces conditions."
+          }
+        ]
+      },
+      {
+        "id": "cvss-contexte",
+        "title": "Du score à la priorité",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Le **CVSS** décrit les caractéristiques techniques d’une vulnérabilité : vecteur d’accès, complexité, privilèges et interaction requis, impacts sur la confidentialité, l’intégrité et la disponibilité. Il ne connaît pas votre organisation. Deux failles de même score peuvent avoir des urgences opposées."
+          },
+          {
+            "t": "p",
+            "text": "La priorité ajoute le contexte : le service est-il exposé à Internet, l’exploitation est-elle observée dans la nature, les données touchées sont-elles sensibles, existe-t-il une protection compensatoire vérifiée ? Des listes de vulnérabilités activement exploitées, comme le catalogue KEV de la CISA, et des estimations de probabilité comme EPSS apportent des indices complémentaires, sans remplacer le jugement."
+          },
+          {
+            "t": "callout",
+            "kind": "warn",
+            "title": "Un score seul ne se négocie pas",
+            "text": "conservez le vecteur complet et expliquez tout écart entre la gravité technique et la priorité retenue, afin qu’un lecteur puisse contester le raisonnement."
+          }
+        ]
+      },
+      {
+        "id": "plan-remediation",
+        "title": "Construire un plan de remédiation suivi",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Un constat sans responsable ni date reste ouvert. Le plan associe à chacun une action, un propriétaire, une échéance liée à la priorité, et un **critère de vérification**. On distingue la correction immédiate, qui réduit le risque (désactiver une fonction, filtrer), de la correction de fond, qui supprime la cause."
+          },
+          {
+            "t": "list",
+            "items": [
+              "Regrouper les constats qui partagent une cause : une bibliothèque d’autorisation manquante en explique souvent plusieurs.",
+              "Chercher le même défaut ailleurs, au-delà des cas trouvés par le test.",
+              "Ajouter un test automatisé qui échoue si le défaut revient.",
+              "Faire accepter par écrit, avec une date de revue, tout risque non corrigé."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "Le retest rejoue la démonstration d’origine et quelques variantes. Un blocage de la seule requête citée dans le rapport n’est pas une correction. Le statut passe alors à « corrigé et vérifié », « partiellement corrigé » ou « ouvert », avec la preuve correspondante."
+          }
+        ]
       }
     ],
     "useCases": [

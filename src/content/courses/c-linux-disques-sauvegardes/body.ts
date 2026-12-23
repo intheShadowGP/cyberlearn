@@ -249,6 +249,88 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "Supervisez aussi l’échec silencieux : une tâche planifiée qui ne s’exécute plus n’envoie aucune erreur. Alertez sur l’**absence** de sauvegarde récente, pas seulement sur un message d’échec."
           }
         ]
+      },
+      {
+        "id": "objectifs",
+        "title": "Traduire un besoin en objectifs : RPO, RTO et rétention",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Une stratégie de sauvegarde commence par deux questions posées au métier, avant tout choix d’outil. Combien de travail peut-on perdre ? C’est le **RPO**, qui fixe la fréquence des copies. En combien de temps le service doit-il revenir ? C’est le **RTO**, qui fixe le support, la méthode et le degré de préparation."
+          },
+          {
+            "t": "def",
+            "term": "RPO",
+            "text": "perte de données maximale acceptable, exprimée en durée avant l’incident."
+          },
+          {
+            "t": "def",
+            "term": "RTO",
+            "text": "délai maximal acceptable pour rétablir le service après l’incident."
+          },
+          {
+            "t": "p",
+            "text": "La **rétention** répond à une autre question : jusqu’où faut-il pouvoir remonter ? Une corruption silencieuse ou une intrusion découverte tard a pu contaminer toutes les copies récentes. On conserve donc des copies quotidiennes, puis hebdomadaires, puis mensuelles, en tenant compte du coût et des durées de conservation permises pour les données personnelles."
+          },
+          {
+            "t": "example",
+            "title": "Exemple chiffré",
+            "blocks": [
+              {
+                "t": "p",
+                "text": "Une base de 200 Go restaurée à 100 Mo/s demande environ 34 minutes de transfert, auxquelles s’ajoutent la préparation du système, le rejeu des journaux et les vérifications. Si le RTO est d’une heure, la marge est faible : seul un essai chronométré permet de l’affirmer."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "coherence",
+        "title": "Obtenir des copies cohérentes",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Copier des fichiers pendant qu’une application les modifie peut produire une sauvegarde inutilisable : une base de données écrit dans plusieurs fichiers qui doivent correspondre au même instant. La solution consiste à utiliser l’outil de sauvegarde de l’application, ou à figer son état avant de prendre un instantané."
+          },
+          {
+            "t": "code",
+            "lang": "bash",
+            "code": "pg_dump --format=custom --file=/srv/dumps/app.dump app     # export cohérent d'une base PostgreSQL\npg_restore --list /srv/dumps/app.dump | head               # le fichier est-il lisible ?\nsha256sum /srv/dumps/app.dump > /srv/dumps/app.dump.sha256 # empreinte à vérifier après transfert"
+          },
+          {
+            "t": "p",
+            "text": "Un instantané LVM est pris en une fraction de seconde, mais il vit sur le même disque que l’original : il facilite une copie cohérente, il n’est pas une sauvegarde. Il occupe en outre de la place à mesure que le volume d’origine change, et devient invalide s’il se remplit. Il faut le supprimer une fois la copie terminée."
+          },
+          {
+            "t": "callout",
+            "kind": "warn",
+            "title": "Ne pas oublier la configuration",
+            "text": "sans les fichiers de `/etc`, la liste des paquets, les tâches planifiées et les clés nécessaires, des données intactes peuvent rester inexploitables pendant des heures."
+          }
+        ]
+      },
+      {
+        "id": "cles-menaces",
+        "title": "Protéger les copies contre l’attaquant et contre soi-même",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Une sauvegarde concentre toutes les données : volée en clair, elle équivaut à une compromission complète. On la **chiffre**, mais la clé devient alors un point unique de perte. Elle doit exister en au moins un exemplaire hors du système sauvegardé, avec un accès connu de plus d’une personne."
+          },
+          {
+            "t": "p",
+            "text": "L’autre menace est la suppression. Si le serveur sauvegardé détient le droit d’effacer ses copies, un attaquant qui le contrôle le détient aussi. On préfère un serveur de sauvegarde qui **vient chercher** les données, un dépôt en ajout seul, un stockage à verrouillage temporel ou un support débranché. Les comptes d’administration des sauvegardes sont distincts et protégés par un second facteur."
+          },
+          {
+            "t": "list",
+            "items": [
+              "Une copie sur un support différent.",
+              "Une copie hors du site.",
+              "Une copie que personne ne peut modifier pendant la durée de rétention.",
+              "Une alerte quand une sauvegarde échoue, mais aussi quand sa taille chute brutalement."
+            ]
+          }
+        ]
       }
     ],
     "useCases": [

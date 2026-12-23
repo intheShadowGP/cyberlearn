@@ -219,6 +219,94 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "Laissez l’analyse sur un poste à jour : les analyseurs de protocoles ont eux-mêmes connu des vulnérabilités déclenchées par des paquets malveillants. N’ouvrez pas une capture non fiable avec des droits d’administrateur."
           }
         ]
+      },
+      {
+        "id": "volumes-temps",
+        "title": "Mesurer : temps de réponse, pertes et taille des segments",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Une capture sert aussi à répondre à « pourquoi est-ce lent ? ». La clé est de découper le délai en morceaux que l’on peut attribuer. Entre le SYN et le SYN-ACK s’écoule à peu près un **aller-retour réseau** (RTT). Entre la requête complète et le premier octet de réponse s’écoule surtout le **temps de traitement du serveur**. Ensuite vient la **durée du transfert**, qui dépend de la taille de la réponse, de la fenêtre TCP et des pertes."
+          },
+          {
+            "t": "def",
+            "term": "RTT (round-trip time)",
+            "text": "durée d’un aller et retour entre les deux extrémités, telle que le point de capture la perçoit."
+          },
+          {
+            "t": "p",
+            "text": "Le point de capture change la mesure. Capturé côté client, l’écart SYN / SYN-ACK représente le réseau entier ; capturé côté serveur, il est quasi nul, et c’est l’écart SYN-ACK / ACK qui représente l’aller-retour. Comparer deux captures sans tenir compte de cela conduit à accuser la mauvaise équipe."
+          },
+          {
+            "t": "p",
+            "text": "Une perte se voit indirectement : un même numéro de séquence réapparaît (**retransmission**), ou le destinataire acquitte plusieurs fois le même octet (**acquittements dupliqués**), signe qu’un segment manque alors que les suivants arrivent. Quelques retransmissions sont normales ; une proportion élevée sur un même chemin indique une saturation, un lien défectueux ou un équipement qui jette des paquets."
+          },
+          {
+            "t": "p",
+            "text": "La **taille maximale de segment** (MSS) annoncée dans les SYN découle de la MTU. Un tunnel VPN ajoute des en-têtes et réduit la place disponible : si les messages ICMP « fragmentation nécessaire » sont filtrés, les petits échanges passent mais les grosses réponses restent bloquées. Ce symptôme, « la page de connexion s’affiche mais pas la liste », oriente vers un problème de MTU."
+          },
+          {
+            "t": "callout",
+            "kind": "tip",
+            "title": "Repères dans Wireshark",
+            "text": "les filtres `tcp.analysis.retransmission` et `tcp.analysis.duplicate_ack` isolent ces signes, et le graphe temps / séquence montre les paliers d’un transfert qui cale."
+          }
+        ]
+      },
+      {
+        "id": "methode-cas",
+        "title": "Étude de cas : « l’application métier rame le matin »",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Les utilisateurs d’une agence se plaignent d’une application lente entre 8 h et 9 h. Avant de capturer, on formule des hypothèses mesurables : le lien de l’agence est saturé, le serveur est surchargé à l’ouverture, ou la résolution de noms traîne. Chaque hypothèse laisse une trace différente."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "Capturer sur un poste de l’agence, filtré sur le serveur et le résolveur, pendant cinq minutes à l’heure du problème.",
+              "Refaire la même capture à 14 h pour disposer d’une référence.",
+              "Comparer le délai DNS, le RTT, le délai avant le premier octet et le taux de retransmission.",
+              "Ne changer qu’une chose, puis mesurer à nouveau."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "Si le RTT passe de 20 à 300 ms avec des retransmissions, le chemin est en cause : on regarde la charge du lien. Si le RTT reste stable mais que le premier octet met plusieurs secondes, le serveur ou sa base de données travaille lentement, et la capture doit céder la place aux journaux applicatifs. Sans la référence de l’après-midi, aucune de ces valeurs ne permettrait de conclure."
+          },
+          {
+            "t": "callout",
+            "kind": "warn",
+            "title": "Limites d’une capture",
+            "text": "elle ne montre ni le travail interne d’un serveur ni ce qui passe par un autre chemin. L’absence d’un paquet à votre point d’écoute ne prouve pas qu’il n’a jamais été émis."
+          }
+        ]
+      },
+      {
+        "id": "automatiser",
+        "title": "Extraire et partager sans exposer",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Lire des milliers de paquets à l’écran ne passe pas à l’échelle. **tshark**, l’analyseur en ligne de commande de Wireshark, extrait des champs précis d’un fichier, ce qui permet de compter, trier et comparer. On partage alors le résultat agrégé plutôt que la capture complète, qui contient souvent des données sensibles."
+          },
+          {
+            "t": "code",
+            "lang": "bash",
+            "code": "tshark -r essai.pcap -q -z conv,tcp                    # conversations TCP\ntshark -r essai.pcap -Y dns -T fields -e dns.qry.name  # noms demandés\neditcap -s 96 essai.pcap tronque.pcap                  # ne garder que le début des trames"
+          },
+          {
+            "t": "p",
+            "text": "La troncature conserve généralement les en-têtes et retire l’essentiel du contenu, mais ce n’est pas une anonymisation : adresses, noms DNS et noms de serveurs restent visibles. Avant tout envoi à un tiers, relisez ce que le fichier contient encore et demandez l’accord du responsable des données."
+          },
+          {
+            "t": "callout",
+            "kind": "key",
+            "title": "À retenir",
+            "text": "mesurer avant d’interpréter, comparer à une référence, et diffuser le moins de données possible."
+          }
+        ]
       }
     ],
     "useCases": [

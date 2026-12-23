@@ -199,6 +199,68 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "Protect what you gathered. A collection holds in-memory passwords, mail and personal documents: limited access, encrypted storage, defined retention and recorded destruction. Only examine what the mission requires."
           }
         ]
+      },
+      {
+        "id": "artefacts-execution",
+        "title": "Reading execution artefacts without confusing them",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Several artefacts talk about programs but do not prove the same thing. A **Prefetch** file is created at launch and keeps a name, a path hash, a run counter and execution dates; it may be disabled, notably on servers. **Amcache** and **ShimCache** record information on executables the system has encountered, without their presence being enough to establish execution."
+          },
+          {
+            "t": "def",
+            "term": "Artefact",
+            "text": "a trace left by the system or an application, interpreted according to the conditions under which it is produced."
+          },
+          {
+            "t": "p",
+            "text": "Interpretation depends on the Windows version and configuration. Before writing “the program was executed”, look for two independent traces, for example a Prefetch file and a process creation event. Event 4688 only exists if the matching audit is enabled, and the command line requires an extra setting; Sysmon, if deployed, records these creations in more detail."
+          }
+        ]
+      },
+      {
+        "id": "persistance-emplacements",
+        "title": "Persistence locations to check",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "An attacker wants to survive a reboot. The most common locations are the `Run` and `RunOnce` registry keys, services, scheduled tasks, the startup folder and WMI subscriptions. None is suspicious in itself: most serve legitimate software."
+          },
+          {
+            "t": "p",
+            "text": "What draws attention is the combination: a user-writable path, a name imitating a system component, a creation date close to the incident, no signature, an unknown publisher. Compare with a reference workstation of the same build, which removes noise quickly."
+          },
+          {
+            "t": "code",
+            "lang": "powershell",
+            "code": "Get-ScheduledTask | Where-Object State -ne 'Disabled' | Select-Object TaskPath, TaskName\nGet-CimInstance Win32_Service | Where-Object PathName -notmatch 'System32' | Select-Object Name, PathName, StartMode\nGet-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Run'"
+          },
+          {
+            "t": "p",
+            "text": "Run these commands on a test machine or as part of a decided collection: any action on the examined system changes traces and must be recorded."
+          }
+        ]
+      },
+      {
+        "id": "anti-forensique",
+        "title": "Erased traces, clocks and traps",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The absence of a trace is ambiguous information. A cleared security log produces event 1102, but logs may also have been overwritten by rotation, or never configured. Check the oldest available entry before stating that nothing happened."
+          },
+          {
+            "t": "p",
+            "text": "NTFS timestamps can be altered by a tool. A file whose creation date looks very old while it appears in a recent folder deserves a comparison between the `$STANDARD_INFORMATION` and `$FILE_NAME` attributes of the file table, without concluding from that gap alone, since normal operations produce it too."
+          },
+          {
+            "t": "callout",
+            "kind": "key",
+            "title": "Method",
+            "text": "convert all times to UTC, note the machine’s clock drift, and keep for every timeline line the artefact that justifies it."
+          }
+        ]
       }
     ],
     "useCases": [

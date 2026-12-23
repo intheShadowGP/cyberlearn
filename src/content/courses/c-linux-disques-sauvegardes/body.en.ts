@@ -249,6 +249,88 @@ const content: Omit<CourseBody, 'questions'> = {
             "text": "Also monitor silent failure: a scheduled job that stops running sends no error. Alert on the **absence** of a recent backup, not only on a failure message."
           }
         ]
+      },
+      {
+        "id": "objectifs",
+        "title": "Turning a need into objectives: RPO, RTO and retention",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A backup strategy starts with two questions asked to the business, before any tool choice. How much work can be lost? That is the **RPO**, which sets the copy frequency. How fast must the service come back? That is the **RTO**, which sets the media, method and level of preparation."
+          },
+          {
+            "t": "def",
+            "term": "RPO",
+            "text": "maximum acceptable data loss, expressed as a duration before the incident."
+          },
+          {
+            "t": "def",
+            "term": "RTO",
+            "text": "maximum acceptable delay to restore the service after the incident."
+          },
+          {
+            "t": "p",
+            "text": "**Retention** answers another question: how far back must we be able to go? Silent corruption or an intrusion discovered late may have contaminated every recent copy. So keep daily, then weekly, then monthly copies, taking into account cost and the retention periods allowed for personal data."
+          },
+          {
+            "t": "example",
+            "title": "Worked example",
+            "blocks": [
+              {
+                "t": "p",
+                "text": "A 200 GB database restored at 100 MB/s needs about 34 minutes of transfer, to which system preparation, log replay and checks are added. If the RTO is one hour, the margin is small: only a timed test can tell."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "coherence",
+        "title": "Getting consistent copies",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Copying files while an application modifies them can produce an unusable backup: a database writes into several files that must match the same instant. The solution is to use the application’s own backup tool, or to quiesce its state before taking a snapshot."
+          },
+          {
+            "t": "code",
+            "lang": "bash",
+            "code": "pg_dump --format=custom --file=/srv/dumps/app.dump app     # export cohérent d'une base PostgreSQL\npg_restore --list /srv/dumps/app.dump | head               # le fichier est-il lisible ?\nsha256sum /srv/dumps/app.dump > /srv/dumps/app.dump.sha256 # empreinte à vérifier après transfert"
+          },
+          {
+            "t": "p",
+            "text": "An LVM snapshot is taken in a fraction of a second, but it lives on the same disk as the original: it helps make a consistent copy, it is not a backup. It also consumes space as the origin volume changes, and becomes invalid if it fills up. Delete it once the copy is done."
+          },
+          {
+            "t": "callout",
+            "kind": "warn",
+            "title": "Do not forget configuration",
+            "text": "without the `/etc` files, the package list, scheduled tasks and required keys, intact data may stay unusable for hours."
+          }
+        ]
+      },
+      {
+        "id": "cles-menaces",
+        "title": "Protecting copies from the attacker and from yourself",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A backup concentrates all the data: stolen in clear, it amounts to a full compromise. So **encrypt** it, but the key then becomes a single point of loss. At least one copy of it must exist outside the backed-up system, with access known to more than one person."
+          },
+          {
+            "t": "p",
+            "text": "The other threat is deletion. If the backed-up server has the right to erase its copies, so does an attacker controlling it. Prefer a backup server that **pulls** the data, an append-only repository, time-locked storage or an unplugged medium. Backup administration accounts are separate and protected by a second factor."
+          },
+          {
+            "t": "list",
+            "items": [
+              "One copy on a different medium.",
+              "One copy off site.",
+              "One copy nobody can modify during the retention period.",
+              "An alert when a backup fails, and also when its size drops sharply."
+            ]
+          }
+        ]
       }
     ],
     "useCases": [
