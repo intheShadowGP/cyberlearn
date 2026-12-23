@@ -11,8 +11,8 @@
 | Disciplines avec au moins un cours | 19 |
 | Sujets cartographiés | 466 |
 | Sujets abordés dans au moins un cours (déclaratif) | 466 |
-| Cours complets | 118 |
-| Questions de cours (avec correction) | 4849 |
+| Cours complets | 119 |
+| Questions de cours (avec correction) | 4890 |
 | Laboratoires | 43 |
 | Parcours | 13 |
 | Évaluations transversales, examens blancs et finaux | 38 |
@@ -32,7 +32,7 @@
 | H. Sécurité offensive et pentest | 6 | 1, 2, 3, 4 | 34 / 34 |
 | I. Défense et SOC | 6 | 1, 2, 3, 4 | 26 / 26 |
 | J. Forensique numérique | 6 | 1, 2, 3, 4 | 17 / 17 |
-| K. Malware et reverse engineering | 4 | 1, 2, 3, 4 | 22 / 22 |
+| K. Malware et reverse engineering | 5 | 1, 2, 3, 4 | 22 / 22 |
 | L. Sécurité Cloud | 9 | 1, 2, 3, 4 | 31 / 31 |
 | M. Gouvernance et conformité | 8 | 1, 2, 3, 4 | 28 / 28 |
 | N. Sécurité industrielle et IoT | 5 | 1, 2, 3, 4 | 21 / 21 |
@@ -106,6 +106,7 @@
 | Forensique avancée : pilotage d’investigation, cloud, supports flash et expertise (`j-forensique-avancee`) | J | 4 · Expert | 150 min | 6 | 40 | 3 | 5 |
 | Logiciels malveillants : initiation aux familles, aux infections et aux bons réflexes (`k-malware-initiation`) | K | 1 · Débutant | 90 min | 8 | 44 | 3 | 4 |
 | Malwares : typologie, analyse statique, dynamique et règles YARA (`k-malware-analyse`) | K | 2 · Intermédiaire | 115 min | 9 | 43 | 3 | 4 |
+| Se préparer aux rançongiciels (`k-rancongiciel-preparation`) | K | 2 · Intermédiaire | 70 min | 6 | 41 | 2 | 4 |
 | Rétro-ingénierie défensive : binaires, désassemblage, débogage et outils (`k-retro-ingenierie-defensive`) | K | 3 · Avancé | 135 min | 7 | 40 | 3 | 5 |
 | Menaces avancées : campagnes, rançongiciels, chaîne d’approvisionnement et analyse à grande échelle (`k-malware-avance`) | K | 4 · Expert | 150 min | 6 | 40 | 3 | 5 |
 | Le cloud pour débutants : comprendre, utiliser et protéger (`l-cloud-initiation`) | L | 1 · Débutant | 90 min | 8 | 43 | 3 | 3 |

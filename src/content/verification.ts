@@ -139,6 +139,7 @@ export const VERIFICATION: Record<string, VerificationSheet> = {
   'g-erreurs-journalisation-sures': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["CWE-209","CWE-117","Python 3"], evolving: ["Options de débogage et d’erreurs des cadres web"] },
   'i-reponse-hameconnage': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["RFC 7489","RFC 8601","MITRE ATT&CK (T1566)"], evolving: ["Fonctions de retrait de messages et de révocation de sessions selon la messagerie"] },
   'j-forensique-windows': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["RFC 3227","NIST SP 800-86"], evolving: ["Comportement de Prefetch, Amcache et Shimcache selon la version de Windows"] },
+  'k-rancongiciel-preparation': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["NIST SP 800-61 Rev. 3","MITRE ATT&CK (T1486)"], evolving: ["Méthodes des groupes actifs et obligations légales de notification"] },
 };
 
 /** Fiche dans la langue demandée : les textes anglais remplacent les français quand ils existent. */

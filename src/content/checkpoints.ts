@@ -515,6 +515,14 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
     'chaine-attaque': ['kmi-q14'],
     'apres-incident': ['kmi-q42', 'kmi-q37'],
   },
+  'k-rancongiciel-preparation': {
+    'deroule': ['k-ransom-q1', 'k-ransom-q4'],
+    'prevenir': ['k-ransom-q6', 'k-ransom-q7'],
+    'sauvegarder': ['k-ransom-q10', 'k-ransom-q12'],
+    'detecter': ['k-ransom-q17', 'k-ransom-q16'],
+    'reagir': ['k-ransom-q27', 'k-ransom-q20'],
+    'prioriser': ['k-ransom-q32', 'k-ransom-q34'],
+  },
   'k-retro-ingenierie-defensive': {
     'binaires': ['rid-q3', 'rid-q2'],
     'desassemblage': ['rid-q5', 'rid-q6'],

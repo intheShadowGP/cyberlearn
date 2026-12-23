@@ -7,15 +7,15 @@
 
 | Mesure | Valeur |
 | --- | --- |
-| Cours | 118 |
-| Mots de leçon, médiane (FR) | 1747 |
+| Cours | 119 |
+| Mots de leçon, médiane (FR) | 1746 |
 | Mots de leçon, minimum / maximum (FR) | 1001 / 2613 |
-| Cours de moins de 1 500 mots (FR) | 12 |
+| Cours de moins de 1 500 mots (FR) | 13 |
 | Rapport mots EN / FR, minimum – maximum | 0.79 – 0.94 |
 | Cours avec au moins un exercice lié à un laboratoire | 36 |
 | Cours sans aucune ressource externe HTTPS | 0 |
 | Questions à choix avec « pourquoi c’est faux » (moyenne des cours) | 100 % |
-| Explications de mauvaises réponses creuses (« Sans rapport. », « Ce n’est pas son rôle. »), sur le total (FR) | 0 sur 8312 |
+| Explications de mauvaises réponses creuses (« Sans rapport. », « Ce n’est pas son rôle. »), sur le total (FR) | 0 sur 8386 |
 | Paires de questions quasi identiques entre cours (similarité ≥ 0,5) | 22 |
 
 ## Par cours
@@ -82,6 +82,7 @@
 | `j-forensique-avancee` | J | 4 | 6 | 1896 | 1690 | 3 | 0 | 5 | 5 | 40 | U21 VF6 C5 M6 O2 | 100 % | 6 |
 | `k-malware-initiation` | K | 1 | 8 | 1633 | 1416 | 3 | 1 | 4 | 4 | 44 | U24 VF7 C6 M5 O2 | 100 % | 6 |
 | `k-malware-analyse` | K | 2 | 9 | 1726 | 1526 | 3 | 1 | 4 | 4 | 43 | U22 VF7 C6 M6 O2 | 100 % | 6 |
+| `k-rancongiciel-preparation` | K | 2 | 6 | 1002 | 864 | 2 | 0 | 4 | 4 | 41 | U22 M4 VF10 C3 O2 | 100 % | 5 |
 | `k-retro-ingenierie-defensive` | K | 3 | 7 | 1905 | 1695 | 3 | 0 | 5 | 5 | 40 | U20 VF7 M6 C5 O2 | 100 % | 6 |
 | `k-malware-avance` | K | 4 | 6 | 1724 | 1500 | 3 | 0 | 5 | 5 | 40 | U20 VF7 C5 M6 O2 | 100 % | 6 |
 | `l-cloud-initiation` | L | 1 | 8 | 1829 | 1595 | 3 | 1 | 3 | 3 | 43 | U22 VF7 C6 M6 O2 | 100 % | 6 |
