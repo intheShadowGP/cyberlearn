@@ -377,7 +377,7 @@ export const corrections: CourseCorrections = {
     },
     "ad-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "Elle signale un écart d’horloge trop grand : Kerberos exige des heures synchronisées entre les machines."
     }
   },

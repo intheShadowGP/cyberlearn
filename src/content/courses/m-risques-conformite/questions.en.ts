@@ -916,7 +916,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "To remove the need for periodic review"
+        "text": "To remove for good the need for any periodic review of the controls"
       },
       {
         "id": "d",

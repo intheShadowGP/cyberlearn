@@ -53,7 +53,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Speed, cost, color"
+        "text": "Traceability, profitability, simplicity"
       }
     ]
   },
@@ -935,7 +935,7 @@ export const questions: Question[] = [
   },
   {
     "id": "mgi-q45",
-    "prompt": "It is better to say nothing to avoid trouble.",
+    "prompt": "This click should be reported without delay.",
     "skills": [
       "m-ini-incident"
     ],

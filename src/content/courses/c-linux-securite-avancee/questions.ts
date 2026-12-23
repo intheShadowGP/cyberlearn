@@ -841,7 +841,7 @@ export const questions: Question[] = [
   },
   {
     "id": "lsec-q42",
-    "prompt": "Redémarrer immédiatement est le meilleur moyen de préserver les traces.",
+    "prompt": "Il faut collecter les données volatiles avant tout redémarrage.",
     "skills": [
       "c-investigation-live"
     ],

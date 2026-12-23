@@ -30,7 +30,7 @@ export const corrections: CourseCorrections = {
       "explanation": "Un assistant relié à des outils (messagerie, fichiers, paiements) peut être poussé par une instruction détournée à agir hors de son périmètre : le test vérifie que les droits et les validations tiennent.",
       "whyWrong": {
         "d": "La vitesse relève des performances, pas de l’abus d’outils.",
-        "b": "L’apparence de l’interface n’a aucun lien avec les droits des outils.",
+        "b": "La qualité d’un résumé ne teste aucune action.",
         "a": "Le nombre de langues n’a aucun lien avec ce test."
       }
     },

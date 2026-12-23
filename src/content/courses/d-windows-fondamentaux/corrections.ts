@@ -376,7 +376,7 @@ export const corrections: CourseCorrections = {
     },
     "dwf-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "L’antivirus ne corrige pas les failles : sans mises à jour, elles restent exploitables depuis des mois."
     }
   },

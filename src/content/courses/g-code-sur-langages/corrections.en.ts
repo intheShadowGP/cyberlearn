@@ -390,7 +390,7 @@ export const corrections: CourseCorrections = {
     },
     "code-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "It reveals the database, paths and code: show a neutral message and keep the detail in the logs."
     }
   },

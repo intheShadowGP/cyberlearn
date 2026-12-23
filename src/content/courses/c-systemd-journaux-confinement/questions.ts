@@ -808,7 +808,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Pour accélérer le démarrage du service au lancement du système"
+        "text": "Pour accélérer le démarrage du service et de ses processus au lancement complet du système"
       },
       {
         "id": "c",

@@ -377,7 +377,7 @@ export const corrections: CourseCorrections = {
     },
     "pvw-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "WEP se casse en quelques minutes : utilisez WPA3, ou à défaut WPA2 avec AES et une authentification solide."
     }
   },

@@ -261,11 +261,11 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "The number of pages of documentation"
+        "text": "The ingress controller exposing the services"
       },
       {
         "id": "c",
-        "text": "The colour chosen for the web administration interface"
+        "text": "The kubectl version the administrator uses"
       },
       {
         "id": "d",
@@ -419,11 +419,11 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "The total number of employees of the vendor"
+        "text": "The processor usage of every pod"
       },
       {
         "id": "b",
-        "text": "The data centre temperature"
+        "text": "The content of network traffic between pods"
       },
       {
         "id": "c",
@@ -886,7 +886,7 @@ export const questions: Question[] = [
   },
   {
     "id": "k8a-q42",
-    "prompt": "By default, pods in this namespace cannot be reached by others.",
+    "prompt": "As long as no policy exists, these pods accept traffic from others.",
     "skills": [
       "k8-reseau"
     ],

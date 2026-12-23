@@ -871,7 +871,7 @@ export const questions: Question[] = [
   },
   {
     "id": "fwf-q42",
-    "prompt": "Masquer ce bouton empêche un utilisateur ordinaire de supprimer un compte.",
+    "prompt": "Le serveur doit vérifier les droits même si le bouton est masqué.",
     "skills": [
       "f-base-acces"
     ],

@@ -428,7 +428,7 @@ export const corrections: CourseCorrections = {
     },
     "cl-q46": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "In IaaS the customer manages the guest system, so patching it is the customer’s own duty."
     }
   },

@@ -391,7 +391,7 @@ export const corrections: CourseCorrections = {
     },
     "exec-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "C’est un accès mémoire invalide : un simple bogue suffit à le provoquer, il faut analyser avant de conclure."
     }
   },

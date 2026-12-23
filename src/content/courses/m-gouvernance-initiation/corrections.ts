@@ -19,7 +19,7 @@ export const corrections: CourseCorrections = {
       "correct": "a",
       "explanation": "La confidentialité réserve l’information aux personnes autorisées, l’intégrité garantit qu’elle n’est pas altérée, la disponibilité qu’elle est accessible quand il le faut.",
       "whyWrong": {
-        "d": "Ce ne sont pas des objectifs de sécurité.",
+        "d": "La rentabilité et la simplicité ne sont pas des objectifs de sécurité.",
         "b": "Ce sont des outils, pas des objectifs.",
         "c": "Ce ne sont pas les trois objectifs."
       }
@@ -415,7 +415,7 @@ export const corrections: CourseCorrections = {
     },
     "mgi-q45": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "Signaler vite permet de changer le mot de passe et de bloquer l’accès avant tout dégât."
     }
   },

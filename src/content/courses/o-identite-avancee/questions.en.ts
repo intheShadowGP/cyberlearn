@@ -856,11 +856,11 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "The color of the theme chosen in the application"
+        "text": "Opening an everyday application of low sensitivity"
       },
       {
         "id": "d",
-        "text": "The fact that the user has a long account name"
+        "text": "A sign-in from the usual managed device in office hours"
       }
     ]
   },
@@ -902,7 +902,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "It is never monitored in order to avoid false alerts"
+        "text": "It is never monitored or logged, in order to avoid setting off any false alerts"
       },
       {
         "id": "b",

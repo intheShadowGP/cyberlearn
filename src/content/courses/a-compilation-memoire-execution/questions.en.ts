@@ -806,7 +806,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "chmod"
+        "text": "chmod +x"
       },
       {
         "id": "b",
@@ -906,7 +906,7 @@ export const questions: Question[] = [
   },
   {
     "id": "exec-q42",
-    "prompt": "This message proves that an attack is under way.",
+    "prompt": "On its own, this message does not prove that an attack is under way.",
     "skills": [
       "a-mem"
     ],

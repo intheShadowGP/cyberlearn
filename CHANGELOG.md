@@ -8,6 +8,9 @@ Historique synthétique des versions et des évolutions importantes. Le détail 
 - Ces questions sont **écartées du tirage noté** du cours ; il reste toujours au moins deux fois la taille du tirage.
 - **Auto-test des définitions** : un bouton les masque, chacune se révèle à la demande.
 - La correspondance est proposée par `npm run checkpoints` (rapprochement lexical) dans `src/content/checkpoints.ts`. Elle n'a été relue que sur un échantillon de cours.
+- **15 nouveaux cours** (FR et EN), rattachés aux parcours : 121 cours, 5 182 questions. Leur contenu n’a pas été relu par un tiers.
+- **212 mises en situation** ajoutées aux 106 cours existants (deux par cours) : un extrait de journal, de configuration ou de commande à interpréter.
+- **Réponses moins devinables** : des mauvaises réponses ont été allongées ou remplacées dans 182 questions dont la bonne réponse se reconnaissait à sa longueur.
 
 ## Non publié — ergonomie et moteur AI Lab 2.1.0
 

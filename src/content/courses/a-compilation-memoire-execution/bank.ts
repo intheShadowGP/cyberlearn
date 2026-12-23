@@ -133,7 +133,7 @@ export const bank: BankItem[] = [
   { id: 'exec-q36', t: 'truefalse', d: 2, s: ['a-obs'], p: 'Un programme « packé » (compressé ou chiffré par un packer) présente souvent peu de chaînes lisibles et une entropie élevée.', v: true,
     e: 'Les données compressées ou chiffrées ressemblent à du hasard : entropie proche du maximum, très peu de texte lisible. C’est un indice classique de binaire empaqueté, à confirmer.' },
   { id: 'exec-q37', t: 'single', d: 2, s: ['a-obs'], p: 'Quel outil Linux trace les appels système effectués par un processus ?',
-    o: ['strace', 'ping', 'tar', 'chmod'],
+    o: ['strace', 'ping', 'tar', 'chmod +x'],
     e: '`strace` affiche chaque appel système avec ses arguments et son résultat : fichiers ouverts, connexions réseau, processus lancés. C’est l’équivalent d’un « film » des interactions du programme avec le noyau.',
     w: { 1: '`ping` teste la joignabilité réseau.', 2: '`tar` archive des fichiers.', 3: '`chmod` modifie des permissions.' } },
   { id: 'exec-q38', t: 'short', d: 2, s: ['a-obs', 'a-fmt'], p: 'Comment appelle-t-on les premiers octets qui indiquent le format d’un fichier (par exemple MZ ou 7F ELF) ? (deux mots)', a: ['nombre magique', 'nombres magiques', 'magic number', 'signature de fichier'],
@@ -147,5 +147,5 @@ export const bank: BankItem[] = [
     c: ['Commence par des vérifications sans exécution (type, empreinte, chaînes).', 'Place l’exécution dans un environnement isolé et restaurable.', 'Cite ce que l’on cherche : capacités, persistance, communications, indicateurs.'],
     e: 'L’analyse progresse du plus sûr (sans exécuter) au plus informatif (exécution contrôlée).' },
   {"id":"exec-q41","t":"single","d":2,"s":["a-fmt"],"p":"Que déduire de ce résultat avant toute exécution ?","ctx":{"lang":"text","code":"$ file inconnu\ninconnu: ELF 64-bit LSB executable, x86-64, statically linked, stripped"},"o":["Un binaire Linux autonome, sans symboles","Un script interprété lisible en clair","Un programme Windows dépendant de DLL","Un fichier sûr puisqu’il est statique"],"w":{"1":"Un script serait décrit comme un fichier texte.","2":"Le format ELF n’est pas celui de Windows.","3":"L’édition de liens ne dit rien de l’intention."},"e":"ELF indique Linux, « statically linked » aucune bibliothèque externe et « stripped » des symboles retirés."},
-  {"id":"exec-q42","t":"truefalse","d":2,"s":["a-mem"],"p":"Ce message prouve qu’une attaque est en cours.","ctx":{"lang":"text","code":"Segmentation fault (core dumped)"},"v":false,"e":"C’est un accès mémoire invalide : un simple bogue suffit à le provoquer, il faut analyser avant de conclure."},
+  {"id":"exec-q42","t":"truefalse","d":2,"s":["a-mem"],"p":"Ce message, à lui seul, ne suffit pas à prouver qu’une attaque est en cours.","ctx":{"lang":"text","code":"Segmentation fault (core dumped)"},"v":true,"e":"C’est un accès mémoire invalide : un simple bogue suffit à le provoquer, il faut analyser avant de conclure."},
 ];

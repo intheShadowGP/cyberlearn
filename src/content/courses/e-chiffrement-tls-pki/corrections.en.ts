@@ -383,7 +383,7 @@ export const corrections: CourseCorrections = {
     },
     "crypt-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "The authority is not trusted: the connection may be intercepted, so type nothing and check."
     }
   },

@@ -133,7 +133,7 @@ export const bank: BankItem[] = [
   { id: 'exec-q36', t: 'truefalse', d: 2, s: ['a-obs'], p: 'A “packed” program (compressed or encrypted by a packer) often shows few readable strings and a high entropy.', v: true,
     e: 'Compressed or encrypted data looks like random data: entropy close to the maximum, very little readable text. It is a classic clue of a packed binary, to be confirmed.' },
   { id: 'exec-q37', t: 'single', d: 2, s: ['a-obs'], p: 'Which Linux tool traces the system calls made by a process?',
-    o: ['strace', 'ping', 'tar', 'chmod'],
+    o: ['strace', 'ping', 'tar', 'chmod +x'],
     e: '`strace` displays each system call with its arguments and result: opened files, network connections, started processes. It is the equivalent of a “film” of the program’s interactions with the kernel.',
     w: { 1: '`ping` tests network reachability.', 2: '`tar` archives files.', 3: '`chmod` changes permissions.' } },
   { id: 'exec-q38', t: 'short', d: 2, s: ['a-obs', 'a-fmt'], p: 'What do you call the first bytes that indicate a file’s format (for example MZ or 7F ELF)? (two words)', a: ['magic number', 'magic numbers', 'file signature'],
@@ -147,5 +147,5 @@ export const bank: BankItem[] = [
     c: ['Starts with checks that do not run the program (type, hash, strings).', 'Places execution in an isolated, restorable environment.', 'Names what is sought: capabilities, persistence, communications, indicators.'],
     e: 'Analysis progresses from the safest (without running) to the most informative (controlled execution).' },
   {"id":"exec-q41","t":"single","d":2,"s":["a-fmt"],"p":"What can you deduce from this output before running anything?","ctx":{"lang":"text","code":"$ file unknown\nunknown: ELF 64-bit LSB executable, x86-64, statically linked, stripped"},"o":["A self-contained Linux binary without symbols","An interpreted script readable as plain text","A Windows program that depends on DLLs","A safe file since it is statically linked"],"w":{"1":"A script would be reported as a text file.","2":"The ELF format is not the Windows one.","3":"Linking says nothing about its intent."},"e":"ELF means Linux, static linking means no external library, and stripped means symbols were removed."},
-  {"id":"exec-q42","t":"truefalse","d":2,"s":["a-mem"],"p":"This message proves that an attack is under way.","ctx":{"lang":"text","code":"Segmentation fault (core dumped)"},"v":false,"e":"It is an invalid memory access: an ordinary bug is enough to cause it, so analyse before concluding."},
+  {"id":"exec-q42","t":"truefalse","d":2,"s":["a-mem"],"p":"On its own, this message does not prove that an attack is under way.","ctx":{"lang":"text","code":"Segmentation fault (core dumped)"},"v":true,"e":"It is an invalid memory access: an ordinary bug is enough to cause it, so analyse before concluding."},
 ];

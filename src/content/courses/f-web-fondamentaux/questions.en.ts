@@ -871,7 +871,7 @@ export const questions: Question[] = [
   },
   {
     "id": "fwf-q42",
-    "prompt": "Hiding this button stops an ordinary user from deleting an account.",
+    "prompt": "The server must check rights even though the button is hidden.",
     "skills": [
       "f-base-acces"
     ],

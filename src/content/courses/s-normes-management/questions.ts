@@ -134,7 +134,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Un mois, sans suivi"
+        "text": "Un mois, sans aucun suivi"
       }
     ]
   },

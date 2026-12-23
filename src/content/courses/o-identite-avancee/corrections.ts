@@ -382,8 +382,8 @@ export const corrections: CourseCorrections = {
       "correct": "a",
       "explanation": "L’accès conditionnel évalue le contexte (appareil, lieu, risque de la session, sensibilité de la ressource) et adapte l’exigence : autoriser, renforcer le facteur ou refuser.",
       "whyWrong": {
-        "d": "La longueur d’un nom de compte n’est pas un signal de risque.",
-        "c": "Le thème n’a aucun rapport avec le risque.",
+        "d": "Ce contexte habituel ne justifie pas d’exiger davantage.",
+        "c": "Une application peu sensible appelle rarement une exigence de plus.",
         "b": "La force du mot de passe ne décrit pas le contexte de la connexion."
       }
     },

@@ -382,7 +382,7 @@ export const corrections: CourseCorrections = {
     },
     "cvi-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "The fe80::/10 prefix marks a link-local address, which is never routed beyond its link."
     }
   },

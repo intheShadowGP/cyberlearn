@@ -383,7 +383,7 @@ export const corrections: CourseCorrections = {
     },
     "crypt-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "L’autorité n’est pas reconnue : la connexion pourrait être interceptée, ne saisissez rien et vérifiez."
     }
   },

@@ -872,7 +872,7 @@ export const questions: Question[] = [
     "id": "mzt-q42",
     "prompt": "Une enclave protège aussi contre les erreurs de logique du programme qu’elle exécute.",
     "skills": [
-      "p-pqc"
+      "p-menaces-hw"
     ],
     "difficulty": 2,
     "context": {

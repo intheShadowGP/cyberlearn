@@ -387,7 +387,7 @@ export const corrections: CourseCorrections = {
     },
     "virt-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "« latest » désigne une version qui change : épinglez une version précise ou une empreinte."
     }
   },

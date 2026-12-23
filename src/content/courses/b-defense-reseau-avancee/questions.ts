@@ -837,7 +837,7 @@ export const questions: Question[] = [
   },
   {
     "id": "bdef-q42",
-    "prompt": "Cette ligne de configuration est acceptable sur un équipement de production.",
+    "prompt": "Cette ligne laisse modifier l’équipement avec une communauté largement connue.",
     "skills": [
       "b-durcissement-equipements"
     ],

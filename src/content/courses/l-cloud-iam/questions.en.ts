@@ -967,7 +967,7 @@ export const questions: Question[] = [
   },
   {
     "id": "cl-q46",
-    "prompt": "Updating the operating system is the cloud provider’s job.",
+    "prompt": "Updating this system is the customer’s responsibility.",
     "skills": [
       "l-shared"
     ],

@@ -396,7 +396,7 @@ export const corrections: CourseCorrections = {
     },
     "ida-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "Untested, it may be silent by mistake: replay the behaviour and check that it really fires."
     }
   },

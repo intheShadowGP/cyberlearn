@@ -964,7 +964,7 @@ export const questions: Question[] = [
   },
   {
     "id": "isi-q46",
-    "prompt": "Cette durée suffit pour enquêter sur la plupart des incidents.",
+    "prompt": "Cette durée de conservation risque d’être trop courte pour une enquête.",
     "skills": [
       "i-ini-journaux"
     ],

@@ -60,7 +60,7 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
   },
   'b-defense-reseau-avancee': {
     'deni-service': ['bdef-q3', 'bdef-q1'],
-    'plan-controle': ['bdef-q9', 'bdef-q42'],
+    'plan-controle': ['bdef-q9', 'bdef-q8'],
     'visibilite': ['bdef-q15', 'bdef-q17'],
     'detection': ['bdef-q25', 'bdef-q22'],
     'segmentation': ['bdef-q29', 'bdef-q31'],
@@ -517,7 +517,7 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
   'k-malware-avance': {
     'campagnes': ['kma-q3', 'kma-q1'],
     'rancongiciel': ['kma-q9', 'kma-q10'],
-    'chaine': ['kma-q17', 'kma-q43'],
+    'chaine': ['kma-q17', 'kma-q16'],
     'memoire': ['kma-q22', 'kma-q21'],
     'echelle': ['kma-q28'],
     'ethique': ['kma-q36', 'kma-q35'],
@@ -949,7 +949,7 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
     'exigences': ['aia-q13'],
     'transparence-gpai': ['aia-q9', 'aia-q15'],
     'gouvernance-sanctions': ['aia-q32'],
-    'plan': ['aia-q29'],
+    'plan': ['aia-q42', 'aia-q29'],
   },
   's-ai-act-haut-risque-dossier': {
     'cadrage-calendrier': ['ahr-q1', 'ahr-q6'],

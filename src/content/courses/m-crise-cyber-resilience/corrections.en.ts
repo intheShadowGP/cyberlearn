@@ -390,7 +390,7 @@ export const corrections: CourseCorrections = {
     },
     "cri-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "The attacker may read the decisions: switch to a backup channel prepared in advance."
     }
   },

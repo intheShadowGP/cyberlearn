@@ -388,7 +388,7 @@ export const corrections: CourseCorrections = {
     },
     "jfm-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "Il peut avoir été effacé ou désactivé : l’absence est elle-même un indice à recouper avec d’autres sources."
     }
   },

@@ -391,7 +391,7 @@ export const corrections: CourseCorrections = {
     },
     "lsec-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "A reboot wipes memory, processes and connections: collect the volatile evidence first of all."
     }
   },

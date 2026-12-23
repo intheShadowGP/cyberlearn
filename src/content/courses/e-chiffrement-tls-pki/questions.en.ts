@@ -805,7 +805,7 @@ export const questions: Question[] = [
   },
   {
     "id": "crypt-q42",
-    "prompt": "It is safe to bypass this warning on a banking website.",
+    "prompt": "It is better to type nothing until this warning is explained.",
     "skills": [
       "e-pki-tls"
     ],

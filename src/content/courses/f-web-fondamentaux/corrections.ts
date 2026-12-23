@@ -386,7 +386,7 @@ export const corrections: CourseCorrections = {
     },
     "fwf-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "La requête peut être envoyée sans le bouton : le serveur doit vérifier les droits à chaque appel."
     }
   },

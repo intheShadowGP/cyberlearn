@@ -169,7 +169,7 @@ export const corrections: CourseCorrections = {
       "correct": "c",
       "explanation": "It is spotted by cross-checking the inventory and dependencies, including common subcontractors.",
       "whyWrong": {
-        "d": "The number of paper suppliers is not a concentration risk.",
+        "d": "That is the supplier’s dependency, not our concentration.",
         "a": "A supplier’s hours do not define concentration.",
         "b": "A contract’s languages do not define concentration."
       }

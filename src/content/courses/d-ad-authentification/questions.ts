@@ -830,7 +830,7 @@ export const questions: Question[] = [
   },
   {
     "id": "ad-q42",
-    "prompt": "Cette erreur vient d’un mot de passe incorrect.",
+    "prompt": "Cette erreur invite à vérifier la synchronisation des horloges.",
     "skills": [
       "d-kerberos"
     ],

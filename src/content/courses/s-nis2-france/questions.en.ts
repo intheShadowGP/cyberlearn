@@ -886,7 +886,7 @@ export const questions: Question[] = [
   },
   {
     "id": "nis-q42",
-    "prompt": "This position is compatible with NIS2.",
+    "prompt": "Management has to be involved, beyond the IT department alone.",
     "skills": [
       "ni-gouv"
     ],

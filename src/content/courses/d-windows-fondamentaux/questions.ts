@@ -747,7 +747,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "À chiffrer les fichiers de l’utilisateur avec la clé du TPM"
+        "text": "À chiffrer automatiquement tous les fichiers personnels de l’utilisateur avec la clé du TPM"
       }
     ]
   },
@@ -821,7 +821,7 @@ export const questions: Question[] = [
   },
   {
     "id": "dwf-q42",
-    "prompt": "Ce poste est correctement protégé grâce à l’antivirus.",
+    "prompt": "Ce poste reste exposé malgré la présence de l’antivirus.",
     "skills": [
       "d-base-protections"
     ],

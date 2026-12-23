@@ -856,11 +856,11 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "La couleur du thème choisi dans l’application"
+        "text": "L’ouverture d’une application du quotidien peu sensible"
       },
       {
         "id": "d",
-        "text": "Le fait que l’utilisateur possède un nom de compte particulièrement long"
+        "text": "Une connexion depuis l’appareil géré habituel en journée"
       }
     ]
   },
@@ -902,7 +902,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Il n’est jamais surveillé afin d’éviter les fausses alertes"
+        "text": "Il n’est jamais surveillé ni journalisé, afin d’éviter de déclencher de fausses alertes"
       },
       {
         "id": "b",

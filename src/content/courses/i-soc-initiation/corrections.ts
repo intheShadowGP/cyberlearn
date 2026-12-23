@@ -431,7 +431,7 @@ export const corrections: CourseCorrections = {
     },
     "isi-q46": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "Une intrusion est souvent découverte des semaines plus tard : conservez les journaux bien plus longtemps."
     }
   },

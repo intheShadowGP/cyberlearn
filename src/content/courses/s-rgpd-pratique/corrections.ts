@@ -391,7 +391,7 @@ export const corrections: CourseCorrections = {
     },
     "rgp-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "La réponse est due en un mois, prolongeable dans certains cas à condition d’en informer la personne."
     }
   },

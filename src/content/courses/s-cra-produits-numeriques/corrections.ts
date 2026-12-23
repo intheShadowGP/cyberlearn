@@ -201,7 +201,7 @@ export const corrections: CourseCorrections = {
       "whyWrong": {
         "a": "Elle n’interdit pas la vente de logiciels.",
         "c": "Elle élargit la responsabilité plutôt qu’elle ne la supprime.",
-        "b": "Elle ne se limite pas à un secteur automobile."
+        "b": "La directive inclut explicitement les logiciels."
       }
     },
     "cra-q21": {
@@ -388,7 +388,7 @@ export const corrections: CourseCorrections = {
     },
     "cra-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "Le CRA attend une configuration sûre par défaut : un identifiant commun et faible s’y oppose."
     }
   },

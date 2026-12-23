@@ -877,7 +877,7 @@ export const questions: Question[] = [
   },
   {
     "id": "jfm-q42",
-    "prompt": "An empty history proves nobody typed any command.",
+    "prompt": "An empty history should be checked against other sources.",
     "skills": [
       "j-integrite-linux"
     ],

@@ -838,7 +838,7 @@ export const questions: Question[] = [
   },
   {
     "id": "acc-q42",
-    "prompt": "This session cookie is properly protected.",
+    "prompt": "This session cookie lacks protective attributes.",
     "skills": [
       "f-session"
     ],

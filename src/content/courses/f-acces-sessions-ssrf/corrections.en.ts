@@ -388,7 +388,7 @@ export const corrections: CourseCorrections = {
     },
     "acc-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "Secure, HttpOnly and SameSite are missing: it may travel in clear or be read by injected script."
     }
   },

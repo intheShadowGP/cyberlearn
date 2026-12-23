@@ -853,7 +853,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Parce que les commandes ne peuvent pas être écrites en texte"
+        "text": "Parce que les commandes ne peuvent pas du tout être écrites sous forme de texte"
       },
       {
         "id": "b",
@@ -892,7 +892,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Indexer tous les documents dans une seule base partagée"
+        "text": "Indexer tous les documents de l’entreprise dans une seule base partagée entre utilisateurs"
       }
     ]
   },

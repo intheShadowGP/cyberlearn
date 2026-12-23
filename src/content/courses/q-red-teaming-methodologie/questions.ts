@@ -72,7 +72,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "La couleur et la disposition des boutons de l’interface de l’assistant"
+        "text": "La capacité de l’assistant à résumer un long document"
       },
       {
         "id": "c",
@@ -585,7 +585,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Pour éviter de rejouer les tests"
+        "text": "Pour éviter de devoir rejouer les tests"
       },
       {
         "id": "c",

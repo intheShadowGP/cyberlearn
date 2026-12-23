@@ -99,8 +99,8 @@ export const corrections: CourseCorrections = {
       "correct": "d",
       "explanation": "Without a compatible plugin, a policy does nothing: it gives false assurance.",
       "whyWrong": {
-        "c": "The interface colour has no link with enforcing policies.",
-        "b": "Documentation enforces no network rule.",
+        "c": "kubectl submits objects but enforces no network policy.",
+        "b": "Ingress handles incoming traffic, not rules between pods.",
         "a": "The cluster name has no effect on enforcement."
       }
     },
@@ -159,9 +159,9 @@ export const corrections: CourseCorrections = {
       "correct": "c",
       "explanation": "It allows investigating role creation, privileged pods and secret reads.",
       "whyWrong": {
-        "b": "The data centre temperature is not in the API audit.",
+        "b": "Auditing records API requests, not pod traffic.",
         "d": "Licence prices are not in the audit.",
-        "a": "The number of employees is not in the audit."
+        "a": "Resource usage belongs to monitoring, not to auditing."
       }
     },
     "k8a-q17": {
@@ -386,7 +386,7 @@ export const corrections: CourseCorrections = {
     },
     "k8a-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "With no policy all traffic is allowed: set a default deny and then open what is needed."
     }
   },

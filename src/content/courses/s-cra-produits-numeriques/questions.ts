@@ -153,7 +153,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Toujours soumis au marquage CE"
+        "text": "Toujours soumis au marquage CE complet"
       },
       {
         "id": "c",
@@ -531,7 +531,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Elle ne concerne que les voitures électriques neuves"
+        "text": "Elle ne vise que le matériel, jamais le logiciel"
       },
       {
         "id": "c",
@@ -886,7 +886,7 @@ export const questions: Question[] = [
   },
   {
     "id": "cra-q42",
-    "prompt": "Ce réglage par défaut est conforme à une conception sécurisée.",
+    "prompt": "Ce réglage contredit l’exigence de sécurité par défaut.",
     "skills": [
       "cr-exigences"
     ],

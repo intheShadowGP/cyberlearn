@@ -877,7 +877,7 @@ export const questions: Question[] = [
   },
   {
     "id": "jfm-q42",
-    "prompt": "Un historique vide prouve que personne n’a tapé de commande.",
+    "prompt": "Un historique vide mérite d’être recoupé avec d’autres sources.",
     "skills": [
       "j-integrite-linux"
     ],

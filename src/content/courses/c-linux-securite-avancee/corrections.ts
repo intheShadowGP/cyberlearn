@@ -391,7 +391,7 @@ export const corrections: CourseCorrections = {
     },
     "lsec-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "Le redémarrage efface la mémoire, les processus et les connexions : collectez d’abord les éléments volatils."
     }
   },

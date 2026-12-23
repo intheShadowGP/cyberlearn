@@ -31,7 +31,7 @@ export const corrections: CourseCorrections = {
       "whyWrong": {
         "a": "L’envoi de courriels relève de la messagerie, pas de la supervision.",
         "d": "Retoucher des images relève de la bureautique graphique.",
-        "c": "Sauvegarder des photos n’est pas le rôle d’un système de supervision."
+        "c": "Le chiffrement des postes ne supervise aucun procédé."
       }
     },
     "noi-q4": {

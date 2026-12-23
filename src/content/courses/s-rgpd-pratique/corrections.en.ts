@@ -390,7 +390,7 @@ export const corrections: CourseCorrections = {
     },
     "rgp-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "A reply is due within a month, extendable in some cases provided the person is told."
     }
   },

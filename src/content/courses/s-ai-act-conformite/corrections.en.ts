@@ -388,7 +388,7 @@ export const corrections: CourseCorrections = {
     },
     "aia-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "Deployers also have duties depending on risk, such as oversight and use as instructed."
     }
   },

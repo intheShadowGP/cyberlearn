@@ -395,7 +395,7 @@ export const corrections: CourseCorrections = {
     },
     "aui-q43": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "Nobody audits their own work: give the audit to someone independent of that process."
     }
   },

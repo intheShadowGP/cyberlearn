@@ -458,7 +458,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Un nombre beaucoup trop grand de fournisseurs de papier"
+        "text": "Un seul client fait l’essentiel du chiffre du fournisseur"
       }
     ]
   },
@@ -558,7 +558,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Accepter sans aucune trace"
+        "text": "Accepter le contrat tel quel sans garder aucune trace écrite"
       },
       {
         "id": "c",
@@ -608,7 +608,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "La longueur des plans"
+        "text": "La longueur totale des plans rédigés par les équipes"
       },
       {
         "id": "b",

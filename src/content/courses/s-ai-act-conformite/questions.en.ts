@@ -886,7 +886,7 @@ export const questions: Question[] = [
   },
   {
     "id": "aia-q42",
-    "prompt": "Only the vendor has obligations under the AI Act.",
+    "prompt": "The company using the tool may have obligations of its own.",
     "skills": [
       "aa-logique"
     ],

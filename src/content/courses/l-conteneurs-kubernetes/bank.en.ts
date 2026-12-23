@@ -142,7 +142,7 @@ export const bank: BankItem[] = [
     e: 'Admission controllers apply security rules before the object is created. They are not used to disable access control.',
     w: { 3: 'An admission policy strengthens control; it does not disable RBAC.' } },
   { id: 'k8s-q28', t: 'single', d: 2, s: ['l-k8s-admission'], p: 'What does an admission controller do?',
-    o: ['It filters requests to the API', 'It backs up pods', 'It encrypts all the images', 'It replaces RBAC'],
+    o: ['It filters requests to the API', 'It backs up every pod', 'It encrypts all the images', 'It replaces the RBAC rules'],
     e: 'It validates (or modifies) a request to the API before it is stored: a non-compliant pod is refused.',
     w: { 1: 'An admission controller does not back up pods.', 2: 'It does not encrypt.', 3: 'It complements RBAC.' } },
   { id: 'k8s-q29', t: 'short', d: 2, s: ['l-k8s-admission'], p: 'Name a free container-image vulnerability analysis tool.', a: ['trivy', 'grype', 'clair', 'anchore'], ph: 'tool name',

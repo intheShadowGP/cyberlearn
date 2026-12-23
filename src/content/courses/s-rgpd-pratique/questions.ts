@@ -886,7 +886,7 @@ export const questions: Question[] = [
   },
   {
     "id": "rgp-q42",
-    "prompt": "Ce délai reste conforme au RGPD.",
+    "prompt": "Ce délai dépasse ce que permet le RGPD.",
     "skills": [
       "rg-droits"
     ],

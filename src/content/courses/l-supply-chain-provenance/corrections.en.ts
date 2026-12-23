@@ -149,7 +149,7 @@ export const corrections: CourseCorrections = {
       "correct": "a",
       "explanation": "CycloneDX (ECMA-424 standard) and SPDX (ISO/IEC 5962:2021 standard) are machine-readable.",
       "whyWrong": {
-        "d": "PDF and JPEG are document and image formats.",
+        "d": "SARIF describes analysis results and CVSS rates severity.",
         "c": "HTML and CSS are web page languages.",
         "b": "ZIP and TAR are archive formats."
       }

@@ -376,7 +376,7 @@ export const corrections: CourseCorrections = {
     },
     "ad-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "It reports too large a clock skew: Kerberos requires synchronised time between the machines."
     }
   },

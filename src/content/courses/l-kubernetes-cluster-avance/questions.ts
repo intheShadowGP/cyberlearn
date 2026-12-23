@@ -261,11 +261,11 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Du nombre de pages de documentation"
+        "text": "Du contrôleur d’entrée qui expose les services"
       },
       {
         "id": "c",
-        "text": "De la couleur choisie pour l’interface web d’administration"
+        "text": "De la version de kubectl utilisée par l’administrateur"
       },
       {
         "id": "d",
@@ -419,11 +419,11 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Le nombre d’employés de l’éditeur"
+        "text": "L’utilisation du processeur par chaque pod"
       },
       {
         "id": "b",
-        "text": "La température du centre de données"
+        "text": "Le contenu des échanges réseau entre les pods"
       },
       {
         "id": "c",
@@ -886,7 +886,7 @@ export const questions: Question[] = [
   },
   {
     "id": "k8a-q42",
-    "prompt": "Par défaut, les pods de cet espace ne peuvent pas être contactés par les autres.",
+    "prompt": "Tant qu’aucune politique n’existe, ces pods acceptent le trafic des autres.",
     "skills": [
       "k8-reseau"
     ],

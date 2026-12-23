@@ -169,7 +169,7 @@ export const corrections: CourseCorrections = {
       "correct": "c",
       "explanation": "Il se repère en croisant l’inventaire et les dépendances, y compris les sous-traitants communs.",
       "whyWrong": {
-        "d": "Le nombre de fournisseurs de papier n’est pas un risque de concentration.",
+        "d": "C’est la dépendance du fournisseur, pas la concentration chez nous.",
         "a": "Les horaires d’un fournisseur ne définissent pas la concentration.",
         "b": "Les langues d’un contrat ne définissent pas la concentration."
       }

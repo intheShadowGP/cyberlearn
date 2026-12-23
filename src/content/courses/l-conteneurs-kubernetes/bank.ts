@@ -142,7 +142,7 @@ export const bank: BankItem[] = [
     e: 'Les contrôleurs d’admission appliquent des règles de sécurité avant que l’objet soit créé. Ils ne servent pas à désactiver le contrôle d’accès.',
     w: { 3: 'Une politique d’admission renforce le contrôle, elle ne désactive pas le RBAC.' } },
   { id: 'k8s-q28', t: 'single', d: 2, s: ['l-k8s-admission'], p: 'Que fait un contrôleur d’admission ?',
-    o: ['Il filtre les requêtes à l’API', 'Il sauvegarde tous les pods', 'Il chiffre les images', 'Il remplace le RBAC'],
+    o: ['Il filtre les requêtes à l’API', 'Il sauvegarde tous les pods', 'Il chiffre toutes les images', 'Il remplace les règles du RBAC'],
     e: 'Il valide (ou modifie) une requête à l’API avant qu’elle ne soit enregistrée : un pod non conforme est refusé.',
     w: { 1: 'Un contrôleur d’admission ne sauvegarde pas les pods.', 2: 'Il ne chiffre pas.', 3: 'Il complète le RBAC.' } },
   { id: 'k8s-q29', t: 'short', d: 2, s: ['l-k8s-admission'], p: 'Citez un outil libre d’analyse de vulnérabilités d’images de conteneurs.', a: ['trivy', 'grype', 'clair', 'anchore'], ph: 'nom de l’outil',

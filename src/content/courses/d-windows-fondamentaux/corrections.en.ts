@@ -376,7 +376,7 @@ export const corrections: CourseCorrections = {
     },
     "dwf-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "Antivirus does not patch flaws: without updates they have stayed exploitable for months."
     }
   },

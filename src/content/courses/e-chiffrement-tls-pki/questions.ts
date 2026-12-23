@@ -805,7 +805,7 @@ export const questions: Question[] = [
   },
   {
     "id": "crypt-q42",
-    "prompt": "Il est prudent de passer outre cet avertissement sur un site bancaire.",
+    "prompt": "Mieux vaut ne rien saisir tant que cet avertissement n’est pas expliqué.",
     "skills": [
       "e-pki-tls"
     ],

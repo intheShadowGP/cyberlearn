@@ -964,7 +964,7 @@ export const questions: Question[] = [
   },
   {
     "id": "isi-q46",
-    "prompt": "This duration is enough to investigate most incidents.",
+    "prompt": "This retention period is likely too short for an investigation.",
     "skills": [
       "i-ini-journaux"
     ],

@@ -393,7 +393,7 @@ export const corrections: CourseCorrections = {
     },
     "bdef-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "Une communauté par défaut en écriture permet de modifier l’équipement : utilisez SNMPv3 et restreignez l’accès."
     }
   },

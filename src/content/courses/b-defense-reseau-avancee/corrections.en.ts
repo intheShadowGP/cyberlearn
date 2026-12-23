@@ -393,7 +393,7 @@ export const corrections: CourseCorrections = {
     },
     "bdef-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "A default community with write access lets anyone change the device: use SNMPv3 and restrict access."
     }
   },

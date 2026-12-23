@@ -153,11 +153,11 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Always subject to CE marking"
+        "text": "Always subject to the full CE marking"
       },
       {
         "id": "c",
-        "text": "Always a critical product"
+        "text": "Always classed as a critical product"
       },
       {
         "id": "d",
@@ -531,7 +531,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "It only concerns brand-new electric cars sold in the Union"
+        "text": "It covers hardware only and never software"
       },
       {
         "id": "c",
@@ -886,7 +886,7 @@ export const questions: Question[] = [
   },
   {
     "id": "cra-q42",
-    "prompt": "This default setting is consistent with secure design.",
+    "prompt": "This setting contradicts the secure by default requirement.",
     "skills": [
       "cr-exigences"
     ],

@@ -909,7 +909,7 @@ export const questions: Question[] = [
   },
   {
     "id": "afund-q46",
-    "prompt": "Ce compte ne peut en aucun cas obtenir les droits d’administration.",
+    "prompt": "Selon la configuration de sudoers, ce compte peut obtenir les droits d’administration.",
     "skills": [
       "a-priv"
     ],

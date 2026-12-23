@@ -805,7 +805,7 @@ export const questions: Question[] = [
     "difficulty": 2,
     "context": {
       "lang": "text",
-      "code": "HKCU\\\\...\\\\Run\n  FlashUpd = C:\\\\Users\\\\bob\\\\AppData\\\\Roaming\\\\x\\\\up.exe"
+      "code": "HKCU\\...\\Run\n  FlashUpd = C:\\Users\\bob\\AppData\\Roaming\\x\\up.exe"
     },
     "type": "single",
     "options": [

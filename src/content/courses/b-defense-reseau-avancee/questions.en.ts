@@ -837,7 +837,7 @@ export const questions: Question[] = [
   },
   {
     "id": "bdef-q42",
-    "prompt": "This configuration line is acceptable on a production device.",
+    "prompt": "This line lets the device be changed with a widely known community string.",
     "skills": [
       "b-durcissement-equipements"
     ],

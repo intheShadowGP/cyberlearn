@@ -99,8 +99,8 @@ export const corrections: CourseCorrections = {
       "correct": "d",
       "explanation": "Sans module compatible, une politique ne fait rien : elle donne une fausse assurance.",
       "whyWrong": {
-        "c": "La couleur de l’interface n’a aucun lien avec l’application des politiques.",
-        "b": "La documentation n’applique pas de règle réseau.",
+        "c": "kubectl envoie les objets mais n’applique aucune politique réseau.",
+        "b": "L’entrée gère le trafic entrant, pas les règles entre pods.",
         "a": "Le nom du cluster n’a aucun effet sur l’application."
       }
     },
@@ -159,9 +159,9 @@ export const corrections: CourseCorrections = {
       "correct": "c",
       "explanation": "Il permet d’enquêter sur les créations de rôles, de pods privilégiés et les lectures de secrets.",
       "whyWrong": {
-        "b": "La température du centre de données ne figure pas dans l’audit de l’API.",
+        "b": "L’audit trace les requêtes à l’API, pas le trafic des pods.",
         "d": "Les prix de licences ne figurent pas dans l’audit.",
-        "a": "Le nombre d’employés ne figure pas dans l’audit."
+        "a": "La consommation relève de la supervision, pas de l’audit."
       }
     },
     "k8a-q17": {
@@ -387,7 +387,7 @@ export const corrections: CourseCorrections = {
     },
     "k8a-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "Sans politique, tout le trafic est permis : posez un refus par défaut puis ouvrez le nécessaire."
     }
   },

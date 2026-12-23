@@ -427,7 +427,7 @@ export const corrections: CourseCorrections = {
     },
     "isi-q46": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "An intrusion is often found weeks later, so logs need to be kept far longer than a day."
     }
   },

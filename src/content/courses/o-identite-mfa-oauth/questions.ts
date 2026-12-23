@@ -168,11 +168,11 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "LDAP"
+        "text": "LDAP v3"
       },
       {
         "id": "d",
-        "text": "Kerberos"
+        "text": "Kerberos V5"
       }
     ]
   },

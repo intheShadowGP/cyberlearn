@@ -30,7 +30,7 @@ export const corrections: CourseCorrections = {
       "explanation": "An assistant connected to tools (mail, files, payments) can be pushed by a hijacked instruction to act outside its scope: the test checks that permissions and confirmations hold.",
       "whyWrong": {
         "d": "Speed is a performance matter, not tool abuse.",
-        "b": "Interface appearance has nothing to do with tool permissions.",
+        "b": "The quality of a summary does not test any action.",
         "a": "The number of languages has nothing to do with this test."
       }
     },

@@ -406,7 +406,7 @@ export const corrections: CourseCorrections = {
     },
     "afund-q46": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "Membership of the sudo group allows privilege elevation, depending on the sudoers configuration."
     }
   },

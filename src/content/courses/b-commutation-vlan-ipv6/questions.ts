@@ -893,7 +893,7 @@ export const questions: Question[] = [
   },
   {
     "id": "cvi-q42",
-    "prompt": "Cette adresse est joignable depuis n’importe quel réseau d’Internet.",
+    "prompt": "Cette adresse n’est utilisable que sur le lien local.",
     "skills": [
       "b-ipv6"
     ],

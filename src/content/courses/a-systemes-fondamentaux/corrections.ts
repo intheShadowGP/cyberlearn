@@ -408,7 +408,7 @@ export const corrections: CourseCorrections = {
     },
     "afund-q46": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "L’appartenance au groupe sudo permet d’élever ses droits, selon la configuration de sudoers."
     }
   },

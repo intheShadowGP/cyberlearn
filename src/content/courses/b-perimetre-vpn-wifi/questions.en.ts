@@ -822,7 +822,7 @@ export const questions: Question[] = [
   },
   {
     "id": "pvw-q42",
-    "prompt": "This setting properly protects a corporate wireless network.",
+    "prompt": "This wireless network needs to be reconfigured with a safer protocol.",
     "skills": [
       "b-vpn-wifi"
     ],

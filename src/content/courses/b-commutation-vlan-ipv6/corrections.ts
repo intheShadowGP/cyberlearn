@@ -382,7 +382,7 @@ export const corrections: CourseCorrections = {
     },
     "cvi-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "Le préfixe fe80::/10 désigne une adresse de lien local, qui n’est jamais routée au-delà du lien."
     }
   },

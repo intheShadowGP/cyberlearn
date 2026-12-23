@@ -388,7 +388,7 @@ export const corrections: CourseCorrections = {
     },
     "nis-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "The directive asks management to approve measures, oversee them and follow training."
     }
   },

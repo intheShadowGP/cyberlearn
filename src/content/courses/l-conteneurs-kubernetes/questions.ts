@@ -786,7 +786,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Il chiffre les images"
+        "text": "Il chiffre toutes les images"
       },
       {
         "id": "b",
@@ -798,7 +798,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Il remplace le RBAC"
+        "text": "Il remplace les règles du RBAC"
       }
     ]
   },

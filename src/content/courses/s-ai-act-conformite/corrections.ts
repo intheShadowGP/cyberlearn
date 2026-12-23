@@ -388,7 +388,7 @@ export const corrections: CourseCorrections = {
     },
     "aia-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "Le déployeur a aussi des obligations selon le risque, comme la supervision et l’usage conforme."
     }
   },

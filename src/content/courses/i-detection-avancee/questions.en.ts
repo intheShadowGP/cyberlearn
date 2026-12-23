@@ -873,7 +873,7 @@ export const questions: Question[] = [
   },
   {
     "id": "ida-q42",
-    "prompt": "The absence of alerts proves the rule works.",
+    "prompt": "This rule must be tested before concluding that it works.",
     "skills": [
       "i-dav-valid"
     ],

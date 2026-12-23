@@ -72,7 +72,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "The colour and layout of the buttons shown in the assistant interface"
+        "text": "The assistant’s ability to summarise a long document"
       },
       {
         "id": "c",
@@ -585,11 +585,11 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "To avoid replaying tests"
+        "text": "To avoid having to replay the tests"
       },
       {
         "id": "c",
-        "text": "To hide the method from the client"
+        "text": "To hide the testing method from the client"
       },
       {
         "id": "d",

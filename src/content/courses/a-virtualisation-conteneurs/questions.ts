@@ -900,7 +900,7 @@ export const questions: Question[] = [
   },
   {
     "id": "virt-q42",
-    "prompt": "Cette ligne garantit la même image à chaque construction.",
+    "prompt": "Cette ligne peut produire une image différente d’une construction à l’autre.",
     "skills": [
       "a-img"
     ],

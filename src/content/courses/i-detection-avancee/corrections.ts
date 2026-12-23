@@ -402,7 +402,7 @@ export const corrections: CourseCorrections = {
     },
     "ida-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "Sans test, elle peut être muette par erreur : rejouez le comportement et vérifiez qu’elle se déclenche."
     }
   },

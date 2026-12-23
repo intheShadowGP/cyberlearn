@@ -389,7 +389,7 @@ export const corrections: CourseCorrections = {
     },
     "cri-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "L’attaquant peut y lire les décisions : basculez sur un canal de secours prévu à l’avance."
     }
   },

@@ -76,7 +76,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Backing up the photos of the staff members"
+        "text": "Encrypting the disks of office computers"
       },
       {
         "id": "d",

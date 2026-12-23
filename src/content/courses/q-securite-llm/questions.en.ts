@@ -853,7 +853,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Because commands cannot be written as text"
+        "text": "Because commands simply cannot be written as plain text at all"
       },
       {
         "id": "b",
@@ -865,7 +865,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "To hide the testing method from the client"
+        "text": "Because it uses too much memory on the server"
       }
     ]
   },
@@ -892,7 +892,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Index all documents in a single shared database"
+        "text": "Index every company document in one single base shared by all of the users"
       }
     ]
   },

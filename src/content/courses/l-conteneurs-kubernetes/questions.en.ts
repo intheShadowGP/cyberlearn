@@ -794,11 +794,11 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "It backs up pods"
+        "text": "It backs up every pod"
       },
       {
         "id": "d",
-        "text": "It replaces RBAC"
+        "text": "It replaces the RBAC rules"
       }
     ]
   },

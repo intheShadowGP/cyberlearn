@@ -841,7 +841,7 @@ export const questions: Question[] = [
   },
   {
     "id": "lsec-q42",
-    "prompt": "Rebooting immediately is the best way to preserve the evidence.",
+    "prompt": "Volatile data should be collected before any reboot.",
     "skills": [
       "c-investigation-live"
     ],

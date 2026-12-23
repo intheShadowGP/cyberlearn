@@ -397,7 +397,7 @@ export const corrections: CourseCorrections = {
     },
     "aui-q43": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "On n’audite pas son propre travail : confiez l’audit à une personne indépendante du processus."
     }
   },

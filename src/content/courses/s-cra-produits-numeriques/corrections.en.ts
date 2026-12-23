@@ -201,7 +201,7 @@ export const corrections: CourseCorrections = {
       "whyWrong": {
         "a": "It does not ban selling software.",
         "c": "It broadens liability rather than removing it.",
-        "b": "It is not limited to an automotive sector."
+        "b": "The directive explicitly includes software."
       }
     },
     "cra-q21": {
@@ -388,7 +388,7 @@ export const corrections: CourseCorrections = {
     },
     "cra-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "The CRA expects secure by default settings, which a shared weak credential contradicts."
     }
   },

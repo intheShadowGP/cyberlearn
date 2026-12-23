@@ -837,7 +837,7 @@ export const questions: Question[] = [
   },
   {
     "id": "code-q42",
-    "prompt": "Showing this message to visitors helps the application’s security.",
+    "prompt": "This message reveals internal details that visitors should not see.",
     "skills": [
       "g-erreurs-logs"
     ],

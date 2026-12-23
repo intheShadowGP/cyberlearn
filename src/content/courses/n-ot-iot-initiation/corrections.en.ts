@@ -31,7 +31,7 @@ export const corrections: CourseCorrections = {
       "whyWrong": {
         "a": "Sending emails is messaging, not supervision.",
         "d": "Retouching images is graphics software.",
-        "c": "Backing up photos is not a supervision system’s role."
+        "c": "Encrypting computers supervises no industrial process."
       }
     },
     "noi-q4": {

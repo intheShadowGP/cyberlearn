@@ -377,7 +377,7 @@ export const corrections: CourseCorrections = {
     },
     "pvw-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "WEP can be broken in minutes: use WPA3, or failing that WPA2 with AES and strong authentication."
     }
   },

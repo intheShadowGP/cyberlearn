@@ -388,7 +388,7 @@ export const corrections: CourseCorrections = {
     },
     "exec-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "It is an invalid memory access: an ordinary bug is enough to cause it, so analyse before concluding."
     }
   },

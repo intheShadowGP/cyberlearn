@@ -381,8 +381,8 @@ export const corrections: CourseCorrections = {
       "correct": "a",
       "explanation": "Conditional access evaluates context (device, location, session risk, resource sensitivity) and adapts the requirement: allow, strengthen the factor or deny.",
       "whyWrong": {
-        "d": "An account name’s length is not a risk signal.",
-        "c": "The theme has nothing to do with risk.",
+        "d": "This usual context gives no reason to demand more.",
+        "c": "A low-sensitivity application rarely calls for extra checks.",
         "b": "Password strength does not describe the sign-in context."
       }
     },

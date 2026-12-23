@@ -389,7 +389,7 @@ export const corrections: CourseCorrections = {
     },
     "nis-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "La directive demande à la direction d’approuver les mesures, de superviser leur mise en œuvre et de se former."
     }
   },

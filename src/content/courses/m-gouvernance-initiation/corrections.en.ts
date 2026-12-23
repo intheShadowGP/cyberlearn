@@ -19,7 +19,7 @@ export const corrections: CourseCorrections = {
       "correct": "a",
       "explanation": "Confidentiality reserves information for authorized people, integrity guarantees it is not altered, availability that it is accessible when needed.",
       "whyWrong": {
-        "d": "Those are not security objectives.",
+        "d": "Profitability and simplicity are not security objectives.",
         "b": "Those are tools, not objectives.",
         "c": "Those are not the three objectives."
       }
@@ -414,7 +414,7 @@ export const corrections: CourseCorrections = {
     },
     "mgi-q45": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "Reporting quickly allows changing the password and blocking access before damage is done."
     }
   },

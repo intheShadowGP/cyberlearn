@@ -428,7 +428,7 @@ export const corrections: CourseCorrections = {
     },
     "cl-q46": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "En IaaS, le client gère le système invité : les correctifs lui incombent."
     }
   },

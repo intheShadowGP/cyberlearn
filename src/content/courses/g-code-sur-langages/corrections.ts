@@ -391,7 +391,7 @@ export const corrections: CourseCorrections = {
     },
     "code-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "Il révèle la base, des chemins et le code : montrez un message neutre et gardez le détail dans les journaux."
     }
   },

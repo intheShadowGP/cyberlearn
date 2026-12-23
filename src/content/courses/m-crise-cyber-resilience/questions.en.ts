@@ -886,7 +886,7 @@ export const questions: Question[] = [
   },
   {
     "id": "cri-q42",
-    "prompt": "This email remains the right channel to coordinate.",
+    "prompt": "The team should switch to a backup channel prepared in advance.",
     "skills": [
       "cr-comm"
     ],

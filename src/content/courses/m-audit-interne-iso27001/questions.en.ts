@@ -913,7 +913,7 @@ export const questions: Question[] = [
   },
   {
     "id": "aui-q43",
-    "prompt": "This appointment respects the required impartiality.",
+    "prompt": "This audit should be given to someone independent of the process.",
     "skills": [
       "au-prepa"
     ],

@@ -747,7 +747,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Encrypting the user’s files with the TPM’s key"
+        "text": "Encrypting all of the user’s personal files automatically with the key held by the TPM"
       }
     ]
   },
@@ -821,7 +821,7 @@ export const questions: Question[] = [
   },
   {
     "id": "dwf-q42",
-    "prompt": "This computer is properly protected thanks to the antivirus.",
+    "prompt": "This computer remains exposed despite the antivirus.",
     "skills": [
       "d-base-protections"
     ],

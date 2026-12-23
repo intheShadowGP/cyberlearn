@@ -967,7 +967,7 @@ export const questions: Question[] = [
   },
   {
     "id": "cl-q46",
-    "prompt": "La mise à jour du système revient au fournisseur cloud.",
+    "prompt": "La mise à jour de ce système est à la charge du client.",
     "skills": [
       "l-shared"
     ],

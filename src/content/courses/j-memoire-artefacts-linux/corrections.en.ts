@@ -387,7 +387,7 @@ export const corrections: CourseCorrections = {
     },
     "jfm-q42": {
       "type": "truefalse",
-      "correct": false,
+      "correct": true,
       "explanation": "It may have been wiped or disabled: the absence is itself a clue to check against other sources."
     }
   },
