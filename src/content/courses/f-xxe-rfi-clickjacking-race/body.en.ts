@@ -184,6 +184,22 @@ export const body: CourseBody = {
       ],
       steps: ['Name the vulnerability of each extract and describe an attack.', 'Write the fix for each extract.', 'Propose an abuse case to turn into an automated test for extract 3.'],
     },
+      {
+        "id": "labo-upload-review",
+        "kind": "analysis",
+        "title": "Reviewing a photo upload feature",
+        "labId": "upload-review-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Spot an XXE hidden in image processing."
+          }
+        ],
+        "steps": [
+          "Open the lab and locate the XML parsing.",
+          "State the safe parser configuration."
+        ]
+      }
   ],
   questions,
   resources: [

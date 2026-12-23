@@ -242,6 +242,22 @@ export const body: CourseBody = {
       ],
       steps: ['Explain what these signals suggest.', 'Describe the containment actions in order.', 'List the checks to carry out after the reset.', 'Propose the measures that would have prevented or detected this earlier.'],
     },
+      {
+        "id": "labo-access-review",
+        "kind": "analysis",
+        "title": "Quarterly access review",
+        "labId": "access-review-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Check an application’s authorisations match job functions."
+          }
+        ],
+        "steps": [
+          "Open the lab and map each role to a job function.",
+          "List accounts without a second factor."
+        ]
+      }
   ],
   questions,
   resources: [

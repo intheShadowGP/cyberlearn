@@ -259,7 +259,23 @@ const content: Omit<CourseBody, 'questions'> = {
         "What to collect first?",
         "What to record?"
       ]
-    }
+    },
+      {
+        "id": "labo-windows-triage",
+        "kind": "analysis",
+        "title": "Timeline of a Windows workstation",
+        "labId": "windows-triage-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Build a timeline from heterogeneous artefacts."
+          }
+        ],
+        "steps": [
+          "Open the lab and order the facts.",
+          "Write a five-line conclusion."
+        ]
+      }
   ],
   "resources": [
     {

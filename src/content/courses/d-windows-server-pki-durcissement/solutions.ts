@@ -32,5 +32,16 @@ export const solutions: CourseSolutions = {
         { t: 'callout', kind: 'warn', text: 'Ne jamais laisser les sauvegardes du contrôleur accessibles avec les mêmes identifiants que l’administration quotidienne : un attaquant qui obtient ces droits viserait aussi les sauvegardes.' },
       ],
     },
+    "labo-certificate-inventory": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "3 et 5 viennent de l’AC interne : modèle avec SAN correct et inscription automatique.",
+            "Surveiller aussi l’expiration des certificats de l’AC et de la liste de révocation."
+          ]
+        }
+      ]
+    }
   },
 };

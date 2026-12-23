@@ -279,7 +279,23 @@ const content: Omit<CourseBody, 'questions'> = {
         "Choose the information to show the reviewer.",
         "Propose decisions and follow-up."
       ]
-    }
+    },
+      {
+        "id": "labo-access-review",
+        "kind": "analysis",
+        "title": "Quarterly access review",
+        "labId": "access-review-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Run a review from two sources that disagree."
+          }
+        ],
+        "steps": [
+          "Open the lab and reconcile both files.",
+          "Write the decision for each account."
+        ]
+      }
   ],
   "resources": [
     {

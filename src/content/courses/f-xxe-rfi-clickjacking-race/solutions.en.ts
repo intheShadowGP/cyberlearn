@@ -39,5 +39,16 @@ export const solutions: CourseSolutions = {
         { t: 'code', lang: 'text', caption: 'Abuse case for extract 3', code: 'POST /cart {"lines": [{"item": 12, "price": 0.01, "quantity": 1}]}   → the client price is ignored\nPOST /cart {"lines": [{"item": 12, "quantity": -3}]}                 → 422' },
       ],
     },
+    "labo-upload-review": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "External entity resolution must be disabled.",
+            "Reject DTDs and test with a harmless document containing an entity."
+          ]
+        }
+      ]
+    }
   },
 };

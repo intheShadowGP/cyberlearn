@@ -44,5 +44,16 @@ export const solutions: CourseSolutions = {
         { t: 'list', items: ['**Resistant MFA** (key or passkey) for exposed profiles.', '**Alerts** on impossible travel and on new forwarding rules.', '**Retention** of authentication logs long enough to investigate.'] },
       ],
     },
+    "labo-access-review": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Without MFA: c.simon, d.roux and admin.",
+            "Attach the application to single sign-on with MFA."
+          ]
+        }
+      ]
+    }
   },
 };

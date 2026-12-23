@@ -214,6 +214,22 @@ export const body: CourseBody = {
       context: [{ t: 'p', text: 'Un rançongiciel a chiffré les serveurs d’une organisation ainsi que les sauvegardes, qui se trouvaient sur un partage réseau accessible avec le compte d’administration du domaine. Une sauvegarde hors ligne vieille de trois semaines existe pour un seul contrôleur de domaine. L’enquête montre que l’attaquant avait les droits d’administration du domaine depuis au moins dix jours.' }],
       steps: ['Expliquer pourquoi la sauvegarde hors ligne est utilisable ou non, et à quelles conditions.', 'Ordonner les étapes de reprise (contenir, restaurer, réinitialiser, vérifier).', 'Proposer les mesures qui éviteraient de se retrouver dans cette situation.'],
     },
+      {
+        "id": "labo-certificate-inventory",
+        "kind": "analysis",
+        "title": "Inventaire de certificats : quoi traiter d’abord ?",
+        "labId": "certificate-inventory-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Appliquez la gestion d’une PKI interne à des services en production."
+          }
+        ],
+        "steps": [
+          "Ouvrez le laboratoire et isolez les certificats issus de l’AC interne.",
+          "Proposez l’inscription automatique adaptée."
+        ]
+      }
   ],
   questions,
   resources: [

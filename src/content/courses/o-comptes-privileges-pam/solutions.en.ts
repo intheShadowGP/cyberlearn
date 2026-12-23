@@ -45,5 +45,16 @@ export const solutions: CourseSolutions = {
         { t: 'list', items: ['**Prevention**: tiering model and dedicated administration workstations, phishing-resistant MFA on administration accounts, service accounts outside administration groups, bastion as the only access point.', '**Detection**: real-time alerts on addition to privileged groups, creation of administration accounts, log stoppage and any administration sign-in outside a dedicated workstation.'] },
       ],
     },
+    "labo-access-review": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Separate named accounts, MFA, just-in-time elevation.",
+            "A single sealed, monitored break-glass account."
+          ]
+        }
+      ]
+    }
   },
 };

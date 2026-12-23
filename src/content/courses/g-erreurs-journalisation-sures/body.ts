@@ -247,7 +247,23 @@ const content: Omit<CourseBody, 'questions'> = {
         "Énoncez les assertions.",
         "Ajoutez le cas du délai dépassé."
       ]
-    }
+    },
+      {
+        "id": "labo-safe-errors",
+        "kind": "analysis",
+        "title": "Erreurs bavardes et contrôle qui cède",
+        "labId": "safe-errors-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Corrigez un contrôle qui échoue ouvert."
+          }
+        ],
+        "steps": [
+          "Ouvrez le laboratoire et trouvez les trois défauts.",
+          "Écrivez le test qui simule la panne."
+        ]
+      }
   ],
   "resources": [
     {

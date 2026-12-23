@@ -97,6 +97,17 @@ export const solutions: CourseSolutions = {
           "text": "**Measures**: number of leaks (target zero), share of trapped documents ignored, detection rate. **Rerun** at every change of model, embedding, connector, instruction or rights, and before each delivery."
         }
       ]
+    },
+    "labo-agent-trace": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Search must be filtered by the user’s rights.",
+            "Mark and log the provenance of external documents."
+          ]
+        }
+      ]
     }
   }
 };

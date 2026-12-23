@@ -26,6 +26,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "labo-git-leak": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Revoke, look for usage, clean up, prevent.",
+            "History rewriting never replaces revocation."
+          ]
+        }
+      ]
     }
   }
 };

@@ -245,7 +245,23 @@ const content: Omit<CourseBody, 'questions'> = {
         "Proposez la correction.",
         "Écrivez deux tests."
       ]
-    }
+    },
+      {
+        "id": "labo-upload-review",
+        "kind": "analysis",
+        "title": "Revue d’une fonction d’envoi de photo",
+        "labId": "upload-review-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Auditez une fonction d’envoi avant sa mise en production."
+          }
+        ],
+        "steps": [
+          "Ouvrez le laboratoire et relevez chaque défaut.",
+          "Proposez le nouveau pseudo-code."
+        ]
+      }
   ],
   "resources": [
     {

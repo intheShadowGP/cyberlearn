@@ -273,7 +273,23 @@ const content: Omit<CourseBody, 'questions'> = {
         "Indiquez qui détient les secrets de déploiement.",
         "Prévoyez la procédure d’urgence."
       ]
-    }
+    },
+      {
+        "id": "labo-git-leak",
+        "kind": "analysis",
+        "title": "Un secret dans l’historique Git",
+        "labId": "git-leak-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Traitez une fuite de secret de bout en bout."
+          }
+        ],
+        "steps": [
+          "Ouvrez le laboratoire et retrouvez l’exposition.",
+          "Rédigez la liste ordonnée des actions."
+        ]
+      }
   ],
   "resources": [
     {

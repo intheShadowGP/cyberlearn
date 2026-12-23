@@ -184,6 +184,22 @@ export const body: CourseBody = {
       ],
       steps: ['Nommer la vulnérabilité de chaque extrait et décrire une attaque.', 'Écrire la correction de chaque extrait.', 'Proposer un cas d’abus à transformer en test automatisé pour l’extrait 3.'],
     },
+      {
+        "id": "labo-upload-review",
+        "kind": "analysis",
+        "title": "Revue d’une fonction d’envoi de photo",
+        "labId": "upload-review-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Repérez une XXE cachée dans un traitement d’image."
+          }
+        ],
+        "steps": [
+          "Ouvrez le laboratoire et localisez l’analyse XML.",
+          "Indiquez la configuration sûre de l’analyseur."
+        ]
+      }
   ],
   questions,
   resources: [

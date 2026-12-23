@@ -125,6 +125,17 @@ export const solutions: CourseSolutions = {
           "text": "**Follow-up**: review of each new version before deployment, logging of calls, alerts on unusual behaviour, periodic review of the server’s necessity."
         }
       ]
+    },
+    "labo-agent-trace": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Untrusted input, over-broad read, send without approval.",
+            "Least privilege and approval for outbound actions."
+          ]
+        }
+      ]
     }
   }
 };

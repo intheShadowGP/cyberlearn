@@ -184,6 +184,22 @@ export const body: CourseBody = {
       ],
       steps: ['Décrire l’enchaînement et ce qu’il révèle.', 'Indiquer la réponse immédiate dans l’ordre.', 'Proposer les mesures de prévention et de détection à ajouter.'],
     },
+      {
+        "id": "labo-access-review",
+        "kind": "analysis",
+        "title": "Revue d’accès trimestrielle",
+        "labId": "access-review-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Inventoriez les privilèges et proposez leur encadrement."
+          }
+        ],
+        "steps": [
+          "Ouvrez le laboratoire et relevez les accès administrateurs.",
+          "Proposez coffre, élévation temporaire et journalisation."
+        ]
+      }
   ],
   questions,
   resources: [

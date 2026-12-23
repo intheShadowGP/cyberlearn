@@ -26,6 +26,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "labo-git-leak": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Révoquer, chercher les usages, nettoyer, prévenir.",
+            "La réécriture d’historique ne remplace jamais la révocation."
+          ]
+        }
+      ]
     }
   }
 };

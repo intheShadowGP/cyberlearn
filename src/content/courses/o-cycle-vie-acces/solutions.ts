@@ -26,6 +26,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "labo-access-review": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "c.simon : retirer. b.leroy : séparer les rôles. admin : remplacer.",
+            "Les mutations doivent retirer les anciens droits."
+          ]
+        }
+      ]
     }
   }
 };

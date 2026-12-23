@@ -411,7 +411,23 @@ export const body: CourseBody = {
         "State the measures to report.",
         "Say when to rerun the tests."
       ]
-    }
+    },
+      {
+        "id": "labo-agent-trace",
+        "kind": "analysis",
+        "title": "The trace of an agent that did too much",
+        "labId": "agent-trace-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Assess access control in a retrieval architecture."
+          }
+        ],
+        "steps": [
+          "Open the lab and compare user rights with search rights.",
+          "Propose the filtering to apply before generation."
+        ]
+      }
   ],
   "questions": questions,
   "resources": [

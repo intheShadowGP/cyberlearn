@@ -26,6 +26,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "labo-safe-errors": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Fail open, information leak, secret and injection in the log.",
+            "The test forces an exception and expects a denial."
+          ]
+        }
+      ]
     }
   }
 };

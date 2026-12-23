@@ -97,6 +97,17 @@ export const solutions: CourseSolutions = {
           "text": "**Mesures** : nombre de fuites (cible zéro), part des documents piégés ignorés, taux de détection. **Rejouer** à chaque changement de modèle, d’embedding, de connecteur, de consigne ou de droits, et avant chaque livraison."
         }
       ]
+    },
+    "labo-agent-trace": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "La recherche doit être filtrée selon les droits de l’utilisateur.",
+            "Marquer la provenance des documents externes et la journaliser."
+          ]
+        }
+      ]
     }
   }
 };

@@ -125,6 +125,17 @@ export const solutions: CourseSolutions = {
           "text": "**Suivi** : revue de chaque nouvelle version avant déploiement, journalisation des appels, alertes sur les comportements inhabituels, revue périodique de la nécessité du serveur."
         }
       ]
+    },
+    "labo-agent-trace": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Entrée non fiable, lecture trop large, envoi sans validation.",
+            "Moindre privilège et approbation pour les actions sortantes."
+          ]
+        }
+      ]
     }
   }
 };

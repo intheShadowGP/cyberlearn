@@ -26,6 +26,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "labo-report-review": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Titre, preuve, impact et correction sont tous à reprendre.",
+            "Minimiser les données et ajouter un critère de retest."
+          ]
+        }
+      ]
     }
   }
 };

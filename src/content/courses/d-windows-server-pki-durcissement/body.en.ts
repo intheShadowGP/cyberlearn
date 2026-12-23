@@ -214,6 +214,22 @@ export const body: CourseBody = {
       context: [{ t: 'p', text: 'Ransomware has encrypted an organization’s servers as well as the backups, which were on a network share accessible with the domain administration account. An offline backup three weeks old exists for a single domain controller. The investigation shows that the attacker had domain administrator rights for at least ten days.' }],
       steps: ['Explain why the offline backup is usable or not, and under what conditions.', 'Order the recovery steps (contain, restore, reset, check).', 'Propose the measures that would avoid ending up in this situation.'],
     },
+      {
+        "id": "labo-certificate-inventory",
+        "kind": "analysis",
+        "title": "Certificate inventory: what to handle first?",
+        "labId": "certificate-inventory-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Apply internal PKI management to production services."
+          }
+        ],
+        "steps": [
+          "Open the lab and isolate the certificates issued by the internal CA.",
+          "Propose suitable auto-enrolment."
+        ]
+      }
   ],
   questions,
   resources: [

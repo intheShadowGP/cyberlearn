@@ -440,7 +440,23 @@ export const body: CourseBody = {
         "Decide which tools to enable.",
         "Propose follow-up over time."
       ]
-    }
+    },
+      {
+        "id": "labo-agent-trace",
+        "kind": "analysis",
+        "title": "The trace of an agent that did too much",
+        "labId": "agent-trace-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Analyse an agent run as an incident."
+          }
+        ],
+        "steps": [
+          "Open the lab and reconstruct the chain.",
+          "Place a control at each link."
+        ]
+      }
   ],
   "questions": questions,
   "resources": [

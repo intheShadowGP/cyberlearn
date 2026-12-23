@@ -26,6 +26,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "labo-report-review": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Title, evidence, impact and fix all need rework.",
+            "Minimise data and add a retest criterion."
+          ]
+        }
+      ]
     }
   }
 };

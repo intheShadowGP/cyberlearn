@@ -26,6 +26,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "labo-windows-triage": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Download 08:12, execution 08:13:30, persistence 08:13:34, detection 08:40.",
+            "Exfiltration not established for lack of network traces."
+          ]
+        }
+      ]
     }
   }
 };

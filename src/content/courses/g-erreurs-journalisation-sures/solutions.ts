@@ -26,6 +26,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "labo-safe-errors": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Échec ouvert, fuite d’information, secret et injection dans le journal.",
+            "Le test force une exception et attend un refus."
+          ]
+        }
+      ]
     }
   }
 };

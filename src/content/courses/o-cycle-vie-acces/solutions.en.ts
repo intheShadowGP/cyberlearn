@@ -26,6 +26,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "labo-access-review": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "c.simon: remove. b.leroy: separate roles. admin: replace.",
+            "Transfers must remove former rights."
+          ]
+        }
+      ]
     }
   }
 };

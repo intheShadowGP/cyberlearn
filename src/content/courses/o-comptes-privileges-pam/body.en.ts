@@ -184,6 +184,22 @@ export const body: CourseBody = {
       ],
       steps: ['Describe the sequence and what it reveals.', 'Indicate the immediate response in order.', 'Propose the prevention and detection measures to add.'],
     },
+      {
+        "id": "labo-access-review",
+        "kind": "analysis",
+        "title": "Quarterly access review",
+        "labId": "access-review-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Inventory privileges and propose how to control them."
+          }
+        ],
+        "steps": [
+          "Open the lab and list administrator access.",
+          "Propose vaulting, temporary elevation and logging."
+        ]
+      }
   ],
   questions,
   resources: [

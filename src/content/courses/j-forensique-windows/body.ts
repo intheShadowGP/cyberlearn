@@ -259,7 +259,23 @@ const content: Omit<CourseBody, 'questions'> = {
         "Quoi collecter d’abord ?",
         "Quoi consigner ?"
       ]
-    }
+    },
+      {
+        "id": "labo-windows-triage",
+        "kind": "analysis",
+        "title": "Chronologie d’un poste Windows",
+        "labId": "windows-triage-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Construisez une chronologie à partir d’artefacts hétérogènes."
+          }
+        ],
+        "steps": [
+          "Ouvrez le laboratoire et ordonnez les faits.",
+          "Rédigez une conclusion de cinq lignes."
+        ]
+      }
   ],
   "resources": [
     {

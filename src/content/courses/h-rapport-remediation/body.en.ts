@@ -250,7 +250,23 @@ const content: Omit<CourseBody, 'questions'> = {
         "Justify each in one sentence.",
         "Say which to report immediately."
       ]
-    }
+    },
+      {
+        "id": "labo-report-review",
+        "kind": "analysis",
+        "title": "Reviewing a finding before delivery",
+        "labId": "report-review-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Rewrite a weak finding."
+          }
+        ],
+        "steps": [
+          "Open the lab and list the draft’s defects.",
+          "Write the corrected version."
+        ]
+      }
   ],
   "resources": [
     {

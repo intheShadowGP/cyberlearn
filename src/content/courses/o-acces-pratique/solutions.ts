@@ -44,5 +44,16 @@ export const solutions: CourseSolutions = {
         { t: 'list', items: ['**MFA résistante** (clé ou passkey) pour les profils exposés.', '**Alertes** sur les connexions impossibles et sur les nouvelles règles de transfert.', '**Conservation** des journaux d’authentification suffisante pour enquêter.'] },
       ],
     },
+    "labo-access-review": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Sans MFA : c.simon, d.roux et admin.",
+            "Rattacher l’application à l’authentification unique avec MFA."
+          ]
+        }
+      ]
+    }
   },
 };

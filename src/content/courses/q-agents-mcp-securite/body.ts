@@ -440,7 +440,23 @@ export const body: CourseBody = {
         "Décidez quels outils activer.",
         "Proposez le suivi dans le temps."
       ]
-    }
+    },
+      {
+        "id": "labo-agent-trace",
+        "kind": "analysis",
+        "title": "La trace d’un agent qui a trop fait",
+        "labId": "agent-trace-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Analysez une exécution d’agent comme un incident."
+          }
+        ],
+        "steps": [
+          "Ouvrez le laboratoire et reconstituez la chaîne.",
+          "Placez un contrôle à chaque maillon."
+        ]
+      }
   ],
   "questions": questions,
   "resources": [

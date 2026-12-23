@@ -26,6 +26,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "labo-upload-review": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Type, nom, emplacement, domaine et taille sont tous fautifs.",
+            "Réencoder, renommer, isoler, limiter."
+          ]
+        }
+      ]
     }
   }
 };

@@ -39,5 +39,16 @@ export const solutions: CourseSolutions = {
         { t: 'code', lang: 'text', caption: 'Cas d’abus pour l’extrait 3', code: 'POST /panier {"lignes": [{"article": 12, "prix": 0.01, "quantite": 1}]}   → le prix client est ignoré\nPOST /panier {"lignes": [{"article": 12, "quantite": -3}]}                → 422' },
       ],
     },
+    "labo-upload-review": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "La résolution d’entités externes doit être désactivée.",
+            "Refuser les DTD et tester avec un document inoffensif contenant une entité."
+          ]
+        }
+      ]
+    }
   },
 };

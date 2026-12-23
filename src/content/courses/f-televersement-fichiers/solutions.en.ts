@@ -26,6 +26,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "labo-upload-review": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Type, name, location, domain and size are all wrong.",
+            "Re-encode, rename, isolate, limit."
+          ]
+        }
+      ]
     }
   }
 };

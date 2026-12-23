@@ -273,7 +273,23 @@ const content: Omit<CourseBody, 'questions'> = {
         "State who holds deployment secrets.",
         "Plan the emergency procedure."
       ]
-    }
+    },
+      {
+        "id": "labo-git-leak",
+        "kind": "analysis",
+        "title": "A secret in Git history",
+        "labId": "git-leak-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Handle a secret leak end to end."
+          }
+        ],
+        "steps": [
+          "Open the lab and find the exposure.",
+          "Write the ordered list of actions."
+        ]
+      }
   ],
   "resources": [
     {

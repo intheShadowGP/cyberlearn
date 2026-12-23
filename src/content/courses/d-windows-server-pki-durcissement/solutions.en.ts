@@ -32,5 +32,16 @@ export const solutions: CourseSolutions = {
         { t: 'callout', kind: 'warn', text: 'Never leave the controller’s backups accessible with the same credentials as daily administration: an attacker who obtains those rights would target the backups too.' },
       ],
     },
+    "labo-certificate-inventory": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "3 and 5 come from the internal CA: template with correct SAN and auto-enrolment.",
+            "Also monitor expiry of the CA certificates and of the revocation list."
+          ]
+        }
+      ]
+    }
   },
 };

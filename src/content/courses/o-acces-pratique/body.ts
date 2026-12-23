@@ -242,6 +242,22 @@ export const body: CourseBody = {
       ],
       steps: ['Expliquez ce que suggèrent ces signaux.', 'Décrivez les actions de confinement dans l’ordre.', 'Listez les vérifications à mener après la réinitialisation.', 'Proposez les mesures qui auraient permis d’éviter ou de détecter plus tôt.'],
     },
+      {
+        "id": "labo-access-review",
+        "kind": "analysis",
+        "title": "Revue d’accès trimestrielle",
+        "labId": "access-review-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Vérifiez que les autorisations d’une application correspondent aux fonctions."
+          }
+        ],
+        "steps": [
+          "Ouvrez le laboratoire et associez chaque rôle à une fonction.",
+          "Listez les comptes sans second facteur."
+        ]
+      }
   ],
   questions,
   resources: [

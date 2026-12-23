@@ -250,7 +250,23 @@ const content: Omit<CourseBody, 'questions'> = {
         "Justifiez en une phrase chacun.",
         "Dites lequel signaler immédiatement."
       ]
-    }
+    },
+      {
+        "id": "labo-report-review",
+        "kind": "analysis",
+        "title": "Relire un constat de test avant envoi",
+        "labId": "report-review-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Réécrivez un constat faible."
+          }
+        ],
+        "steps": [
+          "Ouvrez le laboratoire et listez les défauts du brouillon.",
+          "Rédigez la version corrigée."
+        ]
+      }
   ],
   "resources": [
     {

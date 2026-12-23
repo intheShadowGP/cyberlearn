@@ -45,5 +45,16 @@ export const solutions: CourseSolutions = {
         { t: 'list', items: ['**Prévention** : modèle en niveaux et postes d’administration dédiés, MFA résistante à l’hameçonnage sur les comptes d’administration, comptes de service hors des groupes d’administration, bastion comme seul point d’accès.', '**Détection** : alertes en temps réel sur l’ajout aux groupes privilégiés, la création de comptes d’administration, l’arrêt des journaux et toute connexion d’administration hors poste dédié.'] },
       ],
     },
+    "labo-access-review": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Comptes nominatifs séparés, MFA, élévation à la demande.",
+            "Compte de secours unique, scellé, surveillé."
+          ]
+        }
+      ]
+    }
   },
 };

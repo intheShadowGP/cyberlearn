@@ -411,7 +411,23 @@ export const body: CourseBody = {
         "Indiquez les mesures à reporter.",
         "Dites quand rejouer les tests."
       ]
-    }
+    },
+      {
+        "id": "labo-agent-trace",
+        "kind": "analysis",
+        "title": "La trace d’un agent qui a trop fait",
+        "labId": "agent-trace-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Évaluez le contrôle d’accès d’une architecture avec recherche documentaire."
+          }
+        ],
+        "steps": [
+          "Ouvrez le laboratoire et comparez droits de l’utilisateur et droits de la recherche.",
+          "Proposez le filtrage à appliquer avant la génération."
+        ]
+      }
   ],
   "questions": questions,
   "resources": [

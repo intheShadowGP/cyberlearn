@@ -26,6 +26,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "labo-windows-triage": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Téléchargement 08:12, exécution 08:13:30, persistance 08:13:34, détection 08:40.",
+            "Exfiltration non établie faute de traces réseau."
+          ]
+        }
+      ]
     }
   }
 };

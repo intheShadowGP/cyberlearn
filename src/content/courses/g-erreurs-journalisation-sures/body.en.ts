@@ -247,7 +247,23 @@ const content: Omit<CourseBody, 'questions'> = {
         "State the assertions.",
         "Add the timeout case."
       ]
-    }
+    },
+      {
+        "id": "labo-safe-errors",
+        "kind": "analysis",
+        "title": "Chatty errors and a check that gives way",
+        "labId": "safe-errors-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Fix a check that fails open."
+          }
+        ],
+        "steps": [
+          "Open the lab and find the three defects.",
+          "Write the test simulating the outage."
+        ]
+      }
   ],
   "resources": [
     {

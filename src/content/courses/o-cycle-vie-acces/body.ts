@@ -279,7 +279,23 @@ const content: Omit<CourseBody, 'questions'> = {
         "Choisissez les informations à présenter au relecteur.",
         "Proposez les décisions et leur suivi."
       ]
-    }
+    },
+      {
+        "id": "labo-access-review",
+        "kind": "analysis",
+        "title": "Revue d’accès trimestrielle",
+        "labId": "access-review-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Menez une revue à partir de deux sources qui ne disent pas la même chose."
+          }
+        ],
+        "steps": [
+          "Ouvrez le laboratoire et rapprochez les deux fichiers.",
+          "Rédigez la décision pour chaque compte."
+        ]
+      }
   ],
   "resources": [
     {
