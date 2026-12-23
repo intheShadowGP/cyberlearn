@@ -629,7 +629,7 @@ export const bank: BankItem[] = [
     "p": "Un essai montre que la restauration prend 30 heures pour un RTO de 8 heures. Que faire ?",
     "o": [
       "Revoir la méthode ou faire réviser l’objectif par le métier",
-      "Noter 8 heures dans le rapport pour rester conforme",
+      "Noter 8 heures dans le rapport pour rester conforme à l’objectif",
       "Supprimer les essais qui révèlent cet écart",
       "Réduire le nombre de copies conservées"
     ],

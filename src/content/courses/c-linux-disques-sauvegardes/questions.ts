@@ -769,7 +769,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Noter 8 heures dans le rapport pour rester conforme"
+        "text": "Noter 8 heures dans le rapport pour rester conforme à l’objectif"
       },
       {
         "id": "c",

@@ -811,7 +811,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "L’exposer sur toutes les interfaces"
+        "text": "L’exposer sur toutes les interfaces du serveur"
       },
       {
         "id": "d",

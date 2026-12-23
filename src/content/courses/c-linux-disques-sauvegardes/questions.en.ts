@@ -562,7 +562,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "The full backup and any one increment"
+        "text": "The last full backup together with any one of the increments"
       },
       {
         "id": "c",
@@ -693,7 +693,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "On a user’s personal computer"
+        "text": "Directly on the personal computer of one of the users"
       },
       {
         "id": "b",
@@ -769,7 +769,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Write 8 hours in the report to stay compliant"
+        "text": "Simply write 8 hours in the report in order to stay compliant"
       },
       {
         "id": "c",

@@ -539,7 +539,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "The full list of the account passwords"
+        "text": "The complete list of the passwords of every account"
       },
       {
         "id": "b",
@@ -765,7 +765,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "To count the phone plans used"
+        "text": "To count the number of phone plans in use"
       }
     ]
   },
@@ -817,7 +817,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "No priority, wait until tomorrow"
+        "text": "No priority at all, everyone can wait until tomorrow"
       },
       {
         "id": "b",

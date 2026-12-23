@@ -358,7 +358,7 @@ export const bank: BankItem[] = [
     "p": "What does the -WhatIf parameter do?",
     "o": [
       "It shows the effect without applying it",
-      "It asks for a password before going on",
+      "It asks for an administrator password before going on",
       "It undoes the last command",
       "It encrypts the output"
     ],
@@ -455,7 +455,7 @@ export const bank: BankItem[] = [
     "o": [
       "Invoke-Command",
       "Invoke-Item",
-      "Start-Process",
+      "Start-Process -Wait",
       "Get-Item"
     ],
     "e": "Invoke-Command returns objects stating their source machine. The name is in the PSComputerName property.",

@@ -418,7 +418,7 @@ export const bank: BankItem[] = [
     "p": "Long and very numerous DNS queries target random subdomains of one domain. What should you do?",
     "o": [
       "Correlate with the host and process before concluding",
-      "Immediately declare a confirmed exfiltration",
+      "Immediately declare a confirmed data exfiltration to management",
       "Ignore it, since DNS carries no data",
       "Disable the company-wide resolver"
     ],
@@ -441,7 +441,7 @@ export const bank: BankItem[] = [
       "Requested names are no longer directly readable",
       "Connections to servers disappear",
       "Clear-text port 53 is used more",
-      "The client’s IP addresses become anonymous"
+      "The IP addresses of the client become completely anonymous"
     ],
     "e": "The query is carried in a TLS channel; visibility moves to the endpoint or resolver.",
     "w": {
@@ -569,7 +569,7 @@ export const bank: BankItem[] = [
     "o": [
       "The same connection carries different addresses",
       "Packets are fully decrypted",
-      "UDP traffic becomes TCP traffic",
+      "All the UDP traffic is converted into TCP traffic",
       "Port numbers always disappear"
     ],
     "e": "Translation rewrites addresses and often ports: you must know it to match two captures.",
@@ -654,7 +654,7 @@ export const bank: BankItem[] = [
       "AAAA",
       "A",
       "MX",
-      "PTR"
+      "PTR (reverse lookup)"
     ],
     "e": "The AAAA record holds an IPv6 address; the A record holds an IPv4 address.",
     "w": {

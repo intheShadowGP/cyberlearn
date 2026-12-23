@@ -577,7 +577,7 @@ export const bank: BankItem[] = [
     "p": "Why print the crisis sheet?",
     "o": [
       "It stays readable if everything is down",
-      "Paper encrypts its content by itself",
+      "Paper encrypts all of its content by itself",
       "The law forbids keeping such files",
       "It replaces backups"
     ],

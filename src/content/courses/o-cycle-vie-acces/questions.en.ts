@@ -827,7 +827,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Speeding up the server processor"
+        "text": "Speeding up the processor of the server"
       }
     ]
   },
@@ -851,7 +851,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "To speed up their sign-ins"
+        "text": "To make every one of their daily sign-ins noticeably faster"
       },
       {
         "id": "d",

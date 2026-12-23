@@ -691,7 +691,7 @@ export const bank: BankItem[] = [
     "p": "What does keeping requests and approvals allow?",
     "o": [
       "Explaining who granted a right and why",
-      "Speeding up the server processor",
+      "Speeding up the processor of the server",
       "Removing the need for reviews",
       "Encrypting typed passwords"
     ],
@@ -714,7 +714,7 @@ export const bank: BankItem[] = [
     "o": [
       "So they cannot erase their own additions",
       "To save disk space",
-      "To speed up their sign-ins",
+      "To make every one of their daily sign-ins noticeably faster",
       "To avoid naming an owner"
     ],
     "e": "A record that the person concerned can alter is not a control.",

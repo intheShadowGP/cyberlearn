@@ -86,7 +86,7 @@ export const bank: BankItem[] = [
     "p": "Que signifie le sigle SIEM dans son usage courant ?",
     "o": [
       "Une plateforme qui centralise et analyse les événements",
-      "Un antivirus installé séparément sur chaque téléphone",
+      "Un antivirus installé séparément sur chacun des téléphones",
       "Un protocole de chiffrement des disques",
       "Un format de fichier de sauvegarde"
     ],
@@ -607,7 +607,7 @@ export const bank: BankItem[] = [
     "p": "Pourquoi versionner les règles de détection ?",
     "o": [
       "Pour savoir qui a changé quoi et revenir en arrière",
-      "Pour augmenter la vitesse générale du réseau",
+      "Pour augmenter la vitesse générale de tout le réseau",
       "Pour éviter de synchroniser l’heure",
       "Pour supprimer les anciens journaux"
     ],

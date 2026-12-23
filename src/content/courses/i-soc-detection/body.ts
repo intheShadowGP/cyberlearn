@@ -191,6 +191,6 @@ export const body: CourseBody = {
     { title: 'MITRE ATT&CK', source: 'MITRE', url: 'https://attack.mitre.org/' },
     { title: 'Sigma — règles de détection génériques', source: 'SigmaHQ', url: 'https://github.com/SigmaHQ/sigma' },
     { title: 'NIST SP 800-61 Rev. 3 — Incident Response', source: 'NIST', url: 'https://csrc.nist.gov/pubs/sp/800/61/r3/final' },
-    { title: 'Guide « Anticiper et gérer une crise d’origine cyber »', source: 'ANSSI', url: 'https://messervices.cyber.gouv.fr/guides/crise-cyber-les-cles-dune-gestion-operationnelle-et-strategique' },
+    { title: 'Guide « Crise cyber, les clés d’une gestion opérationnelle et stratégique »', source: 'ANSSI', url: 'https://messervices.cyber.gouv.fr/guides/crise-cyber-les-cles-dune-gestion-operationnelle-et-strategique' },
   ],
 };

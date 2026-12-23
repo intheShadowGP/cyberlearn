@@ -579,7 +579,7 @@ export const bank: BankItem[] = [
     "p": "Pourquoi imprimer la fiche de crise ?",
     "o": [
       "Elle reste lisible si tout est indisponible",
-      "Le papier chiffre tout seul son contenu",
+      "Le papier chiffre de lui-même tout son contenu",
       "La loi interdit les fichiers",
       "Elle remplace les sauvegardes"
     ],
@@ -601,7 +601,7 @@ export const bank: BankItem[] = [
     "p": "Comment choisir quoi restaurer en premier ?",
     "o": [
       "Selon les activités qui ne peuvent attendre",
-      "Selon la seule taille des dossiers",
+      "Selon la seule taille des dossiers à restaurer",
       "Selon l’ordre alphabétique",
       "Selon la date d’achat du serveur"
     ],
@@ -724,7 +724,7 @@ export const bank: BankItem[] = [
     "p": "Avant de restaurer, que vérifier sur la copie ?",
     "o": [
       "Qu’elle précède l’intrusion ou est nettoyée",
-      "Qu’elle est la plus volumineuse de toutes",
+      "Qu’elle est la plus volumineuse de toutes les copies",
       "Qu’elle porte un nom court",
       "Qu’elle a été payée récemment"
     ],

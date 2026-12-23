@@ -679,7 +679,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Paper encrypts its content by itself"
+        "text": "Paper encrypts all of its content by itself"
       },
       {
         "id": "c",

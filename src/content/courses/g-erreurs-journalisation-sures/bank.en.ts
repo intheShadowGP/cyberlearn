@@ -227,7 +227,7 @@ export const bank: BankItem[] = [
     "p": "What does a transaction guarantee?",
     "o": [
       "Everything commits or everything rolls back",
-      "Data is encrypted while it sits in memory",
+      "The data stays encrypted for as long as it sits in memory",
       "The query runs twice as fast",
       "The user is authenticated"
     ],
@@ -527,7 +527,7 @@ export const bank: BankItem[] = [
     "p": "Thousands of identical errors fill the disk. Which measure fits?",
     "o": [
       "Rate-limit while keeping a counter",
-      "Disable all logging completely",
+      "Disable all of the application logging completely",
       "Delete the security trail",
       "Show errors to visitors"
     ],
@@ -638,7 +638,7 @@ export const bank: BankItem[] = [
     "p": "Why write a test for a rare error path?",
     "o": [
       "Otherwise it never runs before the incident",
-      "Tests then make outages impossible",
+      "Running tests then makes any outage impossible",
       "It removes the need for logs",
       "It speeds up the database"
     ],
@@ -771,7 +771,7 @@ export const bank: BankItem[] = [
     "p": "What does automatic lock release protect against?",
     "o": [
       "A lasting deadlock after an error",
-      "Theft of the source code",
+      "Theft of the application source code",
       "A screen failure",
       "Reading of the logs"
     ],

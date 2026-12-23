@@ -32,7 +32,7 @@ export const bank: BankItem[] = [
     "p": "You find a third party’s server hosted next to the target. What do you do?",
     "o": [
       "Report it to the client and leave it alone",
-      "Include it automatically in the next scan",
+      "Include it automatically in the next scan of the scope",
       "Try its default passwords",
       "Publish its address on a forum"
     ],
@@ -305,7 +305,7 @@ export const bank: BankItem[] = [
       "Old trace, to confirm with the owner",
       "Server certainly compromised",
       "Exploitable critical flaw",
-      "Domain stolen by a third party"
+      "The domain has been stolen by a third party"
     ],
     "e": "No answer proves nothing: state the uncertainty and check the record.",
     "w": {
@@ -588,7 +588,7 @@ export const bank: BankItem[] = [
     "o": [
       "The registry through whois or RDAP",
       "The local password file",
-      "The workstation routing table",
+      "The routing table of the local workstation",
       "The browser cache"
     ],
     "e": "Registries publish registration data, sometimes partly redacted.",

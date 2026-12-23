@@ -401,7 +401,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Referrer-Policy: origin"
+        "text": "Referrer-Policy: strict-origin-when-cross-origin"
       },
       {
         "id": "d",

@@ -257,7 +257,7 @@ export const bank: BankItem[] = [
     "p": "A file appears in the Shimcache with no other trace. What can you conclude?",
     "o": [
       "The system knew it, execution remains unproven",
-      "It was necessarily run by an outside intruder",
+      "It was necessarily launched by an intruder from outside",
       "It was never present on the disk",
       "It is signed by Microsoft"
     ],
@@ -649,7 +649,7 @@ export const bank: BankItem[] = [
     "o": [
       "High severity or possible legal follow-up",
       "When time and space are short",
-      "For an already explained alert",
+      "Only for an alert that is already explained",
       "Only if the computer is new"
     ],
     "e": "The image can recover deleted items and allows the analysis to be redone.",

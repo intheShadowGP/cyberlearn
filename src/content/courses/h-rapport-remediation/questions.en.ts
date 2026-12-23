@@ -707,7 +707,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Problem number seven on the list"
+        "text": "Problem number seven on the list of findings"
       },
       {
         "id": "b",
@@ -891,7 +891,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Count the report pages"
+        "text": "Count the total number of report pages"
       },
       {
         "id": "b",

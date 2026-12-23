@@ -486,7 +486,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "The new set becomes permanent much faster"
+        "text": "The new rule set becomes permanent much more quickly"
       },
       {
         "id": "b",
@@ -570,7 +570,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Carefully read the rule file twice"
+        "text": "Carefully read the whole rule file twice over"
       }
     ]
   },
@@ -778,7 +778,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Removing the need for any update at all"
+        "text": "It removes the need for any software update at all"
       }
     ]
   },
@@ -881,7 +881,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "It becomes reachable from the whole Internet"
+        "text": "It becomes reachable from anywhere on the whole Internet"
       }
     ]
   },

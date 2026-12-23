@@ -327,7 +327,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "It was necessarily run by an outside intruder"
+        "text": "It was necessarily launched by an intruder from outside"
       }
     ]
   },
@@ -778,7 +778,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "For an already explained alert"
+        "text": "Only for an alert that is already explained"
       },
       {
         "id": "d",

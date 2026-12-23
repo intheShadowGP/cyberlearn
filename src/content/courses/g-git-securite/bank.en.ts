@@ -322,7 +322,7 @@ export const bank: BankItem[] = [
     "o": [
       "A recorded exception, then review as soon as possible",
       "Permanently disable branch rules",
-      "Share the administrator account with the team",
+      "Share the single administrator account with the whole team",
       "Rewrite history to erase the action"
     ],
     "e": "Emergencies are planned for: keep the trace and catch up on the control afterwards.",
@@ -378,7 +378,7 @@ export const bank: BankItem[] = [
     "o": [
       "They actually get read and understood",
       "They never need tests",
-      "They bypass branch rules",
+      "They let people bypass the branch rules",
       "They erase old history"
     ],
     "e": "A reviewer’s attention drops quickly with volume. Large changes end up approved without having been understood.",
@@ -657,7 +657,7 @@ export const bank: BankItem[] = [
     "p": "Why prefer short-lived branches?",
     "o": [
       "They diverge less from the main branch",
-      "They do not need to be reviewed",
+      "They no longer need to be reviewed at all",
       "They bypass required tests",
       "They hide their real author"
     ],

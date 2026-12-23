@@ -439,7 +439,7 @@ export const bank: BankItem[] = [
     "p": "What does a useful phishing playbook contain?",
     "o": [
       "Who acts, how to reach them and in what order",
-      "The full list of the account passwords",
+      "The complete list of the passwords of every account",
       "The names of people to blame",
       "A trap ready to send to staff"
     ],
@@ -639,7 +639,7 @@ export const bank: BankItem[] = [
     "p": "Why provide reporting for texts and calls?",
     "o": [
       "Phishing also uses these channels",
-      "To count the phone plans used",
+      "To count the number of phone plans in use",
       "To replace email",
       "To listen to conversations"
     ],
@@ -695,7 +695,7 @@ export const bank: BankItem[] = [
       "Those who typed or ran, then sensitive accounts",
       "In alphabetical order of names",
       "By length of service",
-      "No priority, wait until tomorrow"
+      "No priority at all, everyone can wait until tomorrow"
     ],
     "e": "The action taken and the account’s value determine immediate risk.",
     "w": {

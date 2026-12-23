@@ -440,7 +440,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Garder la date qui arrange le scénario"
+        "text": "Garder uniquement la date qui arrange le scénario retenu"
       },
       {
         "id": "c",
@@ -782,7 +782,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Quand on manque de temps et de place"
+        "text": "Seulement quand on manque de temps et de place"
       }
     ]
   },

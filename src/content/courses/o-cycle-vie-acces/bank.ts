@@ -335,7 +335,7 @@ export const bank: BankItem[] = [
     "o": [
       "Une vérification régulière par une autre personne",
       "Une confiance écrite entre les membres",
-      "La suppression des journaux d’opérations",
+      "La suppression régulière des journaux d’opérations",
       "Un mot de passe plus long pour tous"
     ],
     "e": "Le contrôle a posteriori, sur des traces non modifiables, rend une anomalie détectable.",
@@ -691,7 +691,7 @@ export const bank: BankItem[] = [
     "p": "Que permet la conservation des demandes et approbations ?",
     "o": [
       "Expliquer qui a accordé un droit et pourquoi",
-      "Accélérer le processeur du serveur",
+      "Accélérer le fonctionnement du processeur du serveur",
       "Supprimer le besoin de revues",
       "Chiffrer les mots de passe saisis"
     ],
@@ -715,7 +715,7 @@ export const bank: BankItem[] = [
       "Pour qu’ils ne puissent pas effacer leurs ajouts",
       "Pour économiser de l’espace disque",
       "Pour accélérer leurs connexions",
-      "Pour éviter de nommer un responsable"
+      "Pour éviter d’avoir à nommer un responsable unique"
     ],
     "e": "Une trace que l’intéressé peut modifier ne constitue pas un contrôle.",
     "w": {

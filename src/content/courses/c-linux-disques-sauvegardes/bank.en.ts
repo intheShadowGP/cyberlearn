@@ -461,7 +461,7 @@ export const bank: BankItem[] = [
     "o": [
       "The full backup and every increment in order",
       "Only the latest available increment",
-      "The full backup and any one increment",
+      "The last full backup together with any one of the increments",
       "Only the first full backup"
     ],
     "e": "Each increment only holds changes since the previous backup: a missing link breaks the chain.",
@@ -567,7 +567,7 @@ export const bank: BankItem[] = [
       "In an environment isolated from production",
       "Directly over the live data",
       "On the backup disk itself",
-      "On a user’s personal computer"
+      "Directly on the personal computer of one of the users"
     ],
     "e": "Isolation avoids overwriting newer data or spreading a malicious file present in the copy.",
     "w": {
@@ -629,7 +629,7 @@ export const bank: BankItem[] = [
     "p": "A trial shows the restore takes 30 hours against an 8-hour RTO. What should be done?",
     "o": [
       "Change the method or have the business revise the target",
-      "Write 8 hours in the report to stay compliant",
+      "Simply write 8 hours in the report in order to stay compliant",
       "Stop the trials that reveal the gap",
       "Reduce the number of retained copies"
     ],

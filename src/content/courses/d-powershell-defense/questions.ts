@@ -216,7 +216,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Oui, aucun script ne peut jamais la franchir"
+        "text": "Oui, aucun script ne peut jamais franchir ce réglage"
       },
       {
         "id": "b",
@@ -545,7 +545,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Start-Process"
+        "text": "Start-Process -Wait"
       },
       {
         "id": "b",
@@ -611,7 +611,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Arrête les cinq premiers processus de la liste"
+        "text": "Arrête les cinq premiers processus de la liste affichée"
       },
       {
         "id": "d",

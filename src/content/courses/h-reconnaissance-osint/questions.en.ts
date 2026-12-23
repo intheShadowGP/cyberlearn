@@ -53,7 +53,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Include it automatically in the next scan"
+        "text": "Include it automatically in the next scan of the scope"
       }
     ]
   },
@@ -366,7 +366,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Domain stolen by a third party"
+        "text": "The domain has been stolen by a third party"
       },
       {
         "id": "b",
@@ -697,7 +697,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "The workstation routing table"
+        "text": "The routing table of the local workstation"
       },
       {
         "id": "c",

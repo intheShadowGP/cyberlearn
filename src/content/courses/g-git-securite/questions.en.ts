@@ -399,7 +399,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Share the administrator account with the team"
+        "text": "Share the single administrator account with the whole team"
       }
     ]
   },
@@ -458,7 +458,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "They bypass branch rules"
+        "text": "They let people bypass the branch rules"
       },
       {
         "id": "d",
@@ -779,7 +779,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "They do not need to be reviewed"
+        "text": "They no longer need to be reviewed at all"
       },
       {
         "id": "d",

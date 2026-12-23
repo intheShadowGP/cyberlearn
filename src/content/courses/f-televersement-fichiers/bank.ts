@@ -331,7 +331,7 @@ export const bank: BankItem[] = [
       "Content-Disposition: attachment",
       "Cache-Control: public",
       "Accept-Language: fr",
-      "Referrer-Policy: origin"
+      "Referrer-Policy: strict-origin-when-cross-origin"
     ],
     "e": "La disposition attachment évite d’interpréter le contenu dans la page.",
     "w": {

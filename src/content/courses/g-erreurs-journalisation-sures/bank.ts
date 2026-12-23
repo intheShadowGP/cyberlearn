@@ -476,7 +476,7 @@ export const bank: BankItem[] = [
     "p": "Comment empêcher une entrée utilisateur de casser le format du journal ?",
     "o": [
       "Échapper ou retirer les caractères de contrôle",
-      "Tronquer toute entrée à cent caractères",
+      "Tronquer systématiquement toute entrée à cent caractères",
       "Ajouter un espace à la fin",
       "Ne garder que la première lettre"
     ],
@@ -586,7 +586,7 @@ export const bank: BankItem[] = [
     "p": "À quoi sert la référence affichée avec un message d’erreur ?",
     "o": [
       "Retrouver l’entrée correspondante du journal",
-      "Remplacer le mot de passe que l’on a perdu",
+      "Remplacer à sa place le mot de passe que l’utilisateur a perdu",
       "Chiffrer la réponse envoyée",
       "Compter les visiteurs du site"
     ],
@@ -776,7 +776,7 @@ export const bank: BankItem[] = [
       "Un blocage durable après une erreur",
       "Le vol du code source",
       "Une panne de l’écran",
-      "La lecture des journaux"
+      "La simple lecture des journaux du serveur"
     ],
     "e": "Sans libération sur le chemin d’erreur, les opérations suivantes restent bloquées.",
     "w": {

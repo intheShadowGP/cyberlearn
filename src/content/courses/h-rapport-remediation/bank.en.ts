@@ -611,7 +611,7 @@ export const bank: BankItem[] = [
     "p": "Which finding title is the most useful?",
     "o": [
       "A customer can read another’s invoice",
-      "Problem number seven on the list",
+      "Problem number seven on the list of findings",
       "Vulnerability detected",
       "Security to be reviewed"
     ],
@@ -763,7 +763,7 @@ export const bank: BankItem[] = [
     "p": "How can you tell whether remediation improves across engagements?",
     "o": [
       "Track findings that keep coming back",
-      "Count the report pages",
+      "Count the total number of report pages",
       "Compare the fonts used",
       "Measure meeting length"
     ],

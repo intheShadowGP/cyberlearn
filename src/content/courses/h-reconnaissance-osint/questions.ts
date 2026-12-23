@@ -374,7 +374,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Serveur certainement compromis"
+        "text": "Le serveur est certainement compromis depuis longtemps"
       },
       {
         "id": "d",
@@ -558,7 +558,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Comme un fait établi, certain et déjà vérifié"
+        "text": "Comme un fait établi, certain et déjà entièrement vérifié"
       },
       {
         "id": "d",

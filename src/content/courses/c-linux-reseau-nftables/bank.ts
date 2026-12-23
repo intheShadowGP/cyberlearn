@@ -681,7 +681,7 @@ export const bank: BankItem[] = [
     "p": "Une base de données n’est utilisée que par un site installé sur le même serveur. Meilleure mesure ?",
     "o": [
       "La faire écouter sur la boucle locale",
-      "L’exposer sur toutes les interfaces",
+      "L’exposer sur toutes les interfaces du serveur",
       "Retirer son mot de passe",
       "Changer son numéro de port"
     ],

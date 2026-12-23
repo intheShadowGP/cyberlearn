@@ -395,7 +395,7 @@ export const bank: BankItem[] = [
     "p": "Why schedule a rollback before applying rules remotely?",
     "o": [
       "The old set returns even if access is lost",
-      "The new set becomes permanent much faster",
+      "The new rule set becomes permanent much more quickly",
       "Logs are then disabled",
       "The policy becomes accept forever"
     ],
@@ -459,7 +459,7 @@ export const bank: BankItem[] = [
     "p": "How do you prove a port is really closed?",
     "o": [
       "Try connecting to it from another machine",
-      "Carefully read the rule file twice",
+      "Carefully read the whole rule file twice over",
       "Count configuration lines",
       "Look at the file date"
     ],
@@ -648,7 +648,7 @@ export const bank: BankItem[] = [
     "p": "What does a host firewall add on top of the network firewall?",
     "o": [
       "Protection even against neighbours on the network",
-      "Removing the need for any update at all",
+      "It removes the need for any software update at all",
       "Encryption of all disks",
       "An automatic server backup"
     ],
@@ -737,7 +737,7 @@ export const bank: BankItem[] = [
     "p": "An update re-enables a forgotten service on a default-deny server. Immediate effect?",
     "o": [
       "It listens but stays unreachable from the network",
-      "It becomes reachable from the whole Internet",
+      "It becomes reachable from anywhere on the whole Internet",
       "The firewall automatically turns off",
       "The kernel rolls the update back"
     ],

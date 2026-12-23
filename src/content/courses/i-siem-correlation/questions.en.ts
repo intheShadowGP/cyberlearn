@@ -167,7 +167,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Deleting at once all events deemed too old"
+        "text": "Deleting at once all the events that are deemed too old"
       },
       {
         "id": "c",
@@ -636,7 +636,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Always handling the oldest one first"
+        "text": "Always handle the very oldest alert first"
       },
       {
         "id": "b",
@@ -815,7 +815,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Close the alert by hand forever"
+        "text": "Close this alert by hand every time, forever"
       },
       {
         "id": "d",

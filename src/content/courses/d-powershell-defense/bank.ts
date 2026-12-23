@@ -186,7 +186,7 @@ export const bank: BankItem[] = [
     "p": "La stratégie d’exécution est-elle une barrière de sécurité ?",
     "o": [
       "Non, elle évite surtout les exécutions par erreur",
-      "Oui, aucun script ne peut jamais la franchir",
+      "Oui, aucun script ne peut jamais franchir ce réglage",
       "Oui, elle chiffre tous les scripts",
       "Non, elle ne fait strictement rien"
     ],
@@ -455,7 +455,7 @@ export const bank: BankItem[] = [
     "o": [
       "Invoke-Command",
       "Invoke-Item",
-      "Start-Process",
+      "Start-Process -Wait",
       "Get-Item"
     ],
     "e": "Invoke-Command renvoie des objets qui indiquent leur machine d’origine. Le nom figure dans la propriété PSComputerName.",
@@ -522,7 +522,7 @@ export const bank: BankItem[] = [
     "p": "Que fait « Sort-Object CPU -Descending | Select-Object -First 5 » ?",
     "o": [
       "Garde les cinq processus les plus consommateurs",
-      "Arrête les cinq premiers processus de la liste",
+      "Arrête les cinq premiers processus de la liste affichée",
       "Supprime les processus inactifs",
       "Crée cinq nouveaux processus"
     ],

@@ -579,7 +579,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Tronquer toute entrée à cent caractères"
+        "text": "Tronquer systématiquement toute entrée à cent caractères"
       },
       {
         "id": "d",
@@ -698,7 +698,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Remplacer le mot de passe que l’on a perdu"
+        "text": "Remplacer à sa place le mot de passe que l’utilisateur a perdu"
       }
     ]
   },
@@ -917,7 +917,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "La lecture des journaux"
+        "text": "La simple lecture des journaux du serveur"
       },
       {
         "id": "c",

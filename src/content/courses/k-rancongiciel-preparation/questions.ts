@@ -679,7 +679,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Le papier chiffre tout seul son contenu"
+        "text": "Le papier chiffre de lui-même tout son contenu"
       },
       {
         "id": "c",
@@ -707,7 +707,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Selon la seule taille des dossiers"
+        "text": "Selon la seule taille des dossiers à restaurer"
       },
       {
         "id": "c",
@@ -849,7 +849,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "Qu’elle est la plus volumineuse de toutes"
+        "text": "Qu’elle est la plus volumineuse de toutes les copies"
       },
       {
         "id": "d",

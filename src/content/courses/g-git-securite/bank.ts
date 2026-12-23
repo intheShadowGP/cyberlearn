@@ -267,7 +267,7 @@ export const bank: BankItem[] = [
     "p": "Quel risque présente une poussée forcée sur une branche partagée ?",
     "o": [
       "Faire disparaître des commits d’autres personnes",
-      "Chiffrer le dépôt sans phrase de passe",
+      "Chiffrer le contenu du dépôt sans aucune phrase de passe",
       "Publier automatiquement les secrets",
       "Bloquer définitivement les comptes"
     ],

@@ -765,7 +765,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Pour compter les forfaits utilisés"
+        "text": "Pour compter le nombre de forfaits réellement utilisés"
       }
     ]
   },
@@ -829,7 +829,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Par ancienneté dans l’entreprise"
+        "text": "Uniquement selon leur ancienneté dans l’entreprise concernée"
       }
     ]
   },
@@ -886,7 +886,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Réinitialiser les mots de passe"
+        "text": "Réinitialiser sans exception tous les mots de passe de l’entreprise"
       },
       {
         "id": "c",

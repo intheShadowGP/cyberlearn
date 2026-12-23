@@ -435,7 +435,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "It asks for a password before going on"
+        "text": "It asks for an administrator password before going on"
       },
       {
         "id": "d",
@@ -545,7 +545,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Start-Process"
+        "text": "Start-Process -Wait"
       },
       {
         "id": "b",

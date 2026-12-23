@@ -641,7 +641,7 @@ export const bank: BankItem[] = [
     "p": "Pourquoi prévoir un signalement pour les SMS et les appels ?",
     "o": [
       "L’hameçonnage passe aussi par ces canaux",
-      "Pour compter les forfaits utilisés",
+      "Pour compter le nombre de forfaits réellement utilisés",
       "Pour remplacer la messagerie",
       "Pour écouter les conversations"
     ],
@@ -696,7 +696,7 @@ export const bank: BankItem[] = [
     "o": [
       "Celles qui ont saisi ou exécuté, puis les comptes sensibles",
       "Par ordre alphabétique des noms",
-      "Par ancienneté dans l’entreprise",
+      "Uniquement selon leur ancienneté dans l’entreprise concernée",
       "Aucune priorité, attendre demain"
     ],
     "e": "L’action réalisée et la valeur du compte déterminent le risque immédiat.",
@@ -751,7 +751,7 @@ export const bank: BankItem[] = [
     "o": [
       "Empêcher d’autres visites depuis le réseau",
       "Supprimer le message déjà reçu",
-      "Réinitialiser les mots de passe",
+      "Réinitialiser sans exception tous les mots de passe de l’entreprise",
       "Retirer le site d’Internet"
     ],
     "e": "Le blocage protège ceux qui liront le message plus tard, depuis le réseau couvert.",

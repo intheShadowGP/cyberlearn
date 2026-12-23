@@ -324,7 +324,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Chiffrer le dépôt sans phrase de passe"
+        "text": "Chiffrer le contenu du dépôt sans aucune phrase de passe"
       },
       {
         "id": "c",

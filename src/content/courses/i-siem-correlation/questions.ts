@@ -112,7 +112,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Un antivirus installé séparément sur chaque téléphone"
+        "text": "Un antivirus installé séparément sur chacun des téléphones"
       },
       {
         "id": "c",
@@ -715,7 +715,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Pour augmenter la vitesse générale du réseau"
+        "text": "Pour augmenter la vitesse générale de tout le réseau"
       },
       {
         "id": "b",

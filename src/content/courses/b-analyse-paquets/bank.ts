@@ -654,7 +654,7 @@ export const bank: BankItem[] = [
       "AAAA",
       "A",
       "MX",
-      "PTR"
+      "PTR (résolution inverse)"
     ],
     "e": "L’enregistrement AAAA porte une adresse IPv6 ; l’enregistrement A porte une adresse IPv4.",
     "w": {

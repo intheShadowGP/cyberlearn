@@ -508,7 +508,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Immediately declare a confirmed exfiltration"
+        "text": "Immediately declare a confirmed data exfiltration to management"
       },
       {
         "id": "c",
@@ -539,7 +539,7 @@ export const questions: Question[] = [
       },
       {
         "id": "c",
-        "text": "The client’s IP addresses become anonymous"
+        "text": "The IP addresses of the client become completely anonymous"
       },
       {
         "id": "d",
@@ -684,7 +684,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "UDP traffic becomes TCP traffic"
+        "text": "All the UDP traffic is converted into TCP traffic"
       },
       {
         "id": "b",
@@ -796,7 +796,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "PTR"
+        "text": "PTR (reverse lookup)"
       },
       {
         "id": "c",

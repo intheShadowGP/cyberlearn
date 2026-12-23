@@ -129,7 +129,7 @@ export const bank: BankItem[] = [
     "p": "What is log normalisation for?",
     "o": [
       "Giving the same names to the same information",
-      "Deleting at once all events deemed too old",
+      "Deleting at once all the events that are deemed too old",
       "Encrypting the sources’ disks",
       "Speeding up slow clocks"
     ],
@@ -529,7 +529,7 @@ export const bank: BankItem[] = [
     "p": "Two identical alerts target a test account and an administrator account. How should they be handled?",
     "o": [
       "Prioritise by the value of the target",
-      "Always handling the oldest one first",
+      "Always handle the very oldest alert first",
       "Ignore the administrator one",
       "Merge both unread"
     ],
@@ -683,7 +683,7 @@ export const bank: BankItem[] = [
     "p": "The same inventory tool is reported every day as a scan. What should be done?",
     "o": [
       "Adjust the rule with a precise exception",
-      "Close the alert by hand forever",
+      "Close this alert by hand every time, forever",
       "Stop collecting network logs",
       "Ignore all scans from now on"
     ],

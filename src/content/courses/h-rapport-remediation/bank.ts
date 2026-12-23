@@ -325,7 +325,7 @@ export const bank: BankItem[] = [
     "p": "Quelle recommandation est exploitable ?",
     "o": [
       "Vérifier côté serveur le propriétaire de la facture",
-      "Renforcer globalement la sécurité du site",
+      "Renforcer globalement et durablement la sécurité du site",
       "Faire plus attention à l’avenir",
       "Acheter un produit de protection"
     ],
@@ -445,7 +445,7 @@ export const bank: BankItem[] = [
     "p": "Que faut-il pour accepter un risque proprement ?",
     "o": [
       "Un responsable, une raison et une date de réexamen",
-      "Un accord oral entre deux développeurs",
+      "Un simple accord oral conclu entre deux développeurs",
       "La suppression du constat du rapport",
       "Un silence de quelques semaines"
     ],
@@ -611,7 +611,7 @@ export const bank: BankItem[] = [
     "p": "Quel titre de constat est le plus utile ?",
     "o": [
       "Un client peut lire la facture d’un autre",
-      "Problème numéro sept de la liste",
+      "Problème numéro sept de la liste des constats",
       "Vulnérabilité détectée",
       "Sécurité à revoir"
     ],

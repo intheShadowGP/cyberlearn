@@ -353,7 +353,7 @@ export const bank: BankItem[] = [
     "p": "Deux jeux de dates d’un fichier dans la MFT se contredisent nettement. Que faire ?",
     "o": [
       "Examiner une possible falsification et recouper",
-      "Garder la date qui arrange le scénario",
+      "Garder uniquement la date qui arrange le scénario retenu",
       "Supprimer le fichier de l’analyse",
       "Conclure que le disque est défectueux"
     ],
@@ -648,7 +648,7 @@ export const bank: BankItem[] = [
     "p": "Quand préférer une image complète du disque à une collecte ciblée ?",
     "o": [
       "Gravité élevée ou suites juridiques possibles",
-      "Quand on manque de temps et de place",
+      "Seulement quand on manque de temps et de place",
       "Pour une alerte déjà expliquée",
       "Seulement si le poste est neuf"
     ],

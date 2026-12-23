@@ -274,7 +274,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Data is encrypted while it sits in memory"
+        "text": "The data stays encrypted for as long as it sits in memory"
       },
       {
         "id": "c",
@@ -642,7 +642,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "Disable all logging completely"
+        "text": "Disable all of the application logging completely"
       },
       {
         "id": "c",
@@ -751,7 +751,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Tests then make outages impossible"
+        "text": "Running tests then makes any outage impossible"
       },
       {
         "id": "b",
@@ -913,7 +913,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Theft of the source code"
+        "text": "Theft of the application source code"
       },
       {
         "id": "b",

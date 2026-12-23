@@ -303,7 +303,7 @@ export const bank: BankItem[] = [
     "p": "Un nom trouvé dans un certificat d’il y a trois ans ne répond plus. Que dire ?",
     "o": [
       "Trace ancienne, à confirmer avec le responsable",
-      "Serveur certainement compromis",
+      "Le serveur est certainement compromis depuis longtemps",
       "Faille critique exploitable",
       "Domaine volé par un tiers"
     ],
@@ -456,7 +456,7 @@ export const bank: BankItem[] = [
     "p": "Comment présenter un élément déduit mais non observé ?",
     "o": [
       "Comme une hypothèse avec son degré de confiance",
-      "Comme un fait établi, certain et déjà vérifié",
+      "Comme un fait établi, certain et déjà entièrement vérifié",
       "En l’omettant de toute manière",
       "En l’attribuant au commanditaire"
     ],

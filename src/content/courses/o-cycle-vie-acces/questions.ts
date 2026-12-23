@@ -400,7 +400,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "La suppression des journaux d’opérations"
+        "text": "La suppression régulière des journaux d’opérations"
       },
       {
         "id": "c",
@@ -827,7 +827,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Accélérer le processeur du serveur"
+        "text": "Accélérer le fonctionnement du processeur du serveur"
       }
     ]
   },
@@ -843,7 +843,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Pour éviter de nommer un responsable"
+        "text": "Pour éviter d’avoir à nommer un responsable unique"
       },
       {
         "id": "b",

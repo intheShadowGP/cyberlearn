@@ -403,7 +403,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Renforcer globalement la sécurité du site"
+        "text": "Renforcer globalement et durablement la sécurité du site"
       }
     ]
   },
@@ -538,7 +538,7 @@ export const questions: Question[] = [
       },
       {
         "id": "d",
-        "text": "Un accord oral entre deux développeurs"
+        "text": "Un simple accord oral conclu entre deux développeurs"
       }
     ]
   },
@@ -707,7 +707,7 @@ export const questions: Question[] = [
     "options": [
       {
         "id": "a",
-        "text": "Problème numéro sept de la liste"
+        "text": "Problème numéro sept de la liste des constats"
       },
       {
         "id": "b",

@@ -796,7 +796,7 @@ export const questions: Question[] = [
       },
       {
         "id": "b",
-        "text": "PTR"
+        "text": "PTR (résolution inverse)"
       },
       {
         "id": "c",
