@@ -91,6 +91,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "labo-compliance-evidence": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Distinguez intention, exécution et périmètre pour chaque exigence.",
+            "Aucune conclusion ne va au-delà de la preuve disponible."
+          ]
+        }
+      ]
     }
   }
 };

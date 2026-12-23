@@ -13,7 +13,7 @@
 | Sujets abordés dans au moins un cours (déclaratif) | 466 |
 | Cours complets | 124 |
 | Questions de cours (avec correction) | 5309 |
-| Laboratoires | 59 |
+| Laboratoires | 60 |
 | Parcours | 13 |
 | Évaluations transversales, examens blancs et finaux | 38 |
 | Épreuves de démarche (scénarios) | 8 |
@@ -162,7 +162,7 @@
 | Certifications expertes et gouvernance : CISSP, ISO 27001, GIAC et parcours d’expert (`r-certifications-expertes`) | R | 4 · Expert | 130 min | 8 | 42 | 3 | 3 |
 | Droit du numérique : règlements, directives, normes et recommandations (`s-cadre-juridique-numerique`) | S | 1 · Débutant | 80 min | 10 | 42 | 3 | 5 |
 | Le RGPD en pratique : bases légales, droits, registre, AIPD et violations (`s-rgpd-pratique`) | S | 2 · Intermédiaire | 120 min | 9 | 42 | 3 | 3 |
-| Normes de management : ISO/IEC 27001, 27002, 27005 et ISO 22301 (`s-normes-management`) | S | 2 · Intermédiaire | 110 min | 8 | 42 | 3 | 3 |
+| Normes de management : ISO/IEC 27001, 27002, 27005 et ISO 22301 (`s-normes-management`) | S | 2 · Intermédiaire | 110 min | 8 | 42 | 4 | 3 |
 | AI Act : classer un système d’IA, qualifier son rôle et appliquer les obligations (`s-ai-act-conformite`) | S | 3 · Avancé | 130 min | 8 | 42 | 3 | 3 |
 | DORA : résilience opérationnelle numérique du secteur financier (`s-dora-resilience`) | S | 3 · Avancé | 120 min | 8 | 42 | 3 | 3 |
 | NIS2 : entités concernées, mesures de sécurité, notification d’incident et situation en France (`s-nis2-france`) | S | 3 · Avancé | 130 min | 9 | 42 | 3 | 3 |
@@ -198,6 +198,7 @@
 | Chasse dans auth.log : force brute SSH (`log-hunt-lab`) | soc | 2 | i-soc-detection |
 | Chronologie multi-sources d’une infection (`timeline-lab`) | forensic | 2 | j-forensique-initiation, j-forensique-principes |
 | Construire un plan de révision à partir d’un diagnostic (`revision-plan-lab`) | grc | 2 | r-preparation-fondamentaux, r-preparation-pratique, r-certifications-preparation, r-certifications-expertes |
+| Des preuves à la hauteur des affirmations ? (`compliance-evidence-lab`) | soc | 2 | s-normes-management, s-conformite-multi-referentiels |
 | Évaluateur de politiques IAM (`iam-policy-lab`) | cloud | 2 | l-cloud-iam |
 | Évaluer un assistant d’IA avec un jeu de tests (`assistant-eval-lab`) | ia | 2 | q-ia-pratique, q-securite-llm, q-securite-ia-avancee |
 | Injection SQL sur une page de connexion (simulation) (`sqli-lab`) | web | 2 | f-injections-xss |

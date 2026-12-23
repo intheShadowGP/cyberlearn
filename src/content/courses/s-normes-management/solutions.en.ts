@@ -91,6 +91,17 @@ export const solutions: CourseSolutions = {
           ]
         }
       ]
+    },
+    "labo-compliance-evidence": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Separate intent, execution and scope for each requirement.",
+            "No conclusion goes beyond the available evidence."
+          ]
+        }
+      ]
     }
   }
 };

@@ -412,7 +412,23 @@ export const body: CourseBody = {
         "State whether this certificate meets your need.",
         "List the additional evidence to request."
       ]
-    }
+    },
+      {
+        "id": "labo-compliance-evidence",
+        "kind": "analysis",
+        "title": "Does the evidence support the claims?",
+        "labId": "compliance-evidence-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Assess an evidence file before an internal audit."
+          }
+        ],
+        "steps": [
+          "Open the lab and read the claims.",
+          "Match each piece of evidence and write findings."
+        ]
+      }
   ],
   "questions": questions,
   "resources": [

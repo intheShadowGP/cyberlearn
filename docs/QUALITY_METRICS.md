@@ -12,7 +12,7 @@
 | Mots de leçon, minimum / maximum (FR) | 1800 / 2613 |
 | Cours de moins de 1 500 mots (FR) | 0 |
 | Rapport mots EN / FR, minimum – maximum | 0.79 – 0.93 |
-| Cours avec au moins un exercice lié à un laboratoire | 61 |
+| Cours avec au moins un exercice lié à un laboratoire | 62 |
 | Cours sans aucune ressource externe HTTPS | 0 |
 | Questions à choix avec « pourquoi c’est faux » (moyenne des cours) | 100 % |
 | Explications de mauvaises réponses creuses (« Sans rapport. », « Ce n’est pas son rôle. »), sur le total (FR) | 0 sur 9083 |
@@ -138,7 +138,7 @@
 | `r-certifications-expertes` | R | 4 | 8 | 1832 | 1609 | 3 | 0 | 3 | 3 | 42 | U22 VF8 M6 C4 O2 | 100 % | 5 |
 | `s-cadre-juridique-numerique` | S | 1 | 10 | 2482 | 2163 | 3 | 0 | 5 | 5 | 42 | U22 M6 VF8 C4 O2 | 100 % | 5 |
 | `s-rgpd-pratique` | S | 2 | 9 | 2583 | 2184 | 3 | 0 | 3 | 3 | 42 | U23 M5 VF8 C4 O2 | 100 % | 6 |
-| `s-normes-management` | S | 2 | 8 | 1802 | 1514 | 3 | 0 | 3 | 3 | 42 | U22 M5 VF9 C4 O2 | 100 % | 7 |
+| `s-normes-management` | S | 2 | 8 | 1802 | 1514 | 4 | 1 | 3 | 3 | 42 | U22 M5 VF9 C4 O2 | 100 % | 7 |
 | `s-ai-act-conformite` | S | 3 | 8 | 2107 | 1773 | 3 | 0 | 3 | 3 | 42 | U23 M5 VF8 C4 O2 | 100 % | 7 |
 | `s-dora-resilience` | S | 3 | 8 | 1802 | 1493 | 3 | 0 | 3 | 3 | 42 | U23 M5 VF8 C4 O2 | 100 % | 6 |
 | `s-nis2-france` | S | 3 | 9 | 2247 | 1865 | 3 | 0 | 3 | 3 | 42 | U23 M5 VF8 C4 O2 | 100 % | 7 |

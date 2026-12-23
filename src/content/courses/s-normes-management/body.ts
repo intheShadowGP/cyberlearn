@@ -412,7 +412,23 @@ export const body: CourseBody = {
         "Indiquez si ce certificat suffit à votre besoin.",
         "Listez les preuves complémentaires à demander."
       ]
-    }
+    },
+      {
+        "id": "labo-compliance-evidence",
+        "kind": "analysis",
+        "title": "Des preuves à la hauteur des affirmations ?",
+        "labId": "compliance-evidence-lab",
+        "context": [
+          {
+            "t": "p",
+            "text": "Évaluez un dossier de preuves avant un audit interne."
+          }
+        ],
+        "steps": [
+          "Ouvrez le laboratoire et lisez les affirmations.",
+          "Rapprochez chaque preuve et rédigez les constats."
+        ]
+      }
   ],
   "questions": questions,
   "resources": [
