@@ -2,7 +2,7 @@
 
 État réel et actuel, vérifiable dans le dépôt. Historique : [CHANGELOG.md](CHANGELOG.md). Règles et décisions de conception : [PROJECT_RULES.md](PROJECT_RULES.md). Chiffres détaillés et générés : [docs/CURRICULUM.md](docs/CURRICULUM.md) et [docs/QUALITY_METRICS.md](docs/QUALITY_METRICS.md).
 
-**Version affichée : V1.6.8** (site : https://xn--cyber-acadmie-khb.fr/, soit cyber-académie.fr, vers lequel redirige https://intheshadowgp.github.io/cyberlearn/ ; publié depuis `main` par GitHub Actions). Contenu et évolutions : [CHANGELOG.md](CHANGELOG.md).
+**Version affichée : VP1.6.9** (branche `feature/vp1.6.9-pedagogical-expansion`, non fusionnée) (site : https://xn--cyber-acadmie-khb.fr/, soit cyber-académie.fr, vers lequel redirige https://intheshadowgp.github.io/cyberlearn/ ; publié depuis `main` par GitHub Actions). Contenu et évolutions : [CHANGELOG.md](CHANGELOG.md).
 
 ## Navigation, Formation et CTF
 

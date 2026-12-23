@@ -5,7 +5,7 @@ export const docs: Record<keyof typeof frDocs, string> = {
   'about.title': 'About CyberAcadémie',
   'about.lead': 'A cybersecurity learning platform that is static, usable offline, with no account and no tracking.',
   'about.state': 'Content status',
-  'about.stateText': 'Platform **version V{version}**. Current content: **{courses} complete courses**, **{labs} interactive labs** and **{questions} questions with corrections**. The map lists {topics} topics across {modules} disciplines; {covered} are covered in at least one published course (a course may cover several topics, more or less in depth). The others are shown as “coming soon” and are never presented as courses.',
+  'about.stateText': 'Platform **version VP{version}**. Current content: **{courses} complete courses**, **{labs} interactive labs** and **{questions} questions with corrections**. The map lists {topics} topics across {modules} disciplines; {covered} are covered in at least one published course (a course may cover several topics, more or less in depth). The others are shown as “coming soon” and are never presented as courses.',
   'about.ethics': 'Ethics and legal framework',
   'about.ethicsText': 'Offensive content has an exclusively educational and defensive purpose. Labs run on fictional data, in your browser, and send no request to any third-party system. Fraudulently accessing or remaining in an automated data processing system is punishable (in France, under articles 323-1 et seq. of the Penal Code; comparable laws exist in most countries). Any real penetration test requires written authorization and a defined scope.',
   'about.certs': 'Certifications',

@@ -3,7 +3,7 @@ export const docs = {
   'about.title': 'À propos de CyberAcadémie',
   'about.lead': 'Une plateforme d’apprentissage de la cybersécurité, statique, utilisable hors ligne, sans compte et sans traçage.',
   'about.state': 'État du contenu',
-  'about.stateText': 'Plateforme en **version V{version}**. Contenu actuel : **{courses} cours complets**, **{labs} laboratoires interactifs** et **{questions} questions corrigées**. La cartographie compte {topics} sujets répartis en {modules} disciplines ; {covered} sont abordés dans au moins un cours publié (un même cours peut aborder plusieurs sujets, plus ou moins en profondeur). Les autres sont affichés comme « à venir » et ne sont jamais présentés comme des cours.',
+  'about.stateText': 'Plateforme en **version VP{version}**. Contenu actuel : **{courses} cours complets**, **{labs} laboratoires interactifs** et **{questions} questions corrigées**. La cartographie compte {topics} sujets répartis en {modules} disciplines ; {covered} sont abordés dans au moins un cours publié (un même cours peut aborder plusieurs sujets, plus ou moins en profondeur). Les autres sont affichés comme « à venir » et ne sont jamais présentés comme des cours.',
   'about.ethics': 'Éthique et cadre légal',
   'about.ethicsText': 'Les contenus offensifs ont une finalité exclusivement pédagogique et défensive. Les laboratoires s’exécutent sur des données fictives, dans votre navigateur, et n’envoient aucune requête vers un système tiers. Accéder ou se maintenir frauduleusement dans un système de traitement automatisé de données est puni par les articles 323-1 et suivants du Code pénal. Tout test d’intrusion réel requiert une autorisation écrite et un périmètre défini.',
   'about.certs': 'Certifications',

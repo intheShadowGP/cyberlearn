@@ -35,7 +35,7 @@ export const layout: Record<keyof typeof frLayout, string> = {
   'footer.privacy': 'Privacy',
   'footer.about': 'About and ethics',
   'footer.data': 'Data and settings',
-  'footer.version': 'CyberAcadémie V{v}',
+  'footer.version': 'CyberAcadémie VP{v}',
   'title.suffix': 'CyberAcadémie',
   'meta.description': 'CyberAcadémie: a free cybersecurity learning platform, from beginner to expert level. Courses, interactive labs and assessments, offline and with no account.',
 };

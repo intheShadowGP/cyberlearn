@@ -33,7 +33,7 @@ export const layout = {
   'footer.privacy': 'Confidentialité',
   'footer.about': 'À propos et éthique',
   'footer.data': 'Données et paramètres',
-  'footer.version': 'CyberAcadémie V{v}',
+  'footer.version': 'CyberAcadémie VP{v}',
   'title.suffix': 'CyberAcadémie',
   'meta.description': 'CyberAcadémie : plateforme gratuite d’apprentissage de la cybersécurité, du niveau débutant au niveau expert. Cours, laboratoires interactifs et évaluations, hors ligne et sans compte.',
 } as const;
