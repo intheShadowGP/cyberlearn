@@ -7,15 +7,15 @@
 
 | Mesure | Valeur |
 | --- | --- |
-| Cours | 120 |
-| Mots de leçon, médiane (FR) | 1746 |
+| Cours | 121 |
+| Mots de leçon, médiane (FR) | 1743 |
 | Mots de leçon, minimum / maximum (FR) | 1001 / 2613 |
-| Cours de moins de 1 500 mots (FR) | 14 |
+| Cours de moins de 1 500 mots (FR) | 15 |
 | Rapport mots EN / FR, minimum – maximum | 0.79 – 0.94 |
 | Cours avec au moins un exercice lié à un laboratoire | 36 |
 | Cours sans aucune ressource externe HTTPS | 0 |
 | Questions à choix avec « pourquoi c’est faux » (moyenne des cours) | 100 % |
-| Explications de mauvaises réponses creuses (« Sans rapport. », « Ce n’est pas son rôle. »), sur le total (FR) | 0 sur 8461 |
+| Explications de mauvaises réponses creuses (« Sans rapport. », « Ce n’est pas son rôle. »), sur le total (FR) | 0 sur 8536 |
 | Paires de questions quasi identiques entre cours (similarité ≥ 0,5) | 22 |
 
 ## Par cours
@@ -54,6 +54,7 @@
 | `e-post-quantique-migration` | E | 4 | 6 | 1723 | 1457 | 3 | 0 | 3 | 3 | 40 | U22 M5 VF7 C4 O2 | 100 % | 6 |
 | `f-web-fondamentaux` | F | 1 | 6 | 1636 | 1470 | 3 | 1 | 5 | 5 | 40 | U20 C5 VF7 M6 O2 | 100 % | 6 |
 | `f-injections-xss` | F | 2 | 8 | 1601 | 1444 | 3 | 1 | 4 | 4 | 44 | U22 VF7 M6 C6 O3 | 100 % | 6 |
+| `f-televersement-fichiers` | F | 3 | 7 | 1068 | 909 | 2 | 0 | 4 | 4 | 40 | U23 M3 VF8 C4 O2 | 100 % | 5 |
 | `f-acces-sessions-ssrf` | F | 3 | 7 | 1903 | 1656 | 3 | 0 | 6 | 6 | 40 | U16 VF8 M8 O3 C5 | 100 % | 7 |
 | `f-xxe-rfi-clickjacking-race` | F | 3 | 7 | 1818 | 1594 | 3 | 0 | 5 | 5 | 40 | U17 M6 VF8 C6 O3 | 100 % | 6 |
 | `f-web-defense-avancee` | F | 4 | 6 | 1977 | 1771 | 3 | 0 | 7 | 7 | 40 | U20 VF7 M6 C5 O2 | 100 % | 6 |

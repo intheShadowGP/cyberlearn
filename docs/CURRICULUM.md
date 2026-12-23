@@ -11,8 +11,8 @@
 | Disciplines avec au moins un cours | 19 |
 | Sujets cartographiés | 466 |
 | Sujets abordés dans au moins un cours (déclaratif) | 466 |
-| Cours complets | 120 |
-| Questions de cours (avec correction) | 4930 |
+| Cours complets | 121 |
+| Questions de cours (avec correction) | 4970 |
 | Laboratoires | 43 |
 | Parcours | 13 |
 | Évaluations transversales, examens blancs et finaux | 38 |
@@ -27,7 +27,7 @@
 | C. Linux | 6 | 1, 2, 3, 4 | 22 / 22 |
 | D. Windows et Windows Server | 6 | 1, 2, 3, 4 | 25 / 25 |
 | E. Cryptographie | 6 | 1, 2, 3, 4 | 25 / 25 |
-| F. Sécurité Web | 5 | 1, 2, 3, 4 | 27 / 27 |
+| F. Sécurité Web | 6 | 1, 2, 3, 4 | 27 / 27 |
 | G. Programmation et sécurité du code | 6 | 1, 2, 3, 4 | 23 / 23 |
 | H. Sécurité offensive et pentest | 6 | 1, 2, 3, 4 | 34 / 34 |
 | I. Défense et SOC | 6 | 1, 2, 3, 4 | 26 / 26 |
@@ -78,6 +78,7 @@
 | Cryptographie post-quantique : inventorier, prioriser et migrer en gardant l’agilité cryptographique (`e-post-quantique-migration`) | E | 4 · Expert | 135 min | 6 | 40 | 3 | 3 |
 | Sécurité web : comprendre HTTP, les sessions et les grands risques (`f-web-fondamentaux`) | F | 1 · Débutant | 100 min | 6 | 40 | 3 | 5 |
 | Injections SQL et XSS : comprendre, exploiter en laboratoire, corriger (`f-injections-xss`) | F | 2 · Intermédiaire | 115 min | 8 | 44 | 3 | 4 |
+| Sécuriser le téléversement de fichiers (`f-televersement-fichiers`) | F | 3 · Avancé | 75 min | 7 | 40 | 2 | 4 |
 | Web : contrôle d’accès, sessions, CSRF et SSRF (`f-acces-sessions-ssrf`) | F | 3 · Avancé | 125 min | 7 | 40 | 3 | 6 |
 | Web : XXE, inclusion de fichiers, clickjacking, race conditions et test méthodique (`f-xxe-rfi-clickjacking-race`) | F | 3 · Avancé | 125 min | 7 | 40 | 3 | 5 |
 | Sécurité web avancée : modélisation, protocole, navigateur, API et chaîne logicielle (`f-web-defense-avancee`) | F | 4 · Expert | 150 min | 6 | 40 | 3 | 7 |

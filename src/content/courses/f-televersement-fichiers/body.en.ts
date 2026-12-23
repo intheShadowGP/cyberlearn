@@ -1,0 +1,274 @@
+import type { CourseBody } from '../../types';
+import { questions } from './questions.en';
+
+const content: Omit<CourseBody, 'questions'> = {
+  "courseId": "f-televersement-fichiers",
+  "lesson": {
+    "intro": "Profile picture, supporting document, attachment: many applications accept files. Each is data chosen by a stranger, written to a disk and later read by others. This course is defensive: it describes risks precisely enough to guard against them, with tests to run only on your own application.",
+    "sections": [
+      {
+        "id": "risques",
+        "title": "What can go wrong",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The worst risk is that an uploaded file gets **executed by the server**: if the upload folder is served by a script engine, a file disguised as an image can become a command. Then come script running in another user’s browser, overwriting files, filling the disk and spreading malware."
+          },
+          {
+            "t": "def",
+            "term": "Web root",
+            "text": "The folder whose content is directly reachable through a site address."
+          },
+          {
+            "t": "p",
+            "text": "There are quieter risks too: a picture carrying its author’s GPS position, a document whose metadata reveals an internal username, or a tiny archive that expands to several gigabytes."
+          }
+        ]
+      },
+      {
+        "id": "valider",
+        "title": "Validate on the server",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Everything the browser announces can be changed: name, extension, the `Content-Type` header. A check done in the page is a convenience, never a protection. The server applies an **allow list** of strictly necessary extensions."
+          },
+          {
+            "t": "def",
+            "term": "Allow list",
+            "text": "A list of what is accepted; everything else is refused by default."
+          },
+          {
+            "t": "p",
+            "text": "Then check the content **signature**, the first bytes typical of a format, then, for pictures, decode and save them again with an up-to-date library: this removes appended data and metadata. None of these checks is enough alone."
+          },
+          {
+            "t": "code",
+            "lang": "text",
+            "code": "extension ∈ {jpg, png}            (liste d’autorisation)\nsignature des premiers octets     (cohérente avec l’extension)\ndécodage puis réencodage          (image seulement)\ntaille ≤ 5 Mo, dimensions bornées",
+            "caption": "Check chain for a picture"
+          },
+          {
+            "t": "callout",
+            "kind": "warn",
+            "title": "Block lists fail",
+            "text": "Refusing a few dangerous extensions always misses a variant, a capital letter or a format the server also interprets."
+          }
+        ]
+      },
+      {
+        "id": "stocker",
+        "title": "Name and store",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Never use the supplied name to write to disk: it may contain `../` and escape the intended folder. Generate a **random identifier**, keep the original name in the database as a mere label, and escape it when displaying."
+          },
+          {
+            "t": "def",
+            "term": "Path traversal",
+            "text": "Using sequences such as ../ to reach a file outside the allowed folder."
+          },
+          {
+            "t": "p",
+            "text": "Store **outside the web root**, ideally in an object service or a separate server, with permissions forbidding execution. The application writes, reads and deletes; nothing else."
+          }
+        ]
+      },
+      {
+        "id": "servir",
+        "title": "Serving and access control",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "An HTML or SVG file displayed on the application’s domain can run script with the signed-in user’s rights. Serve uploaded content from a **separate domain** without session cookies, with `Content-Disposition: attachment` when display is not needed and `X-Content-Type-Options: nosniff`."
+          },
+          {
+            "t": "def",
+            "term": "nosniff",
+            "text": "Tells the browser not to guess a type other than the announced one."
+          },
+          {
+            "t": "p",
+            "text": "Each download checks that **this** person may read **this** file. A hard-to-guess identifier does not replace the check: an address gets shared, copied into a log or a history."
+          },
+          {
+            "t": "example",
+            "title": "The neighbour’s invoice",
+            "blocks": [
+              {
+                "t": "p",
+                "text": "An application serves `/invoices/1042.pdf` to anyone signed in. Changing 1042 to 1041 shows another customer’s invoice. The fix is not to obscure the number but to check ownership on every request."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "limiter",
+        "title": "Limits, inspection and tests",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Set a maximum size per file, a quota per account and a number of uploads per minute. For archives, limit the **expanded** size and entry count and refuse paths leaving the folder. Scan files with antivirus before making them available, keeping in mind it does not catch everything."
+          },
+          {
+            "t": "def",
+            "term": "Quarantine",
+            "text": "A waiting area where a file stays unreachable until checks complete."
+          },
+          {
+            "t": "p",
+            "text": "Test on your own application: a refused extension, an accepted extension with another type of content, a name containing `../`, an oversized file, and a download with a second account. Each test has an expected result written beforehand and joins the automated tests."
+          },
+          {
+            "t": "p",
+            "text": "Finally, log uploads and refusals with account, size and identifier, without copying the content. Set a retention period and truly delete files no longer needed, backups included according to your policy."
+          }
+        ]
+      },
+      {
+        "id": "concevoir",
+        "title": "Decide what to accept",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The best protection starts before code: which formats are really needed, who may upload, who may read, how long are files kept? An application needing only pictures has no reason to accept office documents or archives."
+          },
+          {
+            "t": "table",
+            "caption": "Need and careful choice",
+            "head": [
+              "Need",
+              "Choice"
+            ],
+            "rows": [
+              [
+                "Profile picture",
+                "JPEG or PNG, re-encoded, size reduced"
+              ],
+              [
+                "Supporting document",
+                "PDF or picture, restricted access, download"
+              ],
+              [
+                "Free file sharing",
+                "Separate domain, scanning, strict quota"
+              ]
+            ]
+          },
+          {
+            "t": "p",
+            "text": "Document these choices. They justify a refusal to a user, and let you revisit the list when a need changes instead of widening it without thought under ticket pressure. Attach the feature’s owner and the next review date to that document: a forgotten upload area stays open long after its use has gone."
+          }
+        ]
+      },
+      {
+        "id": "exploiter",
+        "title": "Watch the feature over time",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "An upload feature safe on release day may stop being so. An image processing library receives fixes, a web server rule changes, a new folder becomes public by mistake. Check dependencies regularly and rerun the refusal tests after every infrastructure change."
+          },
+          {
+            "t": "p",
+            "text": "Also watch usage: an account suddenly sending hundreds of files, repeated refusals on the same extension, unusual download volume. These signals show an abuse attempt, or a user needing help; either way, someone should look at them."
+          },
+          {
+            "t": "def",
+            "term": "Takedown",
+            "text": "An action making a file immediately unreachable pending a decision."
+          },
+          {
+            "t": "p",
+            "text": "Finally, plan how to remove a reported file: who decides, how fast, and how copies in caches or delivery networks are found."
+          }
+        ]
+      }
+    ],
+    "useCases": [
+      "Design profile picture uploads.",
+      "Audit an existing attachment feature on your own application.",
+      "Write refusal tests for an upload form."
+    ],
+    "commonMistakes": [
+      "Trusting the supplied extension or Content-Type.",
+      "Writing to disk with the original name.",
+      "Storing in a folder where the server runs scripts.",
+      "Protecting a file by the obscurity of its address alone."
+    ],
+    "bestPractices": [
+      "Allow list, signature and re-encoding.",
+      "Random name and storage outside the web root.",
+      "Separate domain, nosniff and access control.",
+      "Size limits, quotas and quarantine."
+    ],
+    "keyPoints": [
+      "Everything the client announces can be forged.",
+      "An uploaded file must never execute.",
+      "The original name is a label, not a path.",
+      "Every read checks access rights.",
+      "No single check is enough."
+    ]
+  },
+  "practice": [
+    {
+      "id": "photo",
+      "kind": "guided",
+      "title": "Design a picture upload",
+      "context": [
+        {
+          "t": "p",
+          "text": "Members of an association add a picture to their profile."
+        }
+      ],
+      "steps": [
+        "List the checks.",
+        "Say where and under which name to store.",
+        "Say how to serve the picture."
+      ]
+    },
+    {
+      "id": "audit",
+      "kind": "analysis",
+      "title": "Find the weaknesses",
+      "context": [
+        {
+          "t": "code",
+          "lang": "text",
+          "code": "si content_type commence par \"image/\" :\n    écrire(\"/var/www/html/uploads/\" + nom_fourni)"
+        }
+      ],
+      "steps": [
+        "List the flaws.",
+        "Propose the fix.",
+        "Write two tests."
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "title": "OWASP — file upload cheat sheet",
+      "source": "OWASP",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html"
+    },
+    {
+      "title": "OWASP — authorization cheat sheet",
+      "source": "OWASP",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html"
+    },
+    {
+      "title": "MDN — Content-Disposition",
+      "source": "MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Disposition"
+    },
+    {
+      "title": "CWE-434 — unrestricted upload",
+      "source": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/434.html"
+    }
+  ]
+};
+
+export const body: CourseBody = { ...content, questions };

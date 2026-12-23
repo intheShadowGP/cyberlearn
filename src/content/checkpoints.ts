@@ -263,6 +263,14 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
     'sql-avant-apres': ['web-q41', 'web-q6'],
     'xss-contexte': ['web-q11', 'web-q42'],
   },
+  'f-televersement-fichiers': {
+    'risques': ['f-upload-q2', 'f-upload-q1'],
+    'valider': ['f-upload-q37', 'f-upload-q32'],
+    'stocker': ['f-upload-q11', 'f-upload-q15'],
+    'servir': ['f-upload-q17', 'f-upload-q19'],
+    'limiter': ['f-upload-q31', 'f-upload-q27'],
+    'exploiter': ['f-upload-q28', 'f-upload-q38'],
+  },
   'f-web-defense-avancee': {
     'modelisation': ['fwa-q1', 'fwa-q2'],
     'protocole': ['fwa-q8', 'fwa-q10'],
