@@ -1,0 +1,278 @@
+import type { CourseBody } from '../../types';
+import { questions } from './questions.en';
+
+const content: Omit<CourseBody, 'questions'> = {
+  "courseId": "c-linux-reseau-nftables",
+  "lesson": {
+    "intro": "A server often exposes more services than its administrator believes. A host firewall limits what can reach it even if the surrounding network is poorly segmented. This course covers nftables, the current filtering framework of the Linux kernel, from port inventory to verifying the result. All manipulations are done on your own machines, preferably a lab virtual machine.",
+    "sections": [
+      {
+        "id": "inventaire",
+        "title": "Know what is listening",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Before filtering, list the services waiting for connections. The `ss` command shows listening sockets, the address they listen on and the owning process."
+          },
+          {
+            "t": "code",
+            "lang": "bash",
+            "code": "sudo ss -tulpn\n# t : TCP, u : UDP, l : en écoute, p : processus, n : sans résolution de noms",
+            "caption": "List listening services"
+          },
+          {
+            "t": "p",
+            "text": "The address matters as much as the port. A service on `127.0.0.1` is only reachable from the machine; on `0.0.0.0` or `[::]` it is reachable on every interface. Disabling a useless service is better than hiding it behind a rule."
+          },
+          {
+            "t": "def",
+            "term": "Listening socket",
+            "text": "A network endpoint opened by a process waiting for connections or datagrams."
+          },
+          {
+            "t": "p",
+            "text": "For each service note who must reach it: the whole Internet, an administration network, a specific application server. That flow matrix is what the rules will express."
+          }
+        ]
+      },
+      {
+        "id": "structure",
+        "title": "Tables, chains and rules",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "With **nftables** a **table** groups **chains**, which hold **rules**. The table family states what it handles: `ip`, `ip6` or `inet` for both. Using `inet` avoids writing IPv4 filtering and forgetting IPv6."
+          },
+          {
+            "t": "p",
+            "text": "A base chain is attached to a kernel **hook**: `input` for traffic destined to the machine, `output` for what it sends, `forward` for what it relays. It has a priority and a **policy** applied when no rule has decided."
+          },
+          {
+            "t": "def",
+            "term": "Verdict",
+            "text": "The decision of a rule: `accept` lets through, `drop` silently discards, `reject` refuses with a reply."
+          },
+          {
+            "t": "p",
+            "text": "Rules are read in order and the first final verdict stops the chain. A broad rule placed too high makes the following ones useless."
+          }
+        ]
+      },
+      {
+        "id": "ecrire",
+        "title": "A default-deny host firewall",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The principle is to **explicitly allow** what is needed and refuse the rest. The example below allows loopback, replies to established connections, useful ICMP, SSH from an administration network and HTTPS for everyone."
+          },
+          {
+            "t": "code",
+            "lang": "text",
+            "code": "table inet filtre {\n  chain entree {\n    type filter hook input priority filter; policy drop;\n    iif \"lo\" accept\n    ct state established,related accept\n    ct state invalid drop\n    meta l4proto { icmp, ipv6-icmp } accept\n    tcp dport 22 ip saddr 192.0.2.0/24 accept\n    tcp dport 443 accept\n  }\n}",
+            "caption": "Example inbound ruleset (documentation addresses)"
+          },
+          {
+            "t": "def",
+            "term": "Connection tracking",
+            "text": "Memory of ongoing exchanges that lets replies be recognised (`established`) without opening inbound ports."
+          },
+          {
+            "t": "p",
+            "text": "Do not block all ICMPv6: IPv6 needs it for neighbour discovery and packet size adjustment. Blocking it causes hard-to-understand failures."
+          },
+          {
+            "t": "p",
+            "text": "**Outbound** traffic can also be restricted, for example so an application server only reaches its database and updates. It is more demanding but strongly hampers an intruder trying to download tools or exfiltrate data."
+          }
+        ]
+      },
+      {
+        "id": "appliquer",
+        "title": "Apply without locking yourself out",
+        "blocks": [
+          {
+            "t": "callout",
+            "kind": "warn",
+            "title": "You are connected over SSH",
+            "text": "A `drop` policy applied without an SSH rule cuts your own access. Have a rescue console or an automatic rollback before applying."
+          },
+          {
+            "t": "p",
+            "text": "Write the rules in a file, check the syntax without applying, then apply with a scheduled rollback. If the new test connection fails, the previous ruleset returns by itself."
+          },
+          {
+            "t": "code",
+            "lang": "bash",
+            "code": "{ echo \"flush ruleset\"; sudo nft list ruleset; } > /root/avant.nft\nsudo nft -c -f nouveau.nft          # vérifie seulement\nsudo systemd-run --on-active=120 --unit=retour-pare-feu nft -f /root/avant.nft\nsudo nft -f nouveau.nft\n# tester dans une SECONDE connexion, puis seulement ensuite :\nsudo systemctl stop retour-pare-feu.timer",
+            "caption": "Apply with a safety net"
+          },
+          {
+            "t": "p",
+            "text": "Loading a file with `nft -f` is **atomic**: either the whole ruleset is replaced or nothing. There is no moment when filtering is half in place."
+          },
+          {
+            "t": "callout",
+            "kind": "tip",
+            "title": "Higher-level tools",
+            "text": "firewalld or ufw drive filtering for you. Pick one manager only: two tools writing rules contradict each other."
+          }
+        ]
+      },
+      {
+        "id": "verifier",
+        "title": "Verify, log, persist",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A ruleset is **tested from outside**: connect from another machine to the allowed ports and to ports that should be closed. Reading the rules does not prove they do what you imagine."
+          },
+          {
+            "t": "p",
+            "text": "Add `counter` to a rule to see how many packets it handles, and `log` with a **rate limit** on what is refused, otherwise a scan fills the disk."
+          },
+          {
+            "t": "code",
+            "lang": "text",
+            "code": "limit rate 5/minute log prefix \"refus-entree: \" counter\ncounter drop",
+            "caption": "Log without drowning"
+          },
+          {
+            "t": "def",
+            "term": "Persistence",
+            "text": "Having rules reloaded at boot, usually through a configuration file and an enabled service."
+          },
+          {
+            "t": "p",
+            "text": "Manually loaded rules vanish on reboot. Put them in the file your distribution expects, enable the service, then **reboot a test machine** to check they come back."
+          },
+          {
+            "t": "p",
+            "text": "Note also that some software, such as container engines, adds its own rules: a port published by a container may not go through your input chain. Always check from outside."
+          }
+        ]
+      },
+      {
+        "id": "methode",
+        "title": "From need to rule: a full case",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Let us follow the approach on a small server publishing a website. The inventory shows four listeners: the web server on port 443, SSH on port 22, a database on all interfaces and an old sharing service nobody uses any more."
+          },
+          {
+            "t": "example",
+            "title": "Handling each listener",
+            "blocks": [
+              {
+                "t": "p",
+                "text": "The useless sharing service is **disabled** and removed. The database is only used by the local site: configure it to listen on `127.0.0.1` only. SSH stays but is restricted to the administration network. Only port 443 is open to all."
+              },
+              {
+                "t": "p",
+                "text": "The firewall then only has two openings to express. It also protects against the future: if an update re-enables a service, the deny policy keeps it unreachable until someone notices."
+              }
+            ]
+          },
+          {
+            "t": "p",
+            "text": "Each rule deserves a **comment** saying why it exists and who asked for it. Six months later nobody dares remove an unexplained opening and it ends up staying forever."
+          },
+          {
+            "t": "code",
+            "lang": "text",
+            "code": "tcp dport 22 ip saddr 192.0.2.0/24 accept comment \"administration (équipe exploitation)\"",
+            "caption": "A rule that states its purpose"
+          },
+          {
+            "t": "p",
+            "text": "Finally, local filtering replaces neither updates nor strong authentication: an allowed port is still a door, and what listens behind it must be sound."
+          }
+        ]
+      }
+    ],
+    "useCases": [
+      "Protect a web server by exposing only HTTPS and administration.",
+      "Restrict a database to application servers only.",
+      "Check real exposure after installing new software."
+    ],
+    "commonMistakes": [
+      "Applying a deny policy without a rule for your own connection.",
+      "Filtering IPv4 and leaving IPv6 open.",
+      "Forgetting to make rules persistent.",
+      "Trusting rules without testing from another machine."
+    ],
+    "bestPractices": [
+      "Inventory and disable before filtering.",
+      "Deny by default and allow by need.",
+      "Check syntax and plan a rollback.",
+      "Version the rule file and comment each opening."
+    ],
+    "keyPoints": [
+      "The listening address determines who can reach a service.",
+      "The inet family covers IPv4 and IPv6.",
+      "The first final verdict wins within the chain.",
+      "State tracking accepts replies without opening ports.",
+      "Only an external test proves the filtering."
+    ]
+  },
+  "practice": [
+    {
+      "id": "lire-regles",
+      "kind": "analysis",
+      "title": "Find the rule that is too broad",
+      "context": [
+        {
+          "t": "code",
+          "lang": "text",
+          "code": "chain entree {\n  type filter hook input priority filter; policy drop;\n  ct state established,related accept\n  tcp dport 1-65535 accept\n  tcp dport 22 ip saddr 192.0.2.0/24 accept\n}"
+        }
+      ],
+      "steps": [
+        "Say what is actually open.",
+        "Explain why the SSH rule is useless.",
+        "Propose a fix."
+      ]
+    },
+    {
+      "id": "ouvrir-base",
+      "kind": "guided",
+      "title": "Open a database to the right server",
+      "context": [
+        {
+          "t": "p",
+          "text": "A PostgreSQL database (port 5432) must only be reached by application server 198.51.100.10."
+        }
+      ],
+      "steps": [
+        "Write the rule.",
+        "Say where to put it.",
+        "Describe the test."
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "title": "nftables wiki — project documentation",
+      "source": "Netfilter",
+      "url": "https://wiki.nftables.org/"
+    },
+    {
+      "title": "nft(8) manual page",
+      "source": "Netfilter",
+      "url": "https://www.netfilter.org/projects/nftables/manpage.html"
+    },
+    {
+      "title": "ss(8) manual page",
+      "source": "man7.org",
+      "url": "https://man7.org/linux/man-pages/man8/ss.8.html"
+    },
+    {
+      "title": "NIST SP 800-41 Rev. 1 — Guidelines on Firewalls",
+      "source": "NIST",
+      "url": "https://csrc.nist.gov/pubs/sp/800/41/r1/final"
+    }
+  ]
+};
+
+export const body: CourseBody = { ...content, questions };

@@ -115,6 +115,14 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
     'diagnostic': ['lnx-q19', 'lnx-q17'],
     'audit-find': ['lnx-q42', 'lnx-q16'],
   },
+  'c-linux-reseau-nftables': {
+    'inventaire': ['c-nft-q1', 'c-nft-q3'],
+    'structure': ['c-nft-q36', 'c-nft-q10'],
+    'ecrire': ['c-nft-q16', 'c-nft-q13'],
+    'appliquer': ['c-nft-q20', 'c-nft-q22'],
+    'verifier': ['c-nft-q31', 'c-nft-q25'],
+    'methode': ['c-nft-q39', 'c-nft-q38'],
+  },
   'c-linux-securite-avancee': {
     'noyau': ['lsec-q5', 'lsec-q1'],
     'elevation': ['lsec-q9', 'lsec-q8'],
@@ -349,6 +357,14 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
     'exploitation': ['pt-q33', 'pt-q34'],
     'checklist-engagement': ['pt-q41', 'pt-q2'],
     'fiche-constat': ['pt-q42'],
+  },
+  'h-rapport-remediation': {
+    'lecteurs': ['h-rep-q1', 'h-rep-q2'],
+    'constat': ['h-rep-q6', 'h-rep-q8'],
+    'gravite': ['h-rep-q12', 'h-rep-q13'],
+    'corriger': ['h-rep-q33', 'h-rep-q19'],
+    'suivre': ['h-rep-q23', 'h-rep-q28'],
+    'restituer': ['h-rep-q36', 'h-rep-q38'],
   },
   'i-detection-avancee': {
     'archi': ['ida-q2', 'ida-q1'],

@@ -11,8 +11,8 @@
 | Disciplines avec au moins un cours | 19 |
 | Sujets cartographiés | 466 |
 | Sujets abordés dans au moins un cours (déclaratif) | 466 |
-| Cours complets | 112 |
-| Questions de cours (avec correction) | 4598 |
+| Cours complets | 114 |
+| Questions de cours (avec correction) | 4682 |
 | Laboratoires | 43 |
 | Parcours | 13 |
 | Évaluations transversales, examens blancs et finaux | 38 |
@@ -24,12 +24,12 @@
 | --- | --- | --- | --- |
 | A. Fondamentaux de l'informatique | 5 | 1, 2, 3, 4 | 16 / 16 |
 | B. Réseaux informatiques | 7 | 1, 2, 3, 4 | 36 / 36 |
-| C. Linux | 5 | 1, 2, 3, 4 | 22 / 22 |
+| C. Linux | 6 | 1, 2, 3, 4 | 22 / 22 |
 | D. Windows et Windows Server | 5 | 1, 2, 3, 4 | 25 / 25 |
 | E. Cryptographie | 6 | 1, 2, 3, 4 | 25 / 25 |
 | F. Sécurité Web | 5 | 1, 2, 3, 4 | 27 / 27 |
 | G. Programmation et sécurité du code | 5 | 1, 2, 3, 4 | 23 / 23 |
-| H. Sécurité offensive et pentest | 4 | 1, 2, 3, 4 | 34 / 34 |
+| H. Sécurité offensive et pentest | 5 | 1, 2, 3, 4 | 34 / 34 |
 | I. Défense et SOC | 5 | 1, 2, 3, 4 | 26 / 26 |
 | J. Forensique numérique | 5 | 1, 2, 3, 4 | 17 / 17 |
 | K. Malware et reverse engineering | 4 | 1, 2, 3, 4 | 22 / 22 |
@@ -59,6 +59,7 @@
 | Périmètre réseau : pare-feu, détection, VPN, Wi-Fi et architecture sécurisée (`b-perimetre-vpn-wifi`) | B | 3 · Avancé | 120 min | 5 | 40 | 3 | 5 |
 | Défense réseau avancée : déni de service, plan de contrôle, visibilité et résilience (`b-defense-reseau-avancee`) | B | 4 · Expert | 150 min | 6 | 40 | 3 | 5 |
 | Linux au quotidien : architecture, shell Bash, paquets et automatisation (`c-shell-paquets-automatisation`) | C | 1 · Débutant | 110 min | 6 | 40 | 3 | 5 |
+| Filtrer le réseau sous Linux avec nftables (`c-linux-reseau-nftables`) | C | 2 · Intermédiaire | 75 min | 6 | 42 | 2 | 4 |
 | Linux : disques, chiffrement et sauvegardes restaurables (`c-linux-disques-sauvegardes`) | C | 2 · Intermédiaire | 80 min | 6 | 40 | 2 | 4 |
 | Linux : utilisateurs, permissions et durcissement d’un serveur (`c-linux-permissions`) | C | 2 · Intermédiaire | 95 min | 8 | 44 | 3 | 4 |
 | Linux : services, journaux, audit et confinement (`c-systemd-journaux-confinement`) | C | 3 · Avancé | 110 min | 8 | 43 | 3 | 5 |
@@ -85,6 +86,7 @@
 | Vulnérabilités mémoire : débordements, use-after-free et protections (`g-vulnerabilites-memoire`) | G | 3 · Avancé | 125 min | 7 | 40 | 3 | 4 |
 | Sécurité du code avancée : analyse, fuzzing, revue, chaîne de construction et programme de sécurité (`g-code-securise-avance`) | G | 4 · Expert | 150 min | 6 | 40 | 3 | 7 |
 | Test d’intrusion : initiation, cadre légal et première démarche (`h-pentest-initiation`) | H | 1 · Débutant | 100 min | 6 | 40 | 3 | 6 |
+| Rédiger un rapport de test et piloter la remédiation (`h-rapport-remediation`) | H | 2 · Intermédiaire | 70 min | 6 | 42 | 2 | 3 |
 | Test d’intrusion : cadre légal, méthodologie et rapport (`h-pentest-methodologie`) | H | 2 · Intermédiaire | 120 min | 9 | 43 | 3 | 4 |
 | Pentest : exécution en laboratoire, outillage et travail en équipe (`h-execution-outils-equipes`) | H | 3 · Avancé | 135 min | 7 | 40 | 3 | 5 |
 | Exercices adverses avancés : cadrage, émulation d’adversaire, chemins d’attaque et gouvernance (`h-pentest-avance`) | H | 4 · Expert | 150 min | 6 | 40 | 3 | 5 |

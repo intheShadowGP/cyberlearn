@@ -1,0 +1,274 @@
+import type { CourseBody } from '../../types';
+import { questions } from './questions';
+
+const content: Omit<CourseBody, 'questions'> = {
+  "courseId": "h-rapport-remediation",
+  "lesson": {
+    "intro": "La valeur d’un test d’intrusion ne tient pas à ce que le testeur a réussi à faire, mais à ce que l’organisation corrige ensuite. Un rapport confus laisse les failles en place. Ce cours montre comment écrire des constats que l’on comprend, que l’on peut vérifier et que l’on peut traiter, dans le cadre d’une mission autorisée par écrit.",
+    "sections": [
+      {
+        "id": "lecteurs",
+        "title": "Un rapport, plusieurs lecteurs",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "La direction veut savoir quel est le risque et quoi décider. L’équipe technique veut savoir où, comment et quoi changer. Un seul bloc de texte ne sert ni l’une ni l’autre : on sépare la **synthèse** et le **détail technique**."
+          },
+          {
+            "t": "table",
+            "caption": "Structure courante",
+            "head": [
+              "Partie",
+              "Contenu"
+            ],
+            "rows": [
+              [
+                "Synthèse",
+                "Risques majeurs, tendance, décisions attendues"
+              ],
+              [
+                "Périmètre et méthode",
+                "Ce qui a été testé, quand, avec quelles limites"
+              ],
+              [
+                "Constats",
+                "Un par un, avec preuve et correction"
+              ],
+              [
+                "Annexes",
+                "Outils, journaux, actions à annuler"
+              ]
+            ]
+          },
+          {
+            "t": "def",
+            "term": "Synthèse",
+            "text": "Résumé court, sans jargon, qui permet à un décideur de comprendre le risque et d’arbitrer."
+          },
+          {
+            "t": "p",
+            "text": "Écrivez aussi **ce qui n’a pas été testé** : un système exclu, un manque de temps, un accès indisponible. L’absence de constat sur une partie non examinée ne signifie pas qu’elle est saine."
+          }
+        ]
+      },
+      {
+        "id": "constat",
+        "title": "Un constat que l’on peut vérifier",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Un bon constat répond à : quoi, où, comment le reproduire, qu’est-ce que cela permet, comment corriger. Une personne qui n’a pas assisté au test doit pouvoir le refaire."
+          },
+          {
+            "t": "example",
+            "title": "Constat rédigé",
+            "blocks": [
+              {
+                "t": "p",
+                "text": "**Titre** : un client peut lire la facture d’un autre. **Où** : page de téléchargement des factures de l’application de test. **Étapes** : se connecter avec le compte client A, remplacer le numéro de facture par celui du compte B. **Résultat** : la facture de B s’affiche. **Impact** : divulgation de données personnelles de tous les clients. **Correction** : vérifier côté serveur que la facture appartient à la personne connectée."
+              }
+            ]
+          },
+          {
+            "t": "def",
+            "term": "Preuve",
+            "text": "Élément daté montrant le comportement observé : requête et réponse, capture, extrait de journal."
+          },
+          {
+            "t": "callout",
+            "kind": "warn",
+            "title": "La preuve ne doit pas devenir une fuite",
+            "text": "Masquez mots de passe, jetons et données personnelles, prenez le minimum nécessaire pour démontrer, et protégez le rapport comme un document sensible."
+          }
+        ]
+      },
+      {
+        "id": "gravite",
+        "title": "Gravité : un score et un contexte",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "**CVSS** décrit les caractéristiques d’une vulnérabilité et donne un score de 0 à 10. C’est un langage commun utile, mais le score de base ne connaît pas votre organisation : la valeur de la donnée, l’exposition réelle, les protections en place."
+          },
+          {
+            "t": "def",
+            "term": "Score de base",
+            "text": "Note CVSS calculée sur les propriétés intrinsèques de la faille, sans tenir compte du contexte particulier."
+          },
+          {
+            "t": "p",
+            "text": "Annoncez la **priorité** avec sa raison : « score moyen, mais priorité haute car la page est publique et contient des données de santé ». Signalez aussi les **enchaînements** : deux faiblesses modestes peuvent ensemble donner un accès complet."
+          },
+          {
+            "t": "callout",
+            "kind": "key",
+            "title": "Signaler sans attendre",
+            "text": "Une faille critique activement exploitable ou des traces d’une intrusion réelle se signalent immédiatement au contact prévu, sans attendre le rapport final."
+          }
+        ]
+      },
+      {
+        "id": "corriger",
+        "title": "Recommander ce qui peut être fait",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "« Renforcer la sécurité » n’aide personne. Une recommandation dit **quoi changer**, **où**, et comment **vérifier** que c’est fait. Distinguez la mesure immédiate qui réduit le risque et la correction de fond qui traite la cause."
+          },
+          {
+            "t": "def",
+            "term": "Cause racine",
+            "text": "Raison profonde d’une faille, dont la correction évite qu’elle réapparaisse ailleurs."
+          },
+          {
+            "t": "p",
+            "text": "Si la même erreur apparaît dans dix pages, dix constats séparés masquent le vrai problème : il manque un contrôle d’autorisation commun. Regroupez et traitez la cause."
+          },
+          {
+            "t": "p",
+            "text": "Demandez aux équipes ce qui est réalisable. Une correction parfaite mais impossible avant un an doit être accompagnée d’une **mesure compensatoire** applicable maintenant."
+          }
+        ]
+      },
+      {
+        "id": "suivre",
+        "title": "Suivre jusqu’à la preuve de correction",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Chaque constat reçoit un **responsable**, une **échéance** et un état. Les délais dépendent de la priorité et sont décidés avec l’organisation, pas imposés par le testeur."
+          },
+          {
+            "t": "def",
+            "term": "Contre-test",
+            "text": "Nouvelle vérification, après correction, que le comportement fautif n’est plus reproductible et que rien d’équivalent ne reste possible."
+          },
+          {
+            "t": "p",
+            "text": "Un ticket fermé n’est pas une preuve. Le contre-test rejoue les étapes, puis essaie des variantes : une autre valeur, une autre méthode, une autre page partageant la même logique."
+          },
+          {
+            "t": "p",
+            "text": "Quand une organisation décide de ne pas corriger, elle **accepte le risque** par écrit : qui, pourquoi, jusqu’à quand. Un risque accepté se réexamine à la date prévue."
+          },
+          {
+            "t": "callout",
+            "kind": "tip",
+            "title": "Nettoyer",
+            "text": "Listez les comptes, fichiers et changements créés pendant le test et confirmez leur suppression."
+          }
+        ]
+      },
+      {
+        "id": "restituer",
+        "title": "Présenter les résultats et obtenir des décisions",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Le rapport se lit mieux après une **restitution** : une réunion courte où le testeur explique les principaux constats, répond aux questions et corrige ses propres erreurs. Envoyez un brouillon à l’équipe technique avant la version finale : elle signale un environnement mal compris ou une protection qui n’avait pas été vue."
+          },
+          {
+            "t": "def",
+            "term": "Restitution",
+            "text": "Réunion de présentation des résultats, où les constats sont expliqués et les suites décidées."
+          },
+          {
+            "t": "p",
+            "text": "Le ton compte. Un constat vise un système, pas une personne. « La vérification d’autorisation est absente » permet d’avancer ; « le développeur a mal fait son travail » ferme la discussion et pousse à cacher les problèmes la fois suivante."
+          },
+          {
+            "t": "p",
+            "text": "Commencez par ce qui exige une décision, mentionnez aussi ce qui a bien résisté, et terminez par des suites datées, chacune attribuée à une personne nommée. Consignez les désaccords au lieu de les effacer : une équipe peut contester une gravité, et le rapport garde alors les deux points de vue avec leurs arguments, pour que le lecteur puisse juger. Une direction retient trois priorités, rarement quarante."
+          },
+          {
+            "t": "example",
+            "title": "Une synthèse utile",
+            "blocks": [
+              {
+                "t": "p",
+                "text": "« Un client peut consulter les factures de tous les autres. Nous recommandons de fermer le téléchargement jusqu’au correctif, prévu sous deux semaines. Les accès administrateur ont, eux, résisté à nos essais. Décision demandée : autoriser la coupure temporaire. »"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "useCases": [
+      "Présenter à une direction les trois décisions à prendre après un audit.",
+      "Rédiger un constat qu’un développeur peut reproduire seul.",
+      "Organiser le suivi et le contre-test des corrections."
+    ],
+    "commonMistakes": [
+      "Coller la sortie brute d’un outil en guise de rapport.",
+      "Classer la priorité sur le seul score.",
+      "Inclure des mots de passe ou des données réelles dans les preuves.",
+      "Considérer un ticket fermé comme une faille corrigée."
+    ],
+    "bestPractices": [
+      "Séparer synthèse et détail.",
+      "Donner des étapes de reproduction et une preuve datée.",
+      "Justifier la priorité par le contexte.",
+      "Contre-tester et consigner les risques acceptés."
+    ],
+    "keyPoints": [
+      "Un rapport sert à décider et à corriger.",
+      "Ce qui n’a pas été testé doit être dit.",
+      "Le score CVSS ne remplace pas le contexte.",
+      "Traiter la cause évite la récidive.",
+      "Seul le contre-test confirme la correction."
+    ]
+  },
+  "practice": [
+    {
+      "id": "reecrire",
+      "kind": "guided",
+      "title": "Réécrire un constat inutilisable",
+      "context": [
+        {
+          "t": "p",
+          "text": "Un brouillon indique : « Faille XSS sur le site. Critique. À corriger. »"
+        }
+      ],
+      "steps": [
+        "Listez ce qui manque.",
+        "Proposez la structure complète.",
+        "Justifiez la gravité."
+      ]
+    },
+    {
+      "id": "prioriser",
+      "kind": "case",
+      "title": "Prioriser trois constats",
+      "context": [
+        {
+          "t": "p",
+          "text": "A : bannière serveur révélant la version. B : lecture des dossiers d’autres patients par modification d’un numéro. C : absence d’en-tête de sécurité sur une page d’aide statique."
+        }
+      ],
+      "steps": [
+        "Classez-les.",
+        "Justifiez en une phrase chacun.",
+        "Dites lequel signaler immédiatement."
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "title": "FIRST — spécification CVSS 4.0",
+      "source": "FIRST",
+      "url": "https://www.first.org/cvss/v4-0/specification-document"
+    },
+    {
+      "title": "NIST SP 800-115 — guide des tests de sécurité",
+      "source": "NIST",
+      "url": "https://csrc.nist.gov/pubs/sp/800/115/final"
+    },
+    {
+      "title": "OWASP Web Security Testing Guide — rapports",
+      "source": "OWASP",
+      "url": "https://owasp.org/www-project-web-security-testing-guide/"
+    }
+  ]
+};
+
+export const body: CourseBody = { ...content, questions };

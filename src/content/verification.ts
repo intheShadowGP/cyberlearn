@@ -133,6 +133,8 @@ export const VERIFICATION: Record<string, VerificationSheet> = {
   'g-git-securite': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["Documentation Git (git-scm.com)","Aide-mémoire OWASP sur les secrets"], evolving: ["Fonctions de protection de branche et d’analyse de secrets selon les plateformes"] },
   'o-cycle-vie-acces': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["NIST SP 800-53 Rev. 5","Aide-mémoire OWASP sur l’autorisation"], evolving: ["Fonctions d’automatisation des outils de gestion des identités"] },
   'i-siem-correlation': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["NIST SP 800-92","MITRE ATT&CK (T1110.003)","Format Sigma (SigmaHQ)"], evolving: ["Fonctions et schémas de normalisation propres à chaque produit"] },
+  'c-linux-reseau-nftables': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["NIST SP 800-41 Rev. 1","nft(8)"], evolving: ["Emplacement du fichier persistant et outil de pare-feu par défaut selon la distribution"] },
+  'h-rapport-remediation': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["CVSS 4.0","NIST SP 800-115"], evolving: ["Versions de CVSS employées par les outils"] },
 };
 
 /** Fiche dans la langue demandée : les textes anglais remplacent les français quand ils existent. */

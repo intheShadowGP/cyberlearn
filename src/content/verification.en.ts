@@ -117,4 +117,6 @@ export const VERIFICATION_EN: Record<string, { versions: string[]; evolving: str
   'g-git-securite': { versions: ["Git documentation (git-scm.com)","OWASP secrets cheat sheet"], evolving: ["Branch protection and secret scanning features depending on platforms"] },
   'o-cycle-vie-acces': { versions: ["NIST SP 800-53 Rev. 5","OWASP authorization cheat sheet"], evolving: ["Automation features of identity management tools"] },
   'i-siem-correlation': { versions: ["NIST SP 800-92","MITRE ATT&CK (T1110.003)","Sigma format (SigmaHQ)"], evolving: ["Features and normalisation schemas specific to each product"] },
+  'c-linux-reseau-nftables': { versions: ["NIST SP 800-41 Rev. 1","nft(8)"], evolving: ["Location of the persistent file and default firewall tool per distribution"] },
+  'h-rapport-remediation': { versions: ["CVSS 4.0","NIST SP 800-115"], evolving: ["CVSS versions used by tools"] },
 };
