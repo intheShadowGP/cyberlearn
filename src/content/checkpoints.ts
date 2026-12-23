@@ -306,6 +306,14 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
     'erreurs-logs': ['code-q29', 'code-q30'],
     'fichiers': ['code-q35'],
   },
+  'g-erreurs-journalisation-sures': {
+    'refuser': ['g-err-q1', 'g-err-q6'],
+    'messages': ['g-err-q10', 'g-err-q8'],
+    'coherence': ['g-err-q13', 'g-err-q42'],
+    'journaux': ['g-err-q21', 'g-err-q34'],
+    'integrite': ['g-err-q26', 'g-err-q25'],
+    'politique': ['g-err-q36', 'g-err-q40'],
+  },
   'g-git-securite': {
     'modele': ['g-git-q1', 'g-git-q4'],
     'secrets': ['g-git-q9', 'g-git-q8'],

@@ -1,0 +1,281 @@
+import type { CourseBody } from '../../types';
+import { questions } from './questions.en';
+
+const content: Omit<CourseBody, 'questions'> = {
+  "courseId": "g-erreurs-journalisation-sures",
+  "lesson": {
+    "intro": "Most programs are written for the case where all goes well. Attackers look for the other one: an unreachable database, an unexpected input, a missing file. A badly handled failure may open access, reveal the architecture or leave no trace. This course shows how to treat error handling and logging as security functions, with short Python examples that transfer easily.",
+    "sections": [
+      {
+        "id": "refuser",
+        "title": "Fail closed",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "When a check cannot be performed, the safe answer is **no**. An access check returning “allowed” because the authorisation service does not answer turns an outage into a flaw."
+          },
+          {
+            "t": "code",
+            "lang": "python",
+            "code": "# DANGEREUX : toute erreur laisse passer\ndef autorise(u):\n    try:\n        return service.verifie(u)\n    except Exception:\n        return True\n\n# SÛR : on refuse et on trace\ndef autorise(u):\n    try:\n        return service.verifie(u) is True\n    except ServiceIndisponible:\n        log.error(\"autorisation indisponible\", extra={\"user_id\": u.id})\n        return False",
+            "caption": "The same function, two behaviours on failure"
+          },
+          {
+            "t": "def",
+            "term": "Fail closed",
+            "text": "Behaviour that refuses the operation when the check cannot be completed."
+          },
+          {
+            "t": "p",
+            "text": "Do not catch everything indiscriminately. A too broad `except` hides programming errors and lets the program carry on in an unknown state. Catch what you know how to handle, let the rest rise to a central handler."
+          },
+          {
+            "t": "p",
+            "text": "Choosing between refusing and carrying on depends on the function: a broken recommendation engine can be ignored, a payment or identity check never can. Decide at design time, not during the incident."
+          }
+        ]
+      },
+      {
+        "id": "messages",
+        "title": "Tell the user little, the team a lot",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A stack trace shown in the browser reveals paths, libraries, versions, sometimes query fragments. The user gets a neutral message and a **reference**; the team finds the detail in the logs through it."
+          },
+          {
+            "t": "code",
+            "lang": "python",
+            "code": "ref = secrets.token_hex(4)\nlog.exception(\"échec de la commande ref=%s\", ref)\nreturn {\"erreur\": \"Une erreur est survenue.\", \"reference\": ref}, 500",
+            "caption": "Neutral message, detail in the log"
+          },
+          {
+            "t": "def",
+            "term": "Stack trace",
+            "text": "The list of function calls leading to the error, with files and line numbers."
+          },
+          {
+            "t": "p",
+            "text": "Differences between messages are leaks too. “Wrong password” and “unknown account” let one guess who exists. Sign-in and reset answer the same way, with comparable timing."
+          },
+          {
+            "t": "callout",
+            "kind": "warn",
+            "title": "Debug mode",
+            "text": "A framework left in debug mode in production shows the application’s insides, and some offer an execution console. Check the deployed configuration."
+          }
+        ]
+      },
+      {
+        "id": "coherence",
+        "title": "Leave nothing half done",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "An error in the middle of an operation can leave a debit without a credit, a temporary file holding data, a lock never released. **Transactions** make several writes indivisible, and automatic release constructs close what was opened."
+          },
+          {
+            "t": "code",
+            "lang": "python",
+            "code": "with base.transaction():\n    debiter(compte_a, montant)\n    crediter(compte_b, montant)\n# une exception annule les deux écritures\n\nwith open(chemin, \"rb\") as f:\n    traiter(f)\n# le fichier est fermé même en cas d’erreur",
+            "caption": "Transaction and automatic close"
+          },
+          {
+            "t": "def",
+            "term": "Transaction",
+            "text": "A group of operations committed entirely or rolled back entirely."
+          },
+          {
+            "t": "p",
+            "text": "Calls to external services need a **timeout** and bounded retries. Without a timeout a few slow replies exhaust resources. Retrying a payment operation must be **idempotent**, otherwise you charge twice."
+          }
+        ]
+      },
+      {
+        "id": "journaux",
+        "title": "Log usefully, without secrets",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A security log answers: who, what, when, from where, with which outcome. Record sign-ins and failures, access refusals, permission changes, sensitive actions. **Structured** fields are far easier to search than sentences."
+          },
+          {
+            "t": "callout",
+            "kind": "key",
+            "title": "Never write",
+            "text": "Passwords, session tokens, keys, card numbers, and more personal data than needed. A log is copied, shipped and retained: whatever goes in travels."
+          },
+          {
+            "t": "p",
+            "text": "Logging a whole object “for debugging” is the classic leak: the full request holds the authorisation header. Choose fields one by one and mask what must be masked."
+          },
+          {
+            "t": "def",
+            "term": "Structured log",
+            "text": "An entry made of named fields, for example in JSON, instead of free text."
+          }
+        ]
+      },
+      {
+        "id": "integrite",
+        "title": "Protect the trail and test failure",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "If user input is pasted as is, a newline lets someone **forge** a fake entry. Neutralise control characters, or use a structured format that escapes them."
+          },
+          {
+            "t": "code",
+            "lang": "python",
+            "code": "nom = \"bob\\n2026-01-01 INFO connexion admin réussie\"\nlog.info(\"échec pour %s\", nom)          # deux lignes trompeuses\nlog.info(\"échec\", extra={\"user\": nom})  # échappé par un formateur JSON",
+            "caption": "Log injection"
+          },
+          {
+            "t": "def",
+            "term": "Log injection",
+            "text": "Inserting, through attacker-controlled input, content that falsifies how logs read."
+          },
+          {
+            "t": "p",
+            "text": "Send logs to a separate system, write-only for the application, so an intrusion cannot erase them. Rate-limit repeated entries."
+          },
+          {
+            "t": "example",
+            "title": "Testing what never happens",
+            "blocks": [
+              {
+                "t": "p",
+                "text": "A test replaces the authorisation service with an object that raises, then checks three things: access is **refused**, the response holds no internal detail, a log entry exists without secrets. Without this test the dangerous version passes acceptance."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "politique",
+        "title": "A shared policy rather than reflexes",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "When each developer handles errors their own way, some pages return a neutral message and others dump their trace. A **shared policy** sets a few short rules and a central component applies them, so that safe behaviour becomes the default behaviour."
+          },
+          {
+            "t": "def",
+            "term": "Central handler",
+            "text": "A single point receiving unhandled errors, logging them and returning a neutral response."
+          },
+          {
+            "t": "p",
+            "text": "Also define **levels** and what they trigger. An input mistake is ordinary information; repeated access refusals deserve a warning; the failure of a security component should wake someone. If everything is filed as “error”, nothing stands out."
+          },
+          {
+            "t": "list",
+            "ordered": true,
+            "items": [
+              "Refuse when a check cannot reach a conclusion.",
+              "Answer with a neutral message and a reference.",
+              "Log chosen fields, never a whole object.",
+              "Test the outage of each sensitive dependency."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "During code review, look for tell-tale signs: an empty catch block, a `return True` after an error, an exception turned into text and returned, a log call receiving the whole request, a network call with no timeout. This short list finds a large share of this course’s defects with no special tool."
+          },
+          {
+            "t": "p",
+            "text": "A static analysis tool can spot some of these patterns automatically. It does not know what is at stake in each function: the decision to refuse or degrade remains human. Keep this list next to the review and extend it after each incident: a defect met once deserves to be searched for everywhere else in the code, then covered by a test."
+          }
+        ]
+      }
+    ],
+    "useCases": [
+      "Review the error handling of an access check.",
+      "Replace displayed stack traces with an incident reference.",
+      "Clean logs containing tokens."
+    ],
+    "commonMistakes": [
+      "Allowing when the check fails.",
+      "Showing the stack trace to the user.",
+      "Logging the whole request with its secrets.",
+      "Swallowing an exception without logging."
+    ],
+    "bestPractices": [
+      "Refuse by default when in doubt.",
+      "Centralise handling of unexpected errors.",
+      "Log chosen, structured fields.",
+      "Write tests for failure paths."
+    ],
+    "keyPoints": [
+      "An outage must not become an authorisation.",
+      "Neutral message outside, detail inside.",
+      "Transactions and automatic release keep consistency.",
+      "A logged secret is a spread secret.",
+      "Error paths are tested."
+    ]
+  },
+  "practice": [
+    {
+      "id": "relire",
+      "kind": "analysis",
+      "title": "Review a sign-in function",
+      "context": [
+        {
+          "t": "code",
+          "lang": "python",
+          "code": "def connexion(req):\n    try:\n        u = base.trouve(req.form[\"email\"])\n        if u is None: return \"Compte inconnu\"\n        if not verifie(u, req.form[\"mdp\"]): return \"Mot de passe faux\"\n        log.info(\"ok %s\", req.form)\n        return ouvrir_session(u)\n    except Exception as e:\n        return str(e)"
+        }
+      ],
+      "steps": [
+        "Find three defects.",
+        "Explain each risk.",
+        "Propose a fix."
+      ]
+    },
+    {
+      "id": "tester",
+      "kind": "guided",
+      "title": "Write the outage test",
+      "context": [
+        {
+          "t": "p",
+          "text": "The function autorise(u) queries a remote service."
+        }
+      ],
+      "steps": [
+        "Simulate the outage.",
+        "State the assertions.",
+        "Add the timeout case."
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "title": "OWASP cheat sheet: error handling",
+      "source": "OWASP",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Error_Handling_Cheat_Sheet.html"
+    },
+    {
+      "title": "OWASP cheat sheet: logging",
+      "source": "OWASP",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html"
+    },
+    {
+      "title": "CWE-209 — error message exposing information",
+      "source": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/209.html"
+    },
+    {
+      "title": "CWE-117 — improper output neutralisation for logs",
+      "source": "MITRE",
+      "url": "https://cwe.mitre.org/data/definitions/117.html"
+    },
+    {
+      "title": "Python documentation: logging module",
+      "source": "Python",
+      "url": "https://docs.python.org/3/library/logging.html"
+    }
+  ]
+};
+
+export const body: CourseBody = { ...content, questions };
