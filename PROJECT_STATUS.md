@@ -46,7 +46,7 @@ Limites propres à AI Lab : analyse lexicale, structurelle et contextuelle déte
 
 - **VP1.6.9** : les ajouts aux cours et les 17 nouveaux laboratoires n’ont pas été confrontés aux sources primaires (sauf les RFC listées dans FACT-CHECK) ; leur relecture par des professionnels est en cours.
 - **Relecture du contenu par des professionnels en cours.** Les fiches de vérification ne revendiquent qu’une confrontation du rédacteur à des sources.
-- **Faits non vérifiés à la source primaire** : ISO/IEC 27001 annexe A et versions des normes ISO (sites inaccessibles), événement Windows 7045 (partiel), plugins Volatility et commandes The Sleuth Kit (en partie), HDS, SecNumCloud, MITRE ATLAS, et les points listés pour les 12 cours d’extension (FIPS 206, NIST IR 8547 finale, textes EUR-Lex de NIS2, DORA et RGPD non relus ce jour-là). Détail et dates : [docs/FACT-CHECK.md](docs/FACT-CHECK.md).
+- **Faits non vérifiés à la source primaire** : ISO/IEC 27001 annexe A et versions des normes ISO (sites inaccessibles), événement Windows 7045 (partiel), plugins Volatility et commandes The Sleuth Kit (en partie), HDS, SecNumCloud, MITRE ATLAS, et les points listés pour les 12 cours d’extension (FIPS 206, textes EUR-Lex de NIS2, DORA et RGPD non relus ce jour-là). Détail et dates : [docs/FACT-CHECK.md](docs/FACT-CHECK.md).
 - **Laboratoires** : simulations et analyses de données préenregistrées, pas d’exécution d’outils réels. Quatre laboratoires évaluables (Kubernetes, chaîne d’approvisionnement, audit ISO 27001, crise cyber) couvrent quatre des 12 cours d’extension ; la relecture des barèmes d’audit et de crise par un praticien est en cours.
 - **Firefox** non exécutable sur le poste de développement (erreur Windows de configuration côte-à-côte) : exécuté en CI.
 - **Liens externes** : `scripts/linkcheck.mjs` laisse environ 7 à 9 liens non confirmés (protections anti-robot 403 ou 525 sur iso.org, unece.org, uefi.org, modbus.org, etsi.org ; EUR-Lex renvoie HTTP 202 sans corps). Ce ne sont pas des liens prouvés morts.
@@ -93,11 +93,13 @@ Ancrages mesurables (mêmes seuils pour toute nouvelle notation) :
 | Accessibilité fonctionnelle | 8 | 8,0 | 8,0 | Contrôles automatisés seulement, aucun essai avec un lecteur d’écran |
 | Prise en main et onboarding | 7 | 7,5 | 7,5 | Inchangé |
 | Qualité des cours | 16 | 7,0 | 8,0 | 124 cours sur 124 à 1 800 mots ou plus ; relecture tierce en cours, pas encore consignée : 9 non atteint |
-| Profondeur des programmes | 12 | 7,5 | 8,0 | Médiane 1 811, minimum 1 800 ; 9 exige une médiane de 2 200 |
+| Profondeur des programmes | 12 | 7,5 | 8,0 | Médiane 1812, minimum 1 800 ; 124 cours sur 124 ont au moins 3 exercices dont un cas ; 9 exige aussi une médiane de 2 200 |
 | Laboratoires pratiques | 12 | 6,0 | 8,5 | 60 laboratoires, 19 disciplines sur 19, 100 cours sur 124 reliés ; relecture des simulations en cours, d’où moins de 9 |
 | Fiabilité pédagogique | 8 | 7,5 | 8,0 | 0 doublon avéré, 100 % de « pourquoi c’est faux » ; faits ajoutés non tous vérifiés |
 
-Note calculée : **8,10 / 10** (7,54 auparavant). L’objectif de 9,2 n’est pas atteint. Il faut en priorité : consigner la relecture en cours, la vérification à la source des faits, une médiane de 2 200 mots, au moins trois exercices par cours (114 cours sur 124 les ont) et des essais avec des utilisateurs et un lecteur d’écran.
+Note calculée : **8,10 / 10** (7,54 auparavant). L’objectif de 9,2 n’est pas atteint. Il faut en priorité : consigner la relecture en cours, la vérification à la source des faits, une médiane de 2 200 mots, et des essais avec des utilisateurs et un lecteur d’écran.
+
+79 cours sur 124 (64 %) ont un exercice qui ouvre un laboratoire. Plafond sans relecture consignée : « Qualité des cours » et « Fiabilité pédagogique » ne peuvent pas atteindre 9 ; même avec la médiane et les laboratoires à 9, la note resterait proche de 8,3.
 
 Dernières mesures consignées (2026-11-27 et 2026-12-06, sur 85 cours, donc antérieures à l’extension) : médiane des leçons 1 747 mots, 33 cours sur 85 à 1 800 mots ou plus, 36 cours sur 85 avec un exercice lié à un laboratoire, 68 sur 85 reliés par la liste des cours liés. Les valeurs actuelles sont dans [docs/QUALITY_METRICS.md](docs/QUALITY_METRICS.md).
 

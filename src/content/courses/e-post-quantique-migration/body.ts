@@ -225,7 +225,7 @@ export const body: CourseBody = {
             "t": "callout",
             "kind": "info",
             "title": "Calendriers officiels",
-            "text": "Le NIST a publié un projet de document sur la transition (NIST IR 8547) qui évoque un horizon autour de 2035 pour retirer les algorithmes vulnérables ; la version finale et les dates exactes sont à relire. La Commission européenne a publié en juin 2025 une feuille de route coordonnée : commencer la transition d’ici fin 2026 et protéger les cas d’usage à haut risque d’ici fin 2030. Ces dates sont à vérifier avant toute décision."
+            "text": "Le NIST a publié en octobre 2026 la version finale de son rapport de transition (NIST IR 8547) : les algorithmes à clé publique vulnérables au quantique sont **dépréciés après 2030** (encore utilisables, avec un risque à assumer) et **interdits après 2035** dans les normes et guides du NIST. Des échéances plus courtes s’appliquent aux systèmes fédéraux américains sensibles. La Commission européenne a publié en juin 2025 une feuille de route coordonnée : commencer la transition d’ici fin 2026 et protéger les cas d’usage à haut risque d’ici fin 2030. Ces dates sont à vérifier avant toute décision."
           }
         ]
       },

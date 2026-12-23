@@ -8,7 +8,7 @@
 | Mesure | Valeur |
 | --- | --- |
 | Cours | 124 |
-| Mots de leçon, médiane (FR) | 1811 |
+| Mots de leçon, médiane (FR) | 1812 |
 | Mots de leçon, minimum / maximum (FR) | 1800 / 2613 |
 | Cours de moins de 1 500 mots (FR) | 0 |
 | Rapport mots EN / FR, minimum – maximum | 0.79 – 0.93 |
@@ -54,7 +54,7 @@
 | `e-hachage-mots-de-passe` | E | 2 | 6 | 1985 | 1725 | 3 | 1 | 7 | 7 | 42 | U18 VF9 M6 C6 O3 | 100 % | 6 |
 | `e-chiffrement-tls-pki` | E | 3 | 6 | 2375 | 2138 | 3 | 1 | 7 | 7 | 42 | U17 VF9 M6 C7 O3 | 100 % | 6 |
 | `e-crypto-appliquee-avancee` | E | 4 | 6 | 2613 | 2344 | 4 | 1 | 6 | 6 | 42 | U20 VF8 M5 C6 O3 | 100 % | 6 |
-| `e-post-quantique-migration` | E | 4 | 7 | 1807 | 1535 | 3 | 0 | 3 | 3 | 42 | U23 M5 VF8 C4 O2 | 100 % | 6 |
+| `e-post-quantique-migration` | E | 4 | 7 | 1830 | 1555 | 3 | 0 | 3 | 3 | 42 | U23 M5 VF8 C4 O2 | 100 % | 6 |
 | `f-web-fondamentaux` | F | 1 | 7 | 1804 | 1617 | 3 | 1 | 5 | 5 | 42 | U21 C5 VF8 M6 O2 | 100 % | 6 |
 | `f-injections-xss` | F | 2 | 9 | 1803 | 1614 | 4 | 1 | 4 | 4 | 46 | U23 VF8 M6 C6 O3 | 100 % | 6 |
 | `f-televersement-fichiers` | F | 3 | 11 | 1805 | 1546 | 4 | 1 | 4 | 4 | 40 | U23 M3 VF8 C4 O2 | 100 % | 5 |

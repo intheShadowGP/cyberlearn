@@ -10,6 +10,8 @@ Historique synthétique des versions et des évolutions importantes. Le détail 
 - **Liaisons** : les pages de cours affichent les laboratoires associés ; un test vérifie que les liens existent et sont réciproques.
 - **Références** : DMARC est désormais cité d’après la RFC 9989, qui remplace la RFC 7489.
 - Version affichée : VP1.6.9.
+- Chaque cours a au moins trois exercices dont un cas complet (48 ajoutés) ; 79 cours ont un exercice de laboratoire.
+- NIST IR 8547 : version finale d’octobre 2026 prise en compte dans le cours de migration post-quantique.
 - La relecture du contenu ajouté par des professionnels est en cours ; voir [docs/FACT-CHECK.md](docs/FACT-CHECK.md).
 
 ## V1.6.8 — cours interactifs, ergonomie et AI Lab 2.1.0

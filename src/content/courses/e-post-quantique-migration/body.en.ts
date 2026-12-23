@@ -225,7 +225,7 @@ export const body: CourseBody = {
             "t": "callout",
             "kind": "info",
             "title": "Official timelines",
-            "text": "NIST published a draft transition document (NIST IR 8547) that mentions a horizon around 2035 to retire vulnerable algorithms; the final version and exact dates must be reread. In June 2025 the European Commission published a coordinated roadmap: start the transition by the end of 2026 and protect high-risk use cases by the end of 2030. These dates must be verified before any decision."
+            "text": "In October 2026 NIST published the final version of its transition report (NIST IR 8547): quantum-vulnerable public-key algorithms are **deprecated after 2030** (still usable, with a risk to accept) and **disallowed after 2035** under NIST standards and guidelines. Shorter deadlines apply to sensitive US federal systems. In June 2025 the European Commission published a coordinated roadmap: start the transition by the end of 2026 and protect high-risk use cases by the end of 2030. These dates must be verified before any decision."
           }
         ]
       },
