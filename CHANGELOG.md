@@ -2,6 +2,16 @@
 
 Historique synthétique des versions et des évolutions importantes. Le détail se lit dans l’historique Git de `main` ; l’état actuel est dans [PROJECT_STATUS.md](PROJECT_STATUS.md). Les dates sont celles des commits ; les numéros de version sont ceux de `package.json` (V1.0.0, V1.4.3, V1.6.2, V1.6.3, V1.6.4 : aucun autre numéro n’a été publié).
 
+## VP1.6.9 — approfondissement pédagogique (branche `feature/vp1.6.9-pedagogical-expansion`, non fusionnée)
+
+- **Cours** : les 121 leçons existantes atteignent au moins 1 800 mots en français (médiane auparavant 1 743, minimum 1 001 ; 74 cours étaient sous 1 800). La version anglaise suit.
+- **3 nouveaux cours** (FR et EN) : routage OSPF et BGP ; sécurité du DNS et DNSSEC ; SPF, DKIM et DMARC. 124 cours, 5 309 questions.
+- **17 nouveaux laboratoires** d’analyse de dossiers fictifs, avec l’espace commun `DatasetLab` : 60 laboratoires techniques. Aucun n’exécute d’outil réel.
+- **Liaisons** : les pages de cours affichent les laboratoires associés ; un test vérifie que les liens existent et sont réciproques.
+- **Références** : DMARC est désormais cité d’après la RFC 9989, qui remplace la RFC 7489.
+- Version affichée : VP1.6.9.
+- Le contenu ajouté n’a été relu par aucun tiers ; voir [docs/FACT-CHECK.md](docs/FACT-CHECK.md).
+
 ## V1.6.8 — cours interactifs, ergonomie et AI Lab 2.1.0
 
 ### Cours interactifs

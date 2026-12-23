@@ -14,9 +14,9 @@ Le header propose Accueil, Tableau de bord, **Formation** (lien vers `#/formatio
 | --- | --- |
 | Disciplines (A à S) | 19, toutes avec au moins un cours et quatre niveaux |
 | Sujets cartographiés / abordés (déclaratif) | 466 / 466 |
-| Cours complets | 121 |
-| Questions de cours (banque de 40 à 60 par cours, FR et EN) | 5 182 |
-| Laboratoires interactifs | 43 |
+| Cours complets | 124 |
+| Questions de cours (banque de 40 à 60 par cours, FR et EN) | 5 309 |
+| Laboratoires interactifs | 60 |
 | Parcours métiers (avec examen final) | 13 |
 | Épreuves de démarche | 8 |
 
@@ -44,6 +44,7 @@ Limites propres à AI Lab : analyse lexicale, structurelle et contextuelle déte
 
 ## Limites connues et risques résiduels
 
+- **VP1.6.9** : les ajouts aux cours et les 17 nouveaux laboratoires n’ont pas été confrontés aux sources primaires (sauf les RFC listées dans FACT-CHECK) ni relus par un tiers.
 - **Aucune relecture du contenu par un expert tiers.** Les fiches de vérification ne revendiquent qu’une confrontation du rédacteur à des sources.
 - **Faits non vérifiés à la source primaire** : ISO/IEC 27001 annexe A et versions des normes ISO (sites inaccessibles), événement Windows 7045 (partiel), plugins Volatility et commandes The Sleuth Kit (en partie), HDS, SecNumCloud, MITRE ATLAS, et les points listés pour les 12 cours d’extension (FIPS 206, NIST IR 8547 finale, textes EUR-Lex de NIS2, DORA et RGPD non relus ce jour-là). Détail et dates : [docs/FACT-CHECK.md](docs/FACT-CHECK.md).
 - **Laboratoires** : simulations et analyses de données préenregistrées, pas d’exécution d’outils réels. Quatre laboratoires évaluables (Kubernetes, chaîne d’approvisionnement, audit ISO 27001, crise cyber) couvrent quatre des 12 cours d’extension ; les barèmes d’audit et de crise n’ont pas été relus par un praticien.
@@ -80,6 +81,23 @@ Ancrages mesurables (mêmes seuils pour toute nouvelle notation) :
 | Profondeur des programmes | médiane des leçons ≥ 1 800 mots et aucun cours sous 1 300 mots | médiane ≥ 2 200 mots et chaque cours avec au moins 3 exercices dont un cas complet |
 | Laboratoires pratiques | au moins un laboratoire par discipline et au moins 2 par niveau | au moins 36 laboratoires, au moins 60 % des cours reliés à un laboratoire |
 | Fiabilité pédagogique | 0 paire de doublons avérés et 100 % des questions à choix avec « pourquoi c’est faux » | tous les faits de FACT-CHECK vérifiés à la source primaire et relecture tierce consignée |
+
+### Réévaluation du 2026-12-23 (VP1.6.9, auto-évaluation)
+
+| Domaine | Poids | 2026-11-27 | 2026-12-23 | Preuve ou motif |
+| --- | ---: | ---: | ---: | --- |
+| Vision et ambition | 5 | 8,5 | 8,5 | Aucune preuve nouvelle |
+| Architecture technique | 10 | 8,5 | 8,5 | Aucune preuve nouvelle |
+| Fonctionnalités | 10 | 8,0 | 8,0 | Laboratoires visibles depuis les cours : amélioration jugée insuffisante pour relever la note |
+| Organisation pédagogique | 12 | 8,0 | 8,0 | Liaisons testées, mais progression et parcours non mesurés |
+| Accessibilité fonctionnelle | 8 | 8,0 | 8,0 | Contrôles automatisés seulement, aucun essai avec un lecteur d’écran |
+| Prise en main et onboarding | 7 | 7,5 | 7,5 | Inchangé |
+| Qualité des cours | 16 | 7,0 | 8,0 | 124 cours sur 124 à 1 800 mots ou plus ; sans relecture tierce, 9 est exclu |
+| Profondeur des programmes | 12 | 7,5 | 8,0 | Médiane 1 811, minimum 1 800 ; 9 exige une médiane de 2 200 |
+| Laboratoires pratiques | 12 | 6,0 | 8,5 | 60 laboratoires, 19 disciplines sur 19, 100 cours sur 124 reliés ; simulations non relues, d’où moins de 9 |
+| Fiabilité pédagogique | 8 | 7,5 | 8,0 | 0 doublon avéré, 100 % de « pourquoi c’est faux » ; faits ajoutés non tous vérifiés |
+
+Note calculée : **8,10 / 10** (7,54 auparavant). L’objectif de 9,2 n’est pas atteint. Il faut en priorité : une relecture tierce consignée, la vérification à la source des faits, une médiane de 2 200 mots, au moins trois exercices par cours (114 cours sur 124 les ont) et des essais avec des utilisateurs et un lecteur d’écran.
 
 Dernières mesures consignées (2026-11-27 et 2026-12-06, sur 85 cours, donc antérieures à l’extension) : médiane des leçons 1 747 mots, 33 cours sur 85 à 1 800 mots ou plus, 36 cours sur 85 avec un exercice lié à un laboratoire, 68 sur 85 reliés par la liste des cours liés. Les valeurs actuelles sont dans [docs/QUALITY_METRICS.md](docs/QUALITY_METRICS.md).
 

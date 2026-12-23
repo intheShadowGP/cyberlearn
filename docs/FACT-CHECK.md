@@ -94,3 +94,15 @@ Nature de chaque fait : **obligation légale** (RGPD, NIS2), **documentation off
 | NIS2 art. 23 : alerte précoce 24 h, notification 72 h, rapport final un mois | EUR-Lex | **Non vérifié** dans cette revue (même cause). L’alerte sous 24 h avait été vérifiée le 2026-11-15 |
 | ISO/IEC 27001 et ISO 19011 : édition en vigueur | iso.org | **Non vérifié** : HTTP 403 aux clients automatisés |
 | Constat d’audit, classement majeure/mineure, barème du labo d’audit, jauges du labo de crise | Aucune source normative : conception pédagogique du projet | Barème fictif, à faire relire par un auditeur ; les critères de classement dépendent du programme d’audit |
+
+## Extension VP1.6.9 (2026-12-23)
+
+**Consulté à la source (rfc-editor.org), en partie (résumés et passages utiles, pas la lecture intégrale)** : RFC 9989 (remplace 7489 et 9091 ; mode test `t`, retrait de `pct`, parcours de l’arborescence DNS, mise en garde sur `p=reject`), RFC 9990, RFC 7208 (limites d’évaluation, enregistrement unique), RFC 6376, RFC 8301 (tailles de clés, rsa-sha1), RFC 9904 (remplace 8624), RFC 9905, RFC 9276, RFC 8212, RFC 5709, RFC 5925, RFC 7454, RFC 7344 et 8078.
+
+**Citées d’après les connaissances du rédacteur, non relues** : RFC 2328, 4271, 6811, 8205, 9234, 5880, 5082, 4033 à 4035, 5155, 7858, 8484, 9250, 8601 (ces fichiers ont pu être téléchargés sans que leur texte soit contrôlé).
+
+**Non vérifié** :
+- les paragraphes ajoutés aux 121 cours existants : rédigés d’après les connaissances du rédacteur, sans confrontation aux sources primaires ce jour-là. Points susceptibles d’évoluer : délai de 72 heures du RGPD, durées de validité des certificats publics, seuils DORA, indicateurs CVSS, KEV et EPSS ;
+- la syntaxe des exemples FRRouting et Unbound, et les comportements propres aux constructeurs ;
+- le registre IANA des algorithmes DNSSEC (non consulté) ;
+- les dossiers des 17 nouveaux laboratoires : données fictives, aucune relecture par un praticien.

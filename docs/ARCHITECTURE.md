@@ -39,6 +39,10 @@ L’arborescence proposée (section 13) est indicative. Le dépôt sépare de la
 - **XP sans pouvoir** : l’expérience ne déverrouille aucun contenu ; le déverrouillage dépend des prérequis validés, les compétences des résultats.
 - **Contenu validé au build** : structure pédagogique, banques de questions, corrections, parcours, fiches de vérification.
 
+## Laboratoires sur dossier (VP1.6.9)
+
+`src/components/DatasetLab.tsx` fournit l’espace commun des laboratoires d’analyse : pièces fictives, filtre de lignes (`datasetFilter.ts`) et téléchargement. Un laboratoire de ce type ne déclare que ses pièces dans `Lab.tsx`. La page d’un cours liste les laboratoires dont `relatedCourses` le mentionne ; `src/content/lab-links.test.ts` vérifie l’existence, la réciprocité et la cohérence de niveau des liens.
+
 ## Ajouter du contenu
 
 - Cours : copier un dossier de `src/content/courses/`, écrire `bank.ts` et `bank.en.ts`, lancer `npm run banks`, puis `node scripts/sync-section-counts.mjs`, `npm test`, `npm run inventory` (voir [I18N.md](I18N.md)).
