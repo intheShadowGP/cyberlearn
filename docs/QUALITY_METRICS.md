@@ -7,15 +7,15 @@
 
 | Mesure | Valeur |
 | --- | --- |
-| Cours | 117 |
+| Cours | 118 |
 | Mots de leçon, médiane (FR) | 1747 |
 | Mots de leçon, minimum / maximum (FR) | 1001 / 2613 |
-| Cours de moins de 1 500 mots (FR) | 11 |
+| Cours de moins de 1 500 mots (FR) | 12 |
 | Rapport mots EN / FR, minimum – maximum | 0.79 – 0.94 |
 | Cours avec au moins un exercice lié à un laboratoire | 36 |
 | Cours sans aucune ressource externe HTTPS | 0 |
 | Questions à choix avec « pourquoi c’est faux » (moyenne des cours) | 100 % |
-| Explications de mauvaises réponses creuses (« Sans rapport. », « Ce n’est pas son rôle. »), sur le total (FR) | 0 sur 8229 |
+| Explications de mauvaises réponses creuses (« Sans rapport. », « Ce n’est pas son rôle. »), sur le total (FR) | 0 sur 8312 |
 | Paires de questions quasi identiques entre cours (similarité ≥ 0,5) | 22 |
 
 ## Par cours
@@ -78,6 +78,7 @@
 | `j-forensique-principes` | J | 2 | 9 | 1839 | 1670 | 3 | 1 | 4 | 4 | 43 | U22 VF7 C6 O2 M6 | 100 % | 6 |
 | `j-analyse-maliciels-investigation` | J | 3 | 7 | 1854 | 1683 | 3 | 0 | 5 | 5 | 40 | U20 VF7 M6 C5 O2 | 100 % | 6 |
 | `j-memoire-artefacts-linux` | J | 3 | 7 | 1642 | 1460 | 3 | 0 | 5 | 5 | 40 | U20 C5 VF7 M6 O2 | 100 % | 6 |
+| `j-forensique-windows` | J | 3 | 6 | 1027 | 833 | 2 | 0 | 4 | 4 | 42 | U25 VF9 M4 C2 O2 | 100 % | 5 |
 | `j-forensique-avancee` | J | 4 | 6 | 1896 | 1690 | 3 | 0 | 5 | 5 | 40 | U21 VF6 C5 M6 O2 | 100 % | 6 |
 | `k-malware-initiation` | K | 1 | 8 | 1633 | 1416 | 3 | 1 | 4 | 4 | 44 | U24 VF7 C6 M5 O2 | 100 % | 6 |
 | `k-malware-analyse` | K | 2 | 9 | 1726 | 1526 | 3 | 1 | 4 | 4 | 43 | U22 VF7 C6 M6 O2 | 100 % | 6 |

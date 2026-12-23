@@ -470,6 +470,14 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
     'rapport': ['for-q26', 'for-q30'],
     'cas-chronologie': ['for-q42'],
   },
+  'j-forensique-windows': {
+    'preserver': ['j-win-q3', 'j-win-q33'],
+    'journaux': ['j-win-q9', 'j-win-q16'],
+    'execution': ['j-win-q15', 'j-win-q31'],
+    'chronologie': ['j-win-q20', 'j-win-q22'],
+    'conclure': ['j-win-q25', 'j-win-q23'],
+    'collecter': ['j-win-q35', 'j-win-q38'],
+  },
   'j-memoire-artefacts-linux': {
     'memoire': ['jfm-q32', 'jfm-q31'],
     'disque': ['jfm-q5', 'jfm-q34'],

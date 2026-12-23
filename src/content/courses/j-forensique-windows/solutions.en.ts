@@ -1,0 +1,31 @@
+import type { CourseSolutions } from '../../types';
+
+export const solutions: CourseSolutions = {
+  "courseId": "j-forensique-windows",
+  "practice": {
+    "lire": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Successful password guessing, account creation, log clearing.",
+            "The source machine, the person, what followed the clearing.",
+            "Central logs, domain controller, proxy, Prefetch, MFT."
+          ]
+        }
+      ]
+    },
+    "preserver": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Whether to isolate, with the incident lead, without switching off by reflex.",
+            "Memory, connections and processes, then a disk image.",
+            "Times, people, tools, hashes and custody of the hardware."
+          ]
+        }
+      ]
+    }
+  }
+};
