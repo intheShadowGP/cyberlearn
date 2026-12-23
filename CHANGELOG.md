@@ -4,7 +4,7 @@ Historique synthétique des versions et des évolutions importantes. Le détail 
 
 ## Non publié — cours interactifs
 
-- **Points de contrôle** dans les leçons : 688 sections sur 752 proposent une à deux questions avec correction immédiate, sans note ni enregistrement (1 296 questions au total). Les sections sans question clairement liée n'en affichent pas.
+- **Points de contrôle** dans les leçons : 782 sections sur 845 proposent une à deux questions avec correction immédiate, sans note ni enregistrement (1 491 questions au total). Les sections sans question clairement liée n'en affichent pas.
 - Ces questions sont **écartées du tirage noté** du cours ; il reste toujours au moins deux fois la taille du tirage.
 - **Auto-test des définitions** : un bouton les masque, chacune se révèle à la demande.
 - La correspondance est proposée par `npm run checkpoints` (rapprochement lexical) dans `src/content/checkpoints.ts`. Elle n'a été relue que sur un échantillon de cours.

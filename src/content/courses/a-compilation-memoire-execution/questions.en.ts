@@ -882,7 +882,7 @@ export const questions: Question[] = [
     "difficulty": 2,
     "context": {
       "lang": "text",
-      "code": "$ file inconnu\ninconnu: ELF 64-bit LSB executable, x86-64, statically linked, stripped"
+      "code": "$ file unknown\nunknown: ELF 64-bit LSB executable, x86-64, statically linked, stripped"
     },
     "type": "single",
     "options": [
