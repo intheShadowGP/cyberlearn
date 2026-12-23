@@ -5,6 +5,9 @@
 const D = '2026-11-15';
 
 export const VERIFICATION_EN: Record<string, { versions: string[]; evolving: string[] }> = {
+  'b-securite-dns-dnssec': { versions: ["RFC 4033","RFC 9364","RFC 9904","RFC 9905","RFC 9276","RFC 7858","RFC 8484","RFC 9250"], evolving: ["Algorithms recommended in the IANA registry (not consulted)","Adoption of encrypted DNS and Unbound options (not re-checked)"] },
+  'b-messagerie-spf-dkim-dmarc': { versions: ["RFC 7208","RFC 6376","RFC 8301","RFC 8601","RFC 9989","RFC 9990"], evolving: ["Adoption of RFC 9989 by mail services","Authentication requirements set by large providers (not checked)"] },
+  'b-routage-dynamique-ospf-bgp': { versions: ["RFC 2328","RFC 4271","RFC 5709","RFC 5925","RFC 7454","RFC 8212","RFC 6811","RFC 9234"], evolving: ["Deployment of RPKI, BGP roles and BGPsec","FRRouting and vendor syntax and defaults (not re-checked)"] },
   'a-systemes-fondamentaux': { versions: ['UEFI specification (UEFI Forum)', 'NIST SP 800-147'], evolving: ['Manufacturers’ secure boot mechanisms'] },
   'a-fichiers-programmes-ligne-commande': { versions: ['Filesystem Hierarchy Standard', 'MDN Web Docs (compilation, client-server, command line)'], evolving: ['Tools and commands depending on the systems'] },
   'a-virtualisation-conteneurs': { versions: ['NIST SP 800-125 (virtualization)', 'NIST SP 800-190 (containers)', 'Docker documentation (security)', 'namespaces(7) (Linux man-pages)'], evolving: ['Security features of container engines', 'Micro-VM and intercepted-kernel technologies'] },
@@ -121,7 +124,7 @@ export const VERIFICATION_EN: Record<string, { versions: string[]; evolving: str
   'h-rapport-remediation': { versions: ["CVSS 4.0","NIST SP 800-115"], evolving: ["CVSS versions used by tools"] },
   'h-reconnaissance-osint': { versions: ["RFC 9162","NIST SP 800-115","MITRE ATT&CK (TA0043)"], evolving: ["Searchable public services and databases and their terms of use"] },
   'g-erreurs-journalisation-sures': { versions: ["CWE-209","CWE-117","Python 3"], evolving: ["Debug and error options of web frameworks"] },
-  'i-reponse-hameconnage': { versions: ["RFC 7489","RFC 8601","MITRE ATT&CK (T1566)"], evolving: ["Message removal and session revocation features depending on the mail platform"] },
+  'i-reponse-hameconnage': { versions: ["RFC 9989","RFC 8601","MITRE ATT&CK (T1566)"], evolving: ["Message removal and session revocation features depending on the mail platform"] },
   'j-forensique-windows': { versions: ["RFC 3227","NIST SP 800-86"], evolving: ["Behaviour of Prefetch, Amcache and Shimcache across Windows versions"] },
   'k-rancongiciel-preparation': { versions: ["NIST SP 800-61 Rev. 3","MITRE ATT&CK (T1486)"], evolving: ["Methods of active groups and legal notification duties"] },
   'd-powershell-defense': { versions: ["Windows PowerShell 5.1","PowerShell 7"], evolving: ["Name and features of Windows application control; availability of PowerShell 2.0"] },

@@ -11,7 +11,8 @@ export const meta: LabMeta = {
   "context": "Le support signale que le poste 10.0.20.15 « n’a plus accès à rien ». Une capture de trente secondes a été prise sur le port du poste, avec la résolution de noms désactivée.",
   "objective": "Qualifier séparément chaque échec (nom, filtrage, service fermé) au lieu de conclure à une panne unique.",
   "relatedCourses": [
-    "b-analyse-paquets"
+    "b-analyse-paquets",
+    "b-securite-dns-dnssec"
   ],
   "steps": [
     "Repérez les requêtes DNS et leurs réponses.",

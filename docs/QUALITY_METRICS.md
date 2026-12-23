@@ -7,15 +7,15 @@
 
 | Mesure | Valeur |
 | --- | --- |
-| Cours | 121 |
-| Mots de leçon, médiane (FR) | 1810 |
+| Cours | 124 |
+| Mots de leçon, médiane (FR) | 1811 |
 | Mots de leçon, minimum / maximum (FR) | 1800 / 2613 |
 | Cours de moins de 1 500 mots (FR) | 0 |
 | Rapport mots EN / FR, minimum – maximum | 0.79 – 0.93 |
-| Cours avec au moins un exercice lié à un laboratoire | 59 |
+| Cours avec au moins un exercice lié à un laboratoire | 61 |
 | Cours sans aucune ressource externe HTTPS | 0 |
 | Questions à choix avec « pourquoi c’est faux » (moyenne des cours) | 100 % |
-| Explications de mauvaises réponses creuses (« Sans rapport. », « Ce n’est pas son rôle. »), sur le total (FR) | 0 sur 8854 |
+| Explications de mauvaises réponses creuses (« Sans rapport. », « Ce n’est pas son rôle. »), sur le total (FR) | 0 sur 9083 |
 | Paires de questions quasi identiques entre cours (similarité ≥ 0,5) | 22 |
 
 ## Par cours
@@ -31,8 +31,11 @@
 | `b-ipv4-subnetting` | B | 2 | 8 | 1891 | 1740 | 3 | 1 | 4 | 3 | 46 | U25 C7 M4 VF7 O3 | 100 % | 5 |
 | `b-analyse-paquets` | B | 2 | 9 | 1802 | 1573 | 3 | 1 | 4 | 4 | 41 | U27 VF6 M3 C3 O2 | 100 % | 5 |
 | `b-commutation-vlan-ipv6` | B | 2 | 6 | 1803 | 1589 | 3 | 1 | 5 | 5 | 42 | U24 VF8 C4 M4 O2 | 100 % | 5 |
+| `b-messagerie-spf-dkim-dmarc` | B | 2 | 8 | 1956 | 1674 | 2 | 1 | 6 | 6 | 42 | U22 VF9 C4 M4 O3 | 100 % | 4 |
 | `b-routage-dns-dhcp-nat` | B | 2 | 6 | 2331 | 2112 | 3 | 1 | 5 | 5 | 42 | U18 C6 VF9 M6 O3 | 100 % | 5 |
 | `b-perimetre-vpn-wifi` | B | 3 | 5 | 2033 | 1826 | 3 | 1 | 5 | 5 | 42 | U18 VF10 M6 C5 O3 | 100 % | 5 |
+| `b-routage-dynamique-ospf-bgp` | B | 3 | 8 | 1901 | 1615 | 2 | 0 | 5 | 5 | 42 | U25 VF8 C4 M3 O2 | 100 % | 4 |
+| `b-securite-dns-dnssec` | B | 3 | 8 | 1981 | 1648 | 2 | 1 | 7 | 7 | 43 | U23 VF11 C4 O2 M3 | 100 % | 4 |
 | `b-defense-reseau-avancee` | B | 4 | 6 | 2454 | 2152 | 3 | 0 | 5 | 5 | 42 | U19 VF8 C5 M6 O4 | 100 % | 6 |
 | `c-shell-paquets-automatisation` | C | 1 | 6 | 1997 | 1782 | 4 | 1 | 5 | 5 | 42 | U20 C6 VF8 O3 M5 | 100 % | 5 |
 | `c-linux-reseau-nftables` | C | 2 | 9 | 1805 | 1545 | 3 | 1 | 4 | 4 | 42 | U26 VF9 M3 C2 O2 | 100 % | 5 |

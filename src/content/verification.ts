@@ -21,6 +21,9 @@ const D = '2026-11-15';
 const sheet = (versions: string[], evolving: string[]): VerificationSheet => ({ revisedOn: D, linksCheckedOn: D, versions, evolving });
 
 export const VERIFICATION: Record<string, VerificationSheet> = {
+  'b-securite-dns-dnssec': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["RFC 4033","RFC 9364","RFC 9904","RFC 9905","RFC 9276","RFC 7858","RFC 8484","RFC 9250"], evolving: ["Algorithmes recommandés au registre IANA (non consulté)","Adoption du DNS chiffré et options d’Unbound (non revérifiées)"] },
+  'b-messagerie-spf-dkim-dmarc': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["RFC 7208","RFC 6376","RFC 8301","RFC 8601","RFC 9989","RFC 9990"], evolving: ["Adoption de la RFC 9989 par les services de messagerie","Exigences d’authentification imposées par les grands fournisseurs (non vérifiées)"] },
+  'b-routage-dynamique-ospf-bgp': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["RFC 2328","RFC 4271","RFC 5709","RFC 5925","RFC 7454","RFC 8212","RFC 6811","RFC 9234"], evolving: ["Déploiement de RPKI, des rôles BGP et de BGPsec","Syntaxe et comportements par défaut de FRRouting et des constructeurs (non revérifiés)"] },
   'a-systemes-fondamentaux': sheet(['Spécification UEFI (UEFI Forum)', 'NIST SP 800-147'], ['Mécanismes de démarrage sécurisé des constructeurs']),
   'a-fichiers-programmes-ligne-commande': sheet(['Filesystem Hierarchy Standard', 'MDN Web Docs (compilation, client-serveur, ligne de commande)'], ['Outils et commandes selon les systèmes']),
   'a-virtualisation-conteneurs': sheet(['NIST SP 800-125 (virtualisation)', 'NIST SP 800-190 (conteneurs)', 'Documentation Docker (sécurité)', 'namespaces(7) (man-pages Linux)'], ['Fonctions de sécurité des moteurs de conteneurs', 'Technologies de micro-VM et de noyau intercepté']),
@@ -137,7 +140,7 @@ export const VERIFICATION: Record<string, VerificationSheet> = {
   'h-rapport-remediation': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["CVSS 4.0","NIST SP 800-115"], evolving: ["Versions de CVSS employées par les outils"] },
   'h-reconnaissance-osint': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["RFC 9162","NIST SP 800-115","MITRE ATT&CK (TA0043)"], evolving: ["Services et bases publiques interrogeables, et leurs conditions d’utilisation"] },
   'g-erreurs-journalisation-sures': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["CWE-209","CWE-117","Python 3"], evolving: ["Options de débogage et d’erreurs des cadres web"] },
-  'i-reponse-hameconnage': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["RFC 7489","RFC 8601","MITRE ATT&CK (T1566)"], evolving: ["Fonctions de retrait de messages et de révocation de sessions selon la messagerie"] },
+  'i-reponse-hameconnage': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["RFC 9989","RFC 8601","MITRE ATT&CK (T1566)"], evolving: ["Fonctions de retrait de messages et de révocation de sessions selon la messagerie"] },
   'j-forensique-windows': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["RFC 3227","NIST SP 800-86"], evolving: ["Comportement de Prefetch, Amcache et Shimcache selon la version de Windows"] },
   'k-rancongiciel-preparation': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["NIST SP 800-61 Rev. 3","MITRE ATT&CK (T1486)"], evolving: ["Méthodes des groupes actifs et obligations légales de notification"] },
   'd-powershell-defense': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["Windows PowerShell 5.1","PowerShell 7"], evolving: ["Nom et fonctions du contrôle d’application de Windows ; disponibilité de PowerShell 2.0"] },

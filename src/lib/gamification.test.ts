@@ -32,7 +32,7 @@ describe('états d’un cours', () => {
     expect(courseStage(osi, s)).toBe('non-commence');
     s.progress = [prog('b-osi-tcpip', { sectionsRead: ['couches'] })];
     expect(courseStage(osi, s)).toBe('consulte');
-    s.progress = [prog('b-osi-tcpip', { sectionsRead: ['couches', 'encapsulation', 'transport', 'securite', 'diagnostic', 'commandes-couches', 'lire-capture'] })];
+    s.progress = [prog('b-osi-tcpip', { sectionsRead: ['couches', 'encapsulation', 'transport', 'securite', 'diagnostic', 'commandes-couches', 'lire-capture', 'classer-protocoles'] })];
     expect(courseStage(osi, s)).toBe('lecon-terminee');
     s.progress = [prog('b-osi-tcpip', { status: 'validated', bestPercent: 75 })];
     expect(courseStage(osi, s)).toBe('evaluation-reussie');
@@ -45,8 +45,8 @@ describe('expérience', () => {
   it('dérivée de l’état : cocher plusieurs fois la même section ne rapporte rien de plus', () => {
     const s = emptySnapshot();
     s.progress = [prog('b-osi-tcpip', { sectionsRead: ['couches', 'couches', 'x', 'y', 'z', 'w', 'v', 'u', 't', 's'], attempts: 1 })];
-    // dédoublonnage puis plafond au nombre réel de sections (7)
-    expect(computeXp(s).total).toBe(7 * XP_RULES.section);
+    // dédoublonnage puis plafond au nombre réel de sections (8)
+    expect(computeXp(s).total).toBe(8 * XP_RULES.section);
   });
   it('les identifiants inconnus (import forgé) ne rapportent rien', () => {
     const s = emptySnapshot();

@@ -355,9 +355,9 @@ const content: Omit<CourseBody, 'questions'> = {
   ],
   "resources": [
     {
-      "title": "RFC 7489 — DMARC",
+      "title": "RFC 9989 — DMARC",
       "source": "IETF",
-      "url": "https://www.rfc-editor.org/rfc/rfc7489"
+      "url": "https://www.rfc-editor.org/rfc/rfc9989"
     },
     {
       "title": "RFC 8601 — Authentication-Results header",

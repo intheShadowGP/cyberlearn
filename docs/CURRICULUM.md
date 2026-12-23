@@ -11,8 +11,8 @@
 | Disciplines avec au moins un cours | 19 |
 | Sujets cartographiés | 466 |
 | Sujets abordés dans au moins un cours (déclaratif) | 466 |
-| Cours complets | 121 |
-| Questions de cours (avec correction) | 5182 |
+| Cours complets | 124 |
+| Questions de cours (avec correction) | 5309 |
 | Laboratoires | 59 |
 | Parcours | 13 |
 | Évaluations transversales, examens blancs et finaux | 38 |
@@ -23,7 +23,7 @@
 | Discipline | Cours | Niveaux | Sujets abordés / cartographiés |
 | --- | --- | --- | --- |
 | A. Fondamentaux de l'informatique | 5 | 1, 2, 3, 4 | 16 / 16 |
-| B. Réseaux informatiques | 7 | 1, 2, 3, 4 | 36 / 36 |
+| B. Réseaux informatiques | 10 | 1, 2, 3, 4 | 36 / 36 |
 | C. Linux | 6 | 1, 2, 3, 4 | 22 / 22 |
 | D. Windows et Windows Server | 6 | 1, 2, 3, 4 | 25 / 25 |
 | E. Cryptographie | 6 | 1, 2, 3, 4 | 25 / 25 |
@@ -55,8 +55,11 @@
 | Adressage IPv4 et découpage en sous-réseaux (`b-ipv4-subnetting`) | B | 2 · Intermédiaire | 95 min | 8 | 46 | 3 | 4 |
 | Analyse de paquets : lire une capture avec tcpdump et Wireshark (`b-analyse-paquets`) | B | 2 · Intermédiaire | 75 min | 9 | 41 | 3 | 4 |
 | Commutation, VLAN et IPv6 : la couche 2 et le nouvel adressage (`b-commutation-vlan-ipv6`) | B | 2 · Intermédiaire | 105 min | 6 | 42 | 3 | 5 |
+| Protéger la messagerie de son domaine : SPF, DKIM et DMARC (`b-messagerie-spf-dkim-dmarc`) | B | 2 · Intermédiaire | 110 min | 8 | 42 | 2 | 6 |
 | Routage, DNS, DHCP et NAT : acheminer les paquets entre réseaux (`b-routage-dns-dhcp-nat`) | B | 2 · Intermédiaire | 120 min | 6 | 42 | 3 | 5 |
 | Périmètre réseau : pare-feu, détection, VPN, Wi-Fi et architecture sécurisée (`b-perimetre-vpn-wifi`) | B | 3 · Avancé | 120 min | 5 | 42 | 3 | 5 |
+| Routage dynamique : OSPF, BGP et protection du plan de routage (`b-routage-dynamique-ospf-bgp`) | B | 3 · Avancé | 120 min | 8 | 42 | 2 | 5 |
+| Sécuriser le DNS : résolveurs, DNSSEC, DNS chiffré et détection (`b-securite-dns-dnssec`) | B | 3 · Avancé | 115 min | 8 | 43 | 2 | 7 |
 | Défense réseau avancée : déni de service, plan de contrôle, visibilité et résilience (`b-defense-reseau-avancee`) | B | 4 · Expert | 150 min | 6 | 42 | 3 | 5 |
 | Linux au quotidien : architecture, shell Bash, paquets et automatisation (`c-shell-paquets-automatisation`) | C | 1 · Débutant | 110 min | 6 | 42 | 4 | 5 |
 | Filtrer le réseau sous Linux avec nftables (`c-linux-reseau-nftables`) | C | 2 · Intermédiaire | 75 min | 9 | 42 | 3 | 4 |
@@ -184,7 +187,7 @@
 | Robustesse des mots de passe et effet du hachage (initiation) (`password-strength-lab`) | crypto | 1 | o-identite-initiation, e-hachage-mots-de-passe |
 | Trier six courriels : légitime ou piégé ? (`phishing-email-lab`) | soc | 1 | m-gouvernance-initiation, i-soc-initiation, k-malware-initiation |
 | Un secret dans l’historique Git (`git-leak-lab`) | prog | 1 | g-git-securite |
-| Un signalement : lire les en-têtes (`mail-headers-lab`) | soc | 1 | i-reponse-hameconnage |
+| Un signalement : lire les en-têtes (`mail-headers-lab`) | soc | 1 | i-reponse-hameconnage, b-messagerie-spf-dkim-dmarc |
 | Violation de données : notifier, quand et à qui ? (`breach-deadline-lab`) | grc | 1 | m-gouvernance-initiation, m-risques-conformite, m-gouvernance-avancee |
 | Appréciation des risques : matrice et plan de traitement (`risk-matrix-lab`) | grc | 2 | m-risques-conformite, m-gouvernance-operationnelle |
 | Atelier empreintes, HMAC et dérivation de clés (`hash-lab`) | crypto | 2 | e-hachage-mots-de-passe |
@@ -210,7 +213,7 @@
 | Revue d’un commutateur d’accès (`switching-review-lab`) | reseau | 2 | b-commutation-vlan-ipv6 |
 | Trames Modbus suspectes dans une station de pompage (`modbus-lab`) | ics | 2 | n-ics-modbus |
 | Triage statique d’un échantillon suspect (`static-triage-lab`) | malware | 2 | k-malware-analyse, k-malware-initiation, k-malware-avance, j-analyse-maliciels-investigation, k-retro-ingenierie-defensive |
-| Trois pannes dans une capture (`pcap-triage-lab`) | reseau | 2 | b-analyse-paquets |
+| Trois pannes dans une capture (`pcap-triage-lab`) | reseau | 2 | b-analyse-paquets, b-securite-dns-dnssec |
 | Analyse d’une configuration TLS et d’une chaîne de certificats (`tls-inspection-lab`) | crypto | 3 | e-chiffrement-tls-pki |
 | Chronologie d’un poste Windows (`windows-triage-lab`) | forensic | 3 | j-forensique-windows |
 | Enquête sur les journaux d’un contrôleur de domaine (`ad-events-lab`) | ad | 3 | d-ad-authentification |
@@ -237,10 +240,10 @@
 | Parcours | Cours | Laboratoires |
 | --- | --- | --- |
 | Parcours débutant | 16 | 3 |
-| Administrateur systèmes et réseaux sécurité | 27 | 5 |
+| Administrateur systèmes et réseaux sécurité | 30 | 5 |
 | Analyste SOC | 22 | 4 |
 | Pentesteur | 23 | 5 |
-| Ingénieur cybersécurité | 33 | 3 |
+| Ingénieur cybersécurité | 36 | 3 |
 | Investigation numérique (forensic) | 18 | 4 |
 | Sécurité cloud | 20 | 1 |
 | Gouvernance, risques et conformité (GRC) | 37 | 2 |
