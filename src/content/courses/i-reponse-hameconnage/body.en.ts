@@ -1,0 +1,284 @@
+import type { CourseBody } from '../../types';
+import { questions } from './questions.en';
+
+const content: Omit<CourseBody, 'questions'> = {
+  "courseId": "i-reponse-hameconnage",
+  "lesson": {
+    "intro": "Phishing remains one of the most common entry points. The difference between a minor incident and a compromise is often a few hours: the time between the first click and the reaction. This course follows a report from start to finish, with fictitious examples on documentation domains.",
+    "sections": [
+      {
+        "id": "signaler",
+        "title": "Make reporting easy",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Someone in doubt must be able to raise the alarm in one action: a button in the mail client, a dedicated address. They get an acknowledgement then an answer. Whoever clicked and says so is an **ally**: blaming them guarantees the next one stays silent."
+          },
+          {
+            "t": "p",
+            "text": "Ask simply what happened: was the message opened, a link followed, a password typed, an attachment run, from which device and at what time. These answers set the urgency."
+          },
+          {
+            "t": "def",
+            "term": "Phishing",
+            "text": "A deceptive message seeking credentials, money or the running of a program."
+          },
+          {
+            "t": "callout",
+            "kind": "key",
+            "title": "Get the original",
+            "text": "A screenshot is not enough. The message forwarded **as an attachment** keeps the headers needed for analysis."
+          }
+        ]
+      },
+      {
+        "id": "examiner",
+        "title": "Examine without being caught",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Do not open a suspicious link on your computer and do not run an attachment. Analyse in an isolated environment, or with tools that do not interact with the target. A link may carry an identifier unique to the recipient: visiting it confirms to the attacker that the address is read."
+          },
+          {
+            "t": "def",
+            "term": "Defanging",
+            "text": "A modified spelling such as `hxxps://exemple[.]invalid` that prevents accidental clicks in a report."
+          },
+          {
+            "t": "list",
+            "items": [
+              "The sender’s display name is freely chosen: look at the real address.",
+              "Link text may differ from its destination.",
+              "A domain close to yours, with one letter changed, is a strong sign.",
+              "Urgency, secrecy and the unusual are levers, not proof."
+            ]
+          },
+          {
+            "t": "callout",
+            "kind": "warn",
+            "title": "Online analysis services",
+            "text": "Sending a document to a public service may make it viewable by others. Do not submit a file containing organisation data without approval."
+          }
+        ]
+      },
+      {
+        "id": "entetes",
+        "title": "Read the headers",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Headers tell the message’s journey. `From` is what is displayed; `Reply-To` where a reply will go; `Received` lines trace the relays, read bottom to top; `Authentication-Results` shows checks made by the receiving server."
+          },
+          {
+            "t": "code",
+            "lang": "text",
+            "code": "From: \"Service Paie\" <paie@exemple-entreprise.invalid>\nReply-To: rh.urgent@courriel.invalid\nAuthentication-Results: mx.example.org;\n  spf=pass smtp.mailfrom=envoi.invalid;\n  dkim=none; dmarc=fail header.from=exemple-entreprise.invalid",
+            "caption": "Fictitious excerpt: the displayed address is not confirmed"
+          },
+          {
+            "t": "def",
+            "term": "DMARC",
+            "text": "A check requiring SPF or DKIM to pass with a domain aligned with the one shown in `From`."
+          },
+          {
+            "t": "p",
+            "text": "A `pass` result proves a domain sent or signed, not that the message is honest: an attacker authenticates their own domain perfectly well, and a compromised legitimate account passes every check."
+          }
+        ]
+      },
+      {
+        "id": "etendue",
+        "title": "Measure who is affected",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The report comes from one person, the campaign often targets many. Search mail logs for the same sender, subject, link or attachment. Then proxy and DNS logs for who visited the domain, and the directory for later sign-ins."
+          },
+          {
+            "t": "table",
+            "caption": "Situation and urgency",
+            "head": [
+              "What happened",
+              "Urgency"
+            ],
+            "rows": [
+              [
+                "Received, nothing done",
+                "Remove the message"
+              ],
+              [
+                "Link followed, nothing entered",
+                "Check the device"
+              ],
+              [
+                "Credentials entered",
+                "Immediate"
+              ],
+              [
+                "File run",
+                "Immediate, isolate"
+              ]
+            ]
+          },
+          {
+            "t": "def",
+            "term": "Indicator of compromise",
+            "text": "An observable item such as a domain, address or file hash that lets you search for the same threat elsewhere."
+          }
+        ]
+      },
+      {
+        "id": "contenir",
+        "title": "Contain and remediate",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Remove the message from all mailboxes, block the domain and sender. If credentials were entered: **reset the password**, close open sessions, revoke tokens, check added authentication methods and inbox rules."
+          },
+          {
+            "t": "p",
+            "text": "Changing the password alone does not close an existing session, and a discreet forwarding rule keeps sending mail to the attacker. These are the costliest omissions."
+          },
+          {
+            "t": "example",
+            "title": "A transfer requested by email",
+            "blocks": [
+              {
+                "t": "p",
+                "text": "An accountant receives an urgent transfer request from a “director”. They verify through an **already known channel**, a number from the directory rather than the one in the message. The fraud is avoided; the report allows other targets to be warned."
+              }
+            ]
+          },
+          {
+            "t": "p",
+            "text": "Close by informing the reporter, recording the timeline and indicators, and fixing what let the message through. If personal data is involved, warn those responsible: notification duties may apply."
+          }
+        ]
+      },
+      {
+        "id": "preparer",
+        "title": "Prepare before the next one",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A **playbook** written calmly avoids improvising. It says who triages reports, who can remove a message or reset an account, how to reach them in the evening, and what order to act in depending on what the victim did."
+          },
+          {
+            "t": "p",
+            "text": "Prevention complements response: phishing-resistant authentication for sensitive accounts, mail filtering, alerts on new forwarding rules, dual approval of payments. Short regular awareness centred on reporting beats a trap designed to humiliate."
+          },
+          {
+            "t": "p",
+            "text": "Track two simple measures: the delay between reception and first report, and between that report and containment."
+          }
+        ]
+      },
+      {
+        "id": "variantes",
+        "title": "Beyond email",
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The same trap uses other routes: a text announcing a parcel, a call from a fake IT desk, a QR code stuck on a poster, a calendar invite or a team chat message. The QR code deserves care: it moves the person from a protected computer to a phone that is often less monitored."
+          },
+          {
+            "t": "p",
+            "text": "The approach stays the same: collect facts, do not interact with the target, find who else was targeted, cut any access obtained. So make the reporting channel accept these forms too, with a photo of the poster or the calling number."
+          },
+          {
+            "t": "def",
+            "term": "Notification fatigue",
+            "text": "Repeatedly sending approval requests until the person accepts one out of weariness."
+          },
+          {
+            "t": "p",
+            "text": "An unexpected approval request is refused and reported: it often means someone else already knows the password."
+          }
+        ]
+      }
+    ],
+    "useCases": [
+      "Handle a report of a fake payroll message.",
+      "Find all recipients of a campaign.",
+      "Secure an account after credentials were entered."
+    ],
+    "commonMistakes": [
+      "Clicking the link to see what it does.",
+      "Blaming the person who clicked.",
+      "Changing the password without closing sessions or checking inbox rules.",
+      "Handling only the reported message without looking for others."
+    ],
+    "bestPractices": [
+      "Offer a simple reporting channel and reply.",
+      "Analyse in an isolated environment.",
+      "Act according to what the person did.",
+      "Verify sensitive requests through a known channel."
+    ],
+    "keyPoints": [
+      "Quick reporting limits damage.",
+      "A passed check does not prove honesty.",
+      "Look for the whole campaign.",
+      "Sessions, tokens and inbox rules are part of cleanup.",
+      "Prevention and playbook are prepared beforehand."
+    ]
+  },
+  "practice": [
+    {
+      "id": "entetes",
+      "kind": "analysis",
+      "title": "Read a suspicious message",
+      "context": [
+        {
+          "t": "code",
+          "lang": "text",
+          "code": "From: \"Direction\" <direction@entreprise.invalid>\nReply-To: direction.privee@courriel.invalid\nAuthentication-Results: spf=fail; dkim=none; dmarc=fail\nSubject: Virement confidentiel avant midi"
+        }
+      ],
+      "steps": [
+        "List the warning signs.",
+        "Say what the headers prove or not.",
+        "Propose the response."
+      ]
+    },
+    {
+      "id": "identifiants",
+      "kind": "scenario",
+      "title": "Credentials were entered",
+      "context": [
+        {
+          "t": "p",
+          "text": "An employee says she typed her password on a fake page twenty minutes ago."
+        }
+      ],
+      "steps": [
+        "List actions in order.",
+        "Say what to check on the account.",
+        "Find the scope."
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "title": "RFC 7489 — DMARC",
+      "source": "IETF",
+      "url": "https://www.rfc-editor.org/rfc/rfc7489"
+    },
+    {
+      "title": "RFC 8601 — Authentication-Results header",
+      "source": "IETF",
+      "url": "https://www.rfc-editor.org/rfc/rfc8601"
+    },
+    {
+      "title": "MITRE ATT&CK — phishing (T1566)",
+      "source": "MITRE",
+      "url": "https://attack.mitre.org/techniques/T1566/"
+    },
+    {
+      "title": "Cybermalveillance.gouv.fr — phishing (French)",
+      "source": "GIP ACYMA",
+      "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/hameconnage-phishing"
+    }
+  ]
+};
+
+export const body: CourseBody = { ...content, questions };

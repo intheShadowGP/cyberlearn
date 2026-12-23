@@ -7,15 +7,15 @@
 
 | Mesure | Valeur |
 | --- | --- |
-| Cours | 116 |
-| Mots de leçon, médiane (FR) | 1749 |
+| Cours | 117 |
+| Mots de leçon, médiane (FR) | 1747 |
 | Mots de leçon, minimum / maximum (FR) | 1001 / 2613 |
-| Cours de moins de 1 500 mots (FR) | 10 |
+| Cours de moins de 1 500 mots (FR) | 11 |
 | Rapport mots EN / FR, minimum – maximum | 0.79 – 0.94 |
 | Cours avec au moins un exercice lié à un laboratoire | 36 |
 | Cours sans aucune ressource externe HTTPS | 0 |
 | Questions à choix avec « pourquoi c’est faux » (moyenne des cours) | 100 % |
-| Explications de mauvaises réponses creuses (« Sans rapport. », « Ce n’est pas son rôle. »), sur le total (FR) | 0 sur 8148 |
+| Explications de mauvaises réponses creuses (« Sans rapport. », « Ce n’est pas son rôle. »), sur le total (FR) | 0 sur 8229 |
 | Paires de questions quasi identiques entre cours (similarité ≥ 0,5) | 22 |
 
 ## Par cours
@@ -69,6 +69,7 @@
 | `h-execution-outils-equipes` | H | 3 | 7 | 2005 | 1825 | 3 | 0 | 5 | 5 | 40 | U20 VF7 M6 O3 C4 | 100 % | 6 |
 | `h-pentest-avance` | H | 4 | 6 | 1868 | 1649 | 3 | 0 | 5 | 5 | 40 | U20 VF7 C5 M6 O2 | 100 % | 6 |
 | `i-soc-initiation` | I | 1 | 8 | 1694 | 1535 | 3 | 0 | 4 | 4 | 44 | U24 VF7 C6 M5 O2 | 100 % | 6 |
+| `i-reponse-hameconnage` | I | 1 | 7 | 1046 | 893 | 2 | 0 | 4 | 4 | 41 | U25 M3 VF9 C2 O2 | 100 % | 5 |
 | `i-siem-correlation` | I | 2 | 6 | 1001 | 834 | 2 | 0 | 4 | 4 | 42 | U24 VF8 M5 C3 O2 | 100 % | 5 |
 | `i-soc-detection` | I | 2 | 6 | 1766 | 1586 | 3 | 1 | 4 | 4 | 40 | U21 M6 C5 VF6 O2 | 100 % | 6 |
 | `i-threat-hunting` | I | 3 | 7 | 1817 | 1584 | 3 | 0 | 5 | 5 | 40 | U20 VF7 C5 M6 O2 | 100 % | 6 |

@@ -11,8 +11,8 @@
 | Disciplines avec au moins un cours | 19 |
 | Sujets cartographiés | 466 |
 | Sujets abordés dans au moins un cours (déclaratif) | 466 |
-| Cours complets | 116 |
-| Questions de cours (avec correction) | 4766 |
+| Cours complets | 117 |
+| Questions de cours (avec correction) | 4807 |
 | Laboratoires | 43 |
 | Parcours | 13 |
 | Évaluations transversales, examens blancs et finaux | 38 |
@@ -30,7 +30,7 @@
 | F. Sécurité Web | 5 | 1, 2, 3, 4 | 27 / 27 |
 | G. Programmation et sécurité du code | 6 | 1, 2, 3, 4 | 23 / 23 |
 | H. Sécurité offensive et pentest | 6 | 1, 2, 3, 4 | 34 / 34 |
-| I. Défense et SOC | 5 | 1, 2, 3, 4 | 26 / 26 |
+| I. Défense et SOC | 6 | 1, 2, 3, 4 | 26 / 26 |
 | J. Forensique numérique | 5 | 1, 2, 3, 4 | 17 / 17 |
 | K. Malware et reverse engineering | 4 | 1, 2, 3, 4 | 22 / 22 |
 | L. Sécurité Cloud | 9 | 1, 2, 3, 4 | 31 / 31 |
@@ -93,6 +93,7 @@
 | Pentest : exécution en laboratoire, outillage et travail en équipe (`h-execution-outils-equipes`) | H | 3 · Avancé | 135 min | 7 | 40 | 3 | 5 |
 | Exercices adverses avancés : cadrage, émulation d’adversaire, chemins d’attaque et gouvernance (`h-pentest-avance`) | H | 4 · Expert | 150 min | 6 | 40 | 3 | 5 |
 | Défense et SOC : initiation aux journaux, aux alertes et aux premiers réflexes (`i-soc-initiation`) | I | 1 · Débutant | 90 min | 8 | 44 | 3 | 4 |
+| Traiter un signalement d’hameçonnage (`i-reponse-hameconnage`) | I | 1 · Débutant | 60 min | 7 | 41 | 2 | 4 |
 | SIEM : collecter, normaliser et corréler les journaux (`i-siem-correlation`) | I | 2 · Intermédiaire | 75 min | 6 | 42 | 2 | 4 |
 | SOC : détection, triage d’alertes et réponse à incident (`i-soc-detection`) | I | 2 · Intermédiaire | 120 min | 6 | 40 | 3 | 4 |
 | Threat hunting et renseignement : chasser ce que les alertes ne voient pas (`i-threat-hunting`) | I | 3 · Avancé | 135 min | 7 | 40 | 3 | 5 |

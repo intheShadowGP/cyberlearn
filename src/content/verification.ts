@@ -137,6 +137,7 @@ export const VERIFICATION: Record<string, VerificationSheet> = {
   'h-rapport-remediation': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["CVSS 4.0","NIST SP 800-115"], evolving: ["Versions de CVSS employées par les outils"] },
   'h-reconnaissance-osint': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["RFC 9162","NIST SP 800-115","MITRE ATT&CK (TA0043)"], evolving: ["Services et bases publiques interrogeables, et leurs conditions d’utilisation"] },
   'g-erreurs-journalisation-sures': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["CWE-209","CWE-117","Python 3"], evolving: ["Options de débogage et d’erreurs des cadres web"] },
+  'i-reponse-hameconnage': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["RFC 7489","RFC 8601","MITRE ATT&CK (T1566)"], evolving: ["Fonctions de retrait de messages et de révocation de sessions selon la messagerie"] },
 };
 
 /** Fiche dans la langue demandée : les textes anglais remplacent les français quand ils existent. */

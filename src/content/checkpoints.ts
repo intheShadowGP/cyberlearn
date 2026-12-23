@@ -390,6 +390,15 @@ export const CHECKPOINTS: Record<string, Record<string, string[]>> = {
     'reponse': ['ida-q31', 'ida-q29'],
     'pilotage': ['ida-q35', 'ida-q39'],
   },
+  'i-reponse-hameconnage': {
+    'signaler': ['i-phish-q3', 'i-phish-q2'],
+    'examiner': ['i-phish-q6', 'i-phish-q8'],
+    'entetes': ['i-phish-q12', 'i-phish-q11'],
+    'etendue': ['i-phish-q17', 'i-phish-q16'],
+    'contenir': ['i-phish-q21', 'i-phish-q23'],
+    'preparer': ['i-phish-q24', 'i-phish-q31'],
+    'variantes': ['i-phish-q32', 'i-phish-q33'],
+  },
   'i-siem-correlation': {
     'sources': ['i-siem-q1', 'i-siem-q5'],
     'chaine': ['i-siem-q8', 'i-siem-q10'],

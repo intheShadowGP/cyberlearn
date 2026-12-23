@@ -1,0 +1,31 @@
+import type { CourseSolutions } from '../../types';
+
+export const solutions: CourseSolutions = {
+  "courseId": "i-reponse-hameconnage",
+  "practice": {
+    "entetes": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "DMARC failure, reply to another domain, urgency and secrecy.",
+            "The displayed address is not confirmed; intent is inferred from context.",
+            "Pay nothing, verify by a known number, remove other copies, block the address."
+          ]
+        }
+      ]
+    },
+    "identifiants": {
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Reset, close sessions, revoke tokens, thank her.",
+            "Recent sign-ins, added authentication methods, forwarding rules, sent mail.",
+            "Other recipients and visitors of the same domain in the logs."
+          ]
+        }
+      ]
+    }
+  }
+};

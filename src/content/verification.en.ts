@@ -121,4 +121,5 @@ export const VERIFICATION_EN: Record<string, { versions: string[]; evolving: str
   'h-rapport-remediation': { versions: ["CVSS 4.0","NIST SP 800-115"], evolving: ["CVSS versions used by tools"] },
   'h-reconnaissance-osint': { versions: ["RFC 9162","NIST SP 800-115","MITRE ATT&CK (TA0043)"], evolving: ["Searchable public services and databases and their terms of use"] },
   'g-erreurs-journalisation-sures': { versions: ["CWE-209","CWE-117","Python 3"], evolving: ["Debug and error options of web frameworks"] },
+  'i-reponse-hameconnage': { versions: ["RFC 7489","RFC 8601","MITRE ATT&CK (T1566)"], evolving: ["Message removal and session revocation features depending on the mail platform"] },
 };
