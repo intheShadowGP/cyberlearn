@@ -513,10 +513,10 @@ test('positionnement échoué (moins de 5/20) : non validé, aucun accès libre'
   await expect(pos).toContainText('Accès libre : aucun');
 });
 
-test('version de publication V1.6.7 affichée (pied de page et À propos)', async ({ page }) => {
+test('version de publication V1.6.8 affichée (pied de page et À propos)', async ({ page }) => {
   await page.goto('./#/a-propos');
-  await expect(page.getByTestId('app-version')).toHaveText('CyberAcadémie V1.6.7');
-  await expect(page.getByText('version V1.6.7')).toBeVisible();
+  await expect(page.getByTestId('app-version')).toHaveText('CyberAcadémie V1.6.8');
+  await expect(page.getByText('version V1.6.8')).toBeVisible();
 });
 
 test('nouveau logo : image chargée dans l’en-tête, favicons et manifeste à jour', async ({ page, request }) => {

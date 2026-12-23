@@ -2,7 +2,9 @@
 
 Historique synthétique des versions et des évolutions importantes. Le détail se lit dans l’historique Git de `main` ; l’état actuel est dans [PROJECT_STATUS.md](PROJECT_STATUS.md). Les dates sont celles des commits ; les numéros de version sont ceux de `package.json` (V1.0.0, V1.4.3, V1.6.2, V1.6.3, V1.6.4 : aucun autre numéro n’a été publié).
 
-## Non publié — cours interactifs
+## V1.6.8 — cours interactifs, ergonomie et AI Lab 2.1.0
+
+### Cours interactifs
 
 - **Points de contrôle** dans les leçons : 782 sections sur 845 proposent une à deux questions avec correction immédiate, sans note ni enregistrement (1 492 questions au total). Les sections sans question clairement liée n'en affichent pas.
 - Ces questions sont **écartées du tirage noté** du cours ; il reste toujours au moins deux fois la taille du tirage.
@@ -13,7 +15,7 @@ Historique synthétique des versions et des évolutions importantes. Le détail 
 - **Réponses moins devinables** : des mauvaises réponses ont été allongées ou remplacées dans 238 questions dont la bonne réponse se reconnaissait à sa longueur.
 - **Audit** : cinq liens ANSSI réparés, identifiant en double corrigé, extraits lisibles sur téléphone, balises de partage et robots.txt.
 
-## Non publié — ergonomie et moteur AI Lab 2.1.0
+### Ergonomie et moteur AI Lab 2.1.0
 
 - **Ergonomie** : menu complet à partir de 1001 px (au lieu du bouton « Menu » jusqu’à 1280 px) ; accueil avec « Votre prochaine étape » ; pages de cours avec un bouton « Commencer / Reprendre la leçon » ; catalogue trié par discipline puis niveau, 24 cours à la fois, réinitialisation des filtres, cartographie repliée par défaut ; recherche de laboratoires ; filtre par type d’évaluation ; touche « / » pour la recherche ; bouton de retour en haut.
 - **AI Lab, moteur 2.1.0** : « aucun… sans X » n’est plus lu comme une absence de X ; un « non applicable » sans justification n’est plus accepté ; la phrase la plus détaillée est retenue comme preuve ; une section qui déclare son propre sujet inexistant est signalée ; un document portant une contradiction majeure n’est plus validé ; les généralisations attribuées à un texte réglementaire sont signalées « à vérifier à la source », sans effet sur la note. Les rapports déjà enregistrés restent lisibles ; une note obtenue avec le moteur 2.0.0 peut différer avec le 2.1.0.

@@ -2,9 +2,9 @@
 
 État réel et actuel, vérifiable dans le dépôt. Historique : [CHANGELOG.md](CHANGELOG.md). Règles et décisions de conception : [PROJECT_RULES.md](PROJECT_RULES.md). Chiffres détaillés et générés : [docs/CURRICULUM.md](docs/CURRICULUM.md) et [docs/QUALITY_METRICS.md](docs/QUALITY_METRICS.md).
 
-**Version affichée : V1.6.7** (site : https://xn--cyber-acadmie-khb.fr/, soit cyber-académie.fr, vers lequel redirige https://intheshadowgp.github.io/cyberlearn/ ; publié depuis `main` par GitHub Actions). Contenu et évolutions : [CHANGELOG.md](CHANGELOG.md).
+**Version affichée : V1.6.8** (site : https://xn--cyber-acadmie-khb.fr/, soit cyber-académie.fr, vers lequel redirige https://intheshadowgp.github.io/cyberlearn/ ; publié depuis `main` par GitHub Actions). Contenu et évolutions : [CHANGELOG.md](CHANGELOG.md).
 
-## Navigation, Formation et CTF (branche `feature/v1.6.7-navigation-formation-ctf`, non fusionnée)
+## Navigation, Formation et CTF
 
 Le header propose Accueil, Tableau de bord, **Formation** (lien vers `#/formation`), **CTF** (lien vers `#/ctf`), Profil (menu), Paramètres, recherche, langue. AI Lab est une rubrique de Formation (route `#/ai-lab` inchangée). VM Lab (`#/vm-lab`) et les onze disciplines CTF (`#/ctf/:discipline`) sont des pages « en construction » : **aucune épreuve CTF ni machine virtuelle n'existe**. Une fenêtre d'XP s'affiche après chaque réussite (cours, laboratoire, examen, révision, AI Lab) ; AI Lab, VM Lab et CTF **ne rapportent aucune XP** (aucune règle définie, décision du propriétaire attendue). Cette mise à jour est la V1.6.7 officielle (la consolidation documentaire fusionnée sous le même numéro en est la première étape) : voir le [CHANGELOG](CHANGELOG.md).
 
@@ -14,8 +14,8 @@ Le header propose Accueil, Tableau de bord, **Formation** (lien vers `#/formatio
 | --- | --- |
 | Disciplines (A à S) | 19, toutes avec au moins un cours et quatre niveaux |
 | Sujets cartographiés / abordés (déclaratif) | 466 / 466 |
-| Cours complets | 106 |
-| Questions de cours (banque de 40 à 60 par cours, FR et EN) | 4 351 |
+| Cours complets | 121 |
+| Questions de cours (banque de 40 à 60 par cours, FR et EN) | 5 182 |
 | Laboratoires interactifs | 43 |
 | Parcours métiers (avec examen final) | 13 |
 | Épreuves de démarche | 8 |
