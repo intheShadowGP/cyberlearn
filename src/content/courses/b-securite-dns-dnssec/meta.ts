@@ -22,7 +22,7 @@ export const meta: CourseMeta = {
   ],
   "prerequisiteKnowledge": [
     "Résolution de noms : requête, réponse, types A, AAAA, NS, MX et TXT",
-    "Lecture d’une commande `dig`"
+    "Lecture d’une commande dig"
   ],
   "skills": [
     {

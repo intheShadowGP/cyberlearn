@@ -12,7 +12,7 @@ export const metaText: CourseMetaText = {
   ],
   "prerequisiteKnowledge": [
     "Name resolution: query, response, A, AAAA, NS, MX and TXT types",
-    "Reading a `dig` command"
+    "Reading a dig command"
   ],
   "skills": {
     "dns-arch": "Resolution, authority and caching",
