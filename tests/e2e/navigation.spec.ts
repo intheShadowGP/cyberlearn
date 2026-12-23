@@ -1,6 +1,10 @@
 import { expect, test, type Page } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 
+// Sans service worker : sous Firefox en CI, la mise en cache hors ligne pendant l'analyse axe fait planter l'onglet (« Page crashed »).
+// Le hors ligne est couvert par app.spec.ts.
+test.use({ serviceWorkers: 'block' });
+
 const CTF = ['App - Script', 'App - Système', 'Cracking', 'Cryptanalyse', 'Forensic', 'Programmation', 'Réaliste', 'Réseau', 'Stéganographie', 'Web - Client', 'Web - Serveur'];
 
 function watchErrors(page: Page): string[] {
