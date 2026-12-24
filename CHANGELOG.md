@@ -2,7 +2,16 @@
 
 Historique synthétique des versions et des évolutions importantes. Le détail se lit dans l’historique Git de `main` ; l’état actuel est dans [PROJECT_STATUS.md](PROJECT_STATUS.md). Les dates sont celles des commits ; les numéros de version sont ceux de `package.json` (V1.0.0, V1.4.3, V1.6.2, V1.6.3, V1.6.4 : aucun autre numéro n’a été publié).
 
-## VP1.6.9 — approfondissement pédagogique (branche `feature/vp1.6.9-pedagogical-expansion`, non fusionnée)
+## VP1.7.0 — consolidation, missions et évaluations (branche `feature/vp1.7.0`, non fusionnée)
+
+- **3 nouveaux cours** (FR et EN) : sécurité des API, diagnostic réseau, sécurité mobile. 127 cours, 5 429 questions. Un sujet ajouté à la cartographie (467).
+- **6 nouveaux laboratoires** sur dossier fictif : journal d’accès d’une API, panne réseau, configuration d’une application mobile, incident de routage, mémoire Linux, chaîne d’intégration continue. 66 laboratoires ; le badge « tous les laboratoires » porte désormais sur 66.
+- **5 missions professionnelles** (diagnostic réseau, audit d’accès, analyse de risques, durcissement d’un serveur, revue d’une API) : contexte, ressources, contraintes, livrables, grille sur 100 points et exemple de livrable. La grille est une auto-évaluation : le texte rédigé n’est ni corrigé, ni enregistré, ni envoyé.
+- **Évaluations** : deux transversales (H, N, P et Q, R, S) pour les disciplines jusque-là non couvertes ; après un examen, les cours sous le seuil sont listés avec leurs laboratoires.
+- Le laboratoire OSINT est relié au cours de reconnaissance.
+- Version affichée : VP1.7.0.
+
+## VP1.6.9 — approfondissement pédagogique
 
 - **Cours** : les 121 leçons existantes atteignent au moins 1 800 mots en français (médiane auparavant 1 743, minimum 1 001 ; 74 cours étaient sous 1 800). La version anglaise suit.
 - **3 nouveaux cours** (FR et EN) : routage OSPF et BGP ; sécurité du DNS et DNSSEC ; SPF, DKIM et DMARC. 124 cours, 5 309 questions.

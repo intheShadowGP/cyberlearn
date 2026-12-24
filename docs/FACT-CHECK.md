@@ -106,3 +106,11 @@ Nature de chaque fait : **obligation légale** (RGPD, NIS2), **documentation off
 - la syntaxe des exemples FRRouting et Unbound, et les comportements propres aux constructeurs ;
 - le registre IANA des algorithmes DNSSEC (non consulté) ;
 - les dossiers des 17 nouveaux laboratoires : données fictives, relecture par un praticien en cours.
+
+## Extension VP1.7.0 (2026-12-24)
+
+**Contrôlé à la source, par sondage (recherche des passages, pas une lecture intégrale)** : OWASP API Security Top 10 2023 (intitulés des dix risques) ; RFC 8725 (vérification de l’algorithme, de l’émetteur et de l’audience) ; RFC 3927 (bloc 169.254/16) ; RFC 8252 (PKCE, vues web intégrées) ; RFC 5737 (blocs de documentation) ; RFC 1191 (bit « ne pas fragmenter ») ; RFC 9700 (PKCE, flux implicite, flux par mot de passe). Les liens des trois nouveaux cours répondaient tous en HTTP 200.
+
+**Citées sans contrôle du texte** : RFC 1122 et 6750 (liens vérifiés seulement) ; OWASP MASVS et MASTG et pages Android (liens vérifiés seulement).
+
+**Non vérifié** : le reste des 3 nouveaux cours, les 6 laboratoires et les 5 missions, rédigés d’après les connaissances du rédacteur ; les commandes et leurs options selon les systèmes ; les dossiers des laboratoires et des missions sont fictifs ; les barèmes des missions sont une conception pédagogique, sans source normative.

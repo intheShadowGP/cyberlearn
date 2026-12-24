@@ -2,7 +2,7 @@
 
 État réel et actuel, vérifiable dans le dépôt. Historique : [CHANGELOG.md](CHANGELOG.md). Règles et décisions de conception : [PROJECT_RULES.md](PROJECT_RULES.md). Chiffres détaillés et générés : [docs/CURRICULUM.md](docs/CURRICULUM.md) et [docs/QUALITY_METRICS.md](docs/QUALITY_METRICS.md).
 
-**Version affichée : VP1.6.9** (branche `feature/vp1.6.9-pedagogical-expansion`, non fusionnée) (site : https://xn--cyber-acadmie-khb.fr/, soit cyber-académie.fr, vers lequel redirige https://intheshadowgp.github.io/cyberlearn/ ; publié depuis `main` par GitHub Actions). Contenu et évolutions : [CHANGELOG.md](CHANGELOG.md).
+**Version affichée : VP1.7.0** (branche `feature/vp1.7.0`, non fusionnée ; `main` affiche VP1.6.9) (site : https://xn--cyber-acadmie-khb.fr/, soit cyber-académie.fr, vers lequel redirige https://intheshadowgp.github.io/cyberlearn/ ; publié depuis `main` par GitHub Actions). Contenu et évolutions : [CHANGELOG.md](CHANGELOG.md).
 
 ## Navigation, Formation et CTF
 
@@ -13,12 +13,12 @@ Le header propose Accueil, Tableau de bord, **Formation** (lien vers `#/formatio
 | Élément | Quantité |
 | --- | --- |
 | Disciplines (A à S) | 19, toutes avec au moins un cours et quatre niveaux |
-| Sujets cartographiés / abordés (déclaratif) | 466 / 466 |
-| Cours complets | 124 |
-| Questions de cours (banque de 40 à 60 par cours, FR et EN) | 5 309 |
-| Laboratoires interactifs | 60 |
+| Sujets cartographiés / abordés (déclaratif) | 467 / 467 |
+| Cours complets | 127 |
+| Questions de cours (banque de 40 à 60 par cours, FR et EN) | 5 429 |
+| Laboratoires interactifs | 66 |
 | Parcours métiers (avec examen final) | 13 |
-| Épreuves de démarche | 8 |
+| Épreuves de démarche | 13, dont 5 missions professionnelles |
 
 « Abordé » est déclaratif : un cours peut n’aborder un sujet qu’en une section, la profondeur reste donc inégale.
 
@@ -28,7 +28,7 @@ Cours, évaluations et examens, parcours, progression persistante (IndexedDB), c
 
 ## AI Lab (intégré à `main`, V1.6.6)
 
-AI Lab est une fonctionnalité de CyberAcadémie présente sur `main` (développement initial le 2026-12-15, puis fiabilisation V1.6.6 fusionnée dans `main`). Aucune branche de fonctionnalité AI Lab n'est en attente de fusion. Six laboratoires documentaires GRC (PSSI, PCA, PRA, audit interne ISO 27001, EBIOS RM, TPRM) : l'apprenant rédige un livrable, un **moteur déterministe local** (version 2.1.0, sans modèle d'IA ni API) l'évalue sur un barème de 100 points (12 critères par laboratoire, 72 au total, seuil de 70), avec preuves localisées, indicateur de confiance, matrice de traçabilité critères ↔ exigences, historique et comparaison de deux tentatives. Magasin IndexedDB `aiLab` (schéma v3), sauvegarde au format 3. Ces six laboratoires **n'entrent pas** dans le décompte des **43 laboratoires techniques** ni dans l'XP.
+AI Lab est une fonctionnalité de CyberAcadémie présente sur `main` (développement initial le 2026-12-15, puis fiabilisation V1.6.6 fusionnée dans `main`). Aucune branche de fonctionnalité AI Lab n'est en attente de fusion. Six laboratoires documentaires GRC (PSSI, PCA, PRA, audit interne ISO 27001, EBIOS RM, TPRM) : l'apprenant rédige un livrable, un **moteur déterministe local** (version 2.1.0, sans modèle d'IA ni API) l'évalue sur un barème de 100 points (12 critères par laboratoire, 72 au total, seuil de 70), avec preuves localisées, indicateur de confiance, matrice de traçabilité critères ↔ exigences, historique et comparaison de deux tentatives. Magasin IndexedDB `aiLab` (schéma v3), sauvegarde au format 3. Ces six laboratoires **n'entrent pas** dans le décompte des **laboratoires techniques** ni dans l'XP.
 
 | Donnée | Valeur | Source de vérité |
 | --- | --- | --- |
@@ -43,6 +43,8 @@ Sens des statuts : **recensée** = présente au catalogue ; **vérifiée** = pas
 Limites propres à AI Lab : analyse lexicale, structurelle et contextuelle déterministe, pas sémantique (ni certification, ni audit professionnel, ni validation juridique ou normative, ni expertise humaine) ; barèmes non relus par un praticien ; textes ISO non lus ; erreurs réglementaires non détectées ; date d'application de DORA reprise de FACT-CHECK sans relecture ; bourrage simple détecté, texte creux mais fluent non garanti détecté ; aucun fournisseur sémantique branché ; parcours non mesuré avec de vrais apprenants.
 
 ## Limites connues et risques résiduels
+
+- **VP1.7.0** : les 3 cours, 6 laboratoires et 5 missions ajoutés n’ont pas été relus par un professionnel. Seuls les points listés dans [docs/FACT-CHECK.md](docs/FACT-CHECK.md) ont été contrôlés à la source. Les livrables des missions relèvent de l’auto-évaluation. Les lacunes affichées après un examen reposent sur quelques questions par cours.
 
 - **VP1.6.9** : les ajouts aux cours et les 17 nouveaux laboratoires n’ont pas été confrontés aux sources primaires (sauf les RFC listées dans FACT-CHECK) ; leur relecture par des professionnels est en cours.
 - **Relecture du contenu par des professionnels en cours.** Les fiches de vérification ne revendiquent qu’une confrontation du rédacteur à des sources.
@@ -102,6 +104,12 @@ Note calculée : **8,10 / 10** (7,54 auparavant). L’objectif de 9,2 n’est pa
 79 cours sur 124 (64 %) ont un exercice qui ouvre un laboratoire. Plafond sans relecture consignée : « Qualité des cours » et « Fiabilité pédagogique » ne peuvent pas atteindre 9 ; même avec la médiane et les laboratoires à 9, la note resterait proche de 8,3.
 
 Dernières mesures consignées (2026-11-27 et 2026-12-06, sur 85 cours, donc antérieures à l’extension) : médiane des leçons 1 747 mots, 33 cours sur 85 à 1 800 mots ou plus, 36 cours sur 85 avec un exercice lié à un laboratoire, 68 sur 85 reliés par la liste des cours liés. Les valeurs actuelles sont dans [docs/QUALITY_METRICS.md](docs/QUALITY_METRICS.md).
+
+### Réévaluation du 2026-12-24 (VP1.7.0, auto-évaluation)
+
+Seul le domaine « Fonctionnalités » change (8,0 → 8,5) : missions professionnelles et lacunes par cours après examen, couvertes par des tests de bout en bout. Les autres domaines restent à la valeur du 2026-12-23 : le contenu ajouté n’est ni relu par un tiers, ni essayé avec des apprenants. Cours reliés à un laboratoire : 108 sur 127 par la liste des cours liés, 82 sur 127 par un exercice ; médiane des leçons 1 812 mots, minimum 1 800.
+
+Note calculée : **8,15 / 10** (8,10 auparavant). L’objectif de 9,2 n’est pas atteint.
 
 ## Prochaines étapes
 
