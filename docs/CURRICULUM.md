@@ -11,9 +11,9 @@
 | Disciplines avec au moins un cours | 19 |
 | Sujets cartographiés | 466 |
 | Sujets abordés dans au moins un cours (déclaratif) | 466 |
-| Cours complets | 125 |
-| Questions de cours (avec correction) | 5349 |
-| Laboratoires | 61 |
+| Cours complets | 126 |
+| Questions de cours (avec correction) | 5389 |
+| Laboratoires | 62 |
 | Parcours | 13 |
 | Évaluations transversales, examens blancs et finaux | 38 |
 | Épreuves de démarche (scénarios) | 8 |
@@ -23,7 +23,7 @@
 | Discipline | Cours | Niveaux | Sujets abordés / cartographiés |
 | --- | --- | --- | --- |
 | A. Fondamentaux de l'informatique | 5 | 1, 2, 3, 4 | 16 / 16 |
-| B. Réseaux informatiques | 10 | 1, 2, 3, 4 | 36 / 36 |
+| B. Réseaux informatiques | 11 | 1, 2, 3, 4 | 36 / 36 |
 | C. Linux | 6 | 1, 2, 3, 4 | 22 / 22 |
 | D. Windows et Windows Server | 6 | 1, 2, 3, 4 | 25 / 25 |
 | E. Cryptographie | 6 | 1, 2, 3, 4 | 25 / 25 |
@@ -55,6 +55,7 @@
 | Adressage IPv4 et découpage en sous-réseaux (`b-ipv4-subnetting`) | B | 2 · Intermédiaire | 95 min | 8 | 46 | 3 | 4 |
 | Analyse de paquets : lire une capture avec tcpdump et Wireshark (`b-analyse-paquets`) | B | 2 · Intermédiaire | 75 min | 9 | 41 | 4 | 4 |
 | Commutation, VLAN et IPv6 : la couche 2 et le nouvel adressage (`b-commutation-vlan-ipv6`) | B | 2 · Intermédiaire | 105 min | 6 | 42 | 3 | 5 |
+| Diagnostiquer une panne réseau : méthode, outils et preuves (`b-diagnostic-reseau`) | B | 2 · Intermédiaire | 120 min | 5 | 40 | 3 | 4 |
 | Protéger la messagerie de son domaine : SPF, DKIM et DMARC (`b-messagerie-spf-dkim-dmarc`) | B | 2 · Intermédiaire | 110 min | 8 | 42 | 3 | 6 |
 | Routage, DNS, DHCP et NAT : acheminer les paquets entre réseaux (`b-routage-dns-dhcp-nat`) | B | 2 · Intermédiaire | 120 min | 6 | 42 | 3 | 5 |
 | Périmètre réseau : pare-feu, détection, VPN, Wi-Fi et architecture sécurisée (`b-perimetre-vpn-wifi`) | B | 3 · Avancé | 120 min | 5 | 42 | 3 | 5 |
@@ -205,6 +206,7 @@
 | Injection SQL sur une page de connexion (simulation) (`sqli-lab`) | web | 2 | f-injections-xss |
 | Inventaire de certificats : quoi traiter d’abord ? (`certificate-inventory-lab`) | crypto | 2 | e-certificats-exploitation, d-windows-server-pki-durcissement |
 | La sauvegarde tient-elle face à un rançongiciel ? (`backup-restore-lab`) | systeme | 2 | c-linux-disques-sauvegardes, k-rancongiciel-preparation |
+| Le deuxième étage n’atteint plus l’intranet (`network-outage-lab`) | reseau | 2 | b-diagnostic-reseau |
 | Lire les blocs de script PowerShell (`powershell-logging-lab`) | windows | 2 | d-powershell-defense |
 | Lire un jeu de règles nftables (`nftables-review-lab`) | linux | 2 | c-linux-reseau-nftables |
 | Mauvaises configurations cloud : repérer et corriger la posture (`cloud-misconfig-lab`) | cloud | 2 | l-cloud-initiation, l-cloud-iam, l-multicloud-serverless-hybride |
