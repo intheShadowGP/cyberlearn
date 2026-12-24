@@ -13,7 +13,7 @@
 | Sujets abordés dans au moins un cours (déclaratif) | 467 |
 | Cours complets | 127 |
 | Questions de cours (avec correction) | 5429 |
-| Laboratoires | 63 |
+| Laboratoires | 66 |
 | Parcours | 13 |
 | Évaluations transversales, examens blancs et finaux | 38 |
 | Épreuves de démarche (scénarios) | 8 |
@@ -229,12 +229,15 @@
 | Piloter une crise cyber : décisions, communication et RETEX (`crisis-simulation-lab`) | grc | 3 | m-crise-cyber-resilience |
 | Prioriser les constats d’un test d’intrusion (`findings-prioritization-lab`) | web | 3 | m-gouvernance-operationnelle, h-pentest-methodologie, h-pentest-initiation, h-pentest-avance, h-execution-outils-equipes |
 | Revoir un manifeste Kubernetes avant déploiement (`k8s-manifest-lab`) | cloud | 3 | l-conteneurs-kubernetes, l-devsecops-pipeline, l-cloud-avance, a-virtualisation-conteneurs |
+| Revue d’un flux d’intégration continue (`ci-pipeline-review-lab`) | cloud | 3 | l-devsecops-pipeline |
 | Revue d’une fonction d’envoi de photo (`upload-review-lab`) | web | 3 | f-televersement-fichiers, f-xxe-rfi-clickjacking-race |
 | Revue de code C : analyseur de paquets (`code-review-lab`) | prog | 3 | g-vulnerabilites-memoire |
 | Revue de configuration d’une application de notes de frais (`mobile-manifest-lab`) | prog | 3 | g-securite-mobile |
 | Sécurité d’un flux OAuth 2.0 : configuration d’un client (`oauth-flow-lab`) | web | 3 | o-identite-mfa-oauth |
 | Trier les plantages d’une campagne de fuzzing (`crash-triage-lab`) | prog | 3 | p-fuzzing-recherche, g-vulnerabilites-memoire, p-analyse-pratique |
+| Un processus sans fichier sur un serveur Linux (`linux-memory-lab`) | forensic | 3 | j-memoire-artefacts-linux |
 | Un service qui redémarre sans cesse (`service-journal-lab`) | linux | 3 | c-systemd-journaux-confinement, c-shell-paquets-automatisation |
+| Une adjacence tombée et un préfixe détourné (`routing-incident-lab`) | reseau | 3 | b-routage-dynamique-ospf-bgp |
 | Admettre ou refuser un artefact : signature, provenance, SBOM et VEX (`supply-chain-provenance-lab`) | cloud | 4 | l-supply-chain-provenance, l-devsecops-pipeline |
 | Auditer les conduits d’un site industriel (`ics-conduit-lab`) | ics | 4 | n-ot-securite-avancee, n-ics-modbus, n-ot-iot-initiation |
 | Auditer une politique d’accès Zero Trust (`zero-trust-policy-lab`) | cloud | 4 | o-identite-avancee, o-identite-mfa-oauth, p-materiel-zero-trust-confidentiel |
