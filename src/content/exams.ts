@@ -62,6 +62,22 @@ const transversal: ExamDef[] = [
     courseIds: coursesIn(['L', 'M', 'O']),
     size: 20,
   },
+  {
+    id: 'transversal-offensif',
+    kind: 'transversal',
+    title: 'Évaluation transversale — Offensif, OT et recherche',
+    description: 'Méthodologie de test d’intrusion autorisé, systèmes industriels et IoT, recherche de vulnérabilités.',
+    courseIds: coursesIn(['H', 'N', 'P']),
+    size: 20,
+  },
+  {
+    id: 'transversal-methode',
+    kind: 'transversal',
+    title: 'Évaluation transversale — IA, méthodes et droit',
+    description: 'Intelligence artificielle et sécurité, méthodologies professionnelles, droit et réglementation.',
+    courseIds: coursesIn(['Q', 'R', 'S']),
+    size: 20,
+  },
 ];
 
 /** Examen final de chaque parcours : questions tirées de tous les cours du parcours. */

@@ -426,3 +426,18 @@ test('mission : livrable rédigé, téléchargement, auto-évaluation, exemple �
   await page.getByTestId('lang-en').first().click();
   await expect(page.getByRole('heading', { name: 'Your deliverable' })).toBeVisible();
 });
+
+test('évaluations transversales ajoutées : lacunes par cours avec liens après un sujet sans réponse', async ({ page }) => {
+  const errors = watchErrors(page);
+  for (const id of ['transversal-offensif', 'transversal-methode']) {
+    await page.goto(`./#/evaluations/${id}`);
+    await page.getByRole('button', { name: 'Démarrer' }).click();
+    await expect(page.locator('.question')).toHaveCount(20);
+    await expect(page.getByRole('heading', { name: 'Lacunes identifiées par cours' })).toHaveCount(0);
+    await page.getByRole('button', { name: 'Valider mes réponses' }).click();
+    const gaps = page.getByRole('region', { name: 'Lacunes identifiées par cours' });
+    await expect(gaps.locator('a[href*="/cours/"]').first()).toBeVisible();
+    await axe(page, id);
+  }
+  expect(errors).toEqual([]);
+});

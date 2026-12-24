@@ -4,7 +4,8 @@ import { EXAM_BY_ID, getExam, type ExamDef } from '../content/exams';
 import { getCourse, loadCourseBody, loadCourseCorrections } from '../content/registry';
 import type { Correction, Question } from '../content/types';
 import { Quiz } from '../components/Quiz';
-import { drawQuestions, cryptoRandom } from '../lib/quiz';
+import { ExamGaps } from '../components/ExamGaps';
+import { drawQuestions, cryptoRandom, type QuizScore } from '../lib/quiz';
 import { announceXp, passed, xpMark } from '../lib/xpPopup';
 import { recordExamAttempt } from '../lib/progress';
 import { usePageTitle } from '../lib/usePageTitle';
@@ -48,6 +49,7 @@ function ExamView({ exam }: { exam: ExamDef }) {
   const [drawn, setDrawn] = useState<{ round: number; questions: Question[]; owner: Map<string, string> } | null>(null);
   const [failedRound, setFailedRound] = useState<number | null>(null);
   const data = drawn?.round === round ? drawn : null;
+  const [finished, setFinished] = useState<{ round: number; score: QuizScore } | null>(null);
   const loadError = failedRound === round;
   const [deadline, setDeadline] = useState<number | null>(null);
   const [now, setNow] = useState(() => Date.now());
@@ -138,11 +140,13 @@ function ExamView({ exam }: { exam: ExamDef }) {
             onFinished={async (score, d) => {
               const before = await xpMark();
               await recordExamAttempt(exam.id, score, d, data.owner);
+              setFinished({ round, score });
               if (passed(score.percent)) void announceXp('exam', before);
             }}
             onRetry={() => setRound((r) => r + 1)}
             autoValidate={remaining === 0}
           />
+          {finished?.round === round && <ExamGaps score={finished.score} owners={data.owner} />}
         </>
       )}
     </article>

@@ -1,6 +1,10 @@
 import type { paths as frPaths } from '../fr/paths';
 
 export const paths: Record<keyof typeof frPaths, string> = {
+  'exam.gaps.title': 'Gaps identified by course',
+  'exam.gaps.help': 'Courses where you earned less than 70% of the points in this paper. A paper only asks a few questions per course: treat this as a clue, not a full diagnosis.',
+  'exam.gaps.score': '{ok} out of {n}',
+  'exam.gaps.labs': 'Labs to practise:',
   'exam.breadcrumb': 'Breadcrumb',
   'exam.included': 'Included courses:',
   'exam.intro': '{n} questions',

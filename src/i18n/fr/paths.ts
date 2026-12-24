@@ -1,4 +1,8 @@
 export const paths = {
+  'exam.gaps.title': 'Lacunes identifiées par cours',
+  'exam.gaps.help': 'Cours où moins de 70 % des points de ce sujet ont été obtenus. Un sujet ne pose que quelques questions par cours : c’est un indice, pas un diagnostic complet.',
+  'exam.gaps.score': '{ok} sur {n}',
+  'exam.gaps.labs': 'Laboratoires à pratiquer :',
   'exam.breadcrumb': 'Fil d’Ariane',
   'exam.included': 'Cours inclus :',
   'exam.intro': '{n} questions',

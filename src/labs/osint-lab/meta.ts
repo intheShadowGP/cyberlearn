@@ -11,7 +11,7 @@ export const meta: LabMeta = {
   context:
     "La société fictive Transports Vélin a commandé un test d'intrusion externe en boîte noire. Première étape : la reconnaissance passive. Vous disposez de cinq sources publiques simulées. Votre objectif est d'évaluer ce qu'un attaquant apprendrait sans jamais toucher les systèmes de l'entreprise.",
   objective: 'Extraire des sources ouvertes les informations exploitables par un attaquant et proposer des mesures de réduction d’exposition.',
-  relatedCourses: ['h-pentest-methodologie'],
+  relatedCourses: ['h-pentest-methodologie', 'h-reconnaissance-osint'],
   steps: [
     'Lisez chaque source et notez les informations potentiellement utiles à un attaquant.',
     'Déduisez le format des adresses électroniques et les technologies employées.',

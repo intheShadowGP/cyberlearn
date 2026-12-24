@@ -15,7 +15,7 @@
 | Questions de cours (avec correction) | 5429 |
 | Laboratoires | 66 |
 | Parcours | 13 |
-| Évaluations transversales, examens blancs et finaux | 38 |
+| Évaluations transversales, examens blancs et finaux | 40 |
 | Épreuves de démarche (scénarios) | 13 |
 
 ## Par discipline
@@ -211,7 +211,7 @@
 | Lire les blocs de script PowerShell (`powershell-logging-lab`) | windows | 2 | d-powershell-defense |
 | Lire un jeu de règles nftables (`nftables-review-lab`) | linux | 2 | c-linux-reseau-nftables |
 | Mauvaises configurations cloud : repérer et corriger la posture (`cloud-misconfig-lab`) | cloud | 2 | l-cloud-initiation, l-cloud-iam, l-multicloud-serverless-hybride |
-| Reconnaissance OSINT d’une entreprise fictive (`osint-lab`) | osint | 2 | h-pentest-methodologie |
+| Reconnaissance OSINT d’une entreprise fictive (`osint-lab`) | osint | 2 | h-pentest-methodologie, h-reconnaissance-osint |
 | Régler une corrélation sans noyer les analystes (`siem-tuning-lab`) | soc | 2 | i-siem-correlation, i-detection-avancee |
 | Relire un constat de test avant envoi (`report-review-lab`) | grc | 2 | h-rapport-remediation |
 | Revue d’accès trimestrielle (`access-review-lab`) | systeme | 2 | o-cycle-vie-acces, o-comptes-privileges-pam, o-acces-pratique |
