@@ -83,7 +83,7 @@ function ScenarioView({ meta }: { meta: ScenarioMeta }) {
         )}
       </section>
 
-      {body?.mission && <MissionWork id={meta.id} mission={body.mission} />}
+      {body?.mission && <MissionWork id={meta.id} mission={body.mission} unlocked={debrief !== null} />}
 
       <section aria-labelledby="sq-h">
         <h2 id="sq-h">{t('scn.questions')}</h2>

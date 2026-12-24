@@ -44,7 +44,7 @@ Limites propres à AI Lab : analyse lexicale, structurelle et contextuelle déte
 
 ## Limites connues et risques résiduels
 
-- **VP1.7.0** : les 3 cours, 6 laboratoires et 5 missions ajoutés n’ont pas été relus par un professionnel. Seuls les points listés dans [docs/FACT-CHECK.md](docs/FACT-CHECK.md) ont été contrôlés à la source. Les livrables des missions relèvent de l’auto-évaluation. Les lacunes affichées après un examen reposent sur quelques questions par cours.
+- **VP1.7.0** : les 3 cours, 6 laboratoires, 5 missions et les livrables ajoutés à 3 épreuves existantes n’ont pas été relus par un professionnel. Seuls les points listés dans [docs/FACT-CHECK.md](docs/FACT-CHECK.md) ont été contrôlés à la source. Les livrables des missions relèvent de l’auto-évaluation. Les lacunes affichées après un examen reposent sur quelques questions par cours.
 
 - **VP1.6.9** : les ajouts aux cours et les 17 nouveaux laboratoires n’ont pas été confrontés aux sources primaires (sauf les RFC listées dans FACT-CHECK) ; leur relecture par des professionnels est en cours.
 - **Relecture du contenu par des professionnels en cours.** Les fiches de vérification ne revendiquent qu’une confrontation du rédacteur à des sources.

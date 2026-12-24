@@ -83,7 +83,7 @@ export const corrections: ScenarioCorrections = {
         "Conservation : mémoire puis disque, empreinte SHA-256 de chaque preuve, copie vérifiée, chaque remise consignée avec date et personne.",
         "Chronologie : 14:02:10 création de `facture.pdf.exe`, 14:02:48 exécution d’après Prefetch, 14:03:05 clé `Run`, 14:03:06 tâche planifiée, 14:03:12 création de `svc.exe` ; la mémoire montre `svc.exe` connecté à 203.0.113.77.",
         "Indicateurs : nom et chemin des deux fichiers, valeur `MajPDF`, tâche `MajPDF`, adresse de destination.",
-        "Limites : aucune source ne montre comment le fichier est arrivé, qui l’a lancé en pratique, ni ce qui a été transmis. Aucun extrait ne précise le fuseau des horodatages."
+        "Limites : les sources montrent un téléchargement mais pas son origine (site, courriel ou lien), qui l’a lancé en pratique, ni ce qui a été transmis. Aucun extrait ne précise le fuseau des horodatages."
       ]
     }
   ],

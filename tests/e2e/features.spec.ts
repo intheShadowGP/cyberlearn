@@ -418,6 +418,8 @@ test('mission : livrable rédigé, téléchargement, auto-évaluation, exemple �
   await page.locator('.check input[type="checkbox"]').first().check();
   await expect(page.getByRole('status').filter({ hasText: 'points sur 100' })).toContainText(/: [1-9]\d* points sur 100/);
   await expect(page.getByRole('heading', { name: 'Exemple de livrable attendu' })).toHaveCount(0);
+  await expect(page.getByRole('button', { name: 'Afficher un exemple de livrable' })).toHaveCount(0);
+  await page.getByRole('button', { name: 'Valider mes réponses' }).click();
   await page.getByRole('button', { name: 'Afficher un exemple de livrable' }).click();
   await expect(page.getByRole('heading', { name: 'Exemple de livrable attendu' })).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0);
@@ -429,10 +431,11 @@ test('mission : livrable rédigé, téléchargement, auto-évaluation, exemple �
   await expect(page.getByLabel('Write your deliverable')).toHaveValue('Constat 1 : autorisation par objet absente.');
   await expect(page.locator('.check input[type="checkbox"]').first()).toBeChecked();
   await expect(page.getByRole('heading', { name: 'Exemple de livrable attendu' })).toHaveCount(0);
+  await expect(page.getByRole('button', { name: 'Show a sample deliverable' })).toHaveCount(0);
+  // Ils survivent aussi à la validation puis à la reprise des questions.
+  await page.getByRole('button', { name: 'Submit my answers' }).click();
   await page.getByRole('button', { name: 'Show a sample deliverable' }).click();
   await expect(page.getByRole('heading', { name: 'Sample expected deliverable' })).toBeVisible();
-  // Ils survivent aussi à la reprise des questions.
-  await page.getByRole('button', { name: 'Submit my answers' }).click();
   await page.getByRole('button', { name: 'Restart the exercise' }).click();
   await expect(page.getByLabel('Write your deliverable')).toHaveValue('Constat 1 : autorisation par objet absente.');
 });
@@ -459,6 +462,8 @@ test('épreuves avec livrable : SOC, rançongiciel et forensique ont contraintes
     await expect(page.getByRole('heading', { name: 'Votre livrable' })).toBeVisible();
     await expect(page.getByRole('heading', { name: 'Contraintes' })).toBeVisible();
     await expect(page.getByRole('heading', { name: 'Grille d’auto-évaluation' })).toBeVisible();
+    await expect(page.getByRole('button', { name: 'Afficher un exemple de livrable' })).toHaveCount(0);
+    await page.getByRole('button', { name: 'Valider mes réponses' }).click();
     await page.getByRole('button', { name: 'Afficher un exemple de livrable' }).click();
     await expect(page.getByRole('heading', { name: 'Exemple de livrable attendu' })).toBeVisible();
     await axe(page, `livrable ${id}`);

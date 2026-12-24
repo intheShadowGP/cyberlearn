@@ -41,6 +41,7 @@ export const paths = {
   'mis.points': '{n} points',
   'mis.total': 'Auto-évaluation : {n} points sur 100',
   'mis.showModel': 'Afficher un exemple de livrable',
+  'mis.modelLocked': 'L’exemple de livrable s’affiche après la validation des questions.',
   'mis.model': 'Exemple de livrable attendu',
   'mis.modelError': 'L’exemple n’a pas pu être chargé.',
   'scn.debrief': 'Débriefing : corrigé d’ensemble et enseignements',

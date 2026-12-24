@@ -71,8 +71,26 @@ export const corrections: ScenarioCorrections = {
     {
       "t": "code",
       "lang": "javascript",
-      "code": "const doc = await db.documents.findOne({ id: req.params.id, ownerId: req.auth.userId });\nif (!doc) return res.status(404).end();\nconst { title, content } = req.body;\nif (title !== undefined) doc.title = String(title);\nif (content !== undefined) doc.content = String(content);\nres.json({ id: doc.id, title: doc.title, content: doc.content });",
-      "caption": "Corrected excerpt"
+      "caption": "Corrected read route",
+      "code": "const view = (d) => ({ id: d.id, title: d.title, content: d.content });\n\napp.get(\"/v1/documents/:id\", requireLogin, async (req, res) => {\n  const doc = await db.documents.findOne({ id: req.params.id, ownerId: req.auth.userId });\n  if (!doc) return res.status(404).end();\n  res.json(view(doc));\n});"
+    },
+    {
+      "t": "code",
+      "lang": "javascript",
+      "caption": "Corrected update route",
+      "code": "app.patch(\"/v1/documents/:id\", requireLogin, async (req, res) => {\n  const doc = await db.documents.findOne({ id: req.params.id, ownerId: req.auth.userId });\n  if (!doc) return res.status(404).end();\n  const { title, content } = req.body;\n  if (title !== undefined) doc.title = String(title);\n  if (content !== undefined) doc.content = String(content);\n  await db.documents.save(doc);\n  res.json(view(doc));\n});"
+    },
+    {
+      "t": "p",
+      "text": "Tests (they fail before the fix and pass after)"
+    },
+    {
+      "t": "list",
+      "items": [
+        "reading another user’s document → 404",
+        "changing `ownerId` and `status` → fields unchanged",
+        "the response never contains `internalNote`"
+      ]
     }
   ]
 };

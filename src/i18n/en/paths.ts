@@ -43,6 +43,7 @@ export const paths: Record<keyof typeof frPaths, string> = {
   'mis.points': '{n} points',
   'mis.total': 'Self-assessment: {n} points out of 100',
   'mis.showModel': 'Show a sample deliverable',
+  'mis.modelLocked': 'The sample deliverable appears once you have submitted the questions.',
   'mis.model': 'Sample expected deliverable',
   'mis.modelError': 'The sample could not be loaded.',
   'scn.debrief': 'Debriefing: overall solution and lessons learned',

@@ -21,7 +21,7 @@ const drafts = new Map<string, Draft>();
  * Partie rédigée d'une mission : contraintes, livrables, saisie libre (non enregistrée)
  * et grille d'auto-évaluation. Rien ici n'est noté automatiquement.
  */
-export function MissionWork({ id, mission }: { id: string; mission: MissionBrief }) {
+export function MissionWork({ id, mission, unlocked }: { id: string; mission: MissionBrief; unlocked: boolean }) {
   const { t, lang } = useI18n();
   const [draft, setDraft] = useState<Draft>(() => drafts.get(id) ?? { text: '', checked: [] });
   const { text, checked } = draft;
@@ -69,7 +69,9 @@ export function MissionWork({ id, mission }: { id: string; mission: MissionBrief
         </label>
       ))}
       <p role="status"><strong>{t('mis.total', { n: total })}</strong></p>
-      {model ? (
+      {!unlocked ? (
+        <p className="muted">{t('mis.modelLocked')}</p>
+      ) : model ? (
         <>
           <h3>{t('mis.model')}</h3>
           <Blocks blocks={model} />
