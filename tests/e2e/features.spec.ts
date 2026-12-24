@@ -416,12 +416,13 @@ test('mission : livrable rédigé, téléchargement, auto-évaluation, exemple �
   await page.getByRole('button', { name: 'Télécharger mon livrable' }).click();
   expect((await download).suggestedFilename()).toBe('mission-revue-api.txt');
   await page.locator('.check input[type="checkbox"]').first().check();
-  await expect(page.getByRole('status').filter({ hasText: 'points sur 100' })).not.toContainText(' 0 points');
+  await expect(page.getByRole('status').filter({ hasText: 'points sur 100' })).toContainText(/: [1-9]\d* points sur 100/);
   await expect(page.getByRole('heading', { name: 'Exemple de livrable attendu' })).toHaveCount(0);
   await page.getByRole('button', { name: 'Afficher un exemple de livrable' }).click();
   await expect(page.getByRole('heading', { name: 'Exemple de livrable attendu' })).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0);
   await axe(page, 'mission (mobile)');
-  await page.getByRole('button', { name: /English|EN/ }).first().click();
+  await page.setViewportSize({ width: 1400, height: 900 });
+  await page.getByTestId('lang-en').first().click();
   await expect(page.getByRole('heading', { name: 'Your deliverable' })).toBeVisible();
 });
