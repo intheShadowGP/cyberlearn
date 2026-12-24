@@ -65,7 +65,7 @@ export const corrections: ScenarioCorrections = {
       "items": [
         "Symptôme : depuis le matin, la caisse 10.30.4.20 n’atteint pas le paiement ; le web fonctionne.",
         "Preuves : DNS correct, 443 joignable, 8443 refusé ; rejets `default-deny` depuis 8 h 12 ; CHG-481 limite la sortie à 443 et 53.",
-        "Changement : autoriser 10.30.4.0/24, caisses seulement, vers 203.0.113.50 TCP 8443 ; retour arrière par suppression de la règle.",
+        "Changement : autoriser la seule caisse 10.30.4.20 vers 203.0.113.50 TCP 8443 ; retour arrière par suppression de la règle.",
         "Prévention : inventaire des flux par équipement et paiement d’essai après tout changement."
       ]
     }

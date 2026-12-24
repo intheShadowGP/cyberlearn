@@ -1,6 +1,6 @@
 # Correspondance métiers — parcours — compétences
 
-Document tenu à la main, établi le 2026-12-06, mis à jour le 2026-12-23 à partir de `src/content/paths.ts` et des cours publiés (13 parcours, 121 cours). Les parcours sont les seuls « métiers » modélisés dans l’application ; ce tableau étend la correspondance aux fonctions courantes du marché et **signale les lacunes** au lieu de les masquer.
+Document tenu à la main, établi le 2026-12-06, mis à jour le 2026-12-23 à partir de `src/content/paths.ts` et des cours publiés (13 parcours, 121 cours ; les 6 cours ajoutés depuis, en VP1.6.9 et VP1.7.0, ne sont pas encore répartis dans ces parcours). Les parcours sont les seuls « métiers » modélisés dans l’application ; ce tableau étend la correspondance aux fonctions courantes du marché et **signale les lacunes** au lieu de les masquer.
 
 Légende : **Couvert** = un parcours et des cours dédiés ; **Partiel** = une partie seulement des compétences habituelles du métier ; **Lacune** = aucun cours dédié.
 

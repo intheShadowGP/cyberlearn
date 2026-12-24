@@ -6,7 +6,7 @@ Historique synthétique des versions et des évolutions importantes. Le détail 
 
 - **3 nouveaux cours** (FR et EN) : sécurité des API, diagnostic réseau, sécurité mobile. 127 cours, 5 429 questions. Un sujet ajouté à la cartographie (467).
 - **6 nouveaux laboratoires** sur dossier fictif : journal d’accès d’une API, panne réseau, configuration d’une application mobile, incident de routage, mémoire Linux, chaîne d’intégration continue. 66 laboratoires ; le badge « tous les laboratoires » porte désormais sur 66.
-- **5 missions professionnelles** (diagnostic réseau, audit d’accès, analyse de risques, durcissement d’un serveur, revue d’une API) : contexte, ressources, contraintes, livrables, grille sur 100 points et exemple de livrable. La grille est une auto-évaluation : le texte rédigé n’est ni corrigé, ni enregistré, ni envoyé.
+- **5 missions professionnelles** (diagnostic réseau, audit d’accès, analyse de risques, durcissement d’un serveur, revue d’une API) : contexte, ressources, contraintes, livrables, grille sur 100 points et exemple de livrable. Les épreuves Active Directory, rançongiciel et chronologie forensique reçoivent aussi des contraintes, des livrables et une grille (SOC, incident, forensique). La grille est une auto-évaluation : le texte rédigé n’est ni corrigé, ni enregistré, ni envoyé.
 - **Évaluations** : deux transversales (H, N, P et Q, R, S) pour les disciplines jusque-là non couvertes ; après un examen, les cours sous le seuil sont listés avec leurs laboratoires.
 - Le laboratoire OSINT est relié au cours de reconnaissance.
 - Version affichée : VP1.7.0.

@@ -56,10 +56,11 @@ describe('épreuves de démarche : parité FR / EN', () => {
 });
 
 describe('missions professionnelles', () => {
-  const missionIds = ids.filter((id) => metas[`./scenarios/${id}/meta.ts`]!.meta.mission);
+  const missionIds = ids.filter((id) => bodies[`./scenarios/${id}/body.ts`]!.body.mission);
 
   it('chaque mission a contraintes, livrables, grille sur 100 points et exemple, dans les deux langues', () => {
-    expect(missionIds.length).toBeGreaterThan(0);
+    expect(missionIds.length).toBe(8);
+    for (const id of ids) if (metas[`./scenarios/${id}/meta.ts`]!.meta.mission) expect(missionIds).toContain(id);
     const errors: string[] = [];
     for (const id of missionIds) {
       const fr = bodies[`./scenarios/${id}/body.ts`]!.body.mission;

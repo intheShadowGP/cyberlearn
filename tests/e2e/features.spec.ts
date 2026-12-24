@@ -425,6 +425,16 @@ test('mission : livrable rédigé, téléchargement, auto-évaluation, exemple �
   await page.setViewportSize({ width: 1400, height: 900 });
   await page.getByTestId('lang-en').first().click();
   await expect(page.getByRole('heading', { name: 'Your deliverable' })).toBeVisible();
+  // Le brouillon et les cases cochées survivent au changement de langue ; l'exemple français ne reste pas affiché.
+  await expect(page.getByLabel('Write your deliverable')).toHaveValue('Constat 1 : autorisation par objet absente.');
+  await expect(page.locator('.check input[type="checkbox"]').first()).toBeChecked();
+  await expect(page.getByRole('heading', { name: 'Exemple de livrable attendu' })).toHaveCount(0);
+  await page.getByRole('button', { name: 'Show a sample deliverable' }).click();
+  await expect(page.getByRole('heading', { name: 'Sample expected deliverable' })).toBeVisible();
+  // Ils survivent aussi à la reprise des questions.
+  await page.getByRole('button', { name: 'Submit my answers' }).click();
+  await page.getByRole('button', { name: 'Restart the exercise' }).click();
+  await expect(page.getByLabel('Write your deliverable')).toHaveValue('Constat 1 : autorisation par objet absente.');
 });
 
 test('évaluations transversales ajoutées : lacunes par cours avec liens après un sujet sans réponse', async ({ page }) => {
@@ -438,6 +448,20 @@ test('évaluations transversales ajoutées : lacunes par cours avec liens après
     const gaps = page.getByRole('region', { name: 'Lacunes identifiées par cours' });
     await expect(gaps.locator('a[href*="/cours/"]').first()).toBeVisible();
     await axe(page, id);
+  }
+  expect(errors).toEqual([]);
+});
+
+test('épreuves avec livrable : SOC, rançongiciel et forensique ont contraintes, livrables, grille et exemple', async ({ page }) => {
+  const errors = watchErrors(page);
+  for (const id of ['soc-intrusion-ad', 'ransomware-triage', 'forensic-timeline']) {
+    await page.goto(`./#/epreuve/${id}`);
+    await expect(page.getByRole('heading', { name: 'Votre livrable' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Contraintes' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Grille d’auto-évaluation' })).toBeVisible();
+    await page.getByRole('button', { name: 'Afficher un exemple de livrable' }).click();
+    await expect(page.getByRole('heading', { name: 'Exemple de livrable attendu' })).toBeVisible();
+    await axe(page, `livrable ${id}`);
   }
   expect(errors).toEqual([]);
 });

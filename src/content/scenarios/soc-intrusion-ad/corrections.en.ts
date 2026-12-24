@@ -71,6 +71,17 @@ export const corrections: ScenarioCorrections = {
       refs: ['NIST SP 800-61r2; order of volatility (RFC 3227)'],
     },
   },
+  "model": [
+    {
+      "t": "list",
+      "items": [
+        "Timeline: NTLM failures on `m.petit` at 08:01, success at 08:02, RC4 tickets at 08:14, `svc_backup` session at 09:41, addition to “Domain Admins” at 09:43, regular outbound posts from 09:50.",
+        "Proven scope: `m.petit`, `svc_backup`, PC-COMPTA-07 and a privileged group membership on DC01. To confirm: content of the outbound posts, other hosts reached, how the `svc_backup` secret was obtained.",
+        "Priorities: isolate PC-COMPTA-07 from the network without powering it off, remove `m.petit` from the group, disable and reset both accounts, block the outbound destination, export the logs.",
+        "Management: an account was hijacked and obtained administrator rights this morning; access is being cut; the extent of any data leak is not yet established."
+      ]
+    }
+  ],
   debrief: [
     {
       t: 'p',

@@ -65,7 +65,7 @@ export const corrections: ScenarioCorrections = {
       "items": [
         "Symptom: since this morning, till 10.30.4.20 cannot reach payment; web works.",
         "Evidence: DNS correct, 443 reachable, 8443 failing; `default-deny` drops from 08:12; CHG-481 limits egress to 443 and 53.",
-        "Change: allow the till only to 203.0.113.50 TCP 8443; rollback by removing the rule.",
+        "Change: allow only till 10.30.4.20 to 203.0.113.50 TCP 8443; rollback by removing the rule.",
         "Prevention: flow inventory per device and a test payment after any change."
       ]
     }

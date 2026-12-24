@@ -2,6 +2,35 @@ import type { ScenarioBody } from '../../scenarios';
 
 export const body: ScenarioBody = {
   scenarioId: 'forensic-timeline',
+  "mission": {
+    "constraints": [
+      "You work only on the sealed copies.",
+      "Separate each observed fact from its interpretation and state the limits of the timestamps."
+    ],
+    "deliverables": [
+      "The acquisition and chain-of-custody record.",
+      "The annotated artefact timeline.",
+      "The conclusion: what is established, indicators to look for elsewhere, what the sources cannot tell."
+    ],
+    "rubric": [
+      {
+        "criterion": "Acquisition, hashes and work on copies are described.",
+        "points": 25
+      },
+      {
+        "criterion": "The timeline is accurate and sourced.",
+        "points": 35
+      },
+      {
+        "criterion": "Usable indicators are listed.",
+        "points": 20
+      },
+      {
+        "criterion": "The limits of the conclusion are stated.",
+        "points": 20
+      }
+    ]
+  },
   dossier: [
     {
       t: 'callout',

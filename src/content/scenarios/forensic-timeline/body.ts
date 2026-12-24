@@ -2,6 +2,35 @@ import type { ScenarioBody } from '../../scenarios';
 
 export const body: ScenarioBody = {
   scenarioId: 'forensic-timeline',
+  "mission": {
+    "constraints": [
+      "Vous travaillez uniquement sur les copies scellées.",
+      "Distinguez chaque fait observé de son interprétation et indiquez les limites des horodatages."
+    ],
+    "deliverables": [
+      "La fiche d’acquisition et de conservation des preuves.",
+      "La chronologie commentée des artefacts.",
+      "La conclusion : ce qui est établi, les indicateurs à rechercher ailleurs, ce que les sources ne permettent pas de dire."
+    ],
+    "rubric": [
+      {
+        "criterion": "L’acquisition, les empreintes et le travail sur copie sont décrits.",
+        "points": 25
+      },
+      {
+        "criterion": "La chronologie est exacte et sourcée.",
+        "points": 35
+      },
+      {
+        "criterion": "Les indicateurs exploitables sont listés.",
+        "points": 20
+      },
+      {
+        "criterion": "Les limites de la conclusion sont énoncées.",
+        "points": 20
+      }
+    ]
+  },
   dossier: [
     {
       t: 'callout',

@@ -2,6 +2,36 @@ import type { ScenarioBody } from '../../scenarios';
 
 export const body: ScenarioBody = {
   scenarioId: 'soc-intrusion-ad',
+  "mission": {
+    "constraints": [
+      "DC01 is a production domain controller: do not propose shutting it down without addressing service continuity.",
+      "No evidence may be destroyed; every statement points to a source in the file."
+    ],
+    "deliverables": [
+      "The incident timeline, with the source of each fact.",
+      "The assessment: accounts and hosts affected, techniques observed, what remains to be confirmed.",
+      "The containment plan in priority order, with the effect of each measure.",
+      "A five-line message for management, without jargon."
+    ],
+    "rubric": [
+      {
+        "criterion": "The timeline is accurate and each fact is tied to its source.",
+        "points": 30
+      },
+      {
+        "criterion": "The scope separates what is proven from what is assumed.",
+        "points": 25
+      },
+      {
+        "criterion": "Containment is proportionate and preserves evidence.",
+        "points": 30
+      },
+      {
+        "criterion": "The management message is understandable and promises nothing unverified.",
+        "points": 15
+      }
+    ]
+  },
   dossier: [
     {
       t: 'callout',

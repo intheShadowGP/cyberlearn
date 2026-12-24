@@ -146,7 +146,7 @@ export const body: CourseBody = {
         },
         {
           "t": "p",
-          "text": "When the token is a signed JWT, the server checks, in this order: that the algorithm is one it expects, that the signature is valid with a trusted key, that the issuer is the right one, that the audience designates this API and that the expiry date has not passed. The library must not choose the algorithm from what the token announces. RFC 8725 lists these precautions."
+          "text": "When the token is a signed JWT, the server checks: that the algorithm is one it expects, that the signature is valid with a trusted key, that the issuer is the right one, that the audience designates this API and that the expiry date has not passed. The library must not choose the algorithm from what the token announces. RFC 8725 details in particular the algorithm, issuer and audience checks."
         },
         {
           "t": "code",

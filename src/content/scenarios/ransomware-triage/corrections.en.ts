@@ -90,6 +90,17 @@ export const corrections: ScenarioCorrections = {
       ]
     }
   },
+  "model": [
+    {
+      "t": "list",
+      "items": [
+        "Incident: macro document opened on PC-RH-03 at 09:58, PowerShell downloads `svc_update.exe`, restore points deleted at 10:01, share encryption from 10:02.",
+        "Containment: isolate PC-RH-03 without powering it off, cut access to the share, disable the account used, protect the online backup repository.",
+        "Recovery: Sunday’s offline copy is the only one whose integrity does not depend on the workstations. The 03:00 copy still has to be checked, since its repository was writable. Restore to a clean system, verify a sample, then announce the loss since Sunday.",
+        "Prevention: block externally sourced macros, make backups immutable, separate the backup account."
+      ]
+    }
+  ],
   "debrief": [
     {
       "t": "p",

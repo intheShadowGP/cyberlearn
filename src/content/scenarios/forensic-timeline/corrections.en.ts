@@ -76,6 +76,17 @@ export const corrections: ScenarioCorrections = {
       refs: ['Chain of custody and integrity'],
     },
   },
+  "model": [
+    {
+      "t": "list",
+      "items": [
+        "Custody: memory then disk, SHA-256 hash of each item, verified copy, each handover recorded with date and person.",
+        "Timeline: 14:02:10 creation of `facture.pdf.exe`, 14:02:48 execution according to Prefetch, 14:03:05 `Run` key, 14:03:06 scheduled task, 14:03:12 creation of `svc.exe`; memory shows `svc.exe` connected to 203.0.113.77.",
+        "Indicators: name and path of both files, `MajPDF` value, `MajPDF` task, destination address.",
+        "Limits: no source shows how the file arrived, who actually launched it, or what was transmitted. No extract states the time zone of the timestamps."
+      ]
+    }
+  ],
   debrief: [
     {
       t: 'p',

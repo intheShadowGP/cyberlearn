@@ -18,7 +18,7 @@ Le header propose Accueil, Tableau de bord, **Formation** (lien vers `#/formatio
 | Questions de cours (banque de 40 à 60 par cours, FR et EN) | 5 429 |
 | Laboratoires interactifs | 66 |
 | Parcours métiers (avec examen final) | 13 |
-| Épreuves de démarche | 13, dont 5 missions professionnelles |
+| Épreuves de démarche | 13, dont 8 avec livrable à rédiger |
 
 « Abordé » est déclaratif : un cours peut n’aborder un sujet qu’en une section, la profondeur reste donc inégale.
 

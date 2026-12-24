@@ -59,7 +59,7 @@
 | `f-web-fondamentaux` | F | 1 | 7 | 1804 | 1617 | 3 | 1 | 5 | 5 | 42 | U21 C5 VF8 M6 O2 | 100 % | 6 |
 | `f-injections-xss` | F | 2 | 9 | 1803 | 1614 | 4 | 1 | 4 | 4 | 46 | U23 VF8 M6 C6 O3 | 100 % | 6 |
 | `f-televersement-fichiers` | F | 3 | 11 | 1805 | 1546 | 4 | 1 | 4 | 4 | 40 | U23 M3 VF8 C4 O2 | 100 % | 5 |
-| `f-securite-api` | F | 3 | 6 | 1911 | 1644 | 3 | 1 | 4 | 4 | 40 | U24 VF9 M3 O2 C2 | 100 % | 4 |
+| `f-securite-api` | F | 3 | 6 | 1916 | 1647 | 3 | 1 | 4 | 4 | 40 | U24 VF9 M3 O2 C2 | 100 % | 4 |
 | `f-acces-sessions-ssrf` | F | 3 | 7 | 1903 | 1656 | 3 | 0 | 6 | 6 | 42 | U17 VF9 M8 O3 C5 | 100 % | 7 |
 | `f-xxe-rfi-clickjacking-race` | F | 3 | 7 | 1818 | 1594 | 4 | 1 | 5 | 5 | 42 | U18 M6 VF9 C6 O3 | 100 % | 6 |
 | `f-web-defense-avancee` | F | 4 | 6 | 1977 | 1771 | 4 | 1 | 7 | 7 | 42 | U21 VF8 M6 C5 O2 | 100 % | 6 |

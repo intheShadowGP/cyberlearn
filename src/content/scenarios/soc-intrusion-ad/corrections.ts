@@ -71,6 +71,17 @@ export const corrections: ScenarioCorrections = {
       refs: ['NIST SP 800-61r2 ; ordre de volatilité (RFC 3227)'],
     },
   },
+  "model": [
+    {
+      "t": "list",
+      "items": [
+        "Chronologie : échecs NTLM sur `m.petit` à 08:01, réussite à 08:02, tickets RC4 à 08:14, session `svc_backup` à 09:41, ajout aux « Admins du domaine » à 09:43, envois sortants réguliers à partir de 09:50.",
+        "Portée prouvée : `m.petit`, `svc_backup`, PC-COMPTA-07 et l’appartenance à un groupe privilégié de DC01. À confirmer : contenu des envois sortants, autres postes atteints, origine du secret de `svc_backup`.",
+        "Priorités : isoler PC-COMPTA-07 du réseau sans l’éteindre, retirer `m.petit` du groupe, désactiver et réinitialiser les deux comptes, bloquer la destination sortante, exporter les journaux.",
+        "Direction : un compte a été détourné et a obtenu des droits d’administration ce matin ; les accès sont en cours de coupure ; l’étendue d’une éventuelle fuite n’est pas encore établie."
+      ]
+    }
+  ],
   debrief: [
     {
       t: 'p',

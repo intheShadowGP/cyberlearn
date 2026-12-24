@@ -146,7 +146,7 @@ export const body: CourseBody = {
         },
         {
           "t": "p",
-          "text": "Lorsque le jeton est un JWT signé, le serveur vérifie, dans cet ordre : que l’algorithme est l’un de ceux qu’il attend, que la signature est valide avec une clé de confiance, que l’émetteur est le bon, que l’audience désigne bien cette API et que la date d’expiration n’est pas dépassée. La bibliothèque ne doit pas choisir l’algorithme d’après ce que le jeton annonce. La RFC 8725 recense ces précautions."
+          "text": "Lorsque le jeton est un JWT signé, le serveur vérifie : que l’algorithme est l’un de ceux qu’il attend, que la signature est valide avec une clé de confiance, que l’émetteur est le bon, que l’audience désigne bien cette API et que la date d’expiration n’est pas dépassée. La bibliothèque ne doit pas choisir l’algorithme d’après ce que le jeton annonce. La RFC 8725 détaille notamment les contrôles d’algorithme, d’émetteur et d’audience."
         },
         {
           "t": "code",

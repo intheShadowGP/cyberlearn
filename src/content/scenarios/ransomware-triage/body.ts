@@ -2,6 +2,35 @@ import type { ScenarioBody } from '../../scenarios';
 
 export const body: ScenarioBody = {
   "scenarioId": "ransomware-triage",
+  "mission": {
+    "constraints": [
+      "La preuve doit être préservée avant toute réinstallation.",
+      "La restauration ne commence qu’après éradication ; aucun paiement de rançon n’est une solution du plan."
+    ],
+    "deliverables": [
+      "Le rapport d’incident : vecteur, processus chiffreur, chronologie et périmètre atteint.",
+      "Les mesures immédiates de confinement, dans l’ordre.",
+      "Le plan de reprise : copie retenue, contrôles avant remise en service, perte de données acceptée."
+    ],
+    "rubric": [
+      {
+        "criterion": "Le vecteur et la chronologie sont établis à partir des sources.",
+        "points": 25
+      },
+      {
+        "criterion": "Le confinement arrête la propagation sans détruire de preuves.",
+        "points": 30
+      },
+      {
+        "criterion": "La copie de restauration est choisie et justifiée, avec la perte de données annoncée.",
+        "points": 30
+      },
+      {
+        "criterion": "Des mesures de prévention répondent aux faiblesses observées.",
+        "points": 15
+      }
+    ]
+  },
   "dossier": [
     {
       "t": "callout",

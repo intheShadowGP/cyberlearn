@@ -90,6 +90,17 @@ export const corrections: ScenarioCorrections = {
       ]
     }
   },
+  "model": [
+    {
+      "t": "list",
+      "items": [
+        "Incident : document à macro ouvert sur PC-RH-03 à 09:58, PowerShell télécharge `svc_update.exe`, points de restauration supprimés à 10:01, chiffrement du partage à partir de 10:02.",
+        "Confinement : isoler PC-RH-03 sans l’éteindre, couper l’accès au partage, désactiver le compte utilisé, protéger le dépôt de sauvegarde en ligne.",
+        "Reprise : la copie hors ligne de dimanche est la seule dont l’intégrité ne dépend pas des postes. La copie de 03:00 reste à contrôler, car son dépôt était accessible en écriture. Restaurer sur un système sain, vérifier un échantillon, puis annoncer la perte depuis dimanche.",
+        "Prévention : bloquer les macros d’origine externe, rendre les sauvegardes immuables, séparer le compte de sauvegarde."
+      ]
+    }
+  ],
   "debrief": [
     {
       "t": "p",

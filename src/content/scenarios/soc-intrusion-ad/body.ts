@@ -2,6 +2,36 @@ import type { ScenarioBody } from '../../scenarios';
 
 export const body: ScenarioBody = {
   scenarioId: 'soc-intrusion-ad',
+  "mission": {
+    "constraints": [
+      "DC01 est un contrôleur de domaine en production : ne proposez pas de l’arrêter sans justifier la continuité de service.",
+      "Aucune preuve ne doit être détruite ; chaque affirmation renvoie à une source du dossier."
+    ],
+    "deliverables": [
+      "La chronologie de l’incident, avec la source de chaque fait.",
+      "La qualification : comptes et postes touchés, techniques observées, ce qui reste à confirmer.",
+      "Le plan de confinement classé par priorité, avec l’effet de chaque mesure.",
+      "Un message de cinq lignes pour la direction, sans jargon."
+    ],
+    "rubric": [
+      {
+        "criterion": "La chronologie est exacte et chaque fait est rattaché à sa source.",
+        "points": 30
+      },
+      {
+        "criterion": "La portée distingue ce qui est prouvé de ce qui est supposé.",
+        "points": 25
+      },
+      {
+        "criterion": "Le confinement est proportionné et préserve les preuves.",
+        "points": 30
+      },
+      {
+        "criterion": "Le message à la direction est compréhensible et ne promet rien d’invérifié.",
+        "points": 15
+      }
+    ]
+  },
   dossier: [
     {
       t: 'callout',

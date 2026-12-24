@@ -2,6 +2,35 @@ import type { ScenarioBody } from '../../scenarios';
 
 export const body: ScenarioBody = {
   "scenarioId": "ransomware-triage",
+  "mission": {
+    "constraints": [
+      "Evidence must be preserved before any reinstallation.",
+      "Restoration starts only after eradication; paying the ransom is not a solution in the plan."
+    ],
+    "deliverables": [
+      "The incident report: vector, encrypting process, timeline and affected scope.",
+      "The immediate containment measures, in order.",
+      "The recovery plan: copy chosen, checks before returning to service, accepted data loss."
+    ],
+    "rubric": [
+      {
+        "criterion": "The vector and timeline are established from the sources.",
+        "points": 25
+      },
+      {
+        "criterion": "Containment stops the spread without destroying evidence.",
+        "points": 30
+      },
+      {
+        "criterion": "The restore copy is chosen and justified, with the data loss stated.",
+        "points": 30
+      },
+      {
+        "criterion": "Prevention measures address the weaknesses observed.",
+        "points": 15
+      }
+    ]
+  },
   "dossier": [
     {
       "t": "callout",
