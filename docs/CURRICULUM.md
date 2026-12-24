@@ -11,9 +11,9 @@
 | Disciplines avec au moins un cours | 19 |
 | Sujets cartographiés | 466 |
 | Sujets abordés dans au moins un cours (déclaratif) | 466 |
-| Cours complets | 124 |
-| Questions de cours (avec correction) | 5309 |
-| Laboratoires | 60 |
+| Cours complets | 125 |
+| Questions de cours (avec correction) | 5349 |
+| Laboratoires | 61 |
 | Parcours | 13 |
 | Évaluations transversales, examens blancs et finaux | 38 |
 | Épreuves de démarche (scénarios) | 8 |
@@ -27,7 +27,7 @@
 | C. Linux | 6 | 1, 2, 3, 4 | 22 / 22 |
 | D. Windows et Windows Server | 6 | 1, 2, 3, 4 | 25 / 25 |
 | E. Cryptographie | 6 | 1, 2, 3, 4 | 25 / 25 |
-| F. Sécurité Web | 6 | 1, 2, 3, 4 | 27 / 27 |
+| F. Sécurité Web | 7 | 1, 2, 3, 4 | 27 / 27 |
 | G. Programmation et sécurité du code | 6 | 1, 2, 3, 4 | 23 / 23 |
 | H. Sécurité offensive et pentest | 6 | 1, 2, 3, 4 | 34 / 34 |
 | I. Défense et SOC | 6 | 1, 2, 3, 4 | 26 / 26 |
@@ -82,6 +82,7 @@
 | Sécurité web : comprendre HTTP, les sessions et les grands risques (`f-web-fondamentaux`) | F | 1 · Débutant | 100 min | 7 | 42 | 3 | 5 |
 | Injections SQL et XSS : comprendre, exploiter en laboratoire, corriger (`f-injections-xss`) | F | 2 · Intermédiaire | 115 min | 9 | 46 | 4 | 4 |
 | Sécuriser le téléversement de fichiers (`f-televersement-fichiers`) | F | 3 · Avancé | 75 min | 11 | 40 | 4 | 4 |
+| Sécurité des API : autorisations, jetons et abus de logique (`f-securite-api`) | F | 3 · Avancé | 130 min | 6 | 40 | 3 | 4 |
 | Web : contrôle d’accès, sessions, CSRF et SSRF (`f-acces-sessions-ssrf`) | F | 3 · Avancé | 125 min | 7 | 42 | 3 | 6 |
 | Web : XXE, inclusion de fichiers, clickjacking, race conditions et test méthodique (`f-xxe-rfi-clickjacking-race`) | F | 3 · Avancé | 125 min | 7 | 42 | 4 | 5 |
 | Sécurité web avancée : modélisation, protocole, navigateur, API et chaîne logicielle (`f-web-defense-avancee`) | F | 4 · Expert | 150 min | 6 | 42 | 4 | 7 |
@@ -216,6 +217,7 @@
 | Triage statique d’un échantillon suspect (`static-triage-lab`) | malware | 2 | k-malware-analyse, k-malware-initiation, k-malware-avance, j-analyse-maliciels-investigation, k-retro-ingenierie-defensive |
 | Trois pannes dans une capture (`pcap-triage-lab`) | reseau | 2 | b-analyse-paquets, b-securite-dns-dnssec |
 | Analyse d’une configuration TLS et d’une chaîne de certificats (`tls-inspection-lab`) | crypto | 3 | e-chiffrement-tls-pki |
+| API de facturation : qui a lu quoi ? (`api-access-log-lab`) | web | 3 | f-securite-api |
 | Chronologie d’un poste Windows (`windows-triage-lab`) | forensic | 3 | j-forensique-windows |
 | Enquête sur les journaux d’un contrôleur de domaine (`ad-events-lab`) | ad | 3 | d-ad-authentification |
 | Erreurs bavardes et contrôle qui cède (`safe-errors-lab`) | prog | 3 | g-erreurs-journalisation-sures |

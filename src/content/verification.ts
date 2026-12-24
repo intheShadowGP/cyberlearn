@@ -145,6 +145,7 @@ export const VERIFICATION: Record<string, VerificationSheet> = {
   'k-rancongiciel-preparation': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["NIST SP 800-61 Rev. 3","MITRE ATT&CK (T1486)"], evolving: ["Méthodes des groupes actifs et obligations légales de notification"] },
   'd-powershell-defense': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["Windows PowerShell 5.1","PowerShell 7"], evolving: ["Nom et fonctions du contrôle d’application de Windows ; disponibilité de PowerShell 2.0"] },
   'f-televersement-fichiers': { revisedOn: '2026-12-23', linksCheckedOn: '2026-12-23', versions: ["CWE-434","OWASP Cheat Sheet Series"], evolving: ["Recommandations OWASP et comportement des navigateurs"] },
+  'f-securite-api': { revisedOn: '2026-12-24', linksCheckedOn: '2026-12-24', versions: ["OWASP API Security Top 10 (2023)","RFC 8725","RFC 6750","RFC 9700"], evolving: ["Édition du classement OWASP API et recommandations OAuth"] },
 };
 
 /** Fiche dans la langue demandée : les textes anglais remplacent les français quand ils existent. */

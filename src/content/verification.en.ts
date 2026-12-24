@@ -129,4 +129,5 @@ export const VERIFICATION_EN: Record<string, { versions: string[]; evolving: str
   'k-rancongiciel-preparation': { versions: ["NIST SP 800-61 Rev. 3","MITRE ATT&CK (T1486)"], evolving: ["Methods of active groups and legal notification duties"] },
   'd-powershell-defense': { versions: ["Windows PowerShell 5.1","PowerShell 7"], evolving: ["Name and features of Windows application control; availability of PowerShell 2.0"] },
   'f-televersement-fichiers': { versions: ["CWE-434","OWASP Cheat Sheet Series"], evolving: ["OWASP guidance and browser behaviour"] },
+  'f-securite-api': { versions: ["OWASP API Security Top 10 (2023)","RFC 8725","RFC 6750","RFC 9700"], evolving: ["Edition of the OWASP API ranking and OAuth recommendations"] },
 };
