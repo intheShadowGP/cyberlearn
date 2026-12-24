@@ -372,3 +372,56 @@ test('accessibilité : recherche, confidentialité, documentation (deux thèmes)
     }
   }
 });
+
+const missionIds = ['mission-diagnostic-reseau', 'mission-audit-acces', 'mission-analyse-risques', 'mission-durcissement-serveur', 'mission-revue-api'];
+
+test('missions professionnelles : listées, accessibles, et le corrigé donne 100 %', async ({ page }) => {
+  test.setTimeout(150_000);
+  const errors = watchErrors(page);
+  await page.goto('./#/evaluations');
+  await expect(page.getByRole('heading', { name: 'Missions professionnelles' })).toBeVisible();
+  for (const id of missionIds) await expect(page.locator(`a[href$="/epreuve/${id}"]`)).toHaveCount(1);
+  for (const id of missionIds) {
+    const { body } = await import(`../../src/content/scenarios/${id}/body`);
+    const { corrections } = await import(`../../src/content/scenarios/${id}/corrections`);
+    await page.goto(`./#/epreuve/${id}`);
+    await expect(page.getByRole('heading', { name: 'Votre livrable' })).toBeVisible();
+    await expect(page.locator('.question')).toHaveCount(body.questions.length);
+    await axe(page, `mission ${id}`);
+    for (const [i, q] of body.questions.entries()) {
+      const c = corrections.questions[q.id];
+      if (q.type === 'truefalse') await page.locator('.question').nth(i).getByRole('radio', { name: c.correct ? 'Vrai' : 'Faux' }).check();
+      else {
+        const answers: string[] = q.type === 'single' ? [c.correct] : c.correct;
+        for (const oid of answers) {
+          const text = (q.options.find((o: { id: string }) => o.id === oid).text as string).replace(/`/g, '').slice(0, 40);
+          await page.locator('.question').nth(i).locator('label', { hasText: text }).first().click();
+        }
+      }
+    }
+    await page.getByRole('button', { name: 'Valider mes réponses' }).click();
+    await expect(page.getByRole('heading', { name: /Débriefing/ })).toBeVisible();
+    await expect(page.getByText(/100\s*%/).first(), id).toBeVisible();
+  }
+  expect(errors).toEqual([]);
+});
+
+test('mission : livrable rédigé, téléchargement, auto-évaluation, exemple à la demande, anglais et mobile', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 800 });
+  await page.goto('./#/epreuve/mission-revue-api');
+  const draft = page.getByLabel('Rédigez votre livrable');
+  await expect(page.getByRole('button', { name: 'Télécharger mon livrable' })).toBeDisabled();
+  await draft.fill('Constat 1 : autorisation par objet absente.');
+  const download = page.waitForEvent('download');
+  await page.getByRole('button', { name: 'Télécharger mon livrable' }).click();
+  expect((await download).suggestedFilename()).toBe('mission-revue-api.txt');
+  await page.locator('.check input[type="checkbox"]').first().check();
+  await expect(page.getByRole('status').filter({ hasText: 'points sur 100' })).not.toContainText(' 0 points');
+  await expect(page.getByRole('heading', { name: 'Exemple de livrable attendu' })).toHaveCount(0);
+  await page.getByRole('button', { name: 'Afficher un exemple de livrable' }).click();
+  await expect(page.getByRole('heading', { name: 'Exemple de livrable attendu' })).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0);
+  await axe(page, 'mission (mobile)');
+  await page.getByRole('button', { name: /English|EN/ }).first().click();
+  await expect(page.getByRole('heading', { name: 'Your deliverable' })).toBeVisible();
+});

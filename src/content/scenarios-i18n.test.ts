@@ -54,3 +54,29 @@ describe('épreuves de démarche : parité FR / EN', () => {
     expect(errors, errors.join('\n')).toEqual([]);
   });
 });
+
+describe('missions professionnelles', () => {
+  const missionIds = ids.filter((id) => metas[`./scenarios/${id}/meta.ts`]!.meta.mission);
+
+  it('chaque mission a contraintes, livrables, grille sur 100 points et exemple, dans les deux langues', () => {
+    expect(missionIds.length).toBeGreaterThan(0);
+    const errors: string[] = [];
+    for (const id of missionIds) {
+      const fr = bodies[`./scenarios/${id}/body.ts`]!.body.mission;
+      const en = bodiesEn[`./scenarios/${id}/body.en.ts`]!.body.mission;
+      const model = corrs[`./scenarios/${id}/corrections.ts`]!.corrections.model;
+      const modelEn = corrsEn[`./scenarios/${id}/corrections.en.ts`]!.corrections.model;
+      if (!fr || !en || !model || !modelEn) { errors.push(`${id} : partie mission incomplète`); continue; }
+      if (fr.constraints.length < 2 || fr.deliverables.length < 1) errors.push(`${id} : contraintes ou livrables insuffisants`);
+      if (fr.rubric.reduce((n, r) => n + r.points, 0) !== 100) errors.push(`${id} : la grille ne totalise pas 100`);
+      if (en.constraints.length !== fr.constraints.length || en.deliverables.length !== fr.deliverables.length) errors.push(`${id} : contraintes ou livrables différents en anglais`);
+      if (JSON.stringify(en.rubric.map((r) => r.points)) !== JSON.stringify(fr.rubric.map((r) => r.points))) errors.push(`${id} : grille différente en anglais`);
+      if (sig(model) !== sig(modelEn)) errors.push(`${id} : exemple de livrable différent en anglais`);
+    }
+    expect(errors, errors.join('\n')).toEqual([]);
+  });
+
+  it('l’exemple de livrable et les réponses ne sont pas dans le dossier chargé avant validation', () => {
+    for (const id of missionIds) expect(JSON.stringify(bodies[`./scenarios/${id}/body.ts`]!.body)).not.toContain('"model"');
+  });
+});

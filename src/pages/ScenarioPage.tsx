@@ -5,6 +5,7 @@ import { SCENARIO_BY_ID, getScenario, loadScenarioBody, loadScenarioCorrections,
 import type { Block } from '../content/types';
 import { LevelBadge } from '../components/Badges';
 import { Blocks } from '../components/Blocks';
+import { MissionWork } from '../components/MissionWork';
 import { Quiz } from '../components/Quiz';
 import { announceXp, passed, xpMark } from '../lib/xpPopup';
 import { recordExamAttempt } from '../lib/progress';
@@ -52,7 +53,7 @@ function ScenarioView({ meta }: { meta: ScenarioMeta }) {
         <Link to="/evaluations">{t('assess.title')}</Link> › <span aria-current="page">{meta.title}</span>
       </nav>
       <header className="panel">
-        <p className="eyebrow">{t('scn.eyebrow')}</p>
+        <p className="eyebrow">{t(meta.mission ? 'mis.eyebrow' : 'scn.eyebrow')}</p>
         <h1>{meta.title}</h1>
         <ul className="meta-row">
           <li><LevelBadge level={meta.level} /></li>
@@ -72,7 +73,7 @@ function ScenarioView({ meta }: { meta: ScenarioMeta }) {
       </header>
 
       <section className="panel" aria-labelledby="dossier-h">
-        <h2 id="dossier-h">{t('scn.dossier')}</h2>
+        <h2 id="dossier-h">{t(meta.mission ? 'mis.resources' : 'scn.dossier')}</h2>
         {body ? (
           <Blocks blocks={body.dossier} />
         ) : loadError ? (
@@ -81,6 +82,8 @@ function ScenarioView({ meta }: { meta: ScenarioMeta }) {
           <p role="status">{t('scn.dossierLoading')}</p>
         )}
       </section>
+
+      {body?.mission && <MissionWork key={round} id={meta.id} mission={body.mission} />}
 
       <section aria-labelledby="sq-h">
         <h2 id="sq-h">{t('scn.questions')}</h2>

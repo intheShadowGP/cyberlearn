@@ -16,7 +16,7 @@
 | Laboratoires | 66 |
 | Parcours | 13 |
 | Évaluations transversales, examens blancs et finaux | 38 |
-| Épreuves de démarche (scénarios) | 8 |
+| Épreuves de démarche (scénarios) | 13 |
 
 ## Par discipline
 
@@ -269,12 +269,17 @@
 | --- | --- | --- | --- |
 | Épreuve de démarche — Prise de contrôle d’une messagerie (`mailbox-takeover`) | 2 | 7 | o-identite-mfa-oauth, o-acces-pratique |
 | Épreuve de démarche — Rançongiciel sur un partage de fichiers (`ransomware-triage`) | 2 | 7 | k-malware-initiation, k-malware-analyse |
+| Mission — La caisse du magasin ne valide plus les paiements (`mission-diagnostic-reseau`) | 2 | 5 | b-diagnostic-reseau |
 | Épreuve de démarche — Clé d’accès cloud publiée par erreur (`cloud-key-leak`) | 3 | 7 | l-cloud-iam, l-cloud-avance |
 | Épreuve de démarche — Compromission d’une application web (`web-appsec-intrusion`) | 3 | 7 | f-injections-xss, f-acces-sessions-ssrf, i-soc-detection |
 | Épreuve de démarche — Écritures Modbus inattendues sur une station de pompage (`ot-modbus-alert`) | 3 | 7 | n-ics-modbus, n-ot-iot-initiation |
 | Épreuve de démarche — Intrusion sur un domaine Active Directory (`soc-intrusion-ad`) | 3 | 7 | i-soc-detection, d-ad-authentification |
 | Épreuve de démarche — Reconstruction d’une chronologie (`forensic-timeline`) | 3 | 7 | j-forensique-principes, i-soc-detection |
 | Épreuve de démarche — Un assistant de support détourné par un ticket (`llm-agent-injection`) | 3 | 7 | q-securite-llm, q-securite-ia-avancee |
+| Mission — Analyser le risque d’un service de prise de rendez-vous (`mission-analyse-risques`) | 3 | 5 | m-ebios-pratique |
+| Mission — Auditer la gestion des accès d’un cabinet (`mission-audit-acces`) | 3 | 5 | m-audit-interne-iso27001 |
+| Mission — Revue de code d’une API de documents (`mission-revue-api`) | 3 | 5 | f-securite-api |
+| Mission — Sécuriser un serveur Linux avant mise en ligne (`mission-durcissement-serveur`) | 3 | 5 | c-linux-permissions, c-linux-reseau-nftables |
 
 ## Sujets non couverts (« à venir »)
 

@@ -29,12 +29,22 @@ export interface ScenarioMeta {
   steps: string[];
   /** Nombre de questions de l’épreuve (ordre fixe) ; vérifié par le validateur. */
   questionCount: number;
+  /** Mission professionnelle : contraintes, livrables rédigés et grille d’auto-évaluation. */
+  mission?: boolean;
+}
+
+export interface MissionBrief {
+  constraints: string[];
+  deliverables: string[];
+  /** Grille d’auto-évaluation du livrable (total : 100 points). Jamais notée automatiquement. */
+  rubric: { criterion: string; points: number }[];
 }
 
 export interface ScenarioBody {
   scenarioId: string;
   /** Dossier d'incident : briefing et sources, rendus via le composant Blocks. */
   dossier: Block[];
+  mission?: MissionBrief;
   /** Questions dans un ordre fixe (aucune question ouverte : tout est noté automatiquement). */
   questions: Question[];
 }
@@ -44,6 +54,8 @@ export interface ScenarioCorrections {
   questions: Record<string, Correction>;
   /** Débriefing : corrigé d'ensemble et enseignements. */
   debrief: Block[];
+  /** Exemple de livrable attendu, affiché à la demande (missions). */
+  model?: Block[];
 }
 
 const metaModules = import.meta.glob<{ meta: ScenarioMeta }>('./scenarios/*/meta.ts', { eager: true });

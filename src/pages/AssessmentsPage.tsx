@@ -13,7 +13,9 @@ export default function AssessmentsPage() {
   const { data } = useSnapshot();
   const examAttempts = data.attempts.filter((a) => a.kind === 'exam');
   const exams = getExams(lang);
-  const scenarios = getScenarios(lang);
+  const allScenarios = getScenarios(lang);
+  const scenarios = allScenarios.filter((s) => !s.mission);
+  const missions = allScenarios.filter((s) => s.mission);
   const [params, setParams] = useSearchParams();
   const only = params.get('type') ?? '';
   const kinds = (['module', 'transversal', 'mock', 'path'] as const).filter((k) => exams.some((e) => e.kind === k));
@@ -21,6 +23,7 @@ export default function AssessmentsPage() {
     { id: '', label: t('ux.assess.all') },
     ...kinds.map((k) => ({ id: k as string, label: t(`assess.kind.${k}` as const) })),
     ...(scenarios.length ? [{ id: 'scenario', label: t('assess.scenarios') }] : []),
+    ...(missions.length ? [{ id: 'mission', label: t('mis.title') }] : []),
   ];
 
   return (
@@ -69,6 +72,32 @@ export default function AssessmentsPage() {
           <p className="muted">{t('assess.scenarios.help')}</p>
           <ul className="card-grid">
             {scenarios.map((s) => {
+              const att = examAttempts.filter((a) => a.refId === s.id);
+              const best = att.length ? Math.max(...att.map((a) => a.percent)) : null;
+              return (
+                <li key={s.id}>
+                  <article className="card">
+                    <h3>
+                      <Link className="card-link" to={`/epreuve/${s.id}`}>{s.title}</Link>
+                    </h3>
+                    <p className="muted">{s.objective}</p>
+                    <p className="card-foot muted">
+                      <LevelBadge level={s.level} /> · {t('assess.scenarioInfo', { n: s.questionCount, min: s.durationMin })}
+                      {best !== null && t('assess.best', { n: best })}
+                    </p>
+                  </article>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      )}
+      {missions.length > 0 && (!only || only === 'mission') && (
+        <section aria-labelledby="k-mission">
+          <h2 id="k-mission">{t('mis.title')}</h2>
+          <p className="muted">{t('mis.help')}</p>
+          <ul className="card-grid">
+            {missions.map((s) => {
               const att = examAttempts.filter((a) => a.refId === s.id);
               const best = att.length ? Math.max(...att.map((a) => a.percent)) : null;
               return (
