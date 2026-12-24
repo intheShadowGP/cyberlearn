@@ -9,11 +9,11 @@
 | --- | --- |
 | Disciplines cartographiées | 19 |
 | Disciplines avec au moins un cours | 19 |
-| Sujets cartographiés | 466 |
-| Sujets abordés dans au moins un cours (déclaratif) | 466 |
-| Cours complets | 126 |
-| Questions de cours (avec correction) | 5389 |
-| Laboratoires | 62 |
+| Sujets cartographiés | 467 |
+| Sujets abordés dans au moins un cours (déclaratif) | 467 |
+| Cours complets | 127 |
+| Questions de cours (avec correction) | 5429 |
+| Laboratoires | 63 |
 | Parcours | 13 |
 | Évaluations transversales, examens blancs et finaux | 38 |
 | Épreuves de démarche (scénarios) | 8 |
@@ -28,7 +28,7 @@
 | D. Windows et Windows Server | 6 | 1, 2, 3, 4 | 25 / 25 |
 | E. Cryptographie | 6 | 1, 2, 3, 4 | 25 / 25 |
 | F. Sécurité Web | 7 | 1, 2, 3, 4 | 27 / 27 |
-| G. Programmation et sécurité du code | 6 | 1, 2, 3, 4 | 23 / 23 |
+| G. Programmation et sécurité du code | 7 | 1, 2, 3, 4 | 24 / 24 |
 | H. Sécurité offensive et pentest | 6 | 1, 2, 3, 4 | 34 / 34 |
 | I. Défense et SOC | 6 | 1, 2, 3, 4 | 26 / 26 |
 | J. Forensique numérique | 6 | 1, 2, 3, 4 | 17 / 17 |
@@ -55,7 +55,7 @@
 | Adressage IPv4 et découpage en sous-réseaux (`b-ipv4-subnetting`) | B | 2 · Intermédiaire | 95 min | 8 | 46 | 3 | 4 |
 | Analyse de paquets : lire une capture avec tcpdump et Wireshark (`b-analyse-paquets`) | B | 2 · Intermédiaire | 75 min | 9 | 41 | 4 | 4 |
 | Commutation, VLAN et IPv6 : la couche 2 et le nouvel adressage (`b-commutation-vlan-ipv6`) | B | 2 · Intermédiaire | 105 min | 6 | 42 | 3 | 5 |
-| Diagnostiquer une panne réseau : méthode, outils et preuves (`b-diagnostic-reseau`) | B | 2 · Intermédiaire | 120 min | 5 | 40 | 3 | 4 |
+| Diagnostiquer une panne réseau : méthode, outils et preuves (`b-diagnostic-reseau`) | B | 2 · Intermédiaire | 120 min | 6 | 40 | 3 | 4 |
 | Protéger la messagerie de son domaine : SPF, DKIM et DMARC (`b-messagerie-spf-dkim-dmarc`) | B | 2 · Intermédiaire | 110 min | 8 | 42 | 3 | 6 |
 | Routage, DNS, DHCP et NAT : acheminer les paquets entre réseaux (`b-routage-dns-dhcp-nat`) | B | 2 · Intermédiaire | 120 min | 6 | 42 | 3 | 5 |
 | Périmètre réseau : pare-feu, détection, VPN, Wi-Fi et architecture sécurisée (`b-perimetre-vpn-wifi`) | B | 3 · Avancé | 120 min | 5 | 42 | 3 | 5 |
@@ -91,6 +91,7 @@
 | Programmation sécurisée : les bonnes habitudes dès les premiers programmes (`g-code-securise-bases`) | G | 1 · Débutant | 100 min | 9 | 45 | 3 | 5 |
 | Code sûr au quotidien : Python, JavaScript, TypeScript, Java et scripts (`g-code-sur-langages`) | G | 2 · Intermédiaire | 120 min | 8 | 42 | 3 | 5 |
 | Erreurs et journalisation sûres dans le code (`g-erreurs-journalisation-sures`) | G | 3 · Avancé | 75 min | 10 | 42 | 4 | 5 |
+| Sécurité des applications mobiles : Android et iOS (`g-securite-mobile`) | G | 3 · Avancé | 130 min | 6 | 40 | 3 | 4 |
 | Vulnérabilités mémoire : débordements, use-after-free et protections (`g-vulnerabilites-memoire`) | G | 3 · Avancé | 125 min | 9 | 42 | 5 | 4 |
 | Sécurité du code avancée : analyse, fuzzing, revue, chaîne de construction et programme de sécurité (`g-code-securise-avance`) | G | 4 · Expert | 150 min | 6 | 42 | 3 | 7 |
 | Test d’intrusion : initiation, cadre légal et première démarche (`h-pentest-initiation`) | H | 1 · Débutant | 100 min | 7 | 42 | 3 | 6 |
@@ -230,6 +231,7 @@
 | Revoir un manifeste Kubernetes avant déploiement (`k8s-manifest-lab`) | cloud | 3 | l-conteneurs-kubernetes, l-devsecops-pipeline, l-cloud-avance, a-virtualisation-conteneurs |
 | Revue d’une fonction d’envoi de photo (`upload-review-lab`) | web | 3 | f-televersement-fichiers, f-xxe-rfi-clickjacking-race |
 | Revue de code C : analyseur de paquets (`code-review-lab`) | prog | 3 | g-vulnerabilites-memoire |
+| Revue de configuration d’une application de notes de frais (`mobile-manifest-lab`) | prog | 3 | g-securite-mobile |
 | Sécurité d’un flux OAuth 2.0 : configuration d’un client (`oauth-flow-lab`) | web | 3 | o-identite-mfa-oauth |
 | Trier les plantages d’une campagne de fuzzing (`crash-triage-lab`) | prog | 3 | p-fuzzing-recherche, g-vulnerabilites-memoire, p-analyse-pratique |
 | Un service qui redémarre sans cesse (`service-journal-lab`) | linux | 3 | c-systemd-journaux-confinement, c-shell-paquets-automatisation |

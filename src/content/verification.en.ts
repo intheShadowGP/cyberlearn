@@ -131,4 +131,5 @@ export const VERIFICATION_EN: Record<string, { versions: string[]; evolving: str
   'f-televersement-fichiers': { versions: ["CWE-434","OWASP Cheat Sheet Series"], evolving: ["OWASP guidance and browser behaviour"] },
   'f-securite-api': { versions: ["OWASP API Security Top 10 (2023)","RFC 8725","RFC 6750","RFC 9700"], evolving: ["Edition of the OWASP API ranking and OAuth recommendations"] },
   'b-diagnostic-reseau': { versions: ["RFC 1122","RFC 3927","RFC 1191","RFC 5737"], evolving: ["Command names and options depending on the systems"] },
+  'g-securite-mobile': { versions: ["OWASP MASVS","OWASP MASTG","RFC 8252","Android Developers (Keystore, security tips)"], evolving: ["Android and iOS defaults, and content of the MASVS standard"] },
 };

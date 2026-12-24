@@ -84,6 +84,33 @@ export const body: CourseBody = {
       ]
     },
     {
+      "id": "dhcp",
+      "title": "Suivre l’obtention d’une configuration",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Une grande part des pannes d’un poste vient de ce qu’il a reçu, ou pas reçu, au démarrage. DHCP se déroule en quatre messages : *Discover*, le client cherche un serveur ; *Offer*, un serveur propose une adresse ; *Request*, le client demande cette adresse ; *Acknowledge*, le serveur confirme et fournit les options. Parmi elles, le masque, la passerelle, les serveurs DNS et la durée du bail. Le serveur utilise le port UDP 67 et le client le port UDP 68."
+        },
+        {
+          "t": "p",
+          "text": "La découverte est diffusée sur le segment et ne franchit pas un routeur. Quand le serveur est sur un autre réseau, un relais DHCP, souvent configuré sur l’interface du routeur, transmet la demande et indique de quel sous-réseau elle vient. Un VLAN ajouté sans relais, ou sans étendue correspondante sur le serveur, donne exactement le symptôme d’adresses en 169.254 sur ce seul VLAN, alors que les autres fonctionnent."
+        },
+        {
+          "t": "p",
+          "text": "La capture tranche vite. Si l’on voit des *Discover* répétés sans *Offer*, le serveur ou le relais ne répond pas : étendue épuisée, relais absent, filtrage. Si une *Offer* arrive d’une adresse inattendue avec une passerelle ou un DNS inconnus, un serveur non autorisé répond sur le segment, par erreur avec une box branchée ou par malveillance. La protection *DHCP snooping* des commutateurs n’accepte les réponses que sur les ports déclarés fiables."
+        },
+        {
+          "t": "def",
+          "term": "Bail DHCP",
+          "text": "durée pendant laquelle un client peut utiliser la configuration reçue avant de devoir la renouveler."
+        },
+        {
+          "t": "p",
+          "text": "Corriger le serveur ne corrige pas immédiatement les postes : ils gardent leur configuration jusqu’au renouvellement du bail. Sous Windows, `ipconfig /release` puis `ipconfig /renew` le forcent. Sous Linux, la commande dépend du gestionnaire réseau de la distribution. Ne lancez pas de libération à distance sur une machine dont vous dépendez de la connexion pour reprendre la main."
+        }
+      ]
+    },
+    {
       "id": "chemin",
       "title": "Le chemin : ping, traceroute et filtrage",
       "blocks": [

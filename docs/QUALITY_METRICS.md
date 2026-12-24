@@ -7,15 +7,15 @@
 
 | Mesure | Valeur |
 | --- | --- |
-| Cours | 126 |
+| Cours | 127 |
 | Mots de leçon, médiane (FR) | 1812 |
-| Mots de leçon, minimum / maximum (FR) | 1588 / 2613 |
+| Mots de leçon, minimum / maximum (FR) | 1800 / 2613 |
 | Cours de moins de 1 500 mots (FR) | 0 |
 | Rapport mots EN / FR, minimum – maximum | 0.79 – 0.93 |
-| Cours avec au moins un exercice lié à un laboratoire | 81 |
+| Cours avec au moins un exercice lié à un laboratoire | 82 |
 | Cours sans aucune ressource externe HTTPS | 0 |
 | Questions à choix avec « pourquoi c’est faux » (moyenne des cours) | 100 % |
-| Explications de mauvaises réponses creuses (« Sans rapport. », « Ce n’est pas son rôle. »), sur le total (FR) | 0 sur 9232 |
+| Explications de mauvaises réponses creuses (« Sans rapport. », « Ce n’est pas son rôle. »), sur le total (FR) | 0 sur 9308 |
 | Paires de questions quasi identiques entre cours (similarité ≥ 0,5) | 22 |
 
 ## Par cours
@@ -31,7 +31,7 @@
 | `b-ipv4-subnetting` | B | 2 | 8 | 1891 | 1740 | 3 | 1 | 4 | 3 | 46 | U25 C7 M4 VF7 O3 | 100 % | 5 |
 | `b-analyse-paquets` | B | 2 | 9 | 1802 | 1573 | 4 | 1 | 4 | 4 | 41 | U27 VF6 M3 C3 O2 | 100 % | 5 |
 | `b-commutation-vlan-ipv6` | B | 2 | 6 | 1803 | 1589 | 3 | 1 | 5 | 5 | 42 | U24 VF8 C4 M4 O2 | 100 % | 5 |
-| `b-diagnostic-reseau` | B | 2 | 5 | 1588 | 1351 | 3 | 1 | 4 | 4 | 40 | U23 VF10 O2 C2 M3 | 100 % | 4 |
+| `b-diagnostic-reseau` | B | 2 | 6 | 1887 | 1630 | 3 | 1 | 4 | 4 | 40 | U23 VF10 O2 C2 M3 | 100 % | 4 |
 | `b-messagerie-spf-dkim-dmarc` | B | 2 | 8 | 1956 | 1674 | 3 | 1 | 6 | 6 | 42 | U22 VF9 C4 M4 O3 | 100 % | 4 |
 | `b-routage-dns-dhcp-nat` | B | 2 | 6 | 2331 | 2112 | 3 | 1 | 5 | 5 | 42 | U18 C6 VF9 M6 O3 | 100 % | 5 |
 | `b-perimetre-vpn-wifi` | B | 3 | 5 | 2033 | 1826 | 3 | 1 | 5 | 5 | 42 | U18 VF10 M6 C5 O3 | 100 % | 5 |
@@ -67,6 +67,7 @@
 | `g-code-securise-bases` | G | 1 | 9 | 1803 | 1571 | 3 | 2 | 5 | 5 | 45 | U23 VF8 C6 M6 O2 | 100 % | 6 |
 | `g-code-sur-langages` | G | 2 | 8 | 1800 | 1586 | 3 | 0 | 5 | 5 | 42 | VF8 U19 M6 C6 O3 | 100 % | 6 |
 | `g-erreurs-journalisation-sures` | G | 3 | 10 | 1814 | 1547 | 4 | 1 | 5 | 5 | 42 | U25 VF9 C2 M4 O2 | 100 % | 5 |
+| `g-securite-mobile` | G | 3 | 6 | 1805 | 1535 | 3 | 1 | 4 | 4 | 40 | U24 VF9 M3 C2 O2 | 100 % | 4 |
 | `g-vulnerabilites-memoire` | G | 3 | 9 | 1802 | 1613 | 5 | 2 | 4 | 4 | 42 | U19 VF8 C6 M6 O3 | 100 % | 6 |
 | `g-code-securise-avance` | G | 4 | 6 | 1862 | 1627 | 3 | 0 | 7 | 7 | 42 | U22 VF7 C5 M5 O3 | 100 % | 6 |
 | `h-pentest-initiation` | H | 1 | 7 | 1802 | 1594 | 3 | 0 | 6 | 6 | 42 | U22 VF8 C5 M5 O2 | 100 % | 6 |

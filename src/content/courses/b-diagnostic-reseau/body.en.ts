@@ -84,6 +84,33 @@ export const body: CourseBody = {
       ]
     },
     {
+      "id": "dhcp",
+      "title": "Following how a configuration is obtained",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "A large share of machine failures comes from what it received, or did not receive, at startup. DHCP runs in four messages: *Discover*, the client looks for a server; *Offer*, a server proposes an address; *Request*, the client asks for that address; *Acknowledge*, the server confirms and provides the options. Among them are the mask, gateway, DNS servers and lease duration. The server uses UDP port 67 and the client UDP port 68."
+        },
+        {
+          "t": "p",
+          "text": "Discovery is broadcast on the segment and does not cross a router. When the server is on another network, a DHCP relay, often configured on the router interface, forwards the request and states which subnet it comes from. A VLAN added without a relay, or without a matching scope on the server, gives exactly the symptom of 169.254 addresses on that VLAN only, while the others work."
+        },
+        {
+          "t": "p",
+          "text": "A capture settles it quickly. Repeated *Discover* messages with no *Offer* mean the server or relay is not answering: exhausted scope, missing relay, filtering. If an *Offer* arrives from an unexpected address with an unknown gateway or DNS, an unauthorised server is answering on the segment, by mistake with a plugged-in home router or out of malice. The switch feature *DHCP snooping* accepts replies only on ports declared trusted."
+        },
+        {
+          "t": "def",
+          "term": "DHCP lease",
+          "text": "time during which a client may use the received configuration before having to renew it."
+        },
+        {
+          "t": "p",
+          "text": "Fixing the server does not immediately fix the machines: they keep their configuration until the lease is renewed. On Windows, `ipconfig /release` then `ipconfig /renew` force it. On Linux, the command depends on the distribution’s network manager. Do not release remotely on a machine whose connection you rely on to regain control."
+        }
+      ]
+    },
+    {
       "id": "chemin",
       "title": "The path: ping, traceroute and filtering",
       "blocks": [

@@ -66,7 +66,7 @@ export const MODULES: ModuleDef[] = [
       'Gestion mémoire', 'Buffer overflow', 'Stack overflow', 'Heap overflow', 'Use After Free', 'Integer overflow',
       'Format string vulnerabilities', 'Secure Coding', 'Code review', 'Static Application Security Testing',
       'Dynamic Application Security Testing', 'Software Composition Analysis', 'Gestion des dépendances',
-      'Supply Chain Security']),
+      'Supply Chain Security', 'Sécurité des applications mobiles']),
   mod('H', 'Sécurité offensive et pentest', 'Pentest',
     'Méthodologie de test d’intrusion autorisé, du cadrage au rapport, en laboratoire uniquement.',
     ['Méthodologie de pentest', 'Reconnaissance', 'OSINT', 'Énumération', 'Scan réseau', 'Analyse de services',
