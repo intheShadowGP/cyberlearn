@@ -2,7 +2,7 @@
 
 Historique synthétique des versions et des évolutions importantes. Le détail se lit dans l’historique Git de `main` ; l’état actuel est dans [PROJECT_STATUS.md](PROJECT_STATUS.md). Les dates sont celles des commits ; les numéros de version sont ceux de `package.json` (V1.0.0, V1.4.3, V1.6.2, V1.6.3, V1.6.4 : aucun autre numéro n’a été publié).
 
-## VP1.7.0 — consolidation, missions et évaluations (branche `feature/vp1.7.0`, non fusionnée)
+## VP1.7.0 — consolidation, missions et évaluations
 
 - **3 nouveaux cours** (FR et EN) : sécurité des API, diagnostic réseau, sécurité mobile. 127 cours, 5 429 questions. Un sujet ajouté à la cartographie (467).
 - **6 nouveaux laboratoires** sur dossier fictif : journal d’accès d’une API, panne réseau, configuration d’une application mobile, incident de routage, mémoire Linux, chaîne d’intégration continue. 66 laboratoires ; le badge « tous les laboratoires » porte désormais sur 66.
